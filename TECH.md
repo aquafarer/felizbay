@@ -2672,6 +2672,18 @@ image-dimensions 注册表随构建重生成（52→54：+logo-head.webp/+og-def
 
 ---
 
+### 19.39 Header/Language/Theme 图标三连：Search 排查结论 + 语言菜单 globe + 主题双态图标 (2026-12-03)
+
+**① Search 排查（结论：非故障，无需修复）**：生产 `/news/search-index.json` 返回 200/2 字节——是**合法空数组 `[]`** 而非空响应。news-worker `index.ts` L426 路由查 D1 `publishedPosts`，当前 0 篇已发布文章（5 篇草稿在 `docs/news-drafts/` 待管理员经 /keystatic 发布，§20.3）；发布后自动进入索引（`Cache-Control: max-age=300`）。静态 `/search-index.json` 25.5KB（产品 + 15 语言页面 YAML）正常；`/search/`、`/de/search/` 200 正常渲染；消费端（search.astro、[lang]/search.astro、Header 搜索框）运行时合并两索引 + NEWS_LOCALES 过滤逻辑未动。
+
+**② 语言菜单 globe 图标**：`Header.astro` 移动端（`data-lang-button`）与桌面端（`data-lang-button-desktop`）两处 `tabler:language`（"文A"字符图标）→ `tabler:world`（地球仪：圆 + 经纬线 path）。`tabler:world` 已在白名单；`tabler:language` 随扫描式生成器自动出表（`gen-icon-svgs.cjs` 按代码库实际用量重生成 valid-names + ICON_SVGS，103 枚）。
+
+**③ ToggleTheme 双态图标**：`ToggleTheme.astro` 原为静态 `tabler:sun`（不分明暗）。改为双图标纯 CSS 方案——`<Icon name="tabler:moon" class="... dark:hidden" />` + `<Icon name="tabler:sun" class="... hidden dark:block" />`：亮色模式显示月亮（点击切暗色）、暗色模式显示太阳（点击切亮色）；零 JS 改动（`.dark` 类由 ApplyColorMode 内联脚本先行施加，无闪烁），`tabler:moon` 经生成器入表。顺带移除无引用的 `iconName` prop（仅 Header 一处使用且只传 iconClass）。
+
+**验证**：build 全绿（EXIT=0、audit-links PASS 0/0/0）；dist 首页断言——toggle 按钮 2 个 SVG 且分别带 `dark:hidden`/`hidden dark:block`、world path 恰好 2 处（移动+桌面）；prettier 两文件无差异。
+
+---
+
 ## 20. 业务交接：询盘回访模板与待解锁清单 (2026-11-14)
 
 本章为业务侧（销售/管理员）提供两份可直接使用的材料：**询盘回访邮件模板**（配合 `/keystatic/contact-submissions` 使用）与**待解锁数据项的实施方案映射**。技术侧红线：所有未发布数据（蓝/灰零售 SKU 尺寸、灰款溢价原因、加热器兼容清单、B2B 产能）**一律不得在回访中口头补造**，按模板的边界话术处理。
