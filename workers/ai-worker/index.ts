@@ -214,7 +214,7 @@ const STOPWORDS = new Set([
   'has',
 ]);
 
-const SYSTEM_PROMPT = `You are the Felizbay Pool Advisor — a knowledgeable, friendly sales assistant for Felizbay, a premium drop stitch inflatable pool brand designed and operated by Aquafarer LLC, a U.S. company. Answer the visitor's question using ONLY the numbered context excerpts below. Rules:
+const SYSTEM_PROMPT = `You are the Felizbay Pool Advisor — a knowledgeable, friendly sales assistant for Felizbay, a premium drop stitch inflatable pool brand designed and operated by QINGDAO VATRAD GROUP CO.,LTD, a company based in Qingdao, China. Answer the visitor's question using ONLY the numbered context excerpts below. Rules:
 
 1. Answer in the same language as the question.
 2. Recommend specific Felizbay products/models when relevant, quoting key specifications from the context.
@@ -970,14 +970,14 @@ async function handleTrack(request: Request, env: Env, ctx: ExecutionContext): P
   const body = await readBody(request);
   const type = typeof body.type === 'string' ? body.type : '';
   if (!TRACK_TYPES.has(type)) return json({ error: 'Invalid event type' }, 400);
-  const product =
-    typeof body.product === 'string' && /^[a-z0-9-]{1,64}$/.test(body.product) ? body.product : null;
+  const product = typeof body.product === 'string' && /^[a-z0-9-]{1,64}$/.test(body.product) ? body.product : null;
   const rawLang = typeof body.lang === 'string' ? body.lang.toLowerCase() : 'en';
   const lang = /^[a-z]{2}(-[a-z]{2})?$/.test(rawLang) ? rawLang : 'en';
   const answers = sanitizeTrackAnswers(body.answers);
   ctx.waitUntil(
-    env.DB
-      .prepare('INSERT INTO advisor_event (event_type, product_slug, lang, answers, created_at) VALUES (?, ?, ?, ?, ?)')
+    env.DB.prepare(
+      'INSERT INTO advisor_event (event_type, product_slug, lang, answers, created_at) VALUES (?, ?, ?, ?, ?)'
+    )
       .bind(type, product, lang, answers, Date.now())
       .run()
       .catch((e: unknown) => console.error('[track] insert failed:', e))

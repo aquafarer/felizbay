@@ -61,13 +61,15 @@ export function organizationNode() {
 
     address: {
       '@type': 'PostalAddress',
-      streetAddress: facts.office.city ? `${facts.office.label}, ${facts.office.city}` : facts.office.label,
+      streetAddress: facts.office.streetAddress,
+      addressLocality: facts.office.city,
       addressRegion: facts.office.province,
+      postalCode: facts.office.postalCode,
       addressCountry: facts.office.country,
     },
 
-    // ManufacturingBusiness 的生产地点：美国设计 + 青岛工厂生产。
-    // address 是法律实体（Aquafarer LLC, New Mexico）的注册地址，
+    // ManufacturingBusiness 的生产地点：青岛总部 + 青岛工厂生产。
+    // address 是法律实体（QINGDAO VATRAD GROUP CO.,LTD）的注册地址，
     // location 单独声明中国生产基地，两个实体不再混在一处。
     location: {
       '@type': 'Place',

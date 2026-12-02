@@ -1035,7 +1035,7 @@ curl -sL -o /dev/null -w "%{http_code}" https://felizbay.com/en/solutions-fishin
 
 ### 11.13 乱码问题 (U+FFFD / garbled text)
 
-**现象**: 页面显示 `�` (U+FFFD 替换字符) 或中文/特殊字符显示为乱码。
+**现象**: 页面显示 `\uFFFD`（U+FFFD 替换字符） 或中文/特殊字符显示为乱码。
 
 **原因**:
 
@@ -2641,6 +2641,37 @@ image-dimensions 注册表随构建重生成（52→54：+logo-head.webp/+og-def
 
 ---
 
+### 19.38 运营方全球更名：Aquafarer LLC → QINGDAO VATRAD GROUP CO.,LTD，37 语言全站批处理 (2026-12-03)
+
+**决策**：业务确认运营方由美国 Aquafarer LLC（New Mexico）变更为青岛公司，全站统一新口径——公司名 `QINGDAO VATRAD GROUP CO.,LTD`；地址 `NO.40 Yantai Road, Laixi, Qingdao 266600, China`；电话 +86 13305324192（JSON-LD 用 E.164 `+8613305324192`）；时区移除 MST 统一 GMT+8；terms 管辖法为中华人民共和国法律（EN 根页显式）；hqTitle 用 `{本地化 Head Office} — NEWCO` ×37；legal 的 Country 定义改本地化"中国"。
+
+**覆盖面**（主脚本 `rebrand-apply.mjs` 10 节 + 3 轮 fixup，盘点前置 `inventory.mjs` 全量扫描 934 行）：
+
+1. EN 根文件（前一轮手改）：facts.json、schema-graph.ts、Layout.astro、entity.json ×2、根 terms/about/contact、faq.ts、site/about.yaml、Footer.astro。
+2. `i18n-config.json`：`nav.footNote` ×37 全新手写值（FOOTNOTE 表）、`footer.designedOperated`、`home.tldr.summary`（ru 的 «Аквафарер» 形态二轮补）。
+3. `[lang]/contact.astro`：hqTitle/hqDetail/emailNote ×37（MST→GMT+8）、JSON-LD 与渲染电话；root contact.astro 的 JSON-LD 电话与 MST 残留（第一轮手改漏网，盘点发现）。
+4. `[lang]/terms|privacy|disclaimer.astro` 内联 EN 块（**live**，实际服务 /en/*）+ 根 disclaimer + `[lang]/about.astro` FAQ 行。
+5. legal 组件 108 个，三遍替换：34 条整文 prose 正则（容忍跨行空白）→ 公司 token（含语法后缀：MChJ(ga|ni|ning)、MMC-yə、LLC(:ta|:hen|-le|-re|-ге)、ТОВ «Aquafarer»、doo）→ 行级规则（`<li>` by-mail→ADDR；`</strong>:` disclaimer→ADDR；冒号在 NM 前=Country 定义→CHINA[lang]；否则报 prose-miss）。
+6. `data/pages/*/about.yaml` ×37、`data/site/about.*.yaml` ×36（strong token + 邻接国家括号清除 + 补 `(ADDR)`）。
+7. `faq.l10n.json`：键侧 36 个 EN 源键 + 值侧 36 条本地化（30 Latin LLC + uz MChJ + az MMC + kk «Aquafarer» ЖШС + 西里尔 ru ООО «Аквафарер»/sr Акуафарер ЛЛЦ/uk ТОВ «Аквафарер»；ru/uk 语法补 компанией/компанією）。
+8. navigation.yaml footNote + Footer.astro navTextMap 字面键同步；MapForm placeholder；ai-worker SYSTEM_PROMPT（'a company based in Qingdao, China'）。
+9. 文档：README 现在时运营声明、`docs/ai-visibility-baseline.md` Answer Key v1→v2（#1/#2 口径换运营方）、TECH.md 字面 U+FFFD 示例改 `\uFFFD` 转义（mojibake gate 自身误报源）。
+
+**踩坑**（批处理脚本模式教训，后续改名工程必读）：
+
+- `HUB_TEXT` 接口的类型声明行 `hqTitle: string;` 误命中单行正则——分支条件必须含引号字符 `['"]`。
+- HEAD/CHINA 表漏 tr → `undefined` 写入成品（must 收集错误不中断 + write 照常执行的模式会放大污染；tr 补 'Genel Merkez'/'Çin'）。**改进方向**：查表 miss 应 throw 而非继续。
+- 公司 token 跨行断行（`refers to Aquafarer\n LLC`）致 5 个 privacy 漏替换——token 正则需 `\s*\n\s*` 形态兜底。
+- 西里尔双形陷阱：Акуафарер（у）vs Аквафарер（к）——初版 gate 正则只含 у 形态，ru/uk 残留到第二轮扩展正则才暴露；最终 gate `/Aquafarer|Акуафарер|Аквафарер/` 双形齐备。
+- faq.l10n.json 键/值两侧、Latin/西里尔两侧分别处理；盘点脚本值侧只查了 Latin 段。
+- 隐藏 locative NM 变体（v Novém Mexiku、Naujojoje Meksikoje、Nyu Meksiko 空格形等）超出基础 NM 正则——NM_RE_EXT 扩到 26 形态。
+
+**验证**：扩展 gate 819 文件（src/workers/scripts）0 Aquafarer（拉丁+西里尔）/0 NM/0 mojibake；dist 768 文本文件 0/0/0、694 页含 VATRAD、`_redirects` 在位；build 全绿（709 页、audit-links PASS 0 broken/0 assets/0 hreflang）；`npm run check` EXIT=0（astro check + ESLint + Prettier + i18n 自检 0 issues）；prettier 75 文件重排；抽查 ru/de/ar/he/fa/kk/uz/az 全过。
+
+**遗留**：TECH.md 保留 5 处历史 Aquafarer 叙述（docs 历史豁免）；三个 UX 待办恢复——Search 排查（`/news/search-index.json` 200/0KB 可疑）、语言菜单 globe 图标、ToggleTheme 双态图标。
+
+---
+
 ## 20. 业务交接：询盘回访模板与待解锁清单 (2026-11-14)
 
 本章为业务侧（销售/管理员）提供两份可直接使用的材料：**询盘回访邮件模板**（配合 `/keystatic/contact-submissions` 使用）与**待解锁数据项的实施方案映射**。技术侧红线：所有未发布数据（蓝/灰零售 SKU 尺寸、灰款溢价原因、加热器兼容清单、B2B 产能）**一律不得在回访中口头补造**，按模板的边界话术处理。
@@ -2745,19 +2776,19 @@ Felizbay — https://felizbay.com
 
 ### 20.2 待解锁数据项 → 实施方案映射
 
-| 待解锁项                   | 业务提供物                                                       | 接线位置                                                                              | 实施动作                                                                                                                                                                                                                                               |
-| -------------------------- | ---------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 蓝/灰零售 SKU 尺寸 12 字段 | 外径/内径/高度/壁厚/容量/装运毛净重/箱规                         | `src/content/products/round-{blue,grey}-drop-stitch-pool.mdx` specs 数组              | 补 specs 条目（label 遵循现有命名：Size range/Wall thickness/Water capacity…）；compare.astro 的 dimsKnown 分支自动消失；find-your-pool retailSets dimsKnown 置 true 并填 dims；generate-merchant-feed 门槛（price×100==unitAmount）需同步 Stripe 后台 |
-| 灰款 +$100 溢价原因        | 一句业务口径（材料/工艺/定位）                                   | `src/data/products.ts` 灰款 "difference between the grey and blue" FAQ + PDP 文案     | 用业务口径替换/扩写现有 FAQ 答案（当前仅 "premium finish + optional cover"）；compare 页如新增价格说明行需同步                                                                                                                                         |
-| RS2018 零售实拍            | 实物照片（多角度+盖子）                                          | `public/images/pools/`（WebP 1600px q82）+ `src/data/site/image-dimensions.json` 重建 | 新图命名建议 `hot-tub-round-retail-{1..n}.webp`；build 自动重建尺寸注册表；替换 hot-tub-round.mdx gallery                                                                                                                                              |
-| 加热器兼容清单             | 兼容加热器型号/功率档位                                          | `src/content/products/hot-tub-round.mdx` 新增 spec + compare.astro Heater 行文案      | 替换当前 "compatibility confirmed per order" 边界话术；glamping 指南 FAQ 同步                                                                                                                                                                          |
-| 配送数据                   | 零售发货时效/运费/覆盖范围                                       | 新增 shipping spec 或 support 页 FAQ                                                  | Contact.astro/PurchaseAssurance 相应行同步                                                                                                                                                                                                             |
-| 真实客户案例               | 真实用户评价/照片/使用场景/授权（建议先收集 5–10 个，见 §19.20） | 首页 stories 区重建 + Product Review schema                                           | Sample 示例案例已按 GEO review P0 移除（`6e8fdb5`）；取得真实案例后才可恢复 stories 区并启用 Review schema，禁止虚构评价                                                                                                                               |
-| B2B 产能数据               | 月产能/日产能/旺季排产                                           | `src/config/facts.json` + B2B 页                                                      | 走 facts.json SSOT 渲染，禁止页内硬编码                                                                                                                                                                                                                |
-| D1 新闻                    | 管理员审核 `docs/news-drafts/*.md` 后经 `/keystatic` News 发布   | news-worker D1                                                                        | 草稿已按 D1 schema 字段备好（title/slug/category/tags/excerpt/body/metadata）                                                                                                                                                                          |
-| Stripe 开通                | 账户激活 + 后台 SKU 与零售价一致                                 | CI secrets + `CHECKOUT_ENABLED` flag                                                  | 开通后跑 generate-merchant-feed 校验（price×100==checkout unitAmount 门槛）+ prod-smoke merchant-feed 检查                                                                                                                                             |
-| Aquafarer 法律核实         | 商标/实体状态结论                                                | `src/config/facts.json` 相应字段                                                      | 按结论修正或删除引用                                                                                                                                                                                                                                   |
-| 原版说明书 PDF 修订        | 修订版 PDF 源文件                                                | `public/files/` + `/user-manual/` 页链接                                              | 保持文件名与页面链接一致（loadContent/链接三处同名铁律适用于文件同理）                                                                                                                                                                                 |
+| 待解锁项                                                                    | 业务提供物                                                       | 接线位置                                                                              | 实施动作                                                                                                                                                                                                                                               |
+| --------------------------------------------------------------------------- | ---------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 蓝/灰零售 SKU 尺寸 12 字段                                                  | 外径/内径/高度/壁厚/容量/装运毛净重/箱规                         | `src/content/products/round-{blue,grey}-drop-stitch-pool.mdx` specs 数组              | 补 specs 条目（label 遵循现有命名：Size range/Wall thickness/Water capacity…）；compare.astro 的 dimsKnown 分支自动消失；find-your-pool retailSets dimsKnown 置 true 并填 dims；generate-merchant-feed 门槛（price×100==unitAmount）需同步 Stripe 后台 |
+| 灰款 +$100 溢价原因                                                         | 一句业务口径（材料/工艺/定位）                                   | `src/data/products.ts` 灰款 "difference between the grey and blue" FAQ + PDP 文案     | 用业务口径替换/扩写现有 FAQ 答案（当前仅 "premium finish + optional cover"）；compare 页如新增价格说明行需同步                                                                                                                                         |
+| RS2018 零售实拍                                                             | 实物照片（多角度+盖子）                                          | `public/images/pools/`（WebP 1600px q82）+ `src/data/site/image-dimensions.json` 重建 | 新图命名建议 `hot-tub-round-retail-{1..n}.webp`；build 自动重建尺寸注册表；替换 hot-tub-round.mdx gallery                                                                                                                                              |
+| 加热器兼容清单                                                              | 兼容加热器型号/功率档位                                          | `src/content/products/hot-tub-round.mdx` 新增 spec + compare.astro Heater 行文案      | 替换当前 "compatibility confirmed per order" 边界话术；glamping 指南 FAQ 同步                                                                                                                                                                          |
+| 配送数据                                                                    | 零售发货时效/运费/覆盖范围                                       | 新增 shipping spec 或 support 页 FAQ                                                  | Contact.astro/PurchaseAssurance 相应行同步                                                                                                                                                                                                             |
+| 真实客户案例                                                                | 真实用户评价/照片/使用场景/授权（建议先收集 5–10 个，见 §19.20） | 首页 stories 区重建 + Product Review schema                                           | Sample 示例案例已按 GEO review P0 移除（`6e8fdb5`）；取得真实案例后才可恢复 stories 区并启用 Review schema，禁止虚构评价                                                                                                                               |
+| B2B 产能数据                                                                | 月产能/日产能/旺季排产                                           | `src/config/facts.json` + B2B 页                                                      | 走 facts.json SSOT 渲染，禁止页内硬编码                                                                                                                                                                                                                |
+| D1 新闻                                                                     | 管理员审核 `docs/news-drafts/*.md` 后经 `/keystatic` News 发布   | news-worker D1                                                                        | 草稿已按 D1 schema 字段备好（title/slug/category/tags/excerpt/body/metadata）                                                                                                                                                                          |
+| Stripe 开通                                                                 | 账户激活 + 后台 SKU 与零售价一致                                 | CI secrets + `CHECKOUT_ENABLED` flag                                                  | 开通后跑 generate-merchant-feed 校验（price×100==checkout unitAmount 门槛）+ prod-smoke merchant-feed 检查                                                                                                                                             |
+| 运营实体法律核实（2026-12-03 §19.38 改名后为 QINGDAO VATRAD GROUP CO.,LTD） | 营业执照/实体状态结论                                            | `src/config/facts.json` 相应字段                                                      | 按结论修正或删除引用                                                                                                                                                                                                                                   |
+| 原版说明书 PDF 修订                                                         | 修订版 PDF 源文件                                                | `public/files/` + `/user-manual/` 页链接                                              | 保持文件名与页面链接一致（loadContent/链接三处同名铁律适用于文件同理）                                                                                                                                                                                 |
 
 ### 20.3 新闻稿草稿位置
 

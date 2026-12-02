@@ -2,15 +2,7 @@ export interface FaqRecord {
   id: string;
   question: string;
   answer: string;
-  category:
-    | 'product'
-    | 'shipping'
-    | 'safety'
-    | 'maintenance'
-    | 'general'
-    | 'ordering'
-    | 'warranty'
-    | 'sourcing';
+  category: 'product' | 'shipping' | 'safety' | 'maintenance' | 'general' | 'ordering' | 'warranty' | 'sourcing';
   relatedProducts: string[];
   relatedGuides: string[];
 }
@@ -209,7 +201,7 @@ export const faqs: FaqRecord[] = [
     id: 'company-model',
     question: 'Is Felizbay a trading company or a manufacturer?',
     answer:
-      'Felizbay is a water-sports brand founded in 2012 and operated by Aquafarer LLC. We design every pool in-house and manufacture with our long-term manufacturing partner in Qingdao, China, shipping factory-direct worldwide.',
+      'Felizbay is a water-sports brand founded in 2012 and operated by QINGDAO VATRAD GROUP CO.,LTD. We design every pool in-house and manufacture with our long-term manufacturing partner in Qingdao, China, shipping factory-direct worldwide.',
     category: 'ordering',
     relatedProducts: [],
     relatedGuides: ['how-to-choose-a-drop-stitch-pool-manufacturer'],

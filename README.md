@@ -770,7 +770,7 @@ routes = ["felizbay.com/api/automation/*"]
 
 ## 16. Business Positioning (2026)
 
-Felizbay (Aquafarer LLC) is a manufacturer of **drop stitch inflatable swimming pools and spa pools** for B2B buyers:
+Felizbay (QINGDAO VATRAD GROUP CO.,LTD) is a manufacturer of **drop stitch inflatable swimming pools and spa pools** for B2B buyers:
 
 - **Product line:** 4 pool series / 48 SKUs — rectangular & round drop stitch pools, square/rect and round spa (hot tub) pools
 - **Core technology:** High-pressure drop stitch construction (4–6 PSI operating, 6 PSI relief, 8 PSI limit)

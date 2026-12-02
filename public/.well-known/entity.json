@@ -3,18 +3,21 @@
   "@type": "Organization",
   "@id": "https://felizbay.com/#organization",
   "name": "Felizbay",
-  "legalName": "Aquafarer LLC",
+  "legalName": "QINGDAO VATRAD GROUP CO.,LTD",
   "url": "https://felizbay.com",
   "description": "Felizbay designs and supplies premium drop stitch inflatable swimming pools — rectangular and round models with rigid, rock-solid walls that set up in minutes and fold away for winter storage.",
   "industry": "Consumer Pool & Outdoor Products",
   "isicV4": "3230",
   "location": {
     "@type": "Place",
-    "name": "Aquafarer LLC",
+    "name": "QINGDAO VATRAD GROUP CO.,LTD",
     "address": {
       "@type": "PostalAddress",
-      "addressRegion": "New Mexico",
-      "addressCountry": "US"
+      "streetAddress": "NO.40 Yantai Road, Laixi",
+      "addressLocality": "Qingdao",
+      "addressRegion": "Shandong",
+      "postalCode": "266600",
+      "addressCountry": "CN"
     }
   },
   "areaServed": ["US", "CA", "GB", "DE", "FR", "ES", "IT", "NL", "AU", "JP"],
