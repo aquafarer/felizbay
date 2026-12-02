@@ -2637,6 +2637,8 @@ image-dimensions 注册表随构建重生成（52→54：+logo-head.webp/+og-def
 
 **验证**：build 全绿（image-dimensions 60/60、_redirects 88 条、validate-dist PASS、audit-links PASS 0 issues、709 页）；`npm run check` 0 errors 0 warnings；mojibake 扫描 0；渲染产物断言全过（batch 段 id、4 video、9 图引用、3 PDF、width 注入、dist/files 7 文件、/en/ 行为不变）。
 
+**补（同日）：质量叙事交叉链接**——`quality-control.astro` 在 Pressure Test Standards 与 Claims 表之间新增 "Beyond Routine QC — Tested to Destruction" 双卡区（型式试验卡 → `/destructive-testing/`；批次实验卡 → `/destructive-testing/#batch-lab-verification`），sr-only AI 块同步补两程序摘要；7 张剩余 testing WebP 与 ai-corpus（en.json 含 FL-TRT01/批次段/18.5 PSI）生产核验通过。
+
 ---
 
 ## 20. 业务交接：询盘回访模板与待解锁清单 (2026-11-14)
