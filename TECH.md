@@ -2613,6 +2613,32 @@ image-dimensions 注册表随构建重生成（52→54：+logo-head.webp/+og-def
 
 ---
 
+### 19.37 IPF 批次实验上线：destructive-testing 页新增 Batch Lab Verification 段 (2026-12-02)
+
+**起因**：业主提供 Vatrad 工厂为订单 PO FL-RS50301T15（5×3×1 m、15cm 墙、2700g 双层拉丝、1000D PVC）所做的 4 项批次实验（2026-10-20~26）：抗拉撕裂 FL-TRT01、焊缝剥离 FL-PST01、极限爆破 FL-BPT01（各有 DOCX+PDF 报告）+ 满水静载与动态冲击（仅视频/照片，无报告）。与既有型式试验（§19.32，400×300×120cm 参考池）是**两个程序**——决策：扩展 `/destructive-testing/` 同页而非新建页（AI corpus 单一权威页，Vectorize 已索引）。
+
+**资产管线**：
+
+1. 3 份 PDF + 4 个 MP4（11–13.3MB）→ `public/files/felizbay-lab-test-*.pdf|mp4`。视频托管决策：**自托管**（用户选定）——放 `files/` 与 PDF 同目录成证据包；`fast-upload-r2` 对 files/ 前缀增量上传 R2，`clean-public-assets` 确认 files/ 为真实源目录不清理；未沿 specs 页 `videos/` 惯例（那是小体积演示视频）。
+2. 8 张 JPG → WebP 1600px q82 → `public/images/testing/lab-*.webp`（68–193KB）；image-dimensions 52→60 条。源文件名含全角括号/引号/内嵌 `&`，PowerShell 引号传递会损坏——统一走 Node 脚本递归匹配。
+3. **照片真伪核验**（多模态，4 张新核验 + 早前 2 张）：全部真实工业摄影。两张屏显照片读数与报告样条记录**逐位吻合**（撕裂屏 TR-W1 peak 438.6N/avg 392.4N = 报告 TR-W1 行；剥离屏 HF-01 318.4N = 报告 HF-01 行；测后样条 "2700g DS LOT" 标签与报告参数一致）——照片与报告互证，可公开作证据。
+4. 爆破视频在编辑期间被业主替换（13.3→13.1MB，同名 `.mp4` 覆盖 `.MP4`，Windows 大小写不敏感即覆盖），SHA256 比对发现后重新复制。照片说明.txt 同期被业主清空（AI 提示词文案不再存在）。
+
+**页面**（`src/pages/destructive-testing.astro`，+259 行）：
+
+- metadata description 重写（型式试验 + 批次实验并述）；页首导语加 "every production batch is lab-verified before release" 句。
+- 新增 `#batch-lab-verification` 段：批次信息导语 + 4 项 batchStats（3,212.9 N / 930.6 N / 319.1 N / 18.5 PSI — 3.70×）+ 4 张测试卡（图标 + 报告号 + 数据清单 tabler:check 列表 + 照片 figure + HTML5 video `preload="metadata"` 带 poster + PDF 下载按钮）。图标均取自 icon-valid-names 白名单。
+- 爆破卡无照片（业主已删爆裂形态图）；满水卡仅视频+照片，数据口径交叉引用型式试验 Stage 3。
+- How to Read 增批次/型式试验区分条目；sr-only AI 块加第二段全量数据（两程序完整数字）。
+- **数据引用红线**：全部取自报告原文；爆破报告 P0 内部矛盾（元数据 5 PSI vs 汇总表 6 PSI；18.5/5=3.70 与 K=3.70× 自洽）——站上只引 "18.5 PSI — 3.70× working pressure"，不选边 P0 值。
+- 该页为根路径单语页（无 [lang] 变体、不在 /en/ 镜像清单），行为不变。
+
+**llms.txt**（铁律）：L29 destructive-testing 条目扩写（型式试验 + 批次实验 + 3 PDF + 4 视频）；无新增 guide/tool 页，Markdown Endpoint Index 计数不动。
+
+**验证**：build 全绿（image-dimensions 60/60、_redirects 88 条、validate-dist PASS、audit-links PASS 0 issues、709 页）；`npm run check` 0 errors 0 warnings；mojibake 扫描 0；渲染产物断言全过（batch 段 id、4 video、9 图引用、3 PDF、width 注入、dist/files 7 文件、/en/ 行为不变）。
+
+---
+
 ## 20. 业务交接：询盘回访模板与待解锁清单 (2026-11-14)
 
 本章为业务侧（销售/管理员）提供两份可直接使用的材料：**询盘回访邮件模板**（配合 `/keystatic/contact-submissions` 使用）与**待解锁数据项的实施方案映射**。技术侧红线：所有未发布数据（蓝/灰零售 SKU 尺寸、灰款溢价原因、加热器兼容清单、B2B 产能）**一律不得在回访中口头补造**，按模板的边界话术处理。

@@ -11,7 +11,7 @@ export const prerender = true;
 const metadata = merge(
   {
     title: `Destructive Testing Reports | ${SITE.name}`,
-    description: `Felizbay full-process destructive test reports: raw-material peel and puncture testing, weld-limit overpressure burst at 25.4 PSI (3.18× working pressure), a 10,810 L full-load 72-hour hold with 500 pendulum impacts, and the final mass-production release conclusion — all four PDF reports downloadable.`,
+    description: `Felizbay destructive test reports in full: production-batch lab verification on PO FL-RS50301T15 — tensile 3,212.9 N, seam peel 319.1 N with welds 100% intact, burst at 18.5 PSI (3.70× working pressure) — plus the full-process type-test: weld-limit burst at 25.4 PSI (3.18×), a 10,810 L full-load 72-hour hold with 500 pendulum impacts, and the final release conclusion. All PDF reports and lab test videos downloadable.`,
     canonical: getCanonical('/destructive-testing'),
     robots: { index: true, follow: true },
     openGraph: { type: 'website' },
@@ -115,6 +115,145 @@ const finalReport = {
   pages: 2,
 };
 
+interface LabImage {
+  src: string;
+  alt: string;
+}
+
+interface LabTest {
+  icon: string;
+  reportId: string;
+  date: string;
+  title: string;
+  intro: string;
+  items: string[];
+  images: LabImage[];
+  video: string;
+  poster: string;
+  pdf?: string;
+}
+
+/**
+ * Production-batch lab verification — PO FL-RS50301T15 (5 × 3 × 1 m pools,
+ * 15 cm walls, 2700 g double-layer drop-stitch, 1000D PVC). Factory lab
+ * reports FL-TRT01 / FL-PST01 / FL-BPT01 (2026-10-20 / 10-25 / 10-26) plus
+ * the full-water static-load and dynamic-impact footage. All figures come
+ * from the factory test reports and specimen logs — do not edit without the
+ * matching revised report.
+ */
+const batch = {
+  po: 'FL-RS50301T15',
+  size: '5 × 3 × 1 m',
+  wall: '15 cm',
+  fabric: '2700 g double-layer drop-stitch',
+  dates: '2026-10-20 — 2026-10-26',
+};
+
+const batchStats = [
+  { value: '3,212.9 N', label: 'Batch warp tensile strength (spec ≥ 2,500 N)' },
+  { value: '930.6 N', label: 'Drop-stitch yarn limit (spec ≥ 700 N)' },
+  { value: '319.1 N', label: 'HF seam peel average — welds 100% intact' },
+  { value: '18.5 PSI', label: 'Batch burst pressure — 3.70× working pressure' },
+];
+
+const labTests: LabTest[] = [
+  {
+    icon: 'tabler:arrows-diff',
+    reportId: 'FL-TRT01',
+    date: '2026-10-20',
+    title: 'Tensile & Tear Resistance',
+    intro:
+      'Production-batch wall fabric, drop-stitch core yarns and outer PVC pulled to destruction on the WDW-5 universal testing machine at 100 mm/min (23.0 °C / 50% RH) — simulating the hoop tension of several tons of water plus scratch-type tear damage.',
+    items: [
+      'Warp (hoop) tensile 3,212.9 N avg — spec ≥ 2,500 N',
+      'Weft tensile 2,917.8 N avg — spec ≥ 2,200 N',
+      'Drop-stitch core yarns broke uniformly at 930.6 N avg with no PVC skin delamination — spec ≥ 700 N',
+      'Outer PVC trapezoid tear (15 mm notch) 399.1 N warp / 361.1 N weft — the polyester scrim arrested every tear',
+    ],
+    images: [
+      {
+        src: '/images/testing/lab-tensile-tear.webp',
+        alt: 'WDW-5 universal testing machine stretching a production-batch wall fabric strip',
+      },
+      {
+        src: '/images/testing/lab-tensile-tear-curve.webp',
+        alt: 'Live test display during a trapezoid tear run: peak tear force, method and PASS verdict',
+      },
+      {
+        src: '/images/testing/lab-tensile-tear-post-test.webp',
+        alt: 'Post-test tensile and tear specimens with torn edges arrested by the scrim',
+      },
+    ],
+    video: '/files/felizbay-lab-test-tensile-tear.mp4',
+    poster: '/images/testing/lab-tensile-tear-video-still.webp',
+    pdf: '/files/felizbay-lab-test-tensile-tear.pdf',
+  },
+  {
+    icon: 'tabler:tools',
+    reportId: 'FL-PST01',
+    date: '2026-10-25',
+    title: 'Seam Peel Strength',
+    intro:
+      'Strips cut across production HF welded seams and hot-air reinforced edges, peeled at 180° (T-peel, 50 mm width) until failure. Golden pass criterion: the PVC substrate tears while the welded interface stays 100% fused.',
+    items: [
+      'HF welded seams 319.1 N average peak force (min. 312.7 N) — welds 100% intact',
+      'Hot-air reinforced edges 286.5 N average (min. 279.7 N) — edge tape intact',
+      'All 6 specimens failed in the base material — zero interfacial peel or cold-weld defects',
+    ],
+    images: [
+      {
+        src: '/images/testing/lab-seam-peel.webp',
+        alt: '180° T-peel test on a production HF welded seam strip in the tensile testing machine',
+      },
+      {
+        src: '/images/testing/lab-seam-peel-peak-force.webp',
+        alt: 'Peak force display during seam peel testing with PASS verdict',
+      },
+    ],
+    video: '/files/felizbay-lab-test-seam-peel.mp4',
+    poster: '/images/testing/lab-seam-peel-video-still.webp',
+    pdf: '/files/felizbay-lab-test-seam-peel.pdf',
+  },
+  {
+    icon: 'tabler:gauge',
+    reportId: 'FL-BPT01',
+    date: '2026-10-26',
+    title: 'Burst Pressure',
+    intro:
+      'A finished pool from mass production (serial FL-RS50301T15-001) pressurized step by step inside the factory safety bay until rupture. Acceptance requires the burst pressure to reach at least 3.0× working pressure with no seam separation before that threshold.',
+    items: [
+      'Burst pressure 18.5 PSI (1.28 bar) — 3.70× working pressure, PASS (acceptance K ≥ 3.0)',
+      'Rupture in the side-wall drop-stitch base material: ~30 cm linear tear from tensile yarn failure',
+      'All HF welds, hot-air corners, bottom seams and valve bases intact — zero delamination',
+    ],
+    images: [],
+    video: '/files/felizbay-lab-test-burst-pressure.mp4',
+    poster: '',
+    pdf: '/files/felizbay-lab-test-burst-pressure.pdf',
+  },
+  {
+    icon: 'tabler:droplets',
+    reportId: 'Video evidence',
+    date: '',
+    title: 'Full-Water Static Load & Dynamic Impact',
+    intro:
+      'A finished pool from the same batch held full of water: wall flatness is verified against a laser level across the fill, then the wall takes a seated adult load and repeated dynamic impact. The instrumented equivalent of this trial is type-test Stage 3 above.',
+    items: [
+      'Days-long full-water static hold with wall flatness checked by laser level — no bulging',
+      'Adult seated load on the wall and repeated dynamic impact',
+      'Film only — for the instrumented 110% overload hold and pendulum impact data, see Stage 3 above',
+    ],
+    images: [
+      {
+        src: '/images/testing/lab-full-water-static-impact.webp',
+        alt: 'Pool full of water with a laser level line verifying wall flatness',
+      },
+    ],
+    video: '/files/felizbay-lab-test-full-water-static-impact.mp4',
+    poster: '/images/testing/lab-full-water-static-impact.webp',
+  },
+];
+
 const crumbs = [{ name: 'Home', href: '/' }, { name: 'Destructive Testing Reports' }];
 ---
 
@@ -130,7 +269,8 @@ const crumbs = [{ name: 'Home', href: '/' }, { name: 'Destructive Testing Report
       <p class="mt-4 text-xl text-gray-500 dark:text-slate-400 font-medium">
         Every Felizbay pool is pressure-tested before it ships — that is routine QC. These reports go further: a
         complete pool was deliberately tested to destruction, stage by stage, to measure how much margin sits between
-        normal operation and failure. All four reports are published here in full.
+        normal operation and failure. Alongside the type-test, every production batch is lab-verified before release —
+        the batch reports, specimen photos and lab videos are published here too.
       </p>
       <div class="mt-6 flex flex-wrap gap-3">
         <a
@@ -249,6 +389,98 @@ const crumbs = [{ name: 'Home', href: '/' }, { name: 'Destructive Testing Report
       </div>
     </section>
 
+    <section id="batch-lab-verification" class="mb-14 scroll-mt-24">
+      <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-1">
+        Batch Lab Verification — PO {batch.po}
+      </h2>
+      <p class="text-sm text-gray-500 dark:text-slate-400 mb-6 max-w-3xl leading-relaxed">
+        The type-test above measures the limits of one reference specification once. Routine batch verification goes the
+        other way: material, weld and burst samples are taken from the actual production run and pulled to destruction
+        in the same factory lab before the batch ships. Batch {batch.po} — {batch.size} pools with {batch.wall} walls in{' '}
+        {batch.fabric} — was verified {batch.dates}. Lab footage, specimen photos and all three PDF reports are below.
+      </p>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
+        {batchStats.map((s) => (
+          <div class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-gray-100 dark:border-slate-800">
+            <div class="text-xl font-bold text-gray-900 dark:text-slate-100">{s.value}</div>
+            <div class="text-xs text-gray-500 dark:text-slate-400 mt-1">{s.label}</div>
+          </div>
+        ))}
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-4">
+        {labTests.map((t) => (
+          <div class="p-6 rounded-2xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700 flex flex-col">
+            <div class="flex items-center justify-between mb-3">
+              <span class="flex w-10 h-10 items-center justify-center rounded-xl bg-sky-100 dark:bg-sky-900/50 text-primary dark:text-sky-300">
+                <Icon name={t.icon} class="w-5 h-5" />
+              </span>
+              <span class="text-[10px] font-mono font-semibold uppercase tracking-wider text-gray-400 dark:text-slate-500">
+                {t.reportId}
+              </span>
+            </div>
+            {t.date && (
+              <p class="text-xs font-bold uppercase tracking-wider text-primary dark:text-sky-400 mb-1">{t.date}</p>
+            )}
+            <h3 class="text-lg font-bold text-gray-900 dark:text-slate-100 mb-2">{t.title}</h3>
+            <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed mb-4">{t.intro}</p>
+            {t.images.length > 0 && (
+              <figure class="mb-4">
+                <img
+                  src={t.images[0].src}
+                  alt={t.images[0].alt}
+                  class="w-full rounded-xl border border-gray-200 dark:border-slate-700"
+                  loading="lazy"
+                  decoding="async"
+                />
+                {t.images.length > 1 && (
+                  <div class="grid grid-cols-2 gap-2 mt-2">
+                    {t.images.slice(1).map((img) => (
+                      <img
+                        src={img.src}
+                        alt={img.alt}
+                        class="w-full aspect-video object-cover rounded-lg border border-gray-200 dark:border-slate-700"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    ))}
+                  </div>
+                )}
+              </figure>
+            )}
+            <ul class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed space-y-2 mb-4">
+              {t.items.map((item) => (
+                <li class="flex gap-2">
+                  <Icon name="tabler:check" class="w-4 h-4 flex-shrink-0 mt-0.5 text-emerald-500" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+            <video
+              controls
+              preload="metadata"
+              poster={t.poster || undefined}
+              class="w-full aspect-video rounded-xl bg-black border border-gray-200 dark:border-slate-700 mb-4"
+              aria-label={`${t.title} lab test video`}
+            >
+              <source src={t.video} type="video/mp4" />
+            </video>
+            {t.pdf && (
+              <a
+                href={t.pdf}
+                download
+                class="inline-flex items-center gap-2 px-4 py-2 border border-gray-300 dark:border-slate-600 rounded-full text-sm font-semibold hover:bg-white dark:hover:bg-slate-700 transition-all mt-auto self-start"
+              >
+                <Icon name="tabler:file-download" class="w-4 h-4" />
+                Download {t.title} report (PDF)
+              </a>
+            )}
+          </div>
+        ))}
+      </div>
+    </section>
+
     <section class="mb-14 p-6 rounded-2xl border border-amber-200 dark:border-amber-900/50 bg-amber-50 dark:bg-amber-950/30">
       <h2 class="text-lg font-bold text-amber-900 dark:text-amber-200 mb-3">How to Read These Results</h2>
       <ul class="text-sm text-amber-900 dark:text-amber-200 leading-relaxed space-y-2 list-disc pl-5">
@@ -264,6 +496,11 @@ const crumbs = [{ name: 'Home', href: '/' }, { name: 'Destructive Testing Report
         <li>
           The 25.4 PSI burst limit and 3.18× margin are headroom, not an operating target. Daily use stays at the
           recommended 4–6 PSI, and the pressure-relief valve keeps working pressure in range automatically.
+        </li>
+        <li>
+          Batch lab verification (PO FL-RS50301T15) is routine production QC: samples cut from the actual manufacturing
+          run must meet the material, weld and burst acceptance criteria in reports FL-TRT01, FL-PST01 and FL-BPT01. It
+          confirms the batch — the type-test above measures the design.
         </li>
         <li>
           The 110% overload fill, 150 kg seat load and 500 pendulum impacts were one-time destructive events on a test
@@ -327,6 +564,24 @@ const crumbs = [{ name: 'Home', href: '/' }, { name: 'Destructive Testing Report
       not an operating target — daily use stays at the recommended 4–6 PSI with pressure-relief valve auto-release;
       overload, seat-load and pendulum events were one-time destructive events on a test unit, while production units
       pass the routine 24–48 hour pressure-drop QC test.
+    </p>
+    <p>
+      Felizbay production-batch lab verification on PO FL-RS50301T15 (5 × 3 × 1 m drop-stitch pools, 15 cm walls, 2700 g
+      double-layer drop-stitch, 1000D PVC; tested 2026-10-20 to 2026-10-26 at the Qingdao Vatrad Group inflatable pool
+      factory lab). Report FL-TRT01 tensile and tear resistance, WDW-5 universal testing machine at 100 mm/min (23.0 °C
+      / 50% RH): warp hoop tensile 3,212.9 N avg vs ≥ 2,500 N spec, weft tensile 2,917.8 N vs ≥ 2,200 N, drop-stitch
+      core yarns broke uniformly at 930.6 N avg vs ≥ 700 N without PVC skin delamination, outer PVC trapezoid tear (15
+      mm notch) 399.1 N warp / 361.1 N weft vs ≥ 300 / 280 N with polyester scrim tear-arrest — all PASS. Report
+      FL-PST01 seam peel strength, 180° T-peel at 50 mm width: HF welded seams 319.1 N average peak force (min. 312.7
+      N), hot-air reinforced edges 286.5 N avg (min. 279.7 N); all 6 specimens failed in the PVC substrate with weld
+      interfaces 100% intact — golden pass criterion met, zero interfacial peel or cold-weld defects. Report FL-BPT01
+      burst pressure on finished pool serial FL-RS50301T15-001: stepwise pressurization to burst at 18.5 PSI (1.28 bar)
+      — 3.70× working pressure against an acceptance factor of K ≥ 3.0; rupture occurred in the side-wall drop-stitch
+      base material as an approximately 30 cm linear tear from tensile yarn failure while all HF welds, hot-air corners,
+      bottom seams and valve bases remained intact (the pressure-relief valve was temporarily sealed for the destructive
+      test). Full-water static load and dynamic impact footage from the same batch: days-long full-water hold with
+      laser-level wall-flatness verification, adult seated load and repeated dynamic impact on the wall. Three batch PDF
+      reports, specimen photos and four lab test videos are downloadable from this page.
     </p>
   </section>
 </Layout>
