@@ -2713,6 +2713,18 @@ image-dimensions 注册表随构建重生成（52→54：+logo-head.webp/+og-def
 
 ---
 
+### 19.42 关闭 Cloudflare Email Address Obfuscation（运维变更） (2026-12-03)
+
+**现象**：8 个页面（contact/about/disclaimer/quality-control/compliance/products/support 等）的 `info@`/`contact@`/`factory@felizbay.com` 被 CF Scrape Shield 的 Email Address Obfuscation 改写为 `[email protected]` + `/cdn-cgi/l/email-protection` 链接——真人浏览器经 CF 解码脚本无感，但 curl/AI 爬虫/SEO 检查器只见 `[email protected]`；混淆发生在 CF 边缘，repo 源码零残留。
+
+**处理**：区域级开关无法从 repo 关闭（本地无 wrangler 登录态、无 CF API token，部署凭据仅 CI secrets）。业主在 CF Dashboard → felizbay.com → Scrape Shield → Email Address Obfuscation 手动关闭，即时生效零部署。
+
+**验证**（`email-verify.mjs` 21 页含 9 语言抽样）：全部页面 `data-cfemail`/`cdn-cgi` 零残留，contact 三邮箱 curl 视角明文可见（EN/de/tr 抽样一致）；`/news/` 无邮箱属页面本身不含、非混淆残留。
+
+**注意**：**不要重新启用该开关**——AI 可见性（llms 端点/corpus/爬虫抓取）依赖明文邮箱；如需防爬可接受邮箱被 AI 不可见，再议其他方案。
+
+---
+
 ## 20. 业务交接：询盘回访模板与待解锁清单 (2026-11-14)
 
 本章为业务侧（销售/管理员）提供两份可直接使用的材料：**询盘回访邮件模板**（配合 `/keystatic/contact-submissions` 使用）与**待解锁数据项的实施方案映射**。技术侧红线：所有未发布数据（蓝/灰零售 SKU 尺寸、灰款溢价原因、加热器兼容清单、B2B 产能）**一律不得在回访中口头补造**，按模板的边界话术处理。
