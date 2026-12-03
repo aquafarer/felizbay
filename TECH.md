@@ -2684,6 +2684,24 @@ image-dimensions 注册表随构建重生成（52→54：+logo-head.webp/+og-def
 
 ---
 
+### 19.40 白底棚拍图接入：灰池/矩形主图升级 + 图库扩容 (2026-12-03)
+
+**决策**（业主三选一确认）：换主图 + 追加角度（混合方案）——灰池/矩形主图从 28/33KB 低清 WebP 换为 2048px 级白底棚拍高清图，多余角度追加进图库，实景应用图保留；90KB JPG 缩略图弃用。新闻 5 篇草稿保留原 ship 日期由业主经 /keystatic 发布；§20.2 数据暂未提供。
+
+**素材**：`D:\Github\泳池产品介绍\充气拉丝泳池白底图\` 剩余 7 张（§19.36 已接入蓝池 1 张）——灰池 ×4（含带盖版，1728×2304/2048×2048）、矩形 ×3（1888×2240/2048×2048），PNG 1.68–2.72MB。
+
+**处理**（`whitebg-convert.mjs`，repo sharp）：PNG → WebP 1600 长边 q82（P6 规范），产物 31–80KB（合计 ~335KB），命名 `round-grey-pool-white-bg{,-2,-3}.webp`、`round-grey-pool-cover-white-bg.webp`、`rectangular-pool-white-bg{,-2,-3}.webp` 入 `public/images/pools/`。坑：Temp 目录脚本 `import sharp` 解析失败——须 `createRequire('D:/Github/Felizbay/package.json')` 锚定 repo。
+
+**接线**：`round-grey-drop-stitch-pool.mdx` image+gallery 首图换 `round-grey-pool-white-bg.webp`，gallery 6 张 = 白底主图 + 带盖白底 + 白底 2/3 + 应用 1/2（原 28KB 主图与 600×450 `pool-cover.webp` 退出产品页）；`rectangular-drop-stitch-pool.mdx` 同理 5 张 = 白底主图 + 白底 2/3 + yard + square-white（原 33KB `rectangular-square-pool.webp` 退出）。两文件 `updateDate` → 2026-12-03。旧文件保留（keystatic/specs/about 等页仍引用，无 R2 剪枝风险）。
+
+**验证**：build EXIT=0 全绿（validate-dist 672 sitemap URL PASS、audit-links 101,651 refs 0/0/0 PASS）；`image-dimensions.json` 再生入表 7 枚；dist 两产品页断言 white-bg 引用 12/10 处、旧低清主图零残留；prettier 无差异、mojibake 零。
+
+**同轮 PDF 复核**：`drop-stitch-pool-user-manual.pdf` + 三份实验报告经 zlib 流解压文本扫描，均无 Aquafarer/VATRAD 字样（模型无视觉能力，`whitebg` 判定走字节级扫描 `pdf-scan.mjs`）——更名工程 PDF 面闭环，无需修订。
+
+**新闻草稿审核结论**（业主发布前核验）：5 篇全部无旧公司残留（仅品牌 Felizbay）、22/22 引用 URL 在 dist 全部存在、零过期口径——可直接发布。
+
+---
+
 ## 20. 业务交接：询盘回访模板与待解锁清单 (2026-11-14)
 
 本章为业务侧（销售/管理员）提供两份可直接使用的材料：**询盘回访邮件模板**（配合 `/keystatic/contact-submissions` 使用）与**待解锁数据项的实施方案映射**。技术侧红线：所有未发布数据（蓝/灰零售 SKU 尺寸、灰款溢价原因、加热器兼容清单、B2B 产能）**一律不得在回访中口头补造**，按模板的边界话术处理。
