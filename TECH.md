@@ -2702,6 +2702,17 @@ image-dimensions 注册表随构建重生成（52→54：+logo-head.webp/+og-def
 
 ---
 
+### 19.41 图片欠账盘点 + 部署后 prod-smoke (2026-12-03)
+
+**图片欠账盘点**（`img-debt-sweep.mjs`：6 个产品 MDX 全量图片 × image-dimensions 注册表交叉）：hot-tub 两张主图硬伤已在前轮修复（round-spa-tub.webp 1600×1195、square-rect-spa-tub.webp 1600×1193），§19.40 后仅剩 **2 处低清、均无替代素材待业主补拍**：
+
+1. `pool-cover.webp`（600×450/16KB）——hot-tub-round 图库第 2 张，alt 称"SPA 保温盖实拍"实为 600×450 灰池盖旧照（产品不符 + 低清）；需 RS2018 SPA 浴缸保温盖 ≥1600px 实拍图替换。
+2. `round-pool-s2005.webp`（762×425/13KB）——蓝池页图库第 2 张 S2005 工厂照；次要位置，低优先级，可换可不换。
+
+**部署后验证**：`prod-smoke.mjs` 对生产（3624dcf）**72/72 全 PASS**——含 /api/contact 蜜罐回环（200 假 UUID 零写入）、/api/chat 空问题 400、/api/track 无效 type 400、Vectorize 搜索三断言（destructive-testing 页/指南 score>0.6/pool-ideas 场景）、AI chat 抬高式泳池安全问题应答、/de/ 实体枢纽抽样、merchant feed 0 项（checkout 关闭符合预期）、四份爆破报告 PDF 全 200。本轮零代码改动，纯盘点+验证。
+
+---
+
 ## 20. 业务交接：询盘回访模板与待解锁清单 (2026-11-14)
 
 本章为业务侧（销售/管理员）提供两份可直接使用的材料：**询盘回访邮件模板**（配合 `/keystatic/contact-submissions` 使用）与**待解锁数据项的实施方案映射**。技术侧红线：所有未发布数据（蓝/灰零售 SKU 尺寸、灰款溢价原因、加热器兼容清单、B2B 产能）**一律不得在回访中口头补造**，按模板的边界话术处理。
