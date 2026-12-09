@@ -1,0 +1,52 @@
+---
+export const prerender = true;
+
+import Steps2 from '~/components/widgets/Steps2.astro';
+import HeroText from '~/components/widgets/HeroText.astro';
+import Content from '~/components/widgets/Content.astro';
+import CallToAction from '~/components/widgets/CallToAction.astro';
+import Layout from '~/layouts/PageLayout.astro';
+import { SITE } from 'astrowind:config';
+import { getPageContent, setPageContentData } from '~/i18n/page-content';
+import __pageData from '~/i18n/generated/pages/request-quotation.ts';
+import { languages, defaultLang } from '~/i18n/config';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+
+export async function getStaticPaths() {
+  return Object.keys(languages).map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const t = (key: string) => getUiForLang(lang || defaultLang)?.[key] || '';
+
+setPageContentData(__pageData);
+const page = getPageContent(lang, 'request-quotation');
+
+const hero = page.hero_text ?? {};
+const process = page.steps2_process ?? {};
+const content = page.content_form ?? {};
+const cta = page.cta ?? {};
+const ctaActions = cta.actions?.map((a: any) => ({ ...a, href: a.href }));
+
+const metadata = {
+  title: `${t('nav.requestQuotation') || 'Request a Quotation'} — ${SITE.name}`,
+  description: hero.subtitle || '',
+};
+const crumbs = [
+  { name: t('nav.home') || 'Home', href: `/${lang}/` },
+  { name: t('nav.requestQuotation') || 'Request Quotation' },
+];
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <HeroText tagline={hero.tagline} title={hero.title} subtitle={hero.subtitle} />
+  <Steps2
+    tagline={process.tagline}
+    title={process.title}
+    subtitle={process.subtitle}
+    items={process.items}
+    image={process.image}
+  />
+  <Content tagline={content.tagline} title={content.title} subtitle={content.subtitle} content={content.content} />
+  <CallToAction title={cta.title} subtitle={cta.subtitle} actions={ctaActions} />
+</Layout>

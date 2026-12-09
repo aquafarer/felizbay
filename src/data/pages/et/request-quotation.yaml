@@ -1,0 +1,295 @@
+hero_text:
+  tagline: Hankige hinnapakkumine
+  title: Küsige pakkumist<br />oma ühistellimuse jaoks
+  subtitle: Rääkige meile oma nõudmistest ja meie meeskond vastab üksikasjaliku hinnapakkumisega 2 tööpäeva jooksul.
+steps2_process:
+  title: Kuidas see töötab
+  subtitle: Neli lihtsat sammu päringust hinnapakkumiseni.
+  items:
+    - title: '1. samm: esitage oma nõuded'
+      description: >-
+        Täitke allolev vorm oma basseini tüübi, suuruse ja kogusega. Mida rohkem üksikasju esitate, seda täpsem on teie
+        pakkumine.
+      icon: tabler:file-text
+    - title: '2. samm: vaatame üle ja anname nõu'
+      description: >-
+        Meie meeskond vaatab teie nõuded üle ja võib teiega selgituste saamiseks ühendust võtta. Anname soovitusi
+        suuruste, värvide ja tarvikute kohta.
+      icon: tabler:users
+    - title: '3. samm: saate oma hinnapakkumise'
+      description: >-
+        Saate üksikasjaliku pakkumise, mis sisaldab ühikuhinda, tarneaega, maksetingimusi ja saatmisvõimalusi.
+        Tavaliselt vahemikus 48 hours.
+      icon: tabler:currency-dollar
+    - title: '4. samm: tellimine ja kohaletoimetamine'
+      description: >-
+        Pärast hinnapakkumise vastuvõtmist korraldame tootmise ja saatmise. Regulaarsed värskendused kogu protsessi
+        vältel.
+      icon: tabler:truck-delivery
+content_form:
+  tagline: Pakkumise vorm
+  title: Rääkige meile, mida vajate
+  subtitle: Kõik *-ga väljad on kohustuslikud.
+  fields:
+    - name: Basseini tüüp
+      type: select
+      options:
+        - Ristkülikukujuline Drop Stitch bassein
+        - Ring Drop Stitch bassein (sinine)
+        - Ring Drop Stitch bassein (hall)
+        - Ümmargune kattega bassein
+        - Kohandatud OEM/ODM
+    - name: Basseini suurus
+      type: text
+      placeholder: nt. 4 m x 2.5 m x 1.2 m või läbimõõt 3 m
+    - name: Kogus
+      type: text
+      placeholder: nt. 50 units
+    - name: Sihtturg
+      type: text
+      placeholder: nt. Euroopas, Põhja-Ameerikas, Lähis-Idas
+    - name: Tarneriik
+      type: text
+      placeholder: nt. Itaalia, UAE, USA, Austraalia
+    - name: Värv / viimistlus
+      type: select
+      options:
+        - Eelistus puudub
+        - Sinine
+        - Hall
+        - Kohandatud värv
+    - name: Vajalik kate
+      type: select
+      options:
+        - Jah
+        - Ei
+        - Pole kindel
+    - name: Kohandamine on nõutav
+      type: text
+      placeholder: nt. kohandatud värvid, kaubamärk/logo, pakend, erivarustus
+    - name: Ajaskaala
+      type: text
+      placeholder: nt. kohaletoimetamine 90 days jooksul
+    - name: Lisanõuded
+      type: textarea
+      placeholder: Kirjeldage oma rakendust, tehnilisi spetsifikatsioone või mis tahes erinõudeid
+    - name: Laadi üles spetsifikatsioon
+      type: file
+      placeholder: Laadige üles oma spetsifikatsioonileht, joonis või viitedokument (PDF, pildid)
+    - name: Laadige üles logo / kunstiteos
+      type: file
+      placeholder: Laadige üles oma logo või kunstiteos kohandatud kaubamärgi loomiseks (AI, EPS, PNG)
+content_rfq_types:
+  tagline: 3-astmeline RFQ süsteem
+  title: Valige õige{0}}päringu tase
+  subtitle: Erinevad tellimused vajavad erinevat detailsuse taset. Valige oma ostuetapile sobiv vorm.
+  items:
+    - title: Kiire päring
+      description: >-
+        5-6 välja, 30 sekundit. Esmase kontakti, üldiste küsimuste või basseini saadavuse korral. Vastame 24 hours
+        jooksul.
+      icon: tabler:bolt
+    - title: Standardne RFQ
+      description: >-
+        8-10 välja, 2 mnutid. Konkreetsete basseinipakkumiste jaoks koos mudelivaliku, koguse ja tarnenõuetega.
+        Üksikasjalik pakkumine vahemikus 48 hours.
+      icon: tabler:file-text
+    - title: Projekti RFQ
+      description: >-
+        10–14 välja, 5 mnutid. Kohandatud konfiguratsiooni nõudvate kuurordiparkide, glamping-projektide,
+        jaemüügiprogrammide või OEM/ODM tootmise jaoks. Määratud pühendunud projektijuht.
+      icon: tabler:clipboard-list
+form_quick:
+  title: Kiire päring
+  subtitle: Kiire kontakt üldiste küsimuste ja esmaste infopäringutega.
+  fields:
+    - name: fullName
+      label: Täisnimi
+      type: text
+      required: true
+      placeholder: Sinu täisnimi
+    - name: businessEmail
+      label: Meil
+      type: email
+      required: true
+      placeholder: you@example.com
+    - name: companyName
+      label: Ettevõtte nimi (valikuline)
+      type: text
+      required: false
+      placeholder: Teie ettevõte
+    - name: buyerType
+      label: ma olen...
+      type: select
+      required: true
+      options:
+        - Perekond / üksikklient
+        - Edasimüüja / maaletooja
+        - Brändiomanik / privaatne kaubamärk
+        - Hotell/kuurort/Glamping
+        - Jaemüüja
+        - muud
+    - name: productInterest
+      label: Huvikogum
+      type: multiselect
+      required: true
+      options:
+        - Ristkülikukujuline Drop Stitch bassein
+        - Ring Drop Stitch bassein (sinine)
+        - Ring Drop Stitch bassein (hall)
+        - Kattega bassein
+        - OEM/ODM Kohandatud
+    - name: message
+      label: Mida sa vajad?
+      type: textarea
+      required: false
+      placeholder: Teie vajaduste lühikirjeldus...
+form_standard:
+  title: Standardne RFQ
+  subtitle: Üksikasjalik hinnapakkumine konkreetsete kogumite ja koguste kohta.
+  fields:
+    - name: fullName
+      label: Täisnimi
+      type: text
+      required: true
+    - name: businessEmail
+      label: Meil
+      type: email
+      required: true
+    - name: companyName
+      label: Ettevõtte nimi
+      type: text
+      required: false
+    - name: buyerType
+      label: Ostja tüüp
+      type: select
+      required: true
+      options:
+        - Perekond / üksikklient
+        - Edasimüüja / maaletooja
+        - Brändiomanik / privaatne kaubamärk
+        - Hotell/kuurort/Glamping
+        - Jaemüüja
+        - muud
+    - name: productModel
+      label: Basseini mudel/tüüp
+      type: text
+      required: true
+      placeholder: nt ristkülikukujuline bassein, ümmargune hall kattega bassein
+    - name: quantity
+      label: Hinnanguline kogus
+      type: text
+      required: true
+      placeholder: nt 10-20 units
+    - name: targetMarket
+      label: Sihtturg/regioon
+      type: text
+      required: true
+      placeholder: nt EL, Põhja-Ameerika, Lähis-Ida
+    - name: deliveryTimeline
+      label: Soovitud kohaletoimetamine
+      type: select
+      required: true
+      options:
+        - 30 days jooksul
+        - 30-60 days
+        - 60-90 days
+        - Ette planeerimine (90+ päeva)
+        - Lihtsalt uurin
+    - name: message
+      label: Täiendavad üksikasjad
+      type: textarea
+      required: false
+form_project:
+  title: Projekti RFQ
+  subtitle: Põhjalik projektipäring kuurordi-, jaemüügi- või OEM/ODM programmide kohta.
+  fields:
+    - name: fullName
+      label: Täisnimi
+      type: text
+      required: true
+    - name: businessEmail
+      label: Meil
+      type: email
+      required: true
+    - name: companyName
+      label: Ettevõtte nimi
+      type: text
+      required: true
+    - name: buyerType
+      label: Ostja tüüp
+      type: select
+      required: true
+      options:
+        - Edasimüüja / maaletooja
+        - Brändiomanik / privaatne kaubamärk
+        - Hotell/kuurort/Glamping
+        - Jaemüügikett
+        - muud
+    - name: projectType
+      label: Projekti tüüp
+      type: select
+      required: true
+      options:
+        - Kuurordi/hotellide basseinid
+        - Glamping / Puhkepark
+        - Jaemüügiprogramm
+        - Privaatne etikett / OEM
+        - Edasimüüja laotellimus
+        - muud
+    - name: poolTypes
+      label: Nõutavad basseinitüübid
+      type: multiselect
+      required: true
+      options:
+        - Ristkülikukujulised Drop Stitch basseinid
+        - Ümmargused sinised basseinid
+        - Ümmargused hallid basseinid
+        - Kattega basseinid
+        - Kohandatud suurused
+    - name: fleetSize
+      label: Koguse vahemik
+      type: text
+      required: true
+      placeholder: nt 20-50 units üle 12 mkuu
+    - name: customRequirements
+      label: Kohandatud konfiguratsiooni vajadused
+      type: textarea
+      required: false
+      placeholder: Suurused, värvid, kaaned, kaubamärginõuded...
+    - name: targetMarket
+      label: Sihtturg
+      type: text
+      required: true
+    - name: budgetRange
+      label: Eelarve vahemik
+      type: select
+      required: false
+      options:
+        - Alla 10 000 dollari
+        - 10 000–50 000 dollarit
+        - 50 000–200 000 dollarit
+        - 200 000+ dollarit
+        - Eelistab mitte öelda
+    - name: deliveryTimeline
+      label: Projekti ajaskaala
+      type: select
+      required: true
+      options:
+        - Kiireloomuline (30 days jooksul)
+        - Standardne (30–60 days)
+        - Plaanitud (60–90 days)
+        - Tuleviku planeerimine (90+ päeva)
+    - name: message
+      label: Projekti üksikasjad ja nõuded
+      type: textarea
+      required: false
+      placeholder: Kirjeldage oma projekti ja konkreetseid nõudeid...
+cta:
+  title: Kas eelistate arutada meili teel?
+  subtitle: Saatke oma päring otse meie tiimile aadressil info@felizbay.com ja me vastame 24 hours jooksul.
+  actions:
+    - variant: primary
+      text: Saatke meile otse e-kiri
+      href: mailto:info@felizbay.com
+

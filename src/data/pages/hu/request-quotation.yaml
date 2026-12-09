@@ -1,0 +1,297 @@
+hero_text:
+  tagline: Kérjen árajánlatot
+  title: Kérjen árajánlatot{0}}poolrendelésére
+  subtitle: Mondja el nekünk igényeit, és csapatunk 2 munkanapon belül részletes árajánlattal válaszol.
+steps2_process:
+  title: Hogyan működik
+  subtitle: Négy egyszerű lépés a megkereséstől az árajánlatig.
+  items:
+    - title: '1. lépés: Nyújtsa be követelményeit'
+      description: >-
+        Töltse ki az alábbi űrlapot a medence típusával, méretével és mennyiségével. Minél részletesebben ad meg, annál
+        pontosabb az árajánlat.
+      icon: tabler:file-text
+    - title: '2. lépés: Felülvizsgáljuk és tanácsot adunk'
+      description: >-
+        Csapatunk áttekinti az Ön igényeit, és felveheti Önnel a kapcsolatot pontosításért. Méretekre, színekre és
+        tartozékokra vonatkozóan ajánlunk.
+      icon: tabler:users
+    - title: '3. lépés: Kérje árajánlatát'
+      description: >-
+        Részletes árajánlatot kap, amely tartalmazza az egységárat, az átfutási időt, a fizetési feltételeket és a
+        szállítási lehetőségeket. Általában 48 hours belül.
+      icon: tabler:currency-dollar
+    - title: '4. lépés: Rendelés és szállítás'
+      description: >-
+        Az árajánlat elfogadása után gondoskodunk a gyártásról és a szállításról. Rendszeres frissítések a folyamat
+        során.
+      icon: tabler:truck-delivery
+content_form:
+  tagline: Árajánlat űrlap
+  title: Mondja el, mire van szüksége
+  subtitle: Minden *-gal jelölt mezőt kötelező kitölteni.
+  fields:
+    - name: Medence típusa
+      type: select
+      options:
+        - Téglalap alakú Drop Stitch medence
+        - Drop Stitch. kör medence (kék)
+        - Drop Stitch. kör medence (szürke)
+        - Kerek medence fedéllel
+        - Egyéni OEM/ODM
+    - name: Medence mérete
+      type: text
+      placeholder: például 4 m x 2.5 m x 1.2 m vagy átmérő 3 m
+    - name: Mennyiség
+      type: text
+      placeholder: például 50 units
+    - name: Célpiac
+      type: text
+      placeholder: például Európa, Észak-Amerika, Közel-Kelet
+    - name: Szállítási ország
+      type: text
+      placeholder: például Olaszország, UAE, USA, Ausztrália
+    - name: Szín / Kikészítés
+      type: select
+      options:
+        - Nincs preferencia
+        - Kék
+        - Szürke
+        - Egyedi szín
+    - name: Borító szükséges
+      type: select
+      options:
+        - Igen
+        - Nem
+        - Nem biztos
+    - name: Testreszabás szükséges
+      type: text
+      placeholder: például egyedi színek, márkajelzés/logó, csomagolás, speciális szerelvények
+    - name: Idővonal
+      type: text
+      placeholder: például szállítás 90 days belül
+    - name: További követelmények
+      type: textarea
+      placeholder: Ismertesse alkalmazását, műszaki specifikációit vagy bármilyen speciális követelményt
+    - name: Feltöltési specifikáció
+      type: file
+      placeholder: Töltse fel specifikációs lapját, rajzát vagy referenciadokumentumát (PDF, képek)
+    - name: Logó/grafika feltöltése
+      type: file
+      placeholder: Töltse fel logóját vagy grafikáját egyéni márkaépítéshez (AI, EPS, PNG)
+content_rfq_types:
+  tagline: 3 rétegű RFQ rendszer
+  title: Válassza ki a megfelelő{0}}lekérdezési szintet
+  subtitle: >-
+    A különböző megrendelésekhez különböző részletezési szintek szükségesek. Válassza ki a vásárlási szakasznak
+    megfelelő űrlapot.
+  items:
+    - title: Gyors Érdeklődés
+      description: >-
+        5-6 mező, 30 másodperc. Első kapcsolatfelvételhez, általános kérdésekhez vagy a medence elérhetőségéhez. 24
+        hours napon belül válaszolunk.
+      icon: tabler:bolt
+    - title: Standard RFQ
+      description: >-
+        8-10 mező, 2 munutes. Konkrét medenceajánlatokhoz, modellválasztással, mennyiséggel és szállítási
+        követelményekkel. Részletes árajánlat a következőn belül: 48 hours.
+      icon: tabler:file-text
+    - title: Projekt RFQ
+      description: >-
+        10-14 mező, 5 munutes. Üdülőflottákhoz, glamping projektekhez, kiskereskedelmi programokhoz vagy OEM/ODM
+        gyártáshoz, amely egyéni konfigurációt igényel. Kijelölt projektmenedzser.
+      icon: tabler:clipboard-list
+form_quick:
+  title: Gyors Érdeklődés
+  subtitle: Gyors kapcsolatfelvétel általános kérdésekkel és kezdeti információigényléssel.
+  fields:
+    - name: fullName
+      label: Teljes név
+      type: text
+      required: true
+      placeholder: A teljes neved
+    - name: businessEmail
+      label: Email
+      type: email
+      required: true
+      placeholder: you@example.com
+    - name: companyName
+      label: Cégnév (nem kötelező)
+      type: text
+      required: false
+      placeholder: Az Ön cége
+    - name: buyerType
+      label: én egy...
+      type: select
+      required: true
+      options:
+        - Család / Egyéni Ügyfél
+        - Forgalmazó / Importőr
+        - Márkatulajdonos / Private Label
+        - Szálloda / Üdülőhely / Glamping
+        - Kiskereskedő
+        - Más
+    - name: productInterest
+      label: Érdeklődési kör
+      type: multiselect
+      required: true
+      options:
+        - Téglalap alakú Drop Stitch medence
+        - Drop Stitch. kör medence (kék)
+        - Drop Stitch. kör medence (szürke)
+        - Medence fedéllel
+        - OEM/ODM Egyéni
+    - name: message
+      label: Mi kell neked?
+      type: textarea
+      required: false
+      placeholder: Az Ön igényeinek rövid leírása...
+form_standard:
+  title: Standard RFQ
+  subtitle: Részletes árajánlatkérés konkrét készletekre és mennyiségekre.
+  fields:
+    - name: fullName
+      label: Teljes név
+      type: text
+      required: true
+    - name: businessEmail
+      label: Email
+      type: email
+      required: true
+    - name: companyName
+      label: Cégnév
+      type: text
+      required: false
+    - name: buyerType
+      label: Vevő típusa
+      type: select
+      required: true
+      options:
+        - Család / Egyéni Ügyfél
+        - Forgalmazó / Importőr
+        - Márkatulajdonos / Private Label
+        - Szálloda / Üdülőhely / Glamping
+        - Kiskereskedő
+        - Más
+    - name: productModel
+      label: Medence modell/típus
+      type: text
+      required: true
+      placeholder: 'pl.: Négyszögletű medence, kerek szürke medence fedéllel'
+    - name: quantity
+      label: Becsült mennyiség
+      type: text
+      required: true
+      placeholder: pl. 10-20 units
+    - name: targetMarket
+      label: Célpiac/régió
+      type: text
+      required: true
+      placeholder: pl. EU, Észak-Amerika, Közel-Kelet
+    - name: deliveryTimeline
+      label: Kívánt szállítás
+      type: select
+      required: true
+      options:
+        - 30 days belül
+        - 30-60 days
+        - 60-90 days
+        - Előre tervezés (90+ nap)
+        - Csak kutat
+    - name: message
+      label: További részletek
+      type: textarea
+      required: false
+form_project:
+  title: Projekt RFQ
+  subtitle: Átfogó projektlekérdezés üdülőhelyi, kiskereskedelmi vagy OEM/ODM programokhoz.
+  fields:
+    - name: fullName
+      label: Teljes név
+      type: text
+      required: true
+    - name: businessEmail
+      label: Email
+      type: email
+      required: true
+    - name: companyName
+      label: Cégnév
+      type: text
+      required: true
+    - name: buyerType
+      label: Vevő típusa
+      type: select
+      required: true
+      options:
+        - Forgalmazó / Importőr
+        - Márkatulajdonos / Private Label
+        - Szálloda / Üdülőhely / Glamping
+        - Kiskereskedelmi lánc
+        - Más
+    - name: projectType
+      label: Projekt típusa
+      type: select
+      required: true
+      options:
+        - Üdülő/szállodai medencék
+        - Glamping / Holiday Park
+        - Kiskereskedelmi program
+        - Saját kiadó / OEM
+        - Kereskedői készletrendelés
+        - Más
+    - name: poolTypes
+      label: Medencetípusok szükségesek
+      type: multiselect
+      required: true
+      options:
+        - Téglalap alakú Drop Stitch medencék
+        - Kerek kék medencék
+        - Kerek szürke medencék
+        - Medencék burkolattal
+        - Egyedi méretek
+    - name: fleetSize
+      label: Mennyiségi tartomány
+      type: text
+      required: true
+      placeholder: pl. 20-50 units több mint 12 mhónap
+    - name: customRequirements
+      label: Egyéni konfigurációs igények
+      type: textarea
+      required: false
+      placeholder: Méretek, színek, borítók, márkajelzési követelmények...
+    - name: targetMarket
+      label: Célpiac
+      type: text
+      required: true
+    - name: budgetRange
+      label: Költségvetési tartomány
+      type: select
+      required: false
+      options:
+        - 10 000 dollár alatt
+        - 10 000 - 50 000 dollár
+        - 50 000 - 200 000 dollár
+        - 200 000 USD+
+        - Inkább ne mondjam
+    - name: deliveryTimeline
+      label: Projekt idővonal
+      type: select
+      required: true
+      options:
+        - Sürgős ({0}} belül)
+        - Normál (30-60 days)
+        - Tervezett (60-90 days)
+        - Jövőbeli tervezés (90+ nap)
+    - name: message
+      label: Projekt részletei és követelményei
+      type: textarea
+      required: false
+      placeholder: Ismertesse a projektjét és az esetleges konkrét követelményeket...
+cta:
+  title: Szívesebben e-mailben beszélne?
+  subtitle: Küldje el kérdését közvetlenül csapatunknak a(z) info@felizbay.com címre, és mi 24 hours napon belül válaszolunk.
+  actions:
+    - variant: primary
+      text: Közvetlenül írjon nekünk e-mailt
+      href: mailto:info@felizbay.com
+

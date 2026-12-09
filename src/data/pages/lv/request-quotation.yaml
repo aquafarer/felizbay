@@ -1,0 +1,295 @@
+hero_text:
+  tagline: Saņemt citātu
+  title: Pieprasiet piedāvājumu{0}}jūsu pūla pasūtījumam
+  subtitle: Pastāstiet mums par savām prasībām, un mūsu komanda 2 darba dienu laikā atbildēs ar detalizētu piedāvājumu.
+steps2_process:
+  title: Kā tas darbojas
+  subtitle: Četri vienkārši soļi no pieprasījuma līdz piedāvājumam.
+  items:
+    - title: "1.\_darbība. Iesniedziet savas prasības"
+      description: >-
+        Aizpildiet zemāk esošo veidlapu, norādot savu baseina veidu, izmēru un daudzumu. Jo sīkāk jūs sniedzat, jo
+        precīzāks ir jūsu citāts.
+      icon: tabler:file-text
+    - title: "2.\_darbība. Mēs pārskatām un sniedzam padomu"
+      description: >-
+        Mūsu komanda izskata jūsu prasības un var ar jums sazināties, lai saņemtu skaidrojumu. Mēs sniedzam ieteikumus
+        par izmēriem, krāsām un piederumiem.
+      icon: tabler:users
+    - title: "3.\_darbība: saņemiet piedāvājumu"
+      description: >-
+        Jūs saņemat detalizētu piedāvājumu, tostarp vienības cenu, izpildes laiku, maksājuma noteikumus un piegādes
+        iespējas. Parasti 48 hours.
+      icon: tabler:currency-dollar
+    - title: "4.\_darbība: pasūtīšana un piegāde"
+      description: Pēc piedāvājuma pieņemšanas mēs organizējam ražošanu un piegādi. Regulāri atjauninājumi visa procesa laikā.
+      icon: tabler:truck-delivery
+content_form:
+  tagline: Piedāvājuma veidlapa
+  title: Pastāstiet mums, kas jums nepieciešams
+  subtitle: Visi lauki ar * ir obligāti.
+  fields:
+    - name: Baseina veids
+      type: select
+      options:
+        - Taisnstūra Drop Stitch baseins
+        - Apļa Drop Stitch baseins (zils)
+        - Apļa Drop Stitch baseins (pelēks)
+        - Apaļš baseins ar pārsegu
+        - Pielāgots OEM/ODM
+    - name: Baseina izmērs
+      type: text
+      placeholder: piem. 4 m x 2.5 m x 1.2 m vai diametrs 3 m
+    - name: Daudzums
+      type: text
+      placeholder: piem. 50 units
+    - name: Mērķa tirgus
+      type: text
+      placeholder: piem. Eiropa, Ziemeļamerika, Tuvie Austrumi
+    - name: Piegādes valsts
+      type: text
+      placeholder: piem. Itālija, UAE, USA, Austrālija
+    - name: Krāsa / Apdare
+      type: select
+      options:
+        - Nav priekšroka
+        - Zils
+        - Pelēks
+        - Pielāgota krāsa
+    - name: Nepieciešams vāks
+      type: select
+      options:
+        - Jā
+        - Nē
+        - Neesmu pārliecināts
+    - name: Nepieciešama pielāgošana
+      type: text
+      placeholder: piem. pielāgotas krāsas, zīmols/logotips, iepakojums, īpaša furnitūra
+    - name: Laika skala
+      type: text
+      placeholder: 'piem. piegāde šādā laikā: 90 days'
+    - name: Papildu prasības
+      type: textarea
+      placeholder: Aprakstiet savu pieteikumu, tehniskās specifikācijas vai jebkādas īpašas prasības
+    - name: Augšupielādes specifikācija
+      type: file
+      placeholder: Augšupielādējiet savu specifikāciju lapu, zīmējumu vai atsauces dokumentu (PDF, attēli)
+    - name: Augšupielādējiet logotipu / mākslas darbu
+      type: file
+      placeholder: Augšupielādējiet savu logotipu vai mākslas darbu pielāgotam zīmola veidošanai (AI, EPS, PNG)
+content_rfq_types:
+  tagline: 3 līmeņu RFQ sistēma
+  title: Izvēlieties pareizo{0}}pieprasījuma līmeni
+  subtitle: >-
+    Dažādiem pasūtījumiem ir nepieciešams atšķirīgs detalizācijas līmenis. Izvēlieties veidlapu, kas atbilst jūsu
+    pirkšanas stadijai.
+  items:
+    - title: Ātra aptauja
+      description: >-
+        5-6 lauki, 30 sekundes. Sākotnējai saziņai, vispārīgiem jautājumiem vai baseina pieejamībai. Mēs atbildam 24
+        hours laikā.
+      icon: tabler:bolt
+    - title: Standarta piedāvājums
+      description: >-
+        8-10 lauki, 2 mnutes. Konkrētiem baseinu piedāvājumiem ar modeļa izvēli, daudzumu un piegādes prasībām.
+        Detalizēts piedāvājums 48 hours.
+      icon: tabler:file-text
+    - title: Projekta RFQ
+      description: >-
+        10-14 lauki, 5 mnutes. Kūrorta autoparkiem, glamping projektiem, mazumtirdzniecības programmām vai OEM/ODM
+        ražošanai, kam nepieciešama pielāgota konfigurācija. Norīkots īpašs projektu vadītājs.
+      icon: tabler:clipboard-list
+form_quick:
+  title: Ātra aptauja
+  subtitle: Ātra saziņa vispārīgiem jautājumiem un sākotnējās informācijas pieprasījumiem.
+  fields:
+    - name: fullName
+      label: Pilns vārds
+      type: text
+      required: true
+      placeholder: Jūsu pilns vārds
+    - name: businessEmail
+      label: E-pasts
+      type: email
+      required: true
+      placeholder: you@example.com
+    - name: companyName
+      label: Uzņēmuma nosaukums (pēc izvēles)
+      type: text
+      required: false
+      placeholder: Jūsu uzņēmums
+    - name: buyerType
+      label: Es esmu...
+      type: select
+      required: true
+      options:
+        - Ģimene / individuālais klients
+        - Izplatītājs / importētājs
+        - Zīmola īpašnieks / privātā etiķete
+        - Viesnīca / kūrorts / glampings
+        - Mazumtirgotājs
+        - Cits
+    - name: productInterest
+      label: Interešu kopums
+      type: multiselect
+      required: true
+      options:
+        - Taisnstūra Drop Stitch baseins
+        - Apļa Drop Stitch baseins (zils)
+        - Apļa Drop Stitch baseins (pelēks)
+        - Baseins ar pārsegu
+        - OEM/ODM Pielāgots
+    - name: message
+      label: Ko tev vajag?
+      type: textarea
+      required: false
+      placeholder: Īss jūsu prasību apraksts...
+form_standard:
+  title: Standarta piedāvājums
+  subtitle: Detalizēts piedāvājuma pieprasījums konkrētiem pūliem un daudzumiem.
+  fields:
+    - name: fullName
+      label: Pilns vārds
+      type: text
+      required: true
+    - name: businessEmail
+      label: E-pasts
+      type: email
+      required: true
+    - name: companyName
+      label: Uzņēmuma nosaukums
+      type: text
+      required: false
+    - name: buyerType
+      label: Pircēja veids
+      type: select
+      required: true
+      options:
+        - Ģimene / individuālais klients
+        - Izplatītājs / importētājs
+        - Zīmola īpašnieks / privātā etiķete
+        - Viesnīca / kūrorts / glampings
+        - Mazumtirgotājs
+        - Cits
+    - name: productModel
+      label: Baseina modelis/tips
+      type: text
+      required: true
+      placeholder: piemēram, taisnstūrveida baseins, apaļš pelēks baseins ar vāku
+    - name: quantity
+      label: Paredzamais daudzums
+      type: text
+      required: true
+      placeholder: piem., 10-20 units
+    - name: targetMarket
+      label: Mērķa tirgus/reģions
+      type: text
+      required: true
+      placeholder: piemēram, ES, Ziemeļamerika, Tuvie Austrumi
+    - name: deliveryTimeline
+      label: Vēlamā piegāde
+      type: select
+      required: true
+      options:
+        - 30 days
+        - 30-60 days
+        - 60-90 days
+        - "Plānošana uz priekšu (90+\_dienas)"
+        - Tikai pētot
+    - name: message
+      label: Papildu informācija
+      type: textarea
+      required: false
+form_project:
+  title: Projekta RFQ
+  subtitle: Visaptveroša projekta aptauja par kūrorta, mazumtirdzniecības vai OEM/ODM programmām.
+  fields:
+    - name: fullName
+      label: Pilns vārds
+      type: text
+      required: true
+    - name: businessEmail
+      label: E-pasts
+      type: email
+      required: true
+    - name: companyName
+      label: Uzņēmuma nosaukums
+      type: text
+      required: true
+    - name: buyerType
+      label: Pircēja veids
+      type: select
+      required: true
+      options:
+        - Izplatītājs / importētājs
+        - Zīmola īpašnieks / privātā etiķete
+        - Viesnīca / kūrorts / glampings
+        - Mazumtirdzniecības ķēde
+        - Cits
+    - name: projectType
+      label: Projekta veids
+      type: select
+      required: true
+      options:
+        - Kūrorta/viesnīcu baseini
+        - Glampings / atpūtas parks
+        - Mazumtirdzniecības programma
+        - Privāts zīmols / OEM
+        - Tirgotāja krājumu pasūtījums
+        - Cits
+    - name: poolTypes
+      label: Nepieciešami baseinu veidi
+      type: multiselect
+      required: true
+      options:
+        - Taisnstūra Drop Stitch baseini
+        - Apaļi zili baseini
+        - Apaļi pelēki baseini
+        - Baseini ar pārsegumiem
+        - Pielāgoti izmēri
+    - name: fleetSize
+      label: Daudzuma diapazons
+      type: text
+      required: true
+      placeholder: piemēram, 20–50 units vairāk nekā 12 mmēn
+    - name: customRequirements
+      label: Nepieciešamas pielāgotas konfigurācijas
+      type: textarea
+      required: false
+      placeholder: Izmēri, krāsas, vāki, zīmola prasības...
+    - name: targetMarket
+      label: Mērķa tirgus
+      type: text
+      required: true
+    - name: budgetRange
+      label: Budžeta diapazons
+      type: select
+      required: false
+      options:
+        - Zem 10 000 USD
+        - 10 000–50 000 USD
+        - 50 000–200 000 USD
+        - "200\_000+"
+        - Labāk neteikt
+    - name: deliveryTimeline
+      label: Projekta laika skala
+      type: select
+      required: true
+      options:
+        - Steidzami ({0}} laikā)
+        - Standarta (30-60 days)
+        - Plānots (60-90 days)
+        - "Nākotnes plānošana (90+\_dienas)"
+    - name: message
+      label: Projekta detaļas un prasības
+      type: textarea
+      required: false
+      placeholder: Aprakstiet savu projektu un visas īpašās prasības...
+cta:
+  title: Vai vēlaties apspriesties pa e-pastu?
+  subtitle: Nosūtiet savu pieprasījumu tieši mūsu komandai uz info@felizbay.com, un mēs atbildēsim 24 hours laikā.
+  actions:
+    - variant: primary
+      text: Nosūtiet mums tieši e-pastu
+      href: mailto:info@felizbay.com
+

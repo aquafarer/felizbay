@@ -1,0 +1,293 @@
+hero_text:
+  tagline: Teklif Al
+  title: Havuz Siparişiniz için<br />Teklif İsteyin
+  subtitle: İhtiyaçlarınızı bize bildirin; ekibimiz 2 iş günü içinde ayrıntılı bir teklifle yanıt verecektir.
+steps2_process:
+  title: Nasıl Çalışır?
+  subtitle: Talepten teklife dört basit adım.
+  items:
+    - title: '1. Adım: Gereksinimlerinizi Gönderin'
+      description: >-
+        Aşağıdaki formu havuz türünüz, boyutunuz ve miktarınızla doldurun. Ne kadar ayrıntılı bilgi verirseniz
+        teklifiniz o kadar doğru olur.
+      icon: tabler:file-text
+    - title: 'Adım 2: İnceliyoruz ve Tavsiye Veriyoruz'
+      description: >-
+        Ekibimiz gereksinimlerinizi inceler ve açıklama için sizinle iletişime geçebilir. Boyutlar, renkler ve
+        aksesuarlar konusunda önerilerde bulunuyoruz.
+      icon: tabler:users
+    - title: 'Adım 3: Teklifinizi Alın'
+      description: >-
+        Birim fiyatlandırma, teslim süresi, ödeme koşulları ve gönderim seçeneklerini içeren ayrıntılı bir teklif
+        alırsınız. Genellikle 48 hours içindedir.
+      icon: tabler:currency-dollar
+    - title: 'Adım 4: Sipariş ve Teslimat'
+      description: Teklif kabulünden sonra üretim ve nakliyeyi düzenliyoruz. Süreç boyunca düzenli güncellemeler.
+      icon: tabler:truck-delivery
+content_form:
+  tagline: Teklif Formu
+  title: Bize Neye İhtiyacınız Olduğunu Söyleyin
+  subtitle: '* içeren tüm alanların doldurulması zorunludur.'
+  fields:
+    - name: Havuz Tipi
+      type: select
+      options:
+        - Dikdörtgen Drop Stitch Havuz
+        - Yuvarlak Drop Stitch Havuz (Mavi)
+        - Yuvarlak Drop Stitch Havuz (Gri)
+        - Kapaklı Yuvarlak Havuz
+        - Özel OEM/ODM
+    - name: Havuz Boyutu
+      type: text
+      placeholder: örneğin 4 m x 2.5 m x 1.2 m veya çap 3 m
+    - name: Miktar
+      type: text
+      placeholder: örneğin 50 units
+    - name: Hedef Pazar
+      type: text
+      placeholder: örneğin Avrupa, Kuzey Amerika, Orta Doğu
+    - name: Teslimat Ülkesi
+      type: text
+      placeholder: örneğin İtalya, UAE, USA, Avustralya
+    - name: Renk / Kaplama
+      type: select
+      options:
+        - Tercih Yok
+        - Mavi
+        - Gri
+        - Özel Renk
+    - name: Kapak Gerekli
+      type: select
+      options:
+        - Evet
+        - HAYIR
+        - Emin değilim
+    - name: Özelleştirme Gerekli
+      type: text
+      placeholder: örneğin özel renkler, marka/logo, ambalaj, özel donanımlar
+    - name: Zaman çizelgesi
+      type: text
+      placeholder: örneğin 90 days içinde teslimat
+    - name: Ek Gereksinimler
+      type: textarea
+      placeholder: Uygulamanızı, teknik özelliklerinizi veya özel gereksinimlerinizi açıklayın
+    - name: Şartnameyi Yükle
+      type: file
+      placeholder: Teknik özellik sayfanızı, çiziminizi veya referans belgenizi (PDF, resimler) yükleyin
+    - name: Logo / Çizim Yükle
+      type: file
+      placeholder: Özel markalama için logonuzu veya resminizi yükleyin (AI, EPS, PNG)
+content_rfq_types:
+  tagline: 3 Katmanlı RFQ Sistemi
+  title: Doğru<br />Sorgu Düzeyini Seçin
+  subtitle: Farklı siparişler farklı düzeyde ayrıntıya ihtiyaç duyar. Satın alma aşamanıza uygun formu seçin.
+  items:
+    - title: Hızlı Sorgulama
+      description: >-
+        5-6 alan, 30 saniye. İlk iletişim, genel sorular veya havuzun kullanılabilirliği için. 24 hours içinde yanıt
+        veriyoruz.
+      icon: tabler:bolt
+    - title: Standart RFQ
+      description: >-
+        8-10 alan, 2 mdakika. Model seçimi, miktar ve teslimat gerekliliklerini içeren özel havuz teklifleri için. 48
+        hours içinde ayrıntılı teklif.
+      icon: tabler:file-text
+    - title: Proje Teklif Talebi
+      description: >-
+        10-14 alan, 5 mdakika. Tatil yeri filoları, gösterişli projeler, perakende programları veya özel yapılandırma
+        gerektiren OEM/ODM üretimi için. Özel proje yöneticisi atandı.
+      icon: tabler:clipboard-list
+form_quick:
+  title: Hızlı Sorgulama
+  subtitle: Genel sorular ve ilk bilgi talepleri için hızlı iletişim.
+  fields:
+    - name: fullName
+      label: Ad Soyad
+      type: text
+      required: true
+      placeholder: Tam adınız
+    - name: businessEmail
+      label: E-posta
+      type: email
+      required: true
+      placeholder: you@example.com
+    - name: companyName
+      label: Şirket Adı (isteğe bağlı)
+      type: text
+      required: false
+      placeholder: Şirketiniz
+    - name: buyerType
+      label: Ben bir...
+      type: select
+      required: true
+      options:
+        - Aile / Bireysel Müşteri
+        - Distribütör / İthalatçı
+        - Marka Sahibi / Özel Etiket
+        - Otel / Tatil Köyü / Glamping
+        - Perakendeci
+        - Diğer
+    - name: productInterest
+      label: İlgi Havuzu
+      type: multiselect
+      required: true
+      options:
+        - Dikdörtgen Drop Stitch Havuz
+        - Yuvarlak Drop Stitch Havuz (Mavi)
+        - Yuvarlak Drop Stitch Havuz (Gri)
+        - Kapaklı Havuz
+        - OEM/ODM Özel
+    - name: message
+      label: Ne istiyorsun?
+      type: textarea
+      required: false
+      placeholder: İhtiyaçlarınızın kısa açıklaması...
+form_standard:
+  title: Standart RFQ
+  subtitle: Belirli havuzlar ve miktarlar için detaylı teklif talebi.
+  fields:
+    - name: fullName
+      label: Ad Soyad
+      type: text
+      required: true
+    - name: businessEmail
+      label: E-posta
+      type: email
+      required: true
+    - name: companyName
+      label: Firma Adı
+      type: text
+      required: false
+    - name: buyerType
+      label: Alıcı Türü
+      type: select
+      required: true
+      options:
+        - Aile / Bireysel Müşteri
+        - Distribütör / İthalatçı
+        - Marka Sahibi / Özel Etiket
+        - Otel / Tatil Köyü / Glamping
+        - Perakendeci
+        - Diğer
+    - name: productModel
+      label: Havuz Modeli / Tipi
+      type: text
+      required: true
+      placeholder: ör. Dikdörtgen havuz, kapaklı yuvarlak gri havuz
+    - name: quantity
+      label: Tahmini Miktar
+      type: text
+      required: true
+      placeholder: örneğin, 10-20 units
+    - name: targetMarket
+      label: Hedef Pazar / Bölge
+      type: text
+      required: true
+      placeholder: ör. AB, Kuzey Amerika, Orta Doğu
+    - name: deliveryTimeline
+      label: İstenilen Teslimat
+      type: select
+      required: true
+      options:
+        - 30 days içinde
+        - 30-60 days
+        - 60-90 days
+        - İleriye yönelik planlama (90+ gün)
+        - Sadece araştırıyorum
+    - name: message
+      label: Ek Ayrıntılar
+      type: textarea
+      required: false
+form_project:
+  title: Proje Teklif Talebi
+  subtitle: Tatil köyü, perakende veya OEM/ODM programları için kapsamlı proje sorgulama.
+  fields:
+    - name: fullName
+      label: Ad Soyad
+      type: text
+      required: true
+    - name: businessEmail
+      label: E-posta
+      type: email
+      required: true
+    - name: companyName
+      label: Firma Adı
+      type: text
+      required: true
+    - name: buyerType
+      label: Alıcı Türü
+      type: select
+      required: true
+      options:
+        - Distribütör / İthalatçı
+        - Marka Sahibi / Özel Etiket
+        - Otel / Tatil Köyü / Glamping
+        - Perakende Zinciri
+        - Diğer
+    - name: projectType
+      label: Proje Türü
+      type: select
+      required: true
+      options:
+        - Resort / Otel Havuzları
+        - Glamping / Tatil Parkı
+        - Perakende Programı
+        - Özel Etiket / OEM
+        - Bayi Stok Siparişi
+        - Diğer
+    - name: poolTypes
+      label: Gerekli Havuz Türleri
+      type: multiselect
+      required: true
+      options:
+        - Dikdörtgen Drop Stitch Havuzlar
+        - Yuvarlak Mavi Havuzlar
+        - Yuvarlak Gri Havuzlar
+        - Kapaklı Havuzlar
+        - Özel Boyutlar
+    - name: fleetSize
+      label: Adet Aralığı
+      type: text
+      required: true
+      placeholder: ör. 20-50 units / 12 monda bir
+    - name: customRequirements
+      label: Özel Yapılandırma İhtiyaçları
+      type: textarea
+      required: false
+      placeholder: Boyutlar, renkler, kapaklar, marka gereksinimleri...
+    - name: targetMarket
+      label: Hedef Pazar
+      type: text
+      required: true
+    - name: budgetRange
+      label: Bütçe Aralığı
+      type: select
+      required: false
+      options:
+        - 10.000 doların altında
+        - 10.000 $ - 50.000 $
+        - 50.000 $ - 200.000 $
+        - 200.000$+
+        - Söylememeyi tercih ederim
+    - name: deliveryTimeline
+      label: Proje Zaman Çizelgesi
+      type: select
+      required: true
+      options:
+        - Acil (30 days içinde)
+        - Standart (30-60 days)
+        - Planlanan (60-90 days)
+        - Gelecek planlaması (90+ gün)
+    - name: message
+      label: Proje Detayları ve Gereksinimler
+      type: textarea
+      required: false
+      placeholder: Projenizi ve özel gereksinimlerinizi açıklayın...
+cta:
+  title: E-postayla tartışmayı mı tercih edersiniz?
+  subtitle: Sorunuzu doğrudan info@felizbay.com numaralı telefondan ekibimize gönderin; 24 hours içinde yanıt vereceğiz.
+  actions:
+    - variant: primary
+      text: Doğrudan bize e-posta gönderin
+      href: mailto:info@felizbay.com
+

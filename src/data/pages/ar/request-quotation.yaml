@@ -1,285 +1,287 @@
 hero_text:
-  tagline: Get a Quote
-  title: 'Request a Quotation<br />for Your Pool Order'
-  subtitle: 'Tell us about your requirements and our team will respond with a detailed quotation within 2 business days.'
+  tagline: احصل على عرض أسعار
+  title: اطلب عرض أسعار<br />لطلب المجمع الخاص بك
+  subtitle: أخبرنا عن متطلباتك وسيقوم فريقنا بالرد عليك بتقديم عرض أسعار تفصيلي خلال يومي عمل.
 steps2_process:
-  title: How It Works
-  subtitle: 'Four simple steps from inquiry to quotation.'
+  title: كيف يعمل
+  subtitle: أربع خطوات بسيطة من الاستفسار إلى الاقتباس.
   items:
-    - title: 'Step 1: Submit Your Requirements'
-      description: 'Fill out the form below with your pool type, size, and quantity. The more detail you provide, the more accurate your quotation.'
+    - title: 'الخطوة 1: أرسل متطلباتك'
+      description: >-
+        املأ النموذج أدناه بنوع حوض السباحة الخاص بك وحجمه وكميته. كلما زادت التفاصيل التي تقدمها، كلما كان عرض الأسعار
+        الخاص بك أكثر دقة.
       icon: tabler:file-text
-    - title: 'Step 2: We Review & Advise'
-      description: 'Our team reviews your requirements and may contact you for clarification. We provide recommendations on sizes, colors, and accessories.'
+    - title: 'الخطوة 2: نقوم بالمراجعة وتقديم المشورة'
+      description: يقوم فريقنا بمراجعة متطلباتك وقد يتصل بك للتوضيح. نحن نقدم توصيات بشأن الأحجام والألوان والملحقات.
       icon: tabler:users
-    - title: 'Step 3: Receive Your Quote'
-      description: 'You receive a detailed quotation including unit pricing, lead time, payment terms, and shipping options. Typically within 48 hours.'
+    - title: 'الخطوة 3: احصل على عرض الأسعار الخاص بك'
+      description: ستتلقى عرض أسعار تفصيليًا يتضمن تسعير الوحدة والمهلة الزمنية وشروط الدفع وخيارات الشحن. عادةً خلال 48 hours.
       icon: tabler:currency-dollar
-    - title: 'Step 4: Order & Delivery'
-      description: 'After quote acceptance, we arrange production and shipping. Regular updates throughout the process.'
+    - title: 'الخطوة 4: الطلب والتسليم'
+      description: بعد قبول عرض الأسعار، نقوم بترتيب الإنتاج والشحن. تحديثات منتظمة طوال العملية.
       icon: tabler:truck-delivery
 content_form:
-  tagline: Quotation Form
-  title: 'Tell Us What You Need'
-  subtitle: 'All fields with * are required.'
+  tagline: نموذج الاقتباس
+  title: أخبرنا بما تحتاجه
+  subtitle: جميع الحقول التي تحتوي على * مطلوبة.
   fields:
-    - name: Pool Type
+    - name: نوع البركة
       type: select
       options:
-        - Rectangular Drop Stitch Pool
-        - Round Drop Stitch Pool (Blue)
-        - Round Drop Stitch Pool (Grey)
-        - Round Pool with Cover
-        - Custom OEM/ODM
-    - name: Pool Size
+        - حوض سباحة مستطيل Drop Stitch.
+        - حوض سباحة مستدير Drop Stitch (أزرق)
+        - حوض سباحة مستدير Drop Stitch (رمادي)
+        - بركة مستديرة مع غطاء
+        - مخصص OEM/ODM
+    - name: حجم البركة
       type: text
-      placeholder: e.g. 4 m x 2.5 m x 1.2 m, or diameter 3 m
-    - name: Quantity
+      placeholder: على سبيل المثال 4 m × 2.5 m × 1.2 m، أو القطر 3 m
+    - name: كمية
       type: text
-      placeholder: e.g. 50 units
-    - name: Target Market
+      placeholder: على سبيل المثال 50 units
+    - name: السوق المستهدف
       type: text
-      placeholder: e.g. Europe, North America, Middle East
-    - name: Delivery Country
+      placeholder: على سبيل المثال أوروبا وأمريكا الشمالية والشرق الأوسط
+    - name: بلد التسليم
       type: text
-      placeholder: e.g. Italy, UAE, USA, Australia
-    - name: Color / Finish
+      placeholder: على سبيل المثال إيطاليا، UAE، USA، أستراليا
+    - name: اللون / النهاية
       type: select
       options:
-        - No Preference
-        - Blue
-        - Grey
-        - Custom Color
-    - name: Cover Needed
+        - لا يوجد تفضيل
+        - أزرق
+        - رمادي
+        - لون مخصص
+    - name: التغطية مطلوبة
       type: select
       options:
-        - Yes
-        - No
-        - Not sure
-    - name: Customization Required
+        - نعم
+        - لا
+        - لست متأكدا
+    - name: التخصيص مطلوب
       type: text
-      placeholder: e.g. custom colors, branding/logo, packaging, special fittings
-    - name: Timeline
+      placeholder: على سبيل المثال الألوان المخصصة، والعلامات التجارية / الشعار، والتغليف، والتجهيزات الخاصة
+    - name: الجدول الزمني
       type: text
-      placeholder: e.g. delivery within 90 days
-    - name: Additional Requirements
+      placeholder: على سبيل المثال التسليم خلال 90 days
+    - name: متطلبات إضافية
       type: textarea
-      placeholder: Describe your application, technical specifications, or any special requirements
-    - name: Upload Specification
+      placeholder: قم بوصف طلبك أو المواصفات الفنية أو أي متطلبات خاصة
+    - name: تحميل المواصفات
       type: file
-      placeholder: Upload your spec sheet, drawing, or reference document (PDF, images)
-    - name: Upload Logo / Artwork
+      placeholder: قم بتحميل ورقة المواصفات أو الرسم أو المستند المرجعي (PDF، الصور)
+    - name: تحميل الشعار / العمل الفني
       type: file
-      placeholder: Upload your logo or artwork for custom branding (AI, EPS, PNG)
-
+      placeholder: قم بتحميل شعارك أو عملك الفني للعلامة التجارية المخصصة (AI، EPS، PNG)
 content_rfq_types:
-  tagline: 3-Tier RFQ System
-  title: 'Choose the Right<br />Inquiry Level'
-  subtitle: 'Different orders need different levels of detail. Select the form that matches your buying stage.'
+  tagline: نظام RFQ من 3 طبقات
+  title: اختر مستوى الاستعلام<br />المناسب
+  subtitle: تحتاج الطلبات المختلفة إلى مستويات مختلفة من التفاصيل. حدد النموذج الذي يتوافق مع مرحلة الشراء الخاصة بك.
   items:
-    - title: 'Quick Inquiry'
-      description: '5-6 fields, 30 seconds. For initial contact, general questions, or pool availability. We respond within 24 hours.'
+    - title: استفسار سريع
+      description: 5-6 حقول، 30 ثانية. للاتصال الأولي أو الأسئلة العامة أو توفر حمام السباحة. نقوم بالرد خلال 24 hours.
       icon: tabler:bolt
-    - title: 'Standard RFQ'
-      description: '8-10 fields, 2 minutes. For specific pool quotations with model selection, quantity, and delivery requirements. Detailed quotation within 48 hours.'
+    - title: طلب عرض الأسعار القياسي
+      description: >-
+        8-10 حقول، 2 mدقائق. للحصول على عروض أسعار مجمعة محددة مع اختيار النموذج والكمية ومتطلبات التسليم. عرض أسعار
+        تفصيلي ضمن 48 hours.
       icon: tabler:file-text
-    - title: 'Project RFQ'
-      description: '10-14 fields, 5 minutes. For resort fleets, glamping projects, retail programs, or OEM/ODM manufacturing requiring custom configuration. Dedicated project manager assigned.'
+    - title: طلب عرض أسعار المشروع
+      description: >-
+        10-14 حقل، 5 mدقيقة. لأساطيل المنتجعات، أو مشاريع التخييم، أو برامج البيع بالتجزئة، أو التصنيع OEM/ODM الذي
+        يتطلب تكوينًا مخصصًا. تم تعيين مدير مشروع مخصص.
       icon: tabler:clipboard-list
-
 form_quick:
-  title: Quick Inquiry
-  subtitle: 'Fast contact for general questions and initial information requests.'
+  title: استفسار سريع
+  subtitle: اتصال سريع للأسئلة العامة وطلبات المعلومات الأولية.
   fields:
     - name: fullName
-      label: Full Name
+      label: الاسم الكامل
       type: text
       required: true
-      placeholder: Your full name
+      placeholder: اسمك الكامل
     - name: businessEmail
-      label: Email
+      label: بريد إلكتروني
       type: email
       required: true
       placeholder: you@example.com
     - name: companyName
-      label: Company Name (optional)
+      label: اسم الشركة (اختياري)
       type: text
       required: false
-      placeholder: Your company
+      placeholder: شركتك
     - name: buyerType
-      label: I am a...
+      label: أنا ...
       type: select
       required: true
       options:
-        - Family / Individual Customer
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retailer
-        - Other
+        - العميل العائلي/الفردي
+        - الموزع / المستورد
+        - مالك العلامة التجارية / العلامة الخاصة
+        - فندق / منتجع / تخييم
+        - بائع تجزئة
+        - آخر
     - name: productInterest
-      label: Pool of Interest
+      label: تجمع الاهتمام
       type: multiselect
       required: true
       options:
-        - Rectangular Drop Stitch Pool
-        - Round Drop Stitch Pool (Blue)
-        - Round Drop Stitch Pool (Grey)
-        - Pool with Cover
-        - OEM/ODM Custom
+        - حوض سباحة مستطيل Drop Stitch.
+        - حوض سباحة مستدير Drop Stitch (أزرق)
+        - حوض سباحة مستدير Drop Stitch (رمادي)
+        - بركة مع غطاء
+        - OEM/ODM مخصص
     - name: message
-      label: What do you need?
+      label: ماذا تحتاج؟
       type: textarea
       required: false
-      placeholder: Brief description of your requirements...
-
+      placeholder: وصف مختصر لاحتياجاتك...
 form_standard:
-  title: Standard RFQ
-  subtitle: 'Detailed quotation request for specific pools and quantities.'
+  title: طلب عرض الأسعار القياسي
+  subtitle: طلب عرض أسعار تفصيلي للمجمعات والكميات المحددة.
   fields:
     - name: fullName
-      label: Full Name
+      label: الاسم الكامل
       type: text
       required: true
     - name: businessEmail
-      label: Email
+      label: بريد إلكتروني
       type: email
       required: true
     - name: companyName
-      label: Company Name
+      label: اسم الشركة
       type: text
       required: false
     - name: buyerType
-      label: Buyer Type
+      label: نوع المشتري
       type: select
       required: true
       options:
-        - Family / Individual Customer
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retailer
-        - Other
+        - العميل العائلي/الفردي
+        - الموزع / المستورد
+        - مالك العلامة التجارية / العلامة الخاصة
+        - فندق / منتجع / تخييم
+        - بائع تجزئة
+        - آخر
     - name: productModel
-      label: Pool Model / Type
+      label: نموذج / نوع البركة
       type: text
       required: true
-      placeholder: e.g., Rectangular pool, round grey pool with cover
+      placeholder: على سبيل المثال، حمام سباحة مستطيل، حمام سباحة مستدير باللون الرمادي مع غطاء
     - name: quantity
-      label: Estimated Quantity
+      label: الكمية المقدرة
       type: text
       required: true
-      placeholder: e.g., 10-20 units
+      placeholder: على سبيل المثال، 10-20 units
     - name: targetMarket
-      label: Target Market / Region
+      label: السوق المستهدف / المنطقة
       type: text
       required: true
-      placeholder: e.g., EU, North America, Middle East
+      placeholder: على سبيل المثال، الاتحاد الأوروبي وأمريكا الشمالية والشرق الأوسط
     - name: deliveryTimeline
-      label: Desired Delivery
+      label: التسليم المطلوب
       type: select
       required: true
       options:
-        - Within 30 days
+        - خلال 30 days
         - 30-60 days
         - 60-90 days
-        - Planning ahead (90+ days)
-        - Just researching
+        - التخطيط للمستقبل (+90 يومًا)
+        - مجرد البحث
     - name: message
-      label: Additional Details
+      label: تفاصيل إضافية
       type: textarea
       required: false
-
 form_project:
-  title: Project RFQ
-  subtitle: 'Comprehensive project inquiry for resort, retail, or OEM/ODM programs.'
+  title: طلب عرض أسعار المشروع
+  subtitle: استعلام شامل عن المشروع لبرامج المنتجع أو البيع بالتجزئة أو OEM/ODM.
   fields:
     - name: fullName
-      label: Full Name
+      label: الاسم الكامل
       type: text
       required: true
     - name: businessEmail
-      label: Email
+      label: بريد إلكتروني
       type: email
       required: true
     - name: companyName
-      label: Company Name
+      label: اسم الشركة
       type: text
       required: true
     - name: buyerType
-      label: Buyer Type
+      label: نوع المشتري
       type: select
       required: true
       options:
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retail Chain
-        - Other
+        - الموزع / المستورد
+        - مالك العلامة التجارية / العلامة الخاصة
+        - فندق / منتجع / تخييم
+        - سلسلة البيع بالتجزئة
+        - آخر
     - name: projectType
-      label: Project Type
+      label: نوع المشروع
       type: select
       required: true
       options:
-        - Resort / Hotel Pools
-        - Glamping / Holiday Park
-        - Retail Program
-        - Private Label / OEM
-        - Dealer Stock Order
-        - Other
+        - حمامات السباحة بالمنتجع/الفندق
+        - جلامبينج / هوليداي بارك
+        - برنامج البيع بالتجزئة
+        - العلامة الخاصة / OEM
+        - طلب مخزون التاجر
+        - آخر
     - name: poolTypes
-      label: Pool Types Required
+      label: أنواع حمامات السباحة المطلوبة
       type: multiselect
       required: true
       options:
-        - Rectangular Drop Stitch Pools
-        - Round Blue Pools
-        - Round Grey Pools
-        - Pools with Covers
-        - Custom Sizes
+        - حمامات سباحة مستطيلة Drop Stitch.
+        - حمامات مستديرة زرقاء
+        - حمامات مستديرة رمادية
+        - حمامات السباحة مع الأغطية
+        - أحجام مخصصة
     - name: fleetSize
-      label: Quantity Range
+      label: نطاق الكمية
       type: text
       required: true
-      placeholder: e.g., 20-50 units over 12 months
+      placeholder: على سبيل المثال، 20-50 units على مدى 12 mأشهر
     - name: customRequirements
-      label: Custom Configuration Needs
+      label: احتياجات التكوين المخصص
       type: textarea
       required: false
-      placeholder: Sizes, colors, covers, branding requirements...
+      placeholder: الأحجام والألوان والأغلفة ومتطلبات العلامة التجارية ...
     - name: targetMarket
-      label: Target Market
+      label: السوق المستهدف
       type: text
       required: true
     - name: budgetRange
-      label: Budget Range
+      label: نطاق الميزانية
       type: select
       required: false
       options:
-        - Under $10,000
-        - $10,000 - $50,000
-        - $50,000 - $200,000
-        - $200,000+
-        - Prefer not to say
+        - أقل من 10000 دولار
+        - 10,000 دولار - 50,000 دولار
+        - 50,000 دولار - 200,000 دولار
+        - 200,000 دولار+
+        - يفضل عدم القول
     - name: deliveryTimeline
-      label: Project Timeline
+      label: الجدول الزمني للمشروع
       type: select
       required: true
       options:
-        - Urgent (within 30 days)
-        - Standard (30-60 days)
-        - Planned (60-90 days)
-        - Future planning (90+ days)
+        - عاجل (خلال 30 days)
+        - قياسي (30-60 days)
+        - مخطط (60-90 days)
+        - التخطيط المستقبلي (+90 يومًا)
     - name: message
-      label: Project Details & Requirements
+      label: تفاصيل المشروع ومتطلباته
       type: textarea
       required: false
-      placeholder: Describe your project and any specific requirements...
-
+      placeholder: قم بوصف مشروعك وأي متطلبات محددة...
 cta:
-  title: 'Prefer to discuss by email?'
-  subtitle: 'Send your inquiry directly to our team at info@felizbay.com and we will respond within 24 hours.'
+  title: هل تفضل المناقشة عبر البريد الإلكتروني؟
+  subtitle: أرسل استفسارك مباشرةً إلى فريقنا على info@felizbay.com وسنرد عليك خلال 24 hours.
   actions:
     - variant: primary
-      text: Email us directly
+      text: راسلنا عبر البريد الإلكتروني مباشرة
       href: mailto:info@felizbay.com
+

@@ -1,0 +1,295 @@
+hero_text:
+  tagline: Dapatkan Penawaran
+  title: Minta Penawaran<br />untuk Pesanan Gabungan Anda
+  subtitle: >-
+    Beritahu kami tentang kebutuhan Anda dan tim kami akan merespons dengan penawaran harga terperinci dalam 2 hari
+    kerja.
+steps2_process:
+  title: Cara Kerjanya
+  subtitle: Empat langkah sederhana dari penyelidikan hingga penawaran.
+  items:
+    - title: 'Langkah 1: Kirimkan Persyaratan Anda'
+      description: >-
+        Isi formulir di bawah ini dengan jenis, ukuran, dan jumlah kolam Anda. Semakin banyak detail yang Anda berikan,
+        semakin akurat kutipan Anda.
+      icon: tabler:file-text
+    - title: 'Langkah 2: Kami Meninjau & Memberi Saran'
+      description: >-
+        Tim kami meninjau kebutuhan Anda dan mungkin menghubungi Anda untuk klarifikasi. Kami memberikan rekomendasi
+        ukuran, warna, dan aksesoris.
+      icon: tabler:users
+    - title: 'Langkah 3: Terima Penawaran Anda'
+      description: >-
+        Anda menerima penawaran terperinci termasuk harga unit, waktu tunggu, syarat pembayaran, dan opsi pengiriman.
+        Biasanya dalam waktu 48 hours.
+      icon: tabler:currency-dollar
+    - title: 'Langkah 4: Pemesanan & Pengiriman'
+      description: Setelah penerimaan penawaran, kami mengatur produksi dan pengiriman. Pembaruan rutin sepanjang proses.
+      icon: tabler:truck-delivery
+content_form:
+  tagline: Formulir Kutipan
+  title: Beritahu Kami Apa yang Anda Butuhkan
+  subtitle: Semua bidang dengan * wajib diisi.
+  fields:
+    - name: Jenis Kolam Renang
+      type: select
+      options:
+        - Kolam Drop Stitch Persegi Panjang
+        - Kolam Putaran Drop Stitch (Biru)
+        - Kolam Drop Stitch Bulat (Abu-abu)
+        - Kolam Bulat dengan Penutup
+        - Khusus OEM/ODM
+    - name: Ukuran Kolam
+      type: text
+      placeholder: misalnya 4 m x 2.5 m x 1.2 m, atau diameter 3 m
+    - name: Kuantitas
+      type: text
+      placeholder: misalnya 50 units
+    - name: Target Pasar
+      type: text
+      placeholder: misalnya Eropa, Amerika Utara, Timur Tengah
+    - name: Negara Pengiriman
+      type: text
+      placeholder: misalnya Italia, UAE, USA, Australia
+    - name: Warna / Selesai
+      type: select
+      options:
+        - Tidak Ada Preferensi
+        - Biru
+        - Abu-abu
+        - Warna Khusus
+    - name: Dibutuhkan Penutup
+      type: select
+      options:
+        - Ya
+        - TIDAK
+        - Tidak yakin
+    - name: Diperlukan Kustomisasi
+      type: text
+      placeholder: misalnya warna khusus, branding/logo, kemasan, perlengkapan khusus
+    - name: Garis waktu
+      type: text
+      placeholder: misalnya pengiriman dalam waktu 90 days
+    - name: Persyaratan Tambahan
+      type: textarea
+      placeholder: Jelaskan aplikasi Anda, spesifikasi teknis, atau persyaratan khusus apa pun
+    - name: Spesifikasi Unggah
+      type: file
+      placeholder: Unggah lembar spesifikasi, gambar, atau dokumen referensi Anda (PDF, gambar)
+    - name: Unggah Logo / Karya Seni
+      type: file
+      placeholder: Unggah logo atau karya seni Anda untuk pencitraan merek khusus (AI, EPS, PNG)
+content_rfq_types:
+  tagline: Sistem RFQ 3 Tingkat
+  title: Pilih<br />Tingkat Permintaan yang Tepat
+  subtitle: Pesanan yang berbeda memerlukan tingkat detail yang berbeda. Pilih formulir yang sesuai dengan tahap pembelian Anda.
+  items:
+    - title: Pertanyaan Cepat
+      description: >-
+        5-6 bidang, 30 detik. Untuk kontak awal, pertanyaan umum, atau ketersediaan kolam renang. Kami merespons dalam
+        waktu 24 hours.
+      icon: tabler:bolt
+    - title: RFQ standar
+      description: >-
+        8-10 bidang, 2 minci. Untuk kutipan kumpulan tertentu dengan pemilihan model, kuantitas, dan persyaratan
+        pengiriman. Kutipan terperinci dalam 48 hours.
+      icon: tabler:file-text
+    - title: Proyek RFQ
+      description: >-
+        10-14 bidang, 5 minci. Untuk armada resor, proyek glamping, program ritel, atau OEM/ODM manufaktur yang
+        memerlukan konfigurasi khusus. Manajer proyek khusus ditugaskan.
+      icon: tabler:clipboard-list
+form_quick:
+  title: Pertanyaan Cepat
+  subtitle: Kontak cepat untuk pertanyaan umum dan permintaan informasi awal.
+  fields:
+    - name: fullName
+      label: Nama Lengkap
+      type: text
+      required: true
+      placeholder: Nama lengkap Anda
+    - name: businessEmail
+      label: E-mail
+      type: email
+      required: true
+      placeholder: you@example.com
+    - name: companyName
+      label: Nama Perusahaan (opsional)
+      type: text
+      required: false
+      placeholder: Perusahaan Anda
+    - name: buyerType
+      label: saya seorang...
+      type: select
+      required: true
+      options:
+        - Pelanggan Keluarga/Perorangan
+        - Distributor / Importir
+        - Pemilik Merek / Label Pribadi
+        - Hotel / Resor / Glamping
+        - Pengecer
+        - Lainnya
+    - name: productInterest
+      label: Kelompok Kepentingan
+      type: multiselect
+      required: true
+      options:
+        - Kolam Drop Stitch Persegi Panjang
+        - Kolam Putaran Drop Stitch (Biru)
+        - Kolam Drop Stitch Bulat (Abu-abu)
+        - Kolam Renang dengan Penutup
+        - OEM/ODM Khusus
+    - name: message
+      label: Apa yang kamu butuhkan?
+      type: textarea
+      required: false
+      placeholder: Deskripsi singkat tentang kebutuhan Anda...
+form_standard:
+  title: RFQ standar
+  subtitle: Permintaan kutipan terperinci untuk kumpulan dan jumlah tertentu.
+  fields:
+    - name: fullName
+      label: Nama Lengkap
+      type: text
+      required: true
+    - name: businessEmail
+      label: E-mail
+      type: email
+      required: true
+    - name: companyName
+      label: Nama perusahaan
+      type: text
+      required: false
+    - name: buyerType
+      label: Tipe Pembeli
+      type: select
+      required: true
+      options:
+        - Pelanggan Keluarga/Perorangan
+        - Distributor / Importir
+        - Pemilik Merek / Label Pribadi
+        - Hotel / Resor / Glamping
+        - Pengecer
+        - Lainnya
+    - name: productModel
+      label: Model/Jenis Kolam Renang
+      type: text
+      required: true
+      placeholder: misalnya kolam persegi panjang, kolam abu-abu bulat dengan penutup
+    - name: quantity
+      label: Perkiraan Kuantitas
+      type: text
+      required: true
+      placeholder: misalnya, 10-20 units
+    - name: targetMarket
+      label: Target Pasar/Wilayah
+      type: text
+      required: true
+      placeholder: misalnya, UE, Amerika Utara, Timur Tengah
+    - name: deliveryTimeline
+      label: Pengiriman yang Diinginkan
+      type: select
+      required: true
+      options:
+        - Dalam 30 days
+        - 30-60 days
+        - 60-90 days
+        - Perencanaan ke depan (90+ hari)
+        - Hanya meneliti
+    - name: message
+      label: Detail Tambahan
+      type: textarea
+      required: false
+form_project:
+  title: Proyek RFQ
+  subtitle: Permintaan proyek komprehensif untuk program resor, ritel, atau OEM/ODM.
+  fields:
+    - name: fullName
+      label: Nama Lengkap
+      type: text
+      required: true
+    - name: businessEmail
+      label: E-mail
+      type: email
+      required: true
+    - name: companyName
+      label: Nama perusahaan
+      type: text
+      required: true
+    - name: buyerType
+      label: Tipe Pembeli
+      type: select
+      required: true
+      options:
+        - Distributor / Importir
+        - Pemilik Merek / Label Pribadi
+        - Hotel / Resor / Glamping
+        - Rantai Ritel
+        - Lainnya
+    - name: projectType
+      label: Jenis Proyek
+      type: select
+      required: true
+      options:
+        - Kolam Resor / Hotel
+        - Glamping/Taman Liburan
+        - Program Ritel
+        - Label Pribadi / OEM
+        - Pesanan Stok Dealer
+        - Lainnya
+    - name: poolTypes
+      label: Jenis Kolam Renang Diperlukan
+      type: multiselect
+      required: true
+      options:
+        - Kolam Drop Stitch Persegi Panjang
+        - Kolam Biru Bulat
+        - Kolam Kelabu Bulat
+        - Kolam Renang dengan Penutup
+        - Ukuran Khusus
+    - name: fleetSize
+      label: Rentang Kuantitas
+      type: text
+      required: true
+      placeholder: misalnya, 20-50 units lebih dari 12 month
+    - name: customRequirements
+      label: Kebutuhan Konfigurasi Kustom
+      type: textarea
+      required: false
+      placeholder: Ukuran, warna, sampul, persyaratan merek...
+    - name: targetMarket
+      label: Target Pasar
+      type: text
+      required: true
+    - name: budgetRange
+      label: Kisaran Anggaran
+      type: select
+      required: false
+      options:
+        - Di bawah $10.000
+        - $10.000 - $50.000
+        - $50.000 - $200.000
+        - $200.000+
+        - Memilih untuk tidak mengatakannya
+    - name: deliveryTimeline
+      label: Garis Waktu Proyek
+      type: select
+      required: true
+      options:
+        - Mendesak (dalam waktu 30 days)
+        - Standar (30-60 days)
+        - Direncanakan (60-90 days)
+        - Perencanaan masa depan (90+ hari)
+    - name: message
+      label: Detail & Persyaratan Proyek
+      type: textarea
+      required: false
+      placeholder: Jelaskan proyek Anda dan persyaratan spesifiknya...
+cta:
+  title: Lebih suka berdiskusi melalui email?
+  subtitle: Kirim pertanyaan Anda langsung ke tim kami di info@felizbay.com dan kami akan meresponsnya dalam waktu 24 hours.
+  actions:
+    - variant: primary
+      text: Email kami secara langsung
+      href: mailto:info@felizbay.com
+

@@ -1,285 +1,297 @@
 hero_text:
-  tagline: Get a Quote
-  title: 'Request a Quotation<br />for Your Pool Order'
-  subtitle: 'Tell us about your requirements and our team will respond with a detailed quotation within 2 business days.'
+  tagline: Получить предложение
+  title: Запросите цену<br />для вашего пулового заказа
+  subtitle: >-
+    Расскажите нам о своих требованиях, и наша команда ответит вам и предоставит подробное предложение в течение 2
+    рабочих дней.
 steps2_process:
-  title: How It Works
-  subtitle: 'Four simple steps from inquiry to quotation.'
+  title: Как это работает
+  subtitle: Четыре простых шага от запроса до предложения.
   items:
-    - title: 'Step 1: Submit Your Requirements'
-      description: 'Fill out the form below with your pool type, size, and quantity. The more detail you provide, the more accurate your quotation.'
+    - title: "Шаг\_1. Отправьте свои требования"
+      description: >-
+        Заполните форму ниже, указав тип, размер и количество вашего бассейна. Чем больше подробностей вы предоставите,
+        тем точнее будет ваше предложение.
       icon: tabler:file-text
-    - title: 'Step 2: We Review & Advise'
-      description: 'Our team reviews your requirements and may contact you for clarification. We provide recommendations on sizes, colors, and accessories.'
+    - title: "Шаг\_2. Мы проверяем и даем рекомендации"
+      description: >-
+        Наша команда рассмотрит ваши требования и может связаться с вами для уточнения. Мы даем рекомендации по
+        размерам, цветам и аксессуарам.
       icon: tabler:users
-    - title: 'Step 3: Receive Your Quote'
-      description: 'You receive a detailed quotation including unit pricing, lead time, payment terms, and shipping options. Typically within 48 hours.'
+    - title: 'Шаг 3: Получите ценовое предложение'
+      description: >-
+        Вы получаете подробное предложение, включая цену за единицу, время выполнения, условия оплаты и варианты
+        доставки. Обычно в пределах 48 hours.
       icon: tabler:currency-dollar
-    - title: 'Step 4: Order & Delivery'
-      description: 'After quote acceptance, we arrange production and shipping. Regular updates throughout the process.'
+    - title: 'Шаг 4: Заказ и доставка'
+      description: >-
+        После принятия предложения мы организуем производство и доставку. Регулярные обновления на протяжении всего
+        процесса.
       icon: tabler:truck-delivery
 content_form:
-  tagline: Quotation Form
-  title: 'Tell Us What You Need'
-  subtitle: 'All fields with * are required.'
+  tagline: Форма предложения
+  title: Расскажите нам, что вам нужно
+  subtitle: Все поля, отмеченные *, являются обязательными.
   fields:
-    - name: Pool Type
+    - name: Тип бассейна
       type: select
       options:
-        - Rectangular Drop Stitch Pool
-        - Round Drop Stitch Pool (Blue)
-        - Round Drop Stitch Pool (Grey)
-        - Round Pool with Cover
-        - Custom OEM/ODM
-    - name: Pool Size
+        - Прямоугольный бассейн Drop Stitch
+        - Круглый пул Drop Stitch (синий)
+        - Круглый пул Drop Stitch (серый)
+        - Круглый бассейн с крышкой
+        - Пользовательский OEM/ODM
+    - name: Размер бассейна
       type: text
-      placeholder: e.g. 4 m x 2.5 m x 1.2 m, or diameter 3 m
-    - name: Quantity
+      placeholder: например 4 m x 2.5 m x 1.2 m или диаметр 3 m
+    - name: Количество
       type: text
-      placeholder: e.g. 50 units
-    - name: Target Market
+      placeholder: например 50 units
+    - name: Целевой рынок
       type: text
-      placeholder: e.g. Europe, North America, Middle East
-    - name: Delivery Country
+      placeholder: например Европа, Северная Америка, Ближний Восток
+    - name: Страна доставки
       type: text
-      placeholder: e.g. Italy, UAE, USA, Australia
-    - name: Color / Finish
+      placeholder: например Италия, UAE, USA, Австралия
+    - name: Цвет/Отделка
       type: select
       options:
-        - No Preference
-        - Blue
-        - Grey
-        - Custom Color
-    - name: Cover Needed
+        - Нет предпочтений
+        - Синий
+        - Серый
+        - Пользовательский цвет
+    - name: Требуется прикрытие
       type: select
       options:
-        - Yes
-        - No
-        - Not sure
-    - name: Customization Required
+        - Да
+        - Нет
+        - Не уверен
+    - name: Требуется настройка
       type: text
-      placeholder: e.g. custom colors, branding/logo, packaging, special fittings
-    - name: Timeline
+      placeholder: например нестандартные цвета, брендинг/логотип, упаковка, специальная фурнитура
+    - name: Хронология
       type: text
-      placeholder: e.g. delivery within 90 days
-    - name: Additional Requirements
+      placeholder: например доставка в течение 90 days
+    - name: Дополнительные требования
       type: textarea
-      placeholder: Describe your application, technical specifications, or any special requirements
-    - name: Upload Specification
+      placeholder: Опишите ваше приложение, технические характеристики или любые особые требования.
+    - name: Загрузить спецификацию
       type: file
-      placeholder: Upload your spec sheet, drawing, or reference document (PDF, images)
-    - name: Upload Logo / Artwork
+      placeholder: Загрузите спецификацию, чертеж или справочный документ (PDF, изображения)
+    - name: Загрузить логотип/иллюстрацию
       type: file
-      placeholder: Upload your logo or artwork for custom branding (AI, EPS, PNG)
-
+      placeholder: Загрузите свой логотип или изображение для индивидуального брендинга (AI, EPS, PNG)
 content_rfq_types:
-  tagline: 3-Tier RFQ System
-  title: 'Choose the Right<br />Inquiry Level'
-  subtitle: 'Different orders need different levels of detail. Select the form that matches your buying stage.'
+  tagline: Трехуровневая система запросов цен
+  title: Выберите правильный<br />уровень запроса
+  subtitle: Разные заказы требуют разного уровня детализации. Выберите форму, соответствующую вашему этапу покупки.
   items:
-    - title: 'Quick Inquiry'
-      description: '5-6 fields, 30 seconds. For initial contact, general questions, or pool availability. We respond within 24 hours.'
+    - title: Быстрый запрос
+      description: >-
+        5-6 полей, 30 секунд. Для первоначального контакта, общих вопросов или доступности бассейна. Мы ответим в
+        течение 24 hours.
       icon: tabler:bolt
-    - title: 'Standard RFQ'
-      description: '8-10 fields, 2 minutes. For specific pool quotations with model selection, quantity, and delivery requirements. Detailed quotation within 48 hours.'
+    - title: Стандартный запрос цен
+      description: >-
+        8–10 полей, 2 mминут. Для получения конкретных предложений по пулу с выбором модели, количеством и требованиями
+        к доставке. Подробное предложение в пределах 48 hours.
       icon: tabler:file-text
-    - title: 'Project RFQ'
-      description: '10-14 fields, 5 minutes. For resort fleets, glamping projects, retail programs, or OEM/ODM manufacturing requiring custom configuration. Dedicated project manager assigned.'
+    - title: Запрос предложений по проекту
+      description: >-
+        10–14 полей, 5 mминуты. Для курортных парков, проектов глэмпинга, программ розничной торговли или производства
+        OEM/ODM, требующих индивидуальной конфигурации. Назначен выделенный менеджер проекта.
       icon: tabler:clipboard-list
-
 form_quick:
-  title: Quick Inquiry
-  subtitle: 'Fast contact for general questions and initial information requests.'
+  title: Быстрый запрос
+  subtitle: Быстрый контакт для общих вопросов и запросов первичной информации.
   fields:
     - name: fullName
-      label: Full Name
+      label: Полное имя
       type: text
       required: true
-      placeholder: Your full name
+      placeholder: Ваше полное имя
     - name: businessEmail
-      label: Email
+      label: Электронная почта
       type: email
       required: true
       placeholder: you@example.com
     - name: companyName
-      label: Company Name (optional)
+      label: Название компании (необязательно)
       type: text
       required: false
-      placeholder: Your company
+      placeholder: Ваша компания
     - name: buyerType
-      label: I am a...
+      label: Я...
       type: select
       required: true
       options:
-        - Family / Individual Customer
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retailer
-        - Other
+        - Семейный/Индивидуальный клиент
+        - Дистрибьютор/Импортер
+        - Владелец бренда/частная торговая марка
+        - Отель/курорт/глэмпинг
+        - Розничный торговец
+        - Другой
     - name: productInterest
-      label: Pool of Interest
+      label: Пул интересов
       type: multiselect
       required: true
       options:
-        - Rectangular Drop Stitch Pool
-        - Round Drop Stitch Pool (Blue)
-        - Round Drop Stitch Pool (Grey)
-        - Pool with Cover
-        - OEM/ODM Custom
+        - Прямоугольный бассейн Drop Stitch
+        - Круглый пул Drop Stitch (синий)
+        - Круглый пул Drop Stitch (серый)
+        - Бассейн с крышкой
+        - OEM/ODM Пользовательский
     - name: message
-      label: What do you need?
+      label: Что вам нужно?
       type: textarea
       required: false
-      placeholder: Brief description of your requirements...
-
+      placeholder: Краткое описание ваших требований...
 form_standard:
-  title: Standard RFQ
-  subtitle: 'Detailed quotation request for specific pools and quantities.'
+  title: Стандартный запрос цен
+  subtitle: Подробный запрос котировок для конкретных пулов и количеств.
   fields:
     - name: fullName
-      label: Full Name
+      label: Полное имя
       type: text
       required: true
     - name: businessEmail
-      label: Email
+      label: Электронная почта
       type: email
       required: true
     - name: companyName
-      label: Company Name
+      label: Название компании
       type: text
       required: false
     - name: buyerType
-      label: Buyer Type
+      label: Тип покупателя
       type: select
       required: true
       options:
-        - Family / Individual Customer
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retailer
-        - Other
+        - Семейный/Индивидуальный клиент
+        - Дистрибьютор/Импортер
+        - Владелец бренда/частная торговая марка
+        - Отель/курорт/глэмпинг
+        - Розничный торговец
+        - Другой
     - name: productModel
-      label: Pool Model / Type
+      label: Модель/тип бассейна
       type: text
       required: true
-      placeholder: e.g., Rectangular pool, round grey pool with cover
+      placeholder: например, прямоугольный бассейн, круглый серый бассейн с крышкой
     - name: quantity
-      label: Estimated Quantity
+      label: Расчетное количество
       type: text
       required: true
-      placeholder: e.g., 10-20 units
+      placeholder: например, 10-20 units
     - name: targetMarket
-      label: Target Market / Region
+      label: Целевой рынок/регион
       type: text
       required: true
-      placeholder: e.g., EU, North America, Middle East
+      placeholder: например, ЕС, Северная Америка, Ближний Восток
     - name: deliveryTimeline
-      label: Desired Delivery
+      label: Желаемая доставка
       type: select
       required: true
       options:
-        - Within 30 days
+        - В пределах 30 days
         - 30-60 days
         - 60-90 days
-        - Planning ahead (90+ days)
-        - Just researching
+        - "Предварительное планирование (более 90\_дней)"
+        - Просто исследую
     - name: message
-      label: Additional Details
+      label: Дополнительные сведения
       type: textarea
       required: false
-
 form_project:
-  title: Project RFQ
-  subtitle: 'Comprehensive project inquiry for resort, retail, or OEM/ODM programs.'
+  title: Запрос предложений по проекту
+  subtitle: Комплексный запрос проекта для курортных, розничных программ или программ OEM/ODM.
   fields:
     - name: fullName
-      label: Full Name
+      label: Полное имя
       type: text
       required: true
     - name: businessEmail
-      label: Email
+      label: Электронная почта
       type: email
       required: true
     - name: companyName
-      label: Company Name
+      label: Название компании
       type: text
       required: true
     - name: buyerType
-      label: Buyer Type
+      label: Тип покупателя
       type: select
       required: true
       options:
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retail Chain
-        - Other
+        - Дистрибьютор/Импортер
+        - Владелец бренда/частная торговая марка
+        - Отель/курорт/глэмпинг
+        - Розничная сеть
+        - Другой
     - name: projectType
-      label: Project Type
+      label: Тип проекта
       type: select
       required: true
       options:
-        - Resort / Hotel Pools
-        - Glamping / Holiday Park
-        - Retail Program
-        - Private Label / OEM
-        - Dealer Stock Order
-        - Other
+        - Бассейны курорта/отеля
+        - Глэмпинг/парк отдыха
+        - Розничная программа
+        - Частная торговая марка / OEM
+        - Дилерский заказ на склад
+        - Другой
     - name: poolTypes
-      label: Pool Types Required
+      label: Требуемые типы пулов
       type: multiselect
       required: true
       options:
-        - Rectangular Drop Stitch Pools
-        - Round Blue Pools
-        - Round Grey Pools
-        - Pools with Covers
-        - Custom Sizes
+        - Прямоугольные Drop Stitch бассейны
+        - Круглые голубые бассейны
+        - Круглые серые бассейны
+        - Бассейны с покрытиями
+        - Нестандартные размеры
     - name: fleetSize
-      label: Quantity Range
+      label: Количественный диапазон
       type: text
       required: true
-      placeholder: e.g., 20-50 units over 12 months
+      placeholder: например, 20-50 units в течение 12 mмесяцев
     - name: customRequirements
-      label: Custom Configuration Needs
+      label: Требования к индивидуальной конфигурации
       type: textarea
       required: false
-      placeholder: Sizes, colors, covers, branding requirements...
+      placeholder: Размеры, цвета, обложки, требования к брендингу...
     - name: targetMarket
-      label: Target Market
+      label: Целевой рынок
       type: text
       required: true
     - name: budgetRange
-      label: Budget Range
+      label: Бюджетный диапазон
       type: select
       required: false
       options:
-        - Under $10,000
-        - $10,000 - $50,000
-        - $50,000 - $200,000
-        - $200,000+
-        - Prefer not to say
+        - Менее 10 000 долларов США
+        - 10 000–50 000 долларов США
+        - 50 000–200 000 долларов США
+        - $200 000+
+        - Предпочитаю не говорить
     - name: deliveryTimeline
-      label: Project Timeline
+      label: График реализации проекта
       type: select
       required: true
       options:
-        - Urgent (within 30 days)
-        - Standard (30-60 days)
-        - Planned (60-90 days)
-        - Future planning (90+ days)
+        - Срочно (в течение 30 days)
+        - Стандартный (30-60 days)
+        - Планируется (60-90 days)
+        - Планирование на будущее (90+ дней)
     - name: message
-      label: Project Details & Requirements
+      label: Детали проекта и требования
       type: textarea
       required: false
-      placeholder: Describe your project and any specific requirements...
-
+      placeholder: Опишите ваш проект и любые конкретные требования...
 cta:
-  title: 'Prefer to discuss by email?'
-  subtitle: 'Send your inquiry directly to our team at info@felizbay.com and we will respond within 24 hours.'
+  title: Предпочитаете обсудить по электронной почте?
+  subtitle: Отправьте запрос непосредственно нашей команде по адресу info@felizbay.com, и мы ответим в течение 24 hours.
   actions:
     - variant: primary
-      text: Email us directly
+      text: Напишите нам напрямую
       href: mailto:info@felizbay.com
+

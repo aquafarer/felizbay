@@ -2754,6 +2754,30 @@ GROUP CO.,LTD` 等任意空白断点，通用正则 `/QINGDAO[ \t\r\n]+VATRAD[ \
 
 ---
 
+### 19.45 request-quotation 本地化路由 + 语言弹窗 404 修复 (2026-12-09)
+
+**业主报告**：其他语言页"有的还没 localized、甚至 404"；英文导航栏部分链接无其他语言版本。
+
+**诊断（dist 全量枚举）**：36 语言目录页面集完全一致（15 页 ×36 + EN 16），无语言目录级缺口。真正问题三个：
+
+1. **`request-quotation` 有译文却无路由**（唯一数据-路由缺口）：20 个语言 YAML 副本存在但内容是英文 sameAsEn，16 个语言缺文件；无 `[lang]/request-quotation.astro` 路由 → 搜索弹窗 `localizedHref` 对 page 类型盲加前缀 → `/de/request-quotation/` 404（搜索索引含该 URL ×15 语言）。
+2. **语言弹窗 JS 盲前缀 404**：`Header.astro` 弹窗点击处理对当前路径做 `path.replace(/^\/[a-z]{2}…/)` 前缀替换——在 root-only 页（/support/、/guides/xxx/ 等）点击任何语言（含当前语言）→ `/en/support/` → 404（mirror 只镜像 16 页）。静态侧 `isRootOnlyRoute` 已过滤，但 JS 绕过了分类。
+3. **root-only 页无法切换语言**：弹窗静态只渲染当前语言一个选项（防死链的保守设计），副作用是英文专属页上用户无法切换到其他语言。
+
+**修复**：
+
+- **新路由** `src/pages/[lang]/request-quotation.astro`（37 语言全生成，`getPageContent(lang)` EN-fallback；面包屑/标题用 `nav.requestQuotation` ×37 翻译键）。
+- **白名单注册**：`root-only.ts` LOCALIZED_ROUTE_STEMS + `routing.ts` LOCALIZED_ROUTES 各加 `/request-quotation` → Layout hreflang、Header/Footer nav 链接本地化自动生效。
+- **弹窗 JS**：改为导航到 anchor 的 prerendered href（它按路由分类编码了正确目标），删除盲前缀重算；静态侧 root-only 页改为渲染全部 37 语言——非当前语言链接到该语言首页（`/de/`），当前语言留在当前页。
+- **geo 文件联动**：`generate-geo-files.ts` ROUTED_LANG_PAGES 加 `request-quotation`。
+- **翻译管线** `scripts/translate-rq-yaml.mjs`（新）：key-aware 翻译 EN 根 YAML → 36 语言副本。Google 批量端点（translate_a/t，~30 段/批，127 字符串 → 每语言 5 请求）+ 单段/MyMemory 降级；术语占位保护（Drop-Stitch/Felizbay/OEM/邮箱/HTML/数字单位，遵循 AGENTS.md"技术术语不译"）；表单 API 标识符（form_quick/standard/project 的 fields[].name）绝不翻译，content_form.fields[].name 显示标签翻译；缓存 `.cache/rq-yaml-cache.json` 幂等。**结果**：36 语言 ×127 字符串全部完成（175 次 API 调用，0 失败），已知副作用：受数字单位保护影响 "48 hours/90 days/50 units" 在译文中保留英文（电商惯例可接受）。
+
+**验证**：build EXIT=0（validate-dist/audit-links PASS，JSON-LD FAIL 0）；dist 37/37 语言 rq 页存在；36/36 非 EN 页 self-canonical（翻译后 fold-canonical 从 44 回落至基线 17——27 个"英文正文误折叠"页全部恢复）；ar 首页页脚链接 → `/ar/request-quotation/`；support 页弹窗 37 anchors（en 留 `/support/`、其余 → 语言首页）；mojibake/BOM 36 文件零；`npm run check` 0 errors；prettier 全绿。
+
+**遗留（root-only 设计不变）**：pool-ideas ×12、for-businesses 族 ×7、guides ×36、support、returns-and-warranty、products/specs、products/compare、find-your-pool 等仍为英文专属页（导航链接指向根路径 200；语言弹窗可切换到语言首页）——本地化需逐页建数据+路由+翻译，属后续增量任务，本节只交付了有数据基础且是 404 根源的 request-quotation。
+
+---
+
 ## 20. 业务交接：询盘回访模板与待解锁清单 (2026-11-14)
 
 本章为业务侧（销售/管理员）提供两份可直接使用的材料：**询盘回访邮件模板**（配合 `/keystatic/contact-submissions` 使用）与**待解锁数据项的实施方案映射**。技术侧红线：所有未发布数据（蓝/灰零售 SKU 尺寸、灰款溢价原因、加热器兼容清单、B2B 产能）**一律不得在回访中口头补造**，按模板的边界话术处理。

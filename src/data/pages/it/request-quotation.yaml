@@ -1,285 +1,297 @@
 hero_text:
-  tagline: Get a Quote
-  title: 'Request a Quotation<br />for Your Pool Order'
-  subtitle: 'Tell us about your requirements and our team will respond with a detailed quotation within 2 business days.'
+  tagline: Ottieni un preventivo
+  title: Richiedi un preventivo<br />per il tuo ordine di pool
+  subtitle: Raccontaci le tue esigenze e il nostro team ti risponderà con un preventivo dettagliato entro 2 giorni lavorativi.
 steps2_process:
-  title: How It Works
-  subtitle: 'Four simple steps from inquiry to quotation.'
+  title: Come funziona
+  subtitle: Quattro semplici passaggi dalla richiesta al preventivo.
   items:
-    - title: 'Step 1: Submit Your Requirements'
-      description: 'Fill out the form below with your pool type, size, and quantity. The more detail you provide, the more accurate your quotation.'
+    - title: 'Passaggio 1: invia i tuoi requisiti'
+      description: >-
+        Compila il modulo sottostante indicando il tipo, le dimensioni e la quantità della tua piscina. Più dettagli
+        fornirai, più accurato sarà il tuo preventivo.
       icon: tabler:file-text
-    - title: 'Step 2: We Review & Advise'
-      description: 'Our team reviews your requirements and may contact you for clarification. We provide recommendations on sizes, colors, and accessories.'
+    - title: 'Passaggio 2: esaminiamo e consigliamo'
+      description: >-
+        Il nostro team esamina le tue esigenze e potrebbe contattarti per chiarimenti. Forniamo consigli su taglie,
+        colori e accessori.
       icon: tabler:users
-    - title: 'Step 3: Receive Your Quote'
-      description: 'You receive a detailed quotation including unit pricing, lead time, payment terms, and shipping options. Typically within 48 hours.'
+    - title: 'Passaggio 3: ricevi il tuo preventivo'
+      description: >-
+        Riceverai un preventivo dettagliato che include prezzo unitario, tempi di consegna, termini di pagamento e
+        opzioni di spedizione. Solitamente entro 48 hours.
       icon: tabler:currency-dollar
-    - title: 'Step 4: Order & Delivery'
-      description: 'After quote acceptance, we arrange production and shipping. Regular updates throughout the process.'
+    - title: 'Passaggio 4: ordine e consegna'
+      description: >-
+        Dopo l'accettazione del preventivo, organizziamo la produzione e la spedizione. Aggiornamenti regolari durante
+        tutto il processo.
       icon: tabler:truck-delivery
 content_form:
-  tagline: Quotation Form
-  title: 'Tell Us What You Need'
-  subtitle: 'All fields with * are required.'
+  tagline: Modulo di preventivo
+  title: Raccontaci di cosa hai bisogno
+  subtitle: Tutti i campi con * sono obbligatori.
   fields:
-    - name: Pool Type
+    - name: Tipo di piscina
       type: select
       options:
-        - Rectangular Drop Stitch Pool
-        - Round Drop Stitch Pool (Blue)
-        - Round Drop Stitch Pool (Grey)
-        - Round Pool with Cover
-        - Custom OEM/ODM
-    - name: Pool Size
+        - Piscina rettangolare Drop Stitch
+        - Piscina rotonda Drop Stitch (blu)
+        - Piscina rotonda Drop Stitch (grigia)
+        - Piscina rotonda con copertura
+        - OEM/ODM personalizzato
+    - name: Dimensioni della piscina
       type: text
-      placeholder: e.g. 4 m x 2.5 m x 1.2 m, or diameter 3 m
-    - name: Quantity
+      placeholder: per esempio. 4 m x 2.5 m x 1.2 m o diametro 3 m
+    - name: Quantità
       type: text
-      placeholder: e.g. 50 units
-    - name: Target Market
+      placeholder: per esempio. 50 units
+    - name: Mercato di riferimento
       type: text
-      placeholder: e.g. Europe, North America, Middle East
-    - name: Delivery Country
+      placeholder: per esempio. Europa, Nord America, Medio Oriente
+    - name: Paese di consegna
       type: text
-      placeholder: e.g. Italy, UAE, USA, Australia
-    - name: Color / Finish
+      placeholder: per esempio. Italia, UAE, USA, Australia
+    - name: Colore/Finitura
       type: select
       options:
-        - No Preference
-        - Blue
-        - Grey
-        - Custom Color
-    - name: Cover Needed
+        - Nessuna preferenza
+        - Blu
+        - Grigio
+        - Colore personalizzato
+    - name: Copertura necessaria
       type: select
       options:
-        - Yes
-        - No
-        - Not sure
-    - name: Customization Required
+        - SÌ
+        - 'NO'
+        - Non è sicuro
+    - name: Personalizzazione richiesta
       type: text
-      placeholder: e.g. custom colors, branding/logo, packaging, special fittings
-    - name: Timeline
+      placeholder: per esempio. colori personalizzati, marchio/logo, packaging, allestimenti speciali
+    - name: Cronologia
       type: text
-      placeholder: e.g. delivery within 90 days
-    - name: Additional Requirements
+      placeholder: per esempio. consegna entro 90 days
+    - name: Requisiti aggiuntivi
       type: textarea
-      placeholder: Describe your application, technical specifications, or any special requirements
-    - name: Upload Specification
+      placeholder: Descrivi la tua applicazione, le specifiche tecniche o eventuali requisiti speciali
+    - name: Carica specifica
       type: file
-      placeholder: Upload your spec sheet, drawing, or reference document (PDF, images)
-    - name: Upload Logo / Artwork
+      placeholder: Carica la scheda tecnica, il disegno o il documento di riferimento (PDF, immagini)
+    - name: Carica logo/opera d'arte
       type: file
-      placeholder: Upload your logo or artwork for custom branding (AI, EPS, PNG)
-
+      placeholder: Carica il tuo logo o la tua grafica per un branding personalizzato (AI, EPS, PNG)
 content_rfq_types:
-  tagline: 3-Tier RFQ System
-  title: 'Choose the Right<br />Inquiry Level'
-  subtitle: 'Different orders need different levels of detail. Select the form that matches your buying stage.'
+  tagline: Sistema RFQ a 3 livelli
+  title: Scegli il giusto<br />livello di richiesta
+  subtitle: >-
+    Ordini diversi richiedono livelli di dettaglio diversi. Seleziona il modulo che corrisponde alla tua fase di
+    acquisto.
   items:
-    - title: 'Quick Inquiry'
-      description: '5-6 fields, 30 seconds. For initial contact, general questions, or pool availability. We respond within 24 hours.'
+    - title: Richiesta rapida
+      description: >-
+        5-6 campi, 30 secondi. Per contatto iniziale, domande generali o disponibilità della piscina. Rispondiamo entro
+        24 hours.
       icon: tabler:bolt
-    - title: 'Standard RFQ'
-      description: '8-10 fields, 2 minutes. For specific pool quotations with model selection, quantity, and delivery requirements. Detailed quotation within 48 hours.'
+    - title: Richiesta di offerta standard
+      description: >-
+        8-10 campi, 2 minuti. Per preventivi specifici per pool con selezione del modello, quantità e requisiti di
+        consegna. Preventivo dettagliato entro 48 hours.
       icon: tabler:file-text
-    - title: 'Project RFQ'
-      description: '10-14 fields, 5 minutes. For resort fleets, glamping projects, retail programs, or OEM/ODM manufacturing requiring custom configuration. Dedicated project manager assigned.'
+    - title: Richiesta di offerta di progetto
+      description: >-
+        10-14 campi, 5 minuti. Per flotte di resort, progetti di glamping, programmi di vendita al dettaglio o
+        produzione di OEM/ODM che richiedono una configurazione personalizzata. Assegnato un project manager dedicato.
       icon: tabler:clipboard-list
-
 form_quick:
-  title: Quick Inquiry
-  subtitle: 'Fast contact for general questions and initial information requests.'
+  title: Richiesta rapida
+  subtitle: Contatto rapido per domande generali e richieste di informazioni iniziali.
   fields:
     - name: fullName
-      label: Full Name
+      label: Nome e cognome
       type: text
       required: true
-      placeholder: Your full name
+      placeholder: Il tuo nome completo
     - name: businessEmail
-      label: Email
+      label: E-mail
       type: email
       required: true
       placeholder: you@example.com
     - name: companyName
-      label: Company Name (optional)
+      label: Nome dell'azienda (facoltativo)
       type: text
       required: false
-      placeholder: Your company
+      placeholder: La tua azienda
     - name: buyerType
-      label: I am a...
+      label: Sono un...
       type: select
       required: true
       options:
-        - Family / Individual Customer
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retailer
-        - Other
+        - Famiglia/Cliente individuale
+        - Distributore/Importatore
+        - Proprietario del marchio/etichetta privata
+        - Hotel/Resort/Glamping
+        - Rivenditore
+        - Altro
     - name: productInterest
-      label: Pool of Interest
+      label: Gruppo di interesse
       type: multiselect
       required: true
       options:
-        - Rectangular Drop Stitch Pool
-        - Round Drop Stitch Pool (Blue)
-        - Round Drop Stitch Pool (Grey)
-        - Pool with Cover
-        - OEM/ODM Custom
+        - Piscina rettangolare Drop Stitch
+        - Piscina rotonda Drop Stitch (blu)
+        - Piscina rotonda Drop Stitch (grigia)
+        - Piscina con copertura
+        - OEM/ODM Personalizzato
     - name: message
-      label: What do you need?
+      label: Di che cosa hai bisogno?
       type: textarea
       required: false
-      placeholder: Brief description of your requirements...
-
+      placeholder: Breve descrizione delle vostre esigenze...
 form_standard:
-  title: Standard RFQ
-  subtitle: 'Detailed quotation request for specific pools and quantities.'
+  title: Richiesta di offerta standard
+  subtitle: Richiesta di preventivo dettagliato per piscine e quantità specifiche.
   fields:
     - name: fullName
-      label: Full Name
+      label: Nome e cognome
       type: text
       required: true
     - name: businessEmail
-      label: Email
+      label: E-mail
       type: email
       required: true
     - name: companyName
-      label: Company Name
+      label: Nome dell'azienda
       type: text
       required: false
     - name: buyerType
-      label: Buyer Type
+      label: Tipologia acquirente
       type: select
       required: true
       options:
-        - Family / Individual Customer
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retailer
-        - Other
+        - Famiglia/Cliente individuale
+        - Distributore/Importatore
+        - Proprietario del marchio/etichetta privata
+        - Hotel/Resort/Glamping
+        - Rivenditore
+        - Altro
     - name: productModel
-      label: Pool Model / Type
+      label: Modello/Tipo di piscina
       type: text
       required: true
-      placeholder: e.g., Rectangular pool, round grey pool with cover
+      placeholder: ad esempio, piscina rettangolare, piscina rotonda grigia con copertura
     - name: quantity
-      label: Estimated Quantity
+      label: Quantità stimata
       type: text
       required: true
-      placeholder: e.g., 10-20 units
+      placeholder: ad es., 10-20 units
     - name: targetMarket
-      label: Target Market / Region
+      label: Mercato/regione di destinazione
       type: text
       required: true
-      placeholder: e.g., EU, North America, Middle East
+      placeholder: ad esempio, UE, Nord America, Medio Oriente
     - name: deliveryTimeline
-      label: Desired Delivery
+      label: Consegna desiderata
       type: select
       required: true
       options:
-        - Within 30 days
+        - Entro 30 days
         - 30-60 days
         - 60-90 days
-        - Planning ahead (90+ days)
-        - Just researching
+        - Pianificazione anticipata (oltre 90 giorni)
+        - Sto solo facendo ricerche
     - name: message
-      label: Additional Details
+      label: Ulteriori dettagli
       type: textarea
       required: false
-
 form_project:
-  title: Project RFQ
-  subtitle: 'Comprehensive project inquiry for resort, retail, or OEM/ODM programs.'
+  title: Richiesta di offerta di progetto
+  subtitle: Richiesta di progetti completa per resort, vendita al dettaglio o programmi OEM/ODM.
   fields:
     - name: fullName
-      label: Full Name
+      label: Nome e cognome
       type: text
       required: true
     - name: businessEmail
-      label: Email
+      label: E-mail
       type: email
       required: true
     - name: companyName
-      label: Company Name
+      label: Nome dell'azienda
       type: text
       required: true
     - name: buyerType
-      label: Buyer Type
+      label: Tipologia acquirente
       type: select
       required: true
       options:
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retail Chain
-        - Other
+        - Distributore/Importatore
+        - Proprietario del marchio/etichetta privata
+        - Hotel/Resort/Glamping
+        - Catena di vendita al dettaglio
+        - Altro
     - name: projectType
-      label: Project Type
+      label: Tipo di progetto
       type: select
       required: true
       options:
-        - Resort / Hotel Pools
-        - Glamping / Holiday Park
-        - Retail Program
-        - Private Label / OEM
-        - Dealer Stock Order
-        - Other
+        - Piscine di resort/hotel
+        - Glamping / Parco vacanze
+        - Programma di vendita al dettaglio
+        - Etichetta privata / OEM
+        - Ordine di azioni del rivenditore
+        - Altro
     - name: poolTypes
-      label: Pool Types Required
+      label: Tipi di piscina obbligatori
       type: multiselect
       required: true
       options:
-        - Rectangular Drop Stitch Pools
-        - Round Blue Pools
-        - Round Grey Pools
-        - Pools with Covers
-        - Custom Sizes
+        - Piscine rettangolari Drop Stitch
+        - Piscine blu rotonde
+        - Piscine grigie rotonde
+        - Piscine con coperture
+        - Dimensioni personalizzate
     - name: fleetSize
-      label: Quantity Range
+      label: Intervallo di quantità
       type: text
       required: true
-      placeholder: e.g., 20-50 units over 12 months
+      placeholder: ad esempio, 20-50 units su 12 mmesi
     - name: customRequirements
-      label: Custom Configuration Needs
+      label: Esigenze di configurazione personalizzata
       type: textarea
       required: false
-      placeholder: Sizes, colors, covers, branding requirements...
+      placeholder: Dimensioni, colori, coperture, requisiti di branding...
     - name: targetMarket
-      label: Target Market
+      label: Mercato di riferimento
       type: text
       required: true
     - name: budgetRange
-      label: Budget Range
+      label: Gamma di budget
       type: select
       required: false
       options:
-        - Under $10,000
-        - $10,000 - $50,000
-        - $50,000 - $200,000
-        - $200,000+
-        - Prefer not to say
+        - Meno di $ 10.000
+        - $ 10.000 - $ 50.000
+        - $ 50.000 - $ 200.000
+        - $ 200.000 +
+        - Preferisco non dirlo
     - name: deliveryTimeline
-      label: Project Timeline
+      label: Cronologia del progetto
       type: select
       required: true
       options:
-        - Urgent (within 30 days)
+        - Urgente (entro 30 days)
         - Standard (30-60 days)
-        - Planned (60-90 days)
-        - Future planning (90+ days)
+        - Pianificato (60-90 days)
+        - Pianificazione futura (oltre 90 giorni)
     - name: message
-      label: Project Details & Requirements
+      label: Dettagli e requisiti del progetto
       type: textarea
       required: false
-      placeholder: Describe your project and any specific requirements...
-
+      placeholder: Descrivi il tuo progetto e le eventuali esigenze specifiche...
 cta:
-  title: 'Prefer to discuss by email?'
-  subtitle: 'Send your inquiry directly to our team at info@felizbay.com and we will respond within 24 hours.'
+  title: Preferisci discutere via e-mail?
+  subtitle: Invia la tua richiesta direttamente al nostro team all'indirizzo info@felizbay.com e ti risponderemo entro 24 hours.
   actions:
     - variant: primary
-      text: Email us directly
+      text: Inviaci un'e-mail direttamente
       href: mailto:info@felizbay.com
+

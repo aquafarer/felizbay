@@ -1,103 +1,117 @@
 hero_text:
-  tagline: Get a Quote
-  title: 'Request a Quotation<br />for Your Pool Order'
-  subtitle: 'Tell us about your requirements and our team will respond with a detailed quotation within 2 business days.'
+  tagline: Iqtibos olish
+  title: Hovuz buyurtmangiz uchun<br />kotirovka soʻrang
+  subtitle: Talablaringiz haqida bizga xabar bering va bizning jamoamiz 2 ish kuni ichida batafsil kotirovka bilan javob beradi.
 steps2_process:
-  title: How It Works
-  subtitle: 'Four simple steps from inquiry to quotation.'
+  title: U qanday ishlaydi
+  subtitle: So'rovdan kotirovkaga qadar to'rtta oddiy qadam.
   items:
-    - title: 'Step 1: Submit Your Requirements'
-      description: 'Fill out the form below with your pool type, size, and quantity. The more detail you provide, the more accurate your quotation.'
+    - title: '1-qadam: Talablaringizni yuboring'
+      description: >-
+        Quyidagi shaklni hovuzingiz turi, hajmi va miqdori bilan to'ldiring. Qanchalik ko'p ma'lumot bersangiz,
+        taklifingiz shunchalik aniqroq bo'ladi.
       icon: tabler:file-text
-    - title: 'Step 2: We Review & Advise'
-      description: 'Our team reviews your requirements and may contact you for clarification. We provide recommendations on sizes, colors, and accessories.'
+    - title: '2-qadam: Biz ko''rib chiqamiz va maslahat beramiz'
+      description: >-
+        Bizning jamoamiz talablaringizni ko'rib chiqadi va tushuntirish uchun siz bilan bog'lanishi mumkin. Biz
+        o'lchamlar, ranglar va aksessuarlar bo'yicha tavsiyalar beramiz.
       icon: tabler:users
-    - title: 'Step 3: Receive Your Quote'
-      description: 'You receive a detailed quotation including unit pricing, lead time, payment terms, and shipping options. Typically within 48 hours.'
+    - title: '3-qadam: taklifingizni oling'
+      description: >-
+        Siz birlik narxini, yetkazib berish muddatini, to'lov shartlarini va etkazib berish variantlarini o'z ichiga
+        olgan batafsil kotirovka olasiz. Odatda 48 hours ichida.
       icon: tabler:currency-dollar
-    - title: 'Step 4: Order & Delivery'
-      description: 'After quote acceptance, we arrange production and shipping. Regular updates throughout the process.'
+    - title: '4-qadam: Buyurtma va yetkazib berish'
+      description: >-
+        Kotirovkalarni qabul qilgandan so'ng, biz ishlab chiqarish va jo'natishni tashkil qilamiz. Jarayon davomida
+        muntazam yangilanishlar.
       icon: tabler:truck-delivery
 content_form:
-  tagline: Quotation Form
-  title: 'Tell Us What You Need'
-  subtitle: 'All fields with * are required.'
+  tagline: Iqtibos shakli
+  title: Sizga nima kerakligini ayting
+  subtitle: '* bilan barcha maydonlarni kiritish shart.'
   fields:
-    - name: Pool Type
+    - name: Hovuz turi
       type: select
       options:
-        - Rectangular Drop Stitch Pool
-        - Round Drop Stitch Pool (Blue)
-        - Round Drop Stitch Pool (Grey)
-        - Round Pool with Cover
-        - Custom OEM/ODM
-    - name: Pool Size
+        - Toʻrtburchak Drop Stitch Hovuz
+        - Drop Stitch-tur basseyn (koʻk)
+        - Drop Stitch-raund Hovuz (kulrang)
+        - Qopqoqli dumaloq basseyn
+        - Maxsus OEM/ODM
+    - name: Hovuz hajmi
       type: text
-      placeholder: e.g. 4 m x 2.5 m x 1.2 m, or diameter 3 m
-    - name: Quantity
+      placeholder: masalan. 4 m x 2.5 m x 1.2 m yoki diametri 3 m
+    - name: Miqdori
       type: text
-      placeholder: e.g. 50 units
-    - name: Target Market
+      placeholder: masalan. 50 units
+    - name: Maqsadli bozor
       type: text
-      placeholder: e.g. Europe, North America, Middle East
-    - name: Delivery Country
+      placeholder: masalan. Yevropa, Shimoliy Amerika, Yaqin Sharq
+    - name: Yetkazib berish mamlakati
       type: text
-      placeholder: e.g. Italy, UAE, USA, Australia
-    - name: Color / Finish
+      placeholder: masalan. Italiya, UAE, USA, Avstraliya
+    - name: Rang / Tugatish
       type: select
       options:
-        - No Preference
-        - Blue
-        - Grey
-        - Custom Color
-    - name: Cover Needed
+        - Afzallik yo'q
+        - Moviy
+        - Kulrang
+        - Maxsus rang
+    - name: Muqova kerak
       type: select
       options:
-        - Yes
-        - No
-        - Not sure
-    - name: Customization Required
+        - Ha
+        - Yo'q
+        - Ishonchi komil emas
+    - name: Moslashtirish talab qilinadi
       type: text
-      placeholder: e.g. custom colors, branding/logo, packaging, special fittings
-    - name: Timeline
+      placeholder: masalan. maxsus ranglar, brending / logotip, qadoqlash, maxsus armatura
+    - name: Vaqt jadvali
       type: text
-      placeholder: e.g. delivery within 90 days
-    - name: Additional Requirements
+      placeholder: masalan. 90 days ichida yetkazib berish
+    - name: Qo'shimcha talablar
       type: textarea
-      placeholder: Describe your application, technical specifications, or any special requirements
-    - name: Upload Specification
+      placeholder: Arizangizni, texnik xususiyatlaringizni yoki har qanday maxsus talablaringizni tavsiflang
+    - name: Yuklash spetsifikatsiyasi
       type: file
-      placeholder: Upload your spec sheet, drawing, or reference document (PDF, images)
-    - name: Upload Logo / Artwork
+      placeholder: Texnik varaq, chizma yoki maʼlumotnoma hujjatingizni yuklang (PDF, rasmlar)
+    - name: Logotip / san'at asarini yuklang
       type: file
-      placeholder: Upload your logo or artwork for custom branding (AI, EPS, PNG)
-
+      placeholder: Shaxsiy brending uchun logotip yoki rasmingizni yuklang (AI, EPS, PNG)
 content_rfq_types:
-  tagline: 3-Tier RFQ System
-  title: 'Choose the Right<br />Inquiry Level'
-  subtitle: 'Different orders need different levels of detail. Select the form that matches your buying stage.'
+  tagline: 3 bosqichli RFQ tizimi
+  title: Toʻgʻri<br />soʻrov darajasini tanlang
+  subtitle: >-
+    Turli xil buyurtmalar turli darajadagi tafsilotlarni talab qiladi. Xarid qilish bosqichiga mos keladigan shaklni
+    tanlang.
   items:
-    - title: 'Quick Inquiry'
-      description: '5-6 fields, 30 seconds. For initial contact, general questions, or pool availability. We respond within 24 hours.'
+    - title: Tez so'rov
+      description: >-
+        5-6 maydon, 30 soniya. Dastlabki aloqa, umumiy savollar yoki hovuz mavjudligi uchun. 24 hours ichida javob
+        beramiz.
       icon: tabler:bolt
-    - title: 'Standard RFQ'
-      description: '8-10 fields, 2 minutes. For specific pool quotations with model selection, quantity, and delivery requirements. Detailed quotation within 48 hours.'
+    - title: Standart RFQ
+      description: >-
+        8-10 maydon, 2 mdaqiqa. Model tanlash, miqdor va yetkazib berish talablari bilan maxsus hovuz kotirovkalari
+        uchun. 48 hours ichida batafsil kotirovka.
       icon: tabler:file-text
-    - title: 'Project RFQ'
-      description: '10-14 fields, 5 minutes. For resort fleets, glamping projects, retail programs, or OEM/ODM manufacturing requiring custom configuration. Dedicated project manager assigned.'
+    - title: Loyiha RFQ
+      description: >-
+        10-14 maydon, 5 mdak. Dam olish maskanlari parki, glamping loyihalari, chakana savdo dasturlari yoki maxsus
+        konfiguratsiyani talab qiluvchi OEM/ODM ishlab chiqarish uchun. Maxsus loyiha menejeri tayinlandi.
       icon: tabler:clipboard-list
-
 form_quick:
-  title: Quick Inquiry
-  subtitle: 'Fast contact for general questions and initial information requests.'
+  title: Tez so'rov
+  subtitle: Umumiy savollar va dastlabki ma'lumot so'rovlari uchun tezkor aloqa.
   fields:
     - name: fullName
-      label: Full Name
+      label: To'liq ism
       type: text
       required: true
       placeholder: Your full name
     - name: businessEmail
-      label: Email
+      label: Elektron pochta
       type: email
       required: true
       placeholder: you@example.com
@@ -111,42 +125,41 @@ form_quick:
       type: select
       required: true
       options:
-        - Family / Individual Customer
+        - Oila / individual mijoz
         - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
+        - Brend egasi / xususiy yorliq
+        - Mehmonxona / Dam olish maskani / Glamping
         - Retailer
-        - Other
+        - Boshqa
     - name: productInterest
       label: Pool of Interest
       type: multiselect
       required: true
       options:
-        - Rectangular Drop Stitch Pool
-        - Round Drop Stitch Pool (Blue)
-        - Round Drop Stitch Pool (Grey)
+        - Toʻrtburchak Drop Stitch Hovuz
+        - Drop Stitch-tur basseyn (koʻk)
+        - Drop Stitch-raund Hovuz (kulrang)
         - Pool with Cover
         - OEM/ODM Custom
     - name: message
-      label: What do you need?
+      label: Sizga nima kerak?
       type: textarea
       required: false
-      placeholder: Brief description of your requirements...
-
+      placeholder: Sizning talablaringizning qisqacha tavsifi ...
 form_standard:
-  title: Standard RFQ
-  subtitle: 'Detailed quotation request for specific pools and quantities.'
+  title: Standart RFQ
+  subtitle: Muayyan hovuzlar va miqdorlar uchun batafsil kotirovka so'rovi.
   fields:
     - name: fullName
-      label: Full Name
+      label: To'liq ism
       type: text
       required: true
     - name: businessEmail
-      label: Email
+      label: Elektron pochta
       type: email
       required: true
     - name: companyName
-      label: Company Name
+      label: Shirkat nomi
       type: text
       required: false
     - name: buyerType
@@ -154,27 +167,27 @@ form_standard:
       type: select
       required: true
       options:
-        - Family / Individual Customer
+        - Oila / individual mijoz
         - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
+        - Brend egasi / xususiy yorliq
+        - Mehmonxona / Dam olish maskani / Glamping
         - Retailer
-        - Other
+        - Boshqa
     - name: productModel
       label: Pool Model / Type
       type: text
       required: true
-      placeholder: e.g., Rectangular pool, round grey pool with cover
+      placeholder: masalan, to'rtburchakli hovuz, qopqoqli dumaloq kulrang hovuz
     - name: quantity
-      label: Estimated Quantity
+      label: Taxminiy miqdor
       type: text
       required: true
       placeholder: e.g., 10-20 units
     - name: targetMarket
-      label: Target Market / Region
+      label: Maqsadli bozor / mintaqa
       type: text
       required: true
-      placeholder: e.g., EU, North America, Middle East
+      placeholder: masalan, Evropa Ittifoqi, Shimoliy Amerika, Yaqin Sharq
     - name: deliveryTimeline
       label: Desired Delivery
       type: select
@@ -183,27 +196,26 @@ form_standard:
         - Within 30 days
         - 30-60 days
         - 60-90 days
-        - Planning ahead (90+ days)
-        - Just researching
+        - Oldindan rejalashtirish (90+ kun)
+        - Faqat tadqiqot
     - name: message
-      label: Additional Details
+      label: Qo'shimcha tafsilotlar
       type: textarea
       required: false
-
 form_project:
-  title: Project RFQ
-  subtitle: 'Comprehensive project inquiry for resort, retail, or OEM/ODM programs.'
+  title: Loyiha RFQ
+  subtitle: Dam olish maskani, chakana savdo yoki OEM/ODM dasturlar uchun keng qamrovli loyiha soʻrovi.
   fields:
     - name: fullName
-      label: Full Name
+      label: To'liq ism
       type: text
       required: true
     - name: businessEmail
-      label: Email
+      label: Elektron pochta
       type: email
       required: true
     - name: companyName
-      label: Company Name
+      label: Shirkat nomi
       type: text
       required: true
     - name: buyerType
@@ -212,74 +224,74 @@ form_project:
       required: true
       options:
         - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retail Chain
-        - Other
+        - Brend egasi / xususiy yorliq
+        - Mehmonxona / Dam olish maskani / Glamping
+        - Chakana savdo tarmog'i
+        - Boshqa
     - name: projectType
-      label: Project Type
+      label: Loyiha turi
       type: select
       required: true
       options:
-        - Resort / Hotel Pools
-        - Glamping / Holiday Park
-        - Retail Program
-        - Private Label / OEM
-        - Dealer Stock Order
-        - Other
+        - Dam olish maskani / mehmonxona hovuzlari
+        - Glamping / Dam olish bog'i
+        - Chakana savdo dasturi
+        - Shaxsiy yorliq / OEM
+        - Diler aktsiyalariga buyurtma
+        - Boshqa
     - name: poolTypes
-      label: Pool Types Required
+      label: Majburiy hovuz turlari
       type: multiselect
       required: true
       options:
-        - Rectangular Drop Stitch Pools
-        - Round Blue Pools
-        - Round Grey Pools
-        - Pools with Covers
-        - Custom Sizes
+        - Toʻrtburchak Drop Stitch hovuzlar
+        - Dumaloq moviy hovuzlar
+        - Dumaloq kulrang hovuzlar
+        - Qopqoqli hovuzlar
+        - Maxsus o'lchamlar
     - name: fleetSize
-      label: Quantity Range
+      label: Miqdor diapazoni
       type: text
       required: true
-      placeholder: e.g., 20-50 units over 12 months
+      placeholder: masalan, 20-50 units 12 monthdan ortiq
     - name: customRequirements
-      label: Custom Configuration Needs
+      label: Maxsus konfiguratsiya ehtiyojlari
       type: textarea
       required: false
-      placeholder: Sizes, colors, covers, branding requirements...
+      placeholder: O'lchamlar, ranglar, qopqoqlar, brendga qo'yiladigan talablar...
     - name: targetMarket
-      label: Target Market
+      label: Maqsadli bozor
       type: text
       required: true
     - name: budgetRange
-      label: Budget Range
+      label: Byudjet diapazoni
       type: select
       required: false
       options:
-        - Under $10,000
-        - $10,000 - $50,000
-        - $50,000 - $200,000
-        - $200,000+
-        - Prefer not to say
+        - 10 000 dollardan kam
+        - 10 000 - 50 000 dollar
+        - 50 000 - 200 000 dollar
+        - $200 000+
+        - Aytmaslikni afzal ko'ring
     - name: deliveryTimeline
-      label: Project Timeline
+      label: Loyiha xronologiyasi
       type: select
       required: true
       options:
-        - Urgent (within 30 days)
-        - Standard (30-60 days)
-        - Planned (60-90 days)
-        - Future planning (90+ days)
+        - Shoshilinch (30 days ichida)
+        - Standart (30-60 days)
+        - Rejalashtirilgan (60-90 days)
+        - Kelajakni rejalashtirish (90+ kun)
     - name: message
-      label: Project Details & Requirements
+      label: Loyiha tafsilotlari va talablar
       type: textarea
       required: false
-      placeholder: Describe your project and any specific requirements...
-
+      placeholder: Loyihangizni va har qanday maxsus talablarni tavsiflang ...
 cta:
-  title: 'Prefer to discuss by email?'
-  subtitle: 'Send your inquiry directly to our team at info@felizbay.com and we will respond within 24 hours.'
+  title: Elektron pochta orqali muhokama qilishni afzal ko'rasizmi?
+  subtitle: So‘rovingizni bevosita info@felizbay.com manzili orqali jamoamizga yuboring, biz 24 hours ichida javob beramiz.
   actions:
     - variant: primary
-      text: Email us directly
+      text: Bizga to'g'ridan-to'g'ri elektron pochta xabarini yuboring
       href: mailto:info@felizbay.com
+

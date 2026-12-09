@@ -1,0 +1,291 @@
+hero_text:
+  tagline: Získajte cenovú ponuku
+  title: Požiadajte o cenovú ponuku<br />pre svoju objednávku bazéna
+  subtitle: Povedzte nám o svojich požiadavkách a náš tím vám do 2 pracovných dní odpovie s podrobnou cenovou ponukou.
+steps2_process:
+  title: Ako to funguje
+  subtitle: Štyri jednoduché kroky od dopytu po cenovú ponuku.
+  items:
+    - title: 'Krok 1: Odošlite svoje požiadavky'
+      description: >-
+        Vyplňte nižšie uvedený formulár a uveďte typ, veľkosť a množstvo vášho bazéna. Čím viac podrobností uvediete,
+        tým presnejšia bude vaša cenová ponuka.
+      icon: tabler:file-text
+    - title: 'Krok 2: Kontrolujeme a radíme'
+      description: >-
+        Náš tím posúdi vaše požiadavky a môže vás kontaktovať so žiadosťou o vysvetlenie. Ponúkame odporúčania na
+        veľkosti, farby a doplnky.
+      icon: tabler:users
+    - title: 'Krok 3: Prijmite cenovú ponuku'
+      description: >-
+        Dostanete podrobnú cenovú ponuku vrátane jednotkovej ceny, dodacej lehoty, platobných podmienok a možností
+        dopravy. Zvyčajne v rámci 48 hours.
+      icon: tabler:currency-dollar
+    - title: 'Krok 4: Objednávka a doručenie'
+      description: Po prijatí cenovej ponuky zabezpečíme výrobu a odoslanie. Pravidelné aktualizácie počas celého procesu.
+      icon: tabler:truck-delivery
+content_form:
+  tagline: Formulár cenovej ponuky
+  title: Povedzte nám, čo potrebujete
+  subtitle: Všetky polia označené * sú povinné.
+  fields:
+    - name: Typ bazéna
+      type: select
+      options:
+        - Obdĺžnikový Drop Stitch bazén
+        - Okrúhly Drop Stitch bazén (modrý)
+        - Okrúhly Drop Stitch bazén (sivý)
+        - Okrúhly bazén s krytom
+        - Vlastné OEM/ODM
+    - name: Veľkosť bazéna
+      type: text
+      placeholder: napr. 4 m x 2.5 m x 1.2 m alebo priemer 3 m
+    - name: Množstvo
+      type: text
+      placeholder: napr. 50 units
+    - name: Cieľový trh
+      type: text
+      placeholder: napr. Európa, Severná Amerika, Blízky východ
+    - name: Krajina doručenia
+      type: text
+      placeholder: napr. Taliansko, UAE, USA, Austrália
+    - name: Farba / Povrchová úprava
+      type: select
+      options:
+        - Žiadna preferencia
+        - Modrá
+        - Šedá
+        - Vlastná farba
+    - name: Potrebný kryt
+      type: select
+      options:
+        - áno
+        - Nie
+        - Nie som si istý
+    - name: Vyžaduje sa prispôsobenie
+      type: text
+      placeholder: napr. vlastné farby, značka/logo, balenie, špeciálne kovania
+    - name: Časová os
+      type: text
+      placeholder: napr. doručenie do 90 days
+    - name: Ďalšie požiadavky
+      type: textarea
+      placeholder: Popíšte svoju aplikáciu, technické špecifikácie alebo akékoľvek špeciálne požiadavky
+    - name: Špecifikácia nahrávania
+      type: file
+      placeholder: Nahrajte svoj hárok so špecifikáciami, výkres alebo referenčný dokument (PDF, obrázky)
+    - name: Nahrať logo / umelecké dielo
+      type: file
+      placeholder: Odovzdajte svoje logo alebo umelecké dielo pre vlastnú značku (AI, EPS, PNG)
+content_rfq_types:
+  tagline: 3-vrstvový systém RFQ
+  title: Vyberte si správnu<br />úroveň dopytu
+  subtitle: Rôzne objednávky vyžadujú rôzne úrovne detailov. Vyberte formulár, ktorý zodpovedá fáze nákupu.
+  items:
+    - title: Rýchly dopyt
+      description: 5-6 polí, 30 sekúnd. Pre prvotný kontakt, všeobecné otázky alebo dostupnosť bazéna. Odpovieme do 24 hours.
+      icon: tabler:bolt
+    - title: Štandardná RFQ
+      description: >-
+        8 – 10 polí, 2 mminút. Pre špecifické ponuky bazénov s výberom modelu, množstvom a požiadavkami na dodanie.
+        Podrobná cenová ponuka v rámci 48 hours.
+      icon: tabler:file-text
+    - title: Projektová RFQ
+      description: >-
+        10-14 polí, 5 mminút. Pre flotily letovísk, glampingové projekty, maloobchodné programy alebo výrobu OEM/ODM
+        vyžadujúcu vlastnú konfiguráciu. Pridelený špecializovaný projektový manažér.
+      icon: tabler:clipboard-list
+form_quick:
+  title: Rýchly dopyt
+  subtitle: Rýchly kontakt pre všeobecné otázky a prvotné požiadavky na informácie.
+  fields:
+    - name: fullName
+      label: Celé meno
+      type: text
+      required: true
+      placeholder: Vaše celé meno
+    - name: businessEmail
+      label: Email
+      type: email
+      required: true
+      placeholder: you@example.com
+    - name: companyName
+      label: Názov spoločnosti (voliteľné)
+      type: text
+      required: false
+      placeholder: Vaša spoločnosť
+    - name: buyerType
+      label: ja som...
+      type: select
+      required: true
+      options:
+        - Rodinný / individuálny zákazník
+        - Distribútor / dovozca
+        - Vlastník značky / Private Label
+        - Hotel / Stredisko / Glamping
+        - Maloobchodník
+        - Iné
+    - name: productInterest
+      label: Fond záujmov
+      type: multiselect
+      required: true
+      options:
+        - Obdĺžnikový Drop Stitch bazén
+        - Okrúhly Drop Stitch bazén (modrý)
+        - Okrúhly Drop Stitch bazén (sivý)
+        - Bazén s krytom
+        - OEM/ODM Vlastné
+    - name: message
+      label: čo potrebuješ
+      type: textarea
+      required: false
+      placeholder: Stručný popis vašich požiadaviek...
+form_standard:
+  title: Štandardná RFQ
+  subtitle: Žiadosť o podrobnú cenovú ponuku pre konkrétne bazény a množstvá.
+  fields:
+    - name: fullName
+      label: Celé meno
+      type: text
+      required: true
+    - name: businessEmail
+      label: Email
+      type: email
+      required: true
+    - name: companyName
+      label: Názov spoločnosti
+      type: text
+      required: false
+    - name: buyerType
+      label: Typ kupujúceho
+      type: select
+      required: true
+      options:
+        - Rodinný / individuálny zákazník
+        - Distribútor / dovozca
+        - Vlastník značky / Private Label
+        - Hotel / Stredisko / Glamping
+        - Maloobchodník
+        - Iné
+    - name: productModel
+      label: Model / typ bazéna
+      type: text
+      required: true
+      placeholder: napr., Obdĺžnikový bazén, okrúhly sivý bazén s krytom
+    - name: quantity
+      label: Odhadované množstvo
+      type: text
+      required: true
+      placeholder: napr. 10-20 units
+    - name: targetMarket
+      label: Cieľový trh / región
+      type: text
+      required: true
+      placeholder: napr. EÚ, Severná Amerika, Stredný východ
+    - name: deliveryTimeline
+      label: Požadované doručenie
+      type: select
+      required: true
+      options:
+        - V rámci 30 days
+        - 30-{0}}
+        - 60 – 90 days
+        - Plánovanie dopredu (90+ dní)
+        - Len skúmam
+    - name: message
+      label: Ďalšie podrobnosti
+      type: textarea
+      required: false
+form_project:
+  title: Projektová RFQ
+  subtitle: Komplexný projektový dopyt pre rezort, maloobchod alebo programy OEM/ODM.
+  fields:
+    - name: fullName
+      label: Celé meno
+      type: text
+      required: true
+    - name: businessEmail
+      label: Email
+      type: email
+      required: true
+    - name: companyName
+      label: Názov spoločnosti
+      type: text
+      required: true
+    - name: buyerType
+      label: Typ kupujúceho
+      type: select
+      required: true
+      options:
+        - Distribútor / dovozca
+        - Vlastník značky / Private Label
+        - Hotel / Stredisko / Glamping
+        - maloobchodný reťazec
+        - Iné
+    - name: projectType
+      label: Typ projektu
+      type: select
+      required: true
+      options:
+        - Rezort / Hotelové bazény
+        - Glamping / Holiday Park
+        - Maloobchodný program
+        - Súkromná menovka / OEM
+        - Objednávka skladu predajcu
+        - Iné
+    - name: poolTypes
+      label: Požadované typy bazénov
+      type: multiselect
+      required: true
+      options:
+        - Obdĺžnikové Drop Stitch bazény
+        - Okrúhle modré bazény
+        - Okrúhle šedé bazény
+        - Bazény s krytmi
+        - Vlastné veľkosti
+    - name: fleetSize
+      label: Rozsah množstva
+      type: text
+      required: true
+      placeholder: napr. 20-50 units za 12 mmesiacov
+    - name: customRequirements
+      label: Potreby vlastnej konfigurácie
+      type: textarea
+      required: false
+      placeholder: Veľkosti, farby, kryty, požiadavky na značku...
+    - name: targetMarket
+      label: Cieľový trh
+      type: text
+      required: true
+    - name: budgetRange
+      label: Rozsah rozpočtu
+      type: select
+      required: false
+      options:
+        - Menej ako 10 000 dolárov
+        - 10 000 – 50 000 USD
+        - 50 000 – 200 000 USD
+        - 200 000 $ a viac
+        - Radšej nehovor
+    - name: deliveryTimeline
+      label: Časová os projektu
+      type: select
+      required: true
+      options:
+        - Naliehavé (do 30 days)
+        - Štandardné (30 – 60 days)
+        - Plánované (60-{0}})
+        - Plánovanie do budúcnosti (90+ dní)
+    - name: message
+      label: Podrobnosti a požiadavky projektu
+      type: textarea
+      required: false
+      placeholder: Popíšte svoj projekt a akékoľvek špecifické požiadavky...
+cta:
+  title: Radšej diskutovať e-mailom?
+  subtitle: Pošlite svoju otázku priamo nášmu tímu na adresu info@felizbay.com a my vám odpovieme do 24 hours.
+  actions:
+    - variant: primary
+      text: Napíšte nám priamo
+      href: mailto:info@felizbay.com
+

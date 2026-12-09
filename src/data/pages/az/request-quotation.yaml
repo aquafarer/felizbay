@@ -1,285 +1,293 @@
 hero_text:
-  tagline: Get a Quote
-  title: 'Request a Quotation<br />for Your Pool Order'
-  subtitle: 'Tell us about your requirements and our team will respond with a detailed quotation within 2 business days.'
+  tagline: Sitat əldə edin
+  title: Hovuz Sifarişiniz üçün<br />Təklif tələb edin
+  subtitle: Tələbləriniz barədə bizə məlumat verin və komandamız 2 iş günü ərzində ətraflı kotirovka ilə cavab verəcək.
 steps2_process:
-  title: How It Works
-  subtitle: 'Four simple steps from inquiry to quotation.'
+  title: Necə işləyir
+  subtitle: Sorğudan kotirovkaya qədər dörd sadə addım.
   items:
-    - title: 'Step 1: Submit Your Requirements'
-      description: 'Fill out the form below with your pool type, size, and quantity. The more detail you provide, the more accurate your quotation.'
+    - title: 'Addım 1: Tələblərinizi təqdim edin'
+      description: >-
+        Hovuzunuzun növü, ölçüsü və miqdarı ilə aşağıdakı formanı doldurun. Nə qədər ətraflı məlumat versəniz,
+        təklifiniz bir o qədər dəqiqdir.
       icon: tabler:file-text
-    - title: 'Step 2: We Review & Advise'
-      description: 'Our team reviews your requirements and may contact you for clarification. We provide recommendations on sizes, colors, and accessories.'
+    - title: 'Addım 2: Nəzərdən keçiririk və Məsləhət görürük'
+      description: >-
+        Komandamız tələblərinizi nəzərdən keçirir və dəqiqləşdirmə üçün sizinlə əlaqə saxlaya bilər. Ölçülər, rənglər və
+        aksesuarlar üzrə tövsiyələr veririk.
       icon: tabler:users
-    - title: 'Step 3: Receive Your Quote'
-      description: 'You receive a detailed quotation including unit pricing, lead time, payment terms, and shipping options. Typically within 48 hours.'
+    - title: 'Addım 3: Təklifinizi alın'
+      description: >-
+        Siz vahid qiymət, çatdırılma müddəti, ödəniş şərtləri və göndərmə seçimləri daxil olmaqla ətraflı kotirovka
+        alırsınız. Adətən 48 hours daxilində.
       icon: tabler:currency-dollar
-    - title: 'Step 4: Order & Delivery'
-      description: 'After quote acceptance, we arrange production and shipping. Regular updates throughout the process.'
+    - title: 'Addım 4: Sifariş və Çatdırılma'
+      description: >-
+        Qiymət təklifi qəbul edildikdən sonra biz istehsal və göndərməni təşkil edirik. Proses boyu müntəzəm
+        yeniləmələr.
       icon: tabler:truck-delivery
 content_form:
-  tagline: Quotation Form
-  title: 'Tell Us What You Need'
-  subtitle: 'All fields with * are required.'
+  tagline: Sitat forması
+  title: Nəyə ehtiyacınız olduğunu bizə bildirin
+  subtitle: '* olan bütün sahələr tələb olunur.'
   fields:
-    - name: Pool Type
+    - name: Hovuz Tipi
       type: select
       options:
-        - Rectangular Drop Stitch Pool
-        - Round Drop Stitch Pool (Blue)
-        - Round Drop Stitch Pool (Grey)
-        - Round Pool with Cover
-        - Custom OEM/ODM
-    - name: Pool Size
+        - Düzbucaqlı Drop Stitch Hovuz
+        - Dəyirmi Drop Stitch Hovuz (Mavi)
+        - Dəyirmi Drop Stitch Hovuz (Boz)
+        - Qapaqlı Dairəvi Hovuz
+        - Fərdi OEM/ODM
+    - name: Hovuz Ölçüsü
       type: text
-      placeholder: e.g. 4 m x 2.5 m x 1.2 m, or diameter 3 m
-    - name: Quantity
+      placeholder: məs. 4 m x 2.5 m x 1.2 m və ya diametri 3 m
+    - name: Kəmiyyət
       type: text
-      placeholder: e.g. 50 units
-    - name: Target Market
+      placeholder: məs. 50 units
+    - name: Hədəf Bazar
       type: text
-      placeholder: e.g. Europe, North America, Middle East
-    - name: Delivery Country
+      placeholder: məs. Avropa, Şimali Amerika, Yaxın Şərq
+    - name: Çatdırılma ölkəsi
       type: text
-      placeholder: e.g. Italy, UAE, USA, Australia
-    - name: Color / Finish
+      placeholder: məs. İtaliya, UAE, USA, Avstraliya
+    - name: Rəng / Bitir
       type: select
       options:
-        - No Preference
-        - Blue
-        - Grey
-        - Custom Color
-    - name: Cover Needed
+        - Üstünlük yoxdur
+        - Mavi
+        - Boz
+        - Fərdi Rəng
+    - name: Qapaq lazımdır
       type: select
       options:
-        - Yes
-        - No
-        - Not sure
-    - name: Customization Required
+        - Bəli
+        - yox
+        - Əmin deyiləm
+    - name: Fərdiləşdirmə Tələb olunur
       type: text
-      placeholder: e.g. custom colors, branding/logo, packaging, special fittings
-    - name: Timeline
+      placeholder: məs. xüsusi rənglər, brendinq/loqo, qablaşdırma, xüsusi fitinqlər
+    - name: Zaman qrafiki
       type: text
-      placeholder: e.g. delivery within 90 days
-    - name: Additional Requirements
+      placeholder: məs. 90 days ərzində çatdırılma
+    - name: Əlavə Tələblər
       type: textarea
-      placeholder: Describe your application, technical specifications, or any special requirements
-    - name: Upload Specification
+      placeholder: Tətbiqinizi, texniki xüsusiyyətlərinizi və ya hər hansı xüsusi tələblərinizi təsvir edin
+    - name: Yükləmə Spesifikasiyası
       type: file
-      placeholder: Upload your spec sheet, drawing, or reference document (PDF, images)
-    - name: Upload Logo / Artwork
+      placeholder: Xüsusi cədvəlinizi, çertyojunuzu və ya istinad sənədinizi yükləyin (PDF, şəkillər)
+    - name: Loqo / İncəsənət Yükləyin
       type: file
-      placeholder: Upload your logo or artwork for custom branding (AI, EPS, PNG)
-
+      placeholder: Fərdi brendinq üçün loqo və ya sənət əsərinizi yükləyin (AI, EPS, PNG)
 content_rfq_types:
-  tagline: 3-Tier RFQ System
-  title: 'Choose the Right<br />Inquiry Level'
-  subtitle: 'Different orders need different levels of detail. Select the form that matches your buying stage.'
+  tagline: 3 səviyyəli RFQ sistemi
+  title: Doğru<br />Sorğu Səviyyəsini Seçin
+  subtitle: Fərqli sifarişlər müxtəlif səviyyəli detallara ehtiyac duyur. Satınalma mərhələnizə uyğun olan formanı seçin.
   items:
-    - title: 'Quick Inquiry'
-      description: '5-6 fields, 30 seconds. For initial contact, general questions, or pool availability. We respond within 24 hours.'
+    - title: Sürətli sorğu
+      description: 5-6 sahə, 30 saniyə. İlkin əlaqə, ümumi suallar və ya hovuzun mövcudluğu üçün. 24 hours ərzində cavab veririk.
       icon: tabler:bolt
-    - title: 'Standard RFQ'
-      description: '8-10 fields, 2 minutes. For specific pool quotations with model selection, quantity, and delivery requirements. Detailed quotation within 48 hours.'
+    - title: Standart RFQ
+      description: >-
+        8-10 sahə, 2 minutes. Model seçimi, kəmiyyət və çatdırılma tələbləri ilə xüsusi hovuz kotirovkaları üçün. 48
+        hours daxilində ətraflı sitat.
       icon: tabler:file-text
-    - title: 'Project RFQ'
-      description: '10-14 fields, 5 minutes. For resort fleets, glamping projects, retail programs, or OEM/ODM manufacturing requiring custom configuration. Dedicated project manager assigned.'
+    - title: Layihə RFQ
+      description: >-
+        10-14 sahə, 5 minutes. Kurort parkları, glamping layihələri, pərakəndə satış proqramları və ya fərdi
+        konfiqurasiya tələb edən OEM/ODM istehsal üçün. Xüsusi layihə meneceri təyin edildi.
       icon: tabler:clipboard-list
-
 form_quick:
-  title: Quick Inquiry
-  subtitle: 'Fast contact for general questions and initial information requests.'
+  title: Sürətli sorğu
+  subtitle: Ümumi suallar və ilkin məlumat sorğuları üçün sürətli əlaqə.
   fields:
     - name: fullName
-      label: Full Name
+      label: Tam adı
       type: text
       required: true
-      placeholder: Your full name
+      placeholder: Tam adınız
     - name: businessEmail
-      label: Email
+      label: E-poçt
       type: email
       required: true
       placeholder: you@example.com
     - name: companyName
-      label: Company Name (optional)
+      label: Şirkət Adı (istəyə görə)
       type: text
       required: false
-      placeholder: Your company
+      placeholder: Sizin şirkətiniz
     - name: buyerType
-      label: I am a...
+      label: mən bir...
       type: select
       required: true
       options:
-        - Family / Individual Customer
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retailer
-        - Other
+        - Ailə / Fərdi Müştəri
+        - Distribyutor / İdxalçı
+        - Brend Sahibi / Şəxsi Etiket
+        - Otel / Resort / Glamping
+        - Pərakəndə satıcı
+        - Digər
     - name: productInterest
-      label: Pool of Interest
+      label: Maraq Hovuzu
       type: multiselect
       required: true
       options:
-        - Rectangular Drop Stitch Pool
-        - Round Drop Stitch Pool (Blue)
-        - Round Drop Stitch Pool (Grey)
-        - Pool with Cover
-        - OEM/ODM Custom
+        - Düzbucaqlı Drop Stitch Hovuz
+        - Dəyirmi Drop Stitch Hovuz (Mavi)
+        - Dəyirmi Drop Stitch Hovuz (Boz)
+        - Qapaqlı hovuz
+        - OEM/ODM Fərdi
     - name: message
-      label: What do you need?
+      label: sənə nə lazımdır?
       type: textarea
       required: false
-      placeholder: Brief description of your requirements...
-
+      placeholder: Tələblərinizin qısa təsviri...
 form_standard:
-  title: Standard RFQ
-  subtitle: 'Detailed quotation request for specific pools and quantities.'
+  title: Standart RFQ
+  subtitle: Xüsusi hovuzlar və miqdarlar üçün ətraflı kotirovka sorğusu.
   fields:
     - name: fullName
-      label: Full Name
+      label: Tam adı
       type: text
       required: true
     - name: businessEmail
-      label: Email
+      label: E-poçt
       type: email
       required: true
     - name: companyName
-      label: Company Name
+      label: Şirkət Adı
       type: text
       required: false
     - name: buyerType
-      label: Buyer Type
+      label: Alıcı Tipi
       type: select
       required: true
       options:
-        - Family / Individual Customer
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retailer
-        - Other
+        - Ailə / Fərdi Müştəri
+        - Distribyutor / İdxalçı
+        - Brend Sahibi / Şəxsi Etiket
+        - Otel / Resort / Glamping
+        - Pərakəndə satıcı
+        - Digər
     - name: productModel
-      label: Pool Model / Type
+      label: Hovuz Modeli / Növü
       type: text
       required: true
-      placeholder: e.g., Rectangular pool, round grey pool with cover
+      placeholder: məsələn, Düzbucaqlı hovuz, qapaqlı dəyirmi boz hovuz
     - name: quantity
-      label: Estimated Quantity
+      label: Təxmini Kəmiyyət
       type: text
       required: true
-      placeholder: e.g., 10-20 units
+      placeholder: məsələn, 10-20 units
     - name: targetMarket
-      label: Target Market / Region
+      label: Hədəf Bazar / Region
       type: text
       required: true
-      placeholder: e.g., EU, North America, Middle East
+      placeholder: məsələn, AB, Şimali Amerika, Yaxın Şərq
     - name: deliveryTimeline
-      label: Desired Delivery
+      label: İstədiyiniz Çatdırılma
       type: select
       required: true
       options:
-        - Within 30 days
+        - 30 days daxilində
         - 30-60 days
         - 60-90 days
-        - Planning ahead (90+ days)
-        - Just researching
+        - Qarşıdan planlaşdırma (90+ gün)
+        - Sadəcə araşdırma
     - name: message
-      label: Additional Details
+      label: Əlavə təfərrüatlar
       type: textarea
       required: false
-
 form_project:
-  title: Project RFQ
-  subtitle: 'Comprehensive project inquiry for resort, retail, or OEM/ODM programs.'
+  title: Layihə RFQ
+  subtitle: Kurort, pərakəndə satış və ya OEM/ODM proqramlar üçün hərtərəfli layihə sorğusu.
   fields:
     - name: fullName
-      label: Full Name
+      label: Tam adı
       type: text
       required: true
     - name: businessEmail
-      label: Email
+      label: E-poçt
       type: email
       required: true
     - name: companyName
-      label: Company Name
+      label: Şirkət Adı
       type: text
       required: true
     - name: buyerType
-      label: Buyer Type
+      label: Alıcı Tipi
       type: select
       required: true
       options:
-        - Distributor / Importer
-        - Brand Owner / Private Label
-        - Hotel / Resort / Glamping
-        - Retail Chain
-        - Other
+        - Distribyutor / İdxalçı
+        - Brend Sahibi / Şəxsi Etiket
+        - Otel / Resort / Glamping
+        - Pərakəndə satış zənciri
+        - Digər
     - name: projectType
-      label: Project Type
+      label: Layihə növü
       type: select
       required: true
       options:
-        - Resort / Hotel Pools
-        - Glamping / Holiday Park
-        - Retail Program
-        - Private Label / OEM
-        - Dealer Stock Order
-        - Other
+        - Kurort / Otel Hovuzları
+        - Qlampinq / İstirahət Parkı
+        - Pərakəndə satış proqramı
+        - Şəxsi Etiket / OEM
+        - Satıcı Stok Sifarişi
+        - Digər
     - name: poolTypes
-      label: Pool Types Required
+      label: Tələb olunan hovuz növləri
       type: multiselect
       required: true
       options:
-        - Rectangular Drop Stitch Pools
-        - Round Blue Pools
-        - Round Grey Pools
-        - Pools with Covers
-        - Custom Sizes
+        - Düzbucaqlı Drop Stitch Hovuzlar
+        - Dairəvi Mavi Hovuzlar
+        - Dəyirmi Boz Hovuzlar
+        - Qapaqlı hovuzlar
+        - Xüsusi Ölçülər
     - name: fleetSize
-      label: Quantity Range
+      label: Kəmiyyət diapazonu
       type: text
       required: true
-      placeholder: e.g., 20-50 units over 12 months
+      placeholder: məsələn, 20-50 units 12 month üzərində
     - name: customRequirements
-      label: Custom Configuration Needs
+      label: Xüsusi Konfiqurasiya Ehtiyacları
       type: textarea
       required: false
-      placeholder: Sizes, colors, covers, branding requirements...
+      placeholder: Ölçülər, rənglər, örtüklər, marka tələbləri...
     - name: targetMarket
-      label: Target Market
+      label: Hədəf Bazar
       type: text
       required: true
     - name: budgetRange
-      label: Budget Range
+      label: Büdcə Aralığı
       type: select
       required: false
       options:
-        - Under $10,000
+        - 10.000 dollardan az
         - $10,000 - $50,000
-        - $50,000 - $200,000
+        - 50.000 - 200.000 dollar
         - $200,000+
-        - Prefer not to say
+        - Deməməyə üstünlük verin
     - name: deliveryTimeline
-      label: Project Timeline
+      label: Layihənin qrafiki
       type: select
       required: true
       options:
-        - Urgent (within 30 days)
-        - Standard (30-60 days)
-        - Planned (60-90 days)
-        - Future planning (90+ days)
+        - Təcili (30 days daxilində)
+        - Standart (30-60 days)
+        - Planlaşdırılıb (60-90 days)
+        - Gələcək planlaşdırma (90+ gün)
     - name: message
-      label: Project Details & Requirements
+      label: Layihə Təfərrüatları və Tələblər
       type: textarea
       required: false
-      placeholder: Describe your project and any specific requirements...
-
+      placeholder: Layihənizi və hər hansı xüsusi tələbləri təsvir edin...
 cta:
-  title: 'Prefer to discuss by email?'
-  subtitle: 'Send your inquiry directly to our team at info@felizbay.com and we will respond within 24 hours.'
+  title: E-poçtla müzakirə etməyi üstün tutursunuz?
+  subtitle: Sorğunuzu info@felizbay.com ünvanında birbaşa komandamıza göndərin və biz 24 hours ərzində cavab verəcəyik.
   actions:
     - variant: primary
-      text: Email us directly
+      text: Bizə birbaşa e-poçt göndərin
       href: mailto:info@felizbay.com
+

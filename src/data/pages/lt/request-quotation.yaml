@@ -1,0 +1,293 @@
+hero_text:
+  tagline: Gaukite citatą
+  title: Prašyti pasiūlymo{0}}užsakymui su kaupu
+  subtitle: Pasakykite mums apie savo poreikius ir mūsų komanda per 2 darbo dienas atsakys pateikdama išsamią citatą.
+steps2_process:
+  title: Kaip tai veikia
+  subtitle: Keturi paprasti žingsniai nuo užklausos iki citatos.
+  items:
+    - title: '1 veiksmas: pateikite savo reikalavimus'
+      description: >-
+        Užpildykite žemiau esančią formą, nurodydami baseino tipą, dydį ir kiekį. Kuo daugiau informacijos pateiksite,
+        tuo tikslesnė citata.
+      icon: tabler:file-text
+    - title: '2 veiksmas: peržiūrime ir patariame'
+      description: >-
+        Mūsų komanda peržiūrės jūsų reikalavimus ir gali susisiekti su jumis dėl paaiškinimo. Pateikiame rekomendacijas
+        dėl dydžių, spalvų ir priedų.
+      icon: tabler:users
+    - title: '3 veiksmas: gaukite savo pasiūlymą'
+      description: >-
+        Gaunate išsamią citatą, įskaitant vieneto kainą, pristatymo laiką, mokėjimo sąlygas ir pristatymo parinktis.
+        Paprastai per 48 hours.
+      icon: tabler:currency-dollar
+    - title: '4 veiksmas: užsakymas ir pristatymas'
+      description: Priėmę pasiūlymą, organizuojame gamybą ir pristatymą. Reguliarūs atnaujinimai viso proceso metu.
+      icon: tabler:truck-delivery
+content_form:
+  tagline: Citatos forma
+  title: Pasakykite mums, ko jums reikia
+  subtitle: Visi laukai su * yra būtini.
+  fields:
+    - name: Baseino tipas
+      type: select
+      options:
+        - Stačiakampis Drop Stitch baseinas
+        - Turo Drop Stitch baseinas (mėlynas)
+        - Turo Drop Stitch baseinas (pilkas)
+        - Apvalus baseinas su dangteliu
+        - Tinkintas OEM/ODM
+    - name: Baseino dydis
+      type: text
+      placeholder: pvz. 4 m x 2.5 m x 1.2 m arba skersmuo 3 m
+    - name: Kiekis
+      type: text
+      placeholder: pvz. 50 units
+    - name: Tikslinė rinka
+      type: text
+      placeholder: pvz. Europa, Šiaurės Amerika, Artimieji Rytai
+    - name: Pristatymo šalis
+      type: text
+      placeholder: pvz. Italija, UAE, USA, Australija
+    - name: Spalva / apdaila
+      type: select
+      options:
+        - Nėra pirmenybės
+        - Mėlyna
+        - Pilka
+        - Pasirinktinė spalva
+    - name: Reikalingas viršelis
+      type: select
+      options:
+        - Taip
+        - Nr
+        - Nesu tikras
+    - name: Reikalingas pritaikymas
+      type: text
+      placeholder: pvz. nestandartinės spalvos, prekės ženklas/logotipas, pakuotė, speciali furnitūra
+    - name: Laiko juosta
+      type: text
+      placeholder: pvz. pristatymas per 90 days
+    - name: Papildomi reikalavimai
+      type: textarea
+      placeholder: Aprašykite savo programą, technines specifikacijas arba bet kokius specialius reikalavimus
+    - name: Įkėlimo specifikacija
+      type: file
+      placeholder: Įkelkite specifikacijų lapą, piešinį arba informacinį dokumentą (PDF, vaizdai)
+    - name: Įkelti logotipą / meno kūrinius
+      type: file
+      placeholder: Įkelkite logotipą arba meno kūrinį tinkintam prekės ženklo kūrimui (AI, EPS, PNG)
+content_rfq_types:
+  tagline: 3 pakopų RFQ sistema
+  title: Pasirinkite tinkamą{0}}užklausos lygį
+  subtitle: Skirtingiems užsakymams reikia skirtingo detalumo lygio. Pasirinkite formą, atitinkančią jūsų pirkimo etapą.
+  items:
+    - title: Greitas paklausimas
+      description: >-
+        5-6 laukai, 30 sekundžių. Dėl pradinio susisiekimo, bendrų klausimų ar baseino prieinamumo. Atsakome per 24
+        hours.
+      icon: tabler:bolt
+    - title: Standartinis RFQ
+      description: >-
+        8-10 laukų, 2 mnutes. Dėl konkrečių baseinų pasiūlymų su modelio pasirinkimu, kiekiu ir pristatymo
+        reikalavimais. Išsami citata 48 hours.
+      icon: tabler:file-text
+    - title: Projekto RFQ
+      description: >-
+        10–14 laukų, 5 mnutes. Kurorto automobilių parkui, glamping projektams, mažmeninės prekybos programoms arba
+        OEM/ODM gamybai, kuriai reikalinga tinkinta konfigūracija. Paskirtas projektų vadovas.
+      icon: tabler:clipboard-list
+form_quick:
+  title: Greitas paklausimas
+  subtitle: Greitas susisiekimas bendraisiais klausimais ir pirminės informacijos užklausomis.
+  fields:
+    - name: fullName
+      label: Pilnas vardas
+      type: text
+      required: true
+      placeholder: Jūsų pilnas vardas
+    - name: businessEmail
+      label: El. paštas
+      type: email
+      required: true
+      placeholder: you@example.com
+    - name: companyName
+      label: Įmonės pavadinimas (neprivaloma)
+      type: text
+      required: false
+      placeholder: Jūsų įmonė
+    - name: buyerType
+      label: aš esu...
+      type: select
+      required: true
+      options:
+        - Šeima / individualus klientas
+        - Platintojas / Importuotojas
+        - Prekės ženklo savininkas / privati ​​etiketė
+        - Viešbutis / Kurortas / Glamping
+        - Mažmenininkas
+        - Kita
+    - name: productInterest
+      label: Interesų baseinas
+      type: multiselect
+      required: true
+      options:
+        - Stačiakampis Drop Stitch baseinas
+        - Turo Drop Stitch baseinas (mėlynas)
+        - Turo Drop Stitch baseinas (pilkas)
+        - Baseinas su dangteliu
+        - OEM/ODM Tinkintas
+    - name: message
+      label: ko tau reikia?
+      type: textarea
+      required: false
+      placeholder: Trumpas jūsų reikalavimų aprašymas...
+form_standard:
+  title: Standartinis RFQ
+  subtitle: Išsamus kainos pasiūlymas dėl konkrečių telkinių ir kiekių.
+  fields:
+    - name: fullName
+      label: Pilnas vardas
+      type: text
+      required: true
+    - name: businessEmail
+      label: El. paštas
+      type: email
+      required: true
+    - name: companyName
+      label: Įmonės pavadinimas
+      type: text
+      required: false
+    - name: buyerType
+      label: Pirkėjo tipas
+      type: select
+      required: true
+      options:
+        - Šeima / individualus klientas
+        - Platintojas / Importuotojas
+        - Prekės ženklo savininkas / privati ​​etiketė
+        - Viešbutis / Kurortas / Glamping
+        - Mažmenininkas
+        - Kita
+    - name: productModel
+      label: Baseino modelis / tipas
+      type: text
+      required: true
+      placeholder: pvz., stačiakampis baseinas, apvalus pilkas baseinas su dangteliu
+    - name: quantity
+      label: Numatomas kiekis
+      type: text
+      required: true
+      placeholder: pvz., 10-20 units
+    - name: targetMarket
+      label: Tikslinė rinka / regionas
+      type: text
+      required: true
+      placeholder: pvz., ES, Šiaurės Amerika, Viduriniai Rytai
+    - name: deliveryTimeline
+      label: Pageidaujamas pristatymas
+      type: select
+      required: true
+      options:
+        - Per 30 days
+        - 30-{0}}
+        - 60-90 days
+        - Planavimas į priekį (90 ir daugiau dienų)
+        - Tik tyrinėja
+    - name: message
+      label: Papildoma informacija
+      type: textarea
+      required: false
+form_project:
+  title: Projekto RFQ
+  subtitle: Išsami projekto užklausa dėl kurorto, mažmeninės prekybos ar OEM/ODM programų.
+  fields:
+    - name: fullName
+      label: Pilnas vardas
+      type: text
+      required: true
+    - name: businessEmail
+      label: El. paštas
+      type: email
+      required: true
+    - name: companyName
+      label: Įmonės pavadinimas
+      type: text
+      required: true
+    - name: buyerType
+      label: Pirkėjo tipas
+      type: select
+      required: true
+      options:
+        - Platintojas / Importuotojas
+        - Prekės ženklo savininkas / privati ​​etiketė
+        - Viešbutis / Kurortas / Glamping
+        - Mažmeninės prekybos tinklas
+        - Kita
+    - name: projectType
+      label: Projekto tipas
+      type: select
+      required: true
+      options:
+        - Kurorto / viešbučių baseinai
+        - Glamping / Atostogų parkas
+        - Mažmeninės prekybos programa
+        - Privati ​​etiketė / OEM
+        - Pardavėjo atsargų užsakymas
+        - Kita
+    - name: poolTypes
+      label: Reikalingi baseinų tipai
+      type: multiselect
+      required: true
+      options:
+        - Stačiakampiai Drop Stitch baseinai
+        - Apvalūs mėlyni baseinai
+        - Apvalūs pilki baseinai
+        - Baseinai su dangčiais
+        - Individualūs dydžiai
+    - name: fleetSize
+      label: Kiekių diapazonas
+      type: text
+      required: true
+      placeholder: pvz., 20–50 units daugiau nei 12 mmėn
+    - name: customRequirements
+      label: Pasirinktinės konfigūracijos poreikiai
+      type: textarea
+      required: false
+      placeholder: Dydžiai, spalvos, viršeliai, prekės ženklo reikalavimai...
+    - name: targetMarket
+      label: Tikslinė rinka
+      type: text
+      required: true
+    - name: budgetRange
+      label: Biudžeto diapazonas
+      type: select
+      required: false
+      options:
+        - Mažiau nei 10 000 USD
+        - 10 000–50 000 USD
+        - 50 000–200 000 USD
+        - 200 000+ USD
+        - Geriau nesakyti
+    - name: deliveryTimeline
+      label: Projekto laiko juosta
+      type: select
+      required: true
+      options:
+        - Skubu (per 30 days)
+        - Standartinis (30–60 days)
+        - Planuojama (60–90 days)
+        - Ateities planavimas (90 ir daugiau dienų)
+    - name: message
+      label: Išsami projekto informacija ir reikalavimai
+      type: textarea
+      required: false
+      placeholder: Aprašykite savo projektą ir konkrečius reikalavimus...
+cta:
+  title: Norite diskutuoti el. paštu?
+  subtitle: Siųskite užklausą tiesiogiai mūsų komandai adresu info@felizbay.com ir mes atsakysime per 24 hours.
+  actions:
+    - variant: primary
+      text: Rašykite mums tiesiogiai el
+      href: mailto:info@felizbay.com
+

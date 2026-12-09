@@ -1,0 +1,285 @@
+hero_text:
+  tagline: קבל הצעת מחיר
+  title: בקש הצעת מחיר<br />להזמנת הבריכה שלך
+  subtitle: ספר לנו על הדרישות שלך והצוות שלנו יגיב עם הצעת מחיר מפורטת תוך 2 ימי עסקים.
+steps2_process:
+  title: איך זה עובד
+  subtitle: ארבעה שלבים פשוטים מבירור להצעת מחיר.
+  items:
+    - title: 'שלב 1: שלח את הדרישות שלך'
+      description: מלא את הטופס למטה עם סוג, גודל וכמות הבריכה שלך. ככל שתספק יותר פרטים, כך הצעת המחיר שלך מדויקת יותר.
+      icon: tabler:file-text
+    - title: 'שלב 2: אנו בודקים ומייעצים'
+      description: הצוות שלנו סוקר את הדרישות שלך וייתכן שייצור איתך קשר לבירור. אנו מספקים המלצות על גדלים, צבעים ואביזרים.
+      icon: tabler:users
+    - title: 'שלב 3: קבל את הצעת המחיר שלך'
+      description: אתה מקבל הצעת מחיר מפורטת הכוללת תמחור יחידה, זמן אספקה, תנאי תשלום ואפשרויות משלוח. בדרך כלל בתוך 48 hours.
+      icon: tabler:currency-dollar
+    - title: 'שלב 4: הזמנה ומשלוח'
+      description: לאחר קבלת הצעת מחיר, אנו מארגנים ייצור ומשלוח. עדכונים שוטפים לאורך כל התהליך.
+      icon: tabler:truck-delivery
+content_form:
+  tagline: טופס הצעת מחיר
+  title: ספר לנו מה אתה צריך
+  subtitle: כל השדות עם * נדרשים.
+  fields:
+    - name: סוג בריכה
+      type: select
+      options:
+        - בריכה מלבנית Drop Stitch
+        - סיבוב בבריכה Drop Stitch (כחול)
+        - סיבוב בבריכה Drop Stitch (אפור)
+        - בריכה עגולה עם כיסוי
+        - מותאם אישית OEM/ODM
+    - name: גודל בריכה
+      type: text
+      placeholder: לְמָשָׁל 4 m x 2.5 m x 1.2 m, או קוטר 3 m
+    - name: כַּמוּת
+      type: text
+      placeholder: לְמָשָׁל 50 units
+    - name: שוק היעד
+      type: text
+      placeholder: לְמָשָׁל אירופה, צפון אמריקה, המזרח התיכון
+    - name: ארץ משלוח
+      type: text
+      placeholder: לְמָשָׁל איטליה, UAE, USA, אוסטרליה
+    - name: צבע / גימור
+      type: select
+      options:
+        - אין העדפה
+        - כְּחוֹל
+        - אָפוֹר
+        - צבע מותאם אישית
+    - name: דרוש כיסוי
+      type: select
+      options:
+        - כֵּן
+        - לֹא
+        - לא בטוח
+    - name: נדרשת התאמה אישית
+      type: text
+      placeholder: לְמָשָׁל צבעים בהתאמה אישית, מיתוג/לוגו, אריזה, אבזור מיוחד
+    - name: ציר זמן
+      type: text
+      placeholder: לְמָשָׁל משלוח בתוך 90 days
+    - name: דרישות נוספות
+      type: textarea
+      placeholder: תאר את היישום שלך, מפרטים טכניים או דרישות מיוחדות כלשהן
+    - name: מפרט העלאה
+      type: file
+      placeholder: העלה את גיליון המפרט, השרטוט או מסמך ההפניה שלך (PDF, תמונות)
+    - name: העלה לוגו / יצירות אמנות
+      type: file
+      placeholder: העלה את הלוגו או הגרפיקה שלך עבור מיתוג מותאם אישית (AI, EPS, PNG)
+content_rfq_types:
+  tagline: מערכת RFQ בעלת 3 שכבות
+  title: בחר את רמת ה<br />שאילתה הנכונה
+  subtitle: הזמנות שונות זקוקות לרמות שונות של פירוט. בחר את הטופס המתאים לשלב הקנייה שלך.
+  items:
+    - title: בירור מהיר
+      description: 5-6 שדות, 30 שניות. ליצירת קשר ראשוני, שאלות כלליות או זמינות בריכה. אנו מגיבים בתוך 24 hours.
+      icon: tabler:bolt
+    - title: הצעת מחיר סטנדרטית
+      description: >-
+        8-10 שדות, 2 mאינטים. להצעות מחיר ספציפיות לבריכה עם בחירת דגם, כמות ודרישות אספקה. הצעת מחיר מפורטת בתוך 48
+        hours.
+      icon: tabler:file-text
+    - title: הצעה לפרויקט
+      description: >-
+        10-14 שדות, 5 mנוטים. עבור ציי נופש, פרויקטי גלמפינג, תוכניות קמעונאות או ייצור של OEM/ODM הדורשים תצורה מותאמת
+        אישית. הוקצה מנהל פרויקט מסור.
+      icon: tabler:clipboard-list
+form_quick:
+  title: בירור מהיר
+  subtitle: יצירת קשר מהירה לשאלות כלליות ובקשות מידע ראשוניות.
+  fields:
+    - name: fullName
+      label: שם מלא
+      type: text
+      required: true
+      placeholder: שמך המלא
+    - name: businessEmail
+      label: אֶלֶקטרוֹנִי
+      type: email
+      required: true
+      placeholder: you@example.com
+    - name: companyName
+      label: שם חברה (אופציונלי)
+      type: text
+      required: false
+      placeholder: החברה שלך
+    - name: buyerType
+      label: אני...
+      type: select
+      required: true
+      options:
+        - לקוח משפחתי/פרטי
+        - מפיץ/יבואן
+        - בעל מותג / מותג פרטי
+        - מלון / נופש / גלמפינג
+        - קִמעוֹנַאִי
+        - אַחֵר
+    - name: productInterest
+      label: מאגר עניין
+      type: multiselect
+      required: true
+      options:
+        - בריכה מלבנית Drop Stitch
+        - סיבוב בבריכה Drop Stitch (כחול)
+        - סיבוב בבריכה Drop Stitch (אפור)
+        - בריכה עם כיסוי
+        - OEM/ODM מותאם אישית
+    - name: message
+      label: מה אתה צריך?
+      type: textarea
+      required: false
+      placeholder: תיאור קצר של הדרישות שלך...
+form_standard:
+  title: הצעת מחיר סטנדרטית
+  subtitle: בקשת הצעת מחיר מפורטת לבריכות וכמויות ספציפיות.
+  fields:
+    - name: fullName
+      label: שם מלא
+      type: text
+      required: true
+    - name: businessEmail
+      label: אֶלֶקטרוֹנִי
+      type: email
+      required: true
+    - name: companyName
+      label: שם החברה
+      type: text
+      required: false
+    - name: buyerType
+      label: סוג קונה
+      type: select
+      required: true
+      options:
+        - לקוח משפחתי/פרטי
+        - מפיץ/יבואן
+        - בעל מותג / מותג פרטי
+        - מלון / נופש / גלמפינג
+        - קִמעוֹנַאִי
+        - אַחֵר
+    - name: productModel
+      label: דגם/סוג בריכה
+      type: text
+      required: true
+      placeholder: למשל, בריכה מלבנית, בריכה אפורה עגולה עם כיסוי
+    - name: quantity
+      label: כמות משוערת
+      type: text
+      required: true
+      placeholder: למשל, 10-20 units
+    - name: targetMarket
+      label: שוק יעד / אזור
+      type: text
+      required: true
+      placeholder: למשל, האיחוד האירופי, צפון אמריקה, המזרח התיכון
+    - name: deliveryTimeline
+      label: משלוח רצוי
+      type: select
+      required: true
+      options:
+        - בתוך 30 days
+        - 30-60 days
+        - 60-90 days
+        - תכנון מראש (90+ ימים)
+        - רק במחקר
+    - name: message
+      label: פרטים נוספים
+      type: textarea
+      required: false
+form_project:
+  title: הצעה לפרויקט
+  subtitle: חקירת פרויקט מקיפה עבור תוכניות נופש, קמעונאות או OEM/ODM.
+  fields:
+    - name: fullName
+      label: שם מלא
+      type: text
+      required: true
+    - name: businessEmail
+      label: אֶלֶקטרוֹנִי
+      type: email
+      required: true
+    - name: companyName
+      label: שם החברה
+      type: text
+      required: true
+    - name: buyerType
+      label: סוג קונה
+      type: select
+      required: true
+      options:
+        - מפיץ/יבואן
+        - בעל מותג / מותג פרטי
+        - מלון / נופש / גלמפינג
+        - רשת קמעונאית
+        - אַחֵר
+    - name: projectType
+      label: סוג פרויקט
+      type: select
+      required: true
+      options:
+        - בריכות נופש / מלון
+        - גלמפינג / פארק נופש
+        - תוכנית קמעונאות
+        - תווית פרטית / OEM
+        - הזמנת מלאי סוחר
+        - אַחֵר
+    - name: poolTypes
+      label: דרושים סוגי בריכות
+      type: multiselect
+      required: true
+      options:
+        - בריכות מלבניות Drop Stitch
+        - בריכות כחולות עגולות
+        - בריכות אפורות עגולות
+        - בריכות עם כיסויים
+        - גדלים מותאמים אישית
+    - name: fleetSize
+      label: טווח כמות
+      type: text
+      required: true
+      placeholder: למשל, 20-50 units מעל 12 mחודשים
+    - name: customRequirements
+      label: צרכי תצורה מותאמת אישית
+      type: textarea
+      required: false
+      placeholder: מידות, צבעים, כריכות, דרישות מיתוג...
+    - name: targetMarket
+      label: שוק היעד
+      type: text
+      required: true
+    - name: budgetRange
+      label: טווח תקציב
+      type: select
+      required: false
+      options:
+        - מתחת ל-10,000 דולר
+        - $10,000 - $50,000
+        - $50,000 - $200,000
+        - $200,000+
+        - מעדיפה לא להגיד
+    - name: deliveryTimeline
+      label: ציר הזמן של הפרויקט
+      type: select
+      required: true
+      options:
+        - דחוף (בתוך 30 days)
+        - רגיל (30-60 days)
+        - מתוכנן (60-90 days)
+        - תכנון עתידי (90+ ימים)
+    - name: message
+      label: פרטי הפרויקט ודרישות
+      type: textarea
+      required: false
+      placeholder: תאר את הפרויקט שלך וכל דרישות ספציפיות...
+cta:
+  title: מעדיפים לדון במייל?
+  subtitle: שלח את שאלתך ישירות לצוות שלנו בכתובת info@felizbay.com ואנו נגיב תוך 24 hours.
+  actions:
+    - variant: primary
+      text: שלח לנו דוא"ל ישירות
+      href: mailto:info@felizbay.com
+

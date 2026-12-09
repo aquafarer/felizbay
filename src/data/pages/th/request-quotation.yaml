@@ -1,0 +1,289 @@
+hero_text:
+  tagline: รับใบเสนอราคา
+  title: ขอใบเสนอราคา<br />สำหรับการสั่งซื้อสระน้ำของคุณ
+  subtitle: บอกเราเกี่ยวกับความต้องการของคุณ แล้วทีมงานของเราจะตอบกลับพร้อมใบเสนอราคาโดยละเอียดภายใน 2 วันทำการ
+steps2_process:
+  title: มันทำงานอย่างไร
+  subtitle: สี่ขั้นตอนง่ายๆ จากการสอบถามไปจนถึงใบเสนอราคา
+  items:
+    - title: 'ขั้นตอนที่ 1: ส่งความต้องการของคุณ'
+      description: >-
+        กรอกแบบฟอร์มด้านล่างพร้อมระบุประเภทสระว่ายน้ำ ขนาด และปริมาณของคุณ ยิ่งคุณระบุรายละเอียดมากเท่าใด
+        ใบเสนอราคาของคุณก็จะยิ่งแม่นยำมากขึ้นเท่านั้น
+      icon: tabler:file-text
+    - title: 'ขั้นตอนที่ 2: เราตรวจสอบและให้คำแนะนำ'
+      description: ทีมงานของเราจะตรวจสอบข้อกำหนดของคุณและอาจติดต่อคุณเพื่อขอคำชี้แจง เราให้คำแนะนำเกี่ยวกับขนาด สี และอุปกรณ์เสริม
+      icon: tabler:users
+    - title: 'ขั้นตอนที่ 3: รับใบเสนอราคาของคุณ'
+      description: >-
+        คุณจะได้รับใบเสนอราคาโดยละเอียด รวมถึงราคาต่อหน่วย ระยะเวลาดำเนินการ เงื่อนไขการชำระเงิน และตัวเลือกในการจัดส่ง
+        โดยทั่วไปภายใน 48 hours
+      icon: tabler:currency-dollar
+    - title: 'ขั้นตอนที่ 4: การสั่งซื้อและการจัดส่ง'
+      description: หลังจากรับใบเสนอราคาแล้ว เราจะจัดเตรียมการผลิตและการจัดส่ง อัปเดตเป็นประจำตลอดกระบวนการ
+      icon: tabler:truck-delivery
+content_form:
+  tagline: แบบฟอร์มใบเสนอราคา
+  title: บอกเราว่าคุณต้องการอะไร
+  subtitle: ต้องกรอกข้อมูลทุกช่องที่มี *
+  fields:
+    - name: ประเภทสระว่ายน้ำ
+      type: select
+      options:
+        - สระสี่เหลี่ยม Drop Stitch
+        - รอบ Drop Stitch สระน้ำ (สีน้ำเงิน)
+        - รอบ Drop Stitch สระน้ำ (สีเทา)
+        - สระน้ำทรงกลมพร้อมฝาปิด
+        - กำหนดเอง OEM/ODM
+    - name: ขนาดสระ
+      type: text
+      placeholder: เช่น 4 m x 2.5 m x 1.2 m หรือเส้นผ่านศูนย์กลาง 3 m
+    - name: ปริมาณ
+      type: text
+      placeholder: เช่น 50 units
+    - name: ตลาดเป้าหมาย
+      type: text
+      placeholder: เช่น ยุโรป อเมริกาเหนือ ตะวันออกกลาง
+    - name: ประเทศที่จัดส่ง
+      type: text
+      placeholder: เช่น อิตาลี, UAE, USA, ออสเตรเลีย
+    - name: สี / เสร็จสิ้น
+      type: select
+      options:
+        - ไม่มีการตั้งค่า
+        - สีฟ้า
+        - สีเทา
+        - สีที่กำหนดเอง
+    - name: จำเป็นต้องมีปก
+      type: select
+      options:
+        - ใช่
+        - เลขที่
+        - ไม่แน่ใจ
+    - name: จำเป็นต้องมีการปรับแต่ง
+      type: text
+      placeholder: เช่น สีที่กำหนดเอง การสร้างแบรนด์/โลโก้ บรรจุภัณฑ์ อุปกรณ์พิเศษ
+    - name: ไทม์ไลน์
+      type: text
+      placeholder: เช่น จัดส่งภายใน 90 days
+    - name: ข้อกำหนดเพิ่มเติม
+      type: textarea
+      placeholder: อธิบายการใช้งาน ข้อกำหนดทางเทคนิค หรือข้อกำหนดพิเศษใดๆ ของคุณ
+    - name: อัพโหลดข้อกำหนด
+      type: file
+      placeholder: อัปโหลดเอกสารข้อมูลจำเพาะ ภาพวาด หรือเอกสารอ้างอิงของคุณ (PDF รูปภาพ)
+    - name: อัปโหลดโลโก้ / งานศิลปะ
+      type: file
+      placeholder: อัปโหลดโลโก้หรืออาร์ตเวิร์คของคุณเพื่อสร้างแบรนด์ที่กำหนดเอง (AI, EPS, PNG)
+content_rfq_types:
+  tagline: ระบบ RFQ 3 ชั้น
+  title: เลือกระดับการสอบถามที่เหมาะสม<br />
+  subtitle: คำสั่งซื้อที่แตกต่างกันจำเป็นต้องมีรายละเอียดในระดับที่แตกต่างกัน เลือกแบบฟอร์มที่ตรงกับขั้นตอนการซื้อของคุณ
+  items:
+    - title: สอบถามด่วน
+      description: 5-6 ช่อง 30 วินาที สำหรับการติดต่อเบื้องต้น คำถามทั่วไป หรือความพร้อมของสระว่ายน้ำ เราตอบกลับภายใน 24 hours
+      icon: tabler:bolt
+    - title: RFQ มาตรฐาน
+      description: >-
+        8-10 ฟิลด์ 2 m อินพุท สำหรับใบเสนอราคาเฉพาะกลุ่มพร้อมการเลือกรุ่น ปริมาณ และข้อกำหนดในการจัดส่ง
+        ใบเสนอราคาโดยละเอียดภายใน 48 hours
+      icon: tabler:file-text
+    - title: RFQ โครงการ
+      description: >-
+        10-14 ฟิลด์ 5 m เข้า สำหรับกลุ่มรถรีสอร์ท โครงการแกลมปิ้ง โครงการค้าปลีก หรือการผลิต OEM/ODM
+        ที่ต้องการการกำหนดค่าแบบกำหนดเอง ผู้จัดการโครงการเฉพาะที่ได้รับมอบหมาย
+      icon: tabler:clipboard-list
+form_quick:
+  title: สอบถามด่วน
+  subtitle: ติดต่ออย่างรวดเร็วสำหรับคำถามทั่วไปและขอข้อมูลเบื้องต้น
+  fields:
+    - name: fullName
+      label: ชื่อเต็ม
+      type: text
+      required: true
+      placeholder: ชื่อเต็มของคุณ
+    - name: businessEmail
+      label: อีเมล
+      type: email
+      required: true
+      placeholder: you@example.com
+    - name: companyName
+      label: ชื่อบริษัท (ไม่บังคับ)
+      type: text
+      required: false
+      placeholder: บริษัทของคุณ
+    - name: buyerType
+      label: ฉันเป็น...
+      type: select
+      required: true
+      options:
+        - ครอบครัว/ลูกค้าบุคคล
+        - ผู้จัดจำหน่าย/ผู้นำเข้า
+        - เจ้าของแบรนด์ / ฉลากส่วนตัว
+        - โรงแรม/รีสอร์ท/แกลมปิ้ง
+        - ผู้ค้าปลีก
+        - อื่น
+    - name: productInterest
+      label: แหล่งรวมความสนใจ
+      type: multiselect
+      required: true
+      options:
+        - สระสี่เหลี่ยม Drop Stitch
+        - รอบ Drop Stitch สระน้ำ (สีน้ำเงิน)
+        - รอบ Drop Stitch สระน้ำ (สีเทา)
+        - สระน้ำพร้อมผ้าคลุม
+        - OEM/ODM กำหนดเอง
+    - name: message
+      label: คุณต้องการอะไร?
+      type: textarea
+      required: false
+      placeholder: คำอธิบายโดยย่อเกี่ยวกับความต้องการของคุณ...
+form_standard:
+  title: RFQ มาตรฐาน
+  subtitle: ขอใบเสนอราคาโดยละเอียดสำหรับพูลและปริมาณเฉพาะ
+  fields:
+    - name: fullName
+      label: ชื่อเต็ม
+      type: text
+      required: true
+    - name: businessEmail
+      label: อีเมล
+      type: email
+      required: true
+    - name: companyName
+      label: ชื่อบริษัท
+      type: text
+      required: false
+    - name: buyerType
+      label: ประเภทผู้ซื้อ
+      type: select
+      required: true
+      options:
+        - ครอบครัว/ลูกค้าบุคคล
+        - ผู้จัดจำหน่าย/ผู้นำเข้า
+        - เจ้าของแบรนด์ / ฉลากส่วนตัว
+        - โรงแรม/รีสอร์ท/แกลมปิ้ง
+        - ผู้ค้าปลีก
+        - อื่น
+    - name: productModel
+      label: รุ่น/ประเภทของสระน้ำ
+      type: text
+      required: true
+      placeholder: เช่น สระสี่เหลี่ยม สระกลมสีเทา มีฝาปิด
+    - name: quantity
+      label: ปริมาณโดยประมาณ
+      type: text
+      required: true
+      placeholder: เช่น 10-20 units
+    - name: targetMarket
+      label: ตลาดเป้าหมาย/ภูมิภาค
+      type: text
+      required: true
+      placeholder: เช่น สหภาพยุโรป อเมริกาเหนือ ตะวันออกกลาง
+    - name: deliveryTimeline
+      label: การจัดส่งที่ต้องการ
+      type: select
+      required: true
+      options:
+        - ภายใน 30 days
+        - 30-60 days
+        - 60-90 days
+        - การวางแผนล่วงหน้า (90+ วัน)
+        - แค่ค้นคว้าข้อมูล
+    - name: message
+      label: รายละเอียดเพิ่มเติม
+      type: textarea
+      required: false
+form_project:
+  title: RFQ โครงการ
+  subtitle: สอบถามโครงการที่ครอบคลุมสำหรับรีสอร์ท ร้านค้าปลีก หรือโปรแกรม OEM/ODM
+  fields:
+    - name: fullName
+      label: ชื่อเต็ม
+      type: text
+      required: true
+    - name: businessEmail
+      label: อีเมล
+      type: email
+      required: true
+    - name: companyName
+      label: ชื่อบริษัท
+      type: text
+      required: true
+    - name: buyerType
+      label: ประเภทผู้ซื้อ
+      type: select
+      required: true
+      options:
+        - ผู้จัดจำหน่าย/ผู้นำเข้า
+        - เจ้าของแบรนด์ / ฉลากส่วนตัว
+        - โรงแรม/รีสอร์ท/แกลมปิ้ง
+        - ห่วงโซ่การค้าปลีก
+        - อื่น
+    - name: projectType
+      label: ประเภทโครงการ
+      type: select
+      required: true
+      options:
+        - สระว่ายน้ำรีสอร์ท / โรงแรม
+        - แกลมปิ้ง/ฮอลิเดย์พาร์ค
+        - โปรแกรมค้าปลีก
+        - ป้ายกำกับส่วนตัว / OEM
+        - คำสั่งซื้อสต็อกของตัวแทนจำหน่าย
+        - อื่น
+    - name: poolTypes
+      label: ประเภทของสระว่ายน้ำที่จำเป็น
+      type: multiselect
+      required: true
+      options:
+        - สระสี่เหลี่ยม Drop Stitch
+        - สระน้ำกลมสีฟ้า
+        - สระน้ำกลมสีเทา
+        - สระน้ำพร้อมผ้าคลุม
+        - ขนาดที่กำหนดเอง
+    - name: fleetSize
+      label: ช่วงปริมาณ
+      type: text
+      required: true
+      placeholder: เช่น 20-50 units มากกว่า 12 months
+    - name: customRequirements
+      label: ความต้องการการกำหนดค่าแบบกำหนดเอง
+      type: textarea
+      required: false
+      placeholder: ขนาด สี ปก ข้อกำหนดของแบรนด์...
+    - name: targetMarket
+      label: ตลาดเป้าหมาย
+      type: text
+      required: true
+    - name: budgetRange
+      label: ช่วงงบประมาณ
+      type: select
+      required: false
+      options:
+        - ต่ำกว่า 10,000 ดอลลาร์
+        - 10,000 ดอลลาร์ - 50,000 ดอลลาร์
+        - 50,000 ดอลลาร์ - 200,000 ดอลลาร์
+        - $200,000+
+        - เลือกที่จะไม่พูด
+    - name: deliveryTimeline
+      label: เส้นเวลาของโครงการ
+      type: select
+      required: true
+      options:
+        - ด่วน (ภายใน 30 days)
+        - มาตรฐาน (30-60 days)
+        - วางแผนไว้ (60-90 days)
+        - การวางแผนในอนาคต (90+ วัน)
+    - name: message
+      label: รายละเอียดโครงการและข้อกำหนด
+      type: textarea
+      required: false
+      placeholder: อธิบายโครงการของคุณและข้อกำหนดเฉพาะใด ๆ...
+cta:
+  title: ต้องการพูดคุยทางอีเมลหรือไม่?
+  subtitle: ส่งคำถามของคุณโดยตรงถึงทีมงานของเราที่ info@felizbay.com และเราจะตอบกลับภายใน 24 hours
+  actions:
+    - variant: primary
+      text: ส่งอีเมลถึงเราโดยตรง
+      href: mailto:info@felizbay.com
+

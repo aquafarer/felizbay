@@ -1,0 +1,291 @@
+hero_text:
+  tagline: Zatražite ponudu
+  title: Zatražite ponudu<br />za svoju narudžbu bazena
+  subtitle: Recite nam svoje zahtjeve i naš će vam tim odgovoriti s detaljnom ponudom u roku od 2 radna dana.
+steps2_process:
+  title: Kako to radi
+  subtitle: Četiri jednostavna koraka od upita do ponude.
+  items:
+    - title: 'Korak 1: Pošaljite svoje zahtjeve'
+      description: >-
+        Ispunite obrazac u nastavku s vrstom, veličinom i količinom bazena. Što više detalja navedete, točnija je vaša
+        ponuda.
+      icon: tabler:file-text
+    - title: '2. korak: pregledavamo i savjetujemo'
+      description: >-
+        Naš tim pregledava vaše zahtjeve i može vas kontaktirati radi pojašnjenja. Dajemo preporuke o veličinama, bojama
+        i dodacima.
+      icon: tabler:users
+    - title: '3. korak: primite svoju ponudu'
+      description: >-
+        Primit ćete detaljnu ponudu uključujući jediničnu cijenu, vrijeme isporuke, uvjete plaćanja i opcije dostave.
+        Obično unutar 48 hours.
+      icon: tabler:currency-dollar
+    - title: 'Korak 4: Narudžba i dostava'
+      description: Nakon prihvaćanja ponude, organiziramo proizvodnju i otpremu. Redovita ažuriranja tijekom cijelog procesa.
+      icon: tabler:truck-delivery
+content_form:
+  tagline: Obrazac ponude
+  title: Recite nam što vam je potrebno
+  subtitle: Sva polja sa * su obavezna.
+  fields:
+    - name: Vrsta bazena
+      type: select
+      options:
+        - Pravokutni Drop Stitch bazen
+        - Okrugli Drop Stitch bazen (plavi)
+        - Okrugli Drop Stitch bazen (sivo)
+        - Okrugli bazen s pokrivačem
+        - Prilagođeno OEM/ODM
+    - name: Veličina bazena
+      type: text
+      placeholder: npr. 4 m x 2.5 m x 1.2 m ili promjer 3 m
+    - name: Količina
+      type: text
+      placeholder: npr. 50 units
+    - name: Ciljano tržište
+      type: text
+      placeholder: npr. Europa, Sjeverna Amerika, Bliski istok
+    - name: Zemlja isporuke
+      type: text
+      placeholder: npr. Italija, UAE, USA, Australija
+    - name: Boja / završna obrada
+      type: select
+      options:
+        - Bez preferencija
+        - Plava
+        - Sivo
+        - Prilagođena boja
+    - name: Potreban omot
+      type: select
+      options:
+        - Da
+        - Ne
+        - Nisam sigurna
+    - name: Potrebna prilagodba
+      type: text
+      placeholder: npr. prilagođene boje, markiranje/logo, pakiranje, posebna oprema
+    - name: Vremenska crta
+      type: text
+      placeholder: npr. dostava unutar 90 days
+    - name: Dodatni zahtjevi
+      type: textarea
+      placeholder: Opišite svoju primjenu, tehničke specifikacije ili bilo koje posebne zahtjeve
+    - name: Specifikacija prijenosa
+      type: file
+      placeholder: Prenesite svoju specifikaciju, crtež ili referentni dokument (PDF, slike)
+    - name: Učitajte logotip / umjetničko djelo
+      type: file
+      placeholder: Učitajte svoj logotip ili umjetničko djelo za prilagođenu marku (AI, EPS, PNG)
+content_rfq_types:
+  tagline: 3-slojni RFQ sustav
+  title: Odaberite pravu<br />razinu upita
+  subtitle: Različite narudžbe zahtijevaju različite razine detalja. Odaberite obrazac koji odgovara vašoj fazi kupnje.
+  items:
+    - title: Brzi upit
+      description: 5-6 polja, 30 sekundi. Za prvi kontakt, opća pitanja ili dostupnost bazena. Odgovaramo unutar 24 hours.
+      icon: tabler:bolt
+    - title: Standardni RFQ
+      description: >-
+        8-10 polja, 2 m minuta. Za posebne skupne ponude s odabirom modela, količinom i zahtjevima za isporuku. Detaljna
+        ponuda unutar 48 hours.
+      icon: tabler:file-text
+    - title: Projekt RFQ
+      description: >-
+        10-14 polja, 5 m minuta. Za flote odmarališta, glamping projekte, maloprodajne programe ili OEM/ODM proizvodnju
+        koja zahtijeva prilagođenu konfiguraciju. Dodijeljen namjenski voditelj projekta.
+      icon: tabler:clipboard-list
+form_quick:
+  title: Brzi upit
+  subtitle: Brzi kontakt za opća pitanja i početne zahtjeve za informacijama.
+  fields:
+    - name: fullName
+      label: Puno ime
+      type: text
+      required: true
+      placeholder: Vaše puno ime
+    - name: businessEmail
+      label: E-mail
+      type: email
+      required: true
+      placeholder: you@example.com
+    - name: companyName
+      label: Naziv tvrtke (neobavezno)
+      type: text
+      required: false
+      placeholder: Vaše poduzeće
+    - name: buyerType
+      label: ja sam...
+      type: select
+      required: true
+      options:
+        - Obitelj / Individualni kupac
+        - Distributer / uvoznik
+        - Vlasnik robne marke / Privatna robna marka
+        - Hotel/Odmaralište/Glamping
+        - Trgovac na malo
+        - ostalo
+    - name: productInterest
+      label: Bazen interesa
+      type: multiselect
+      required: true
+      options:
+        - Pravokutni Drop Stitch bazen
+        - Okrugli Drop Stitch bazen (plavi)
+        - Okrugli Drop Stitch bazen (sivo)
+        - Bazen s pokrivačem
+        - OEM/ODM Prilagođeno
+    - name: message
+      label: što ti treba
+      type: textarea
+      required: false
+      placeholder: Kratak opis vaših zahtjeva...
+form_standard:
+  title: Standardni RFQ
+  subtitle: Zahtjev za detaljnu ponudu za određene bazene i količine.
+  fields:
+    - name: fullName
+      label: Puno ime
+      type: text
+      required: true
+    - name: businessEmail
+      label: E-mail
+      type: email
+      required: true
+    - name: companyName
+      label: Naziv tvrtke
+      type: text
+      required: false
+    - name: buyerType
+      label: Vrsta kupca
+      type: select
+      required: true
+      options:
+        - Obitelj / Individualni kupac
+        - Distributer / uvoznik
+        - Vlasnik robne marke / Privatna robna marka
+        - Hotel/Odmaralište/Glamping
+        - Trgovac na malo
+        - ostalo
+    - name: productModel
+      label: Model/vrsta bazena
+      type: text
+      required: true
+      placeholder: npr. pravokutni bazen, okrugli sivi bazen s poklopcem
+    - name: quantity
+      label: Procijenjena količina
+      type: text
+      required: true
+      placeholder: npr. 10-20 units
+    - name: targetMarket
+      label: Ciljano tržište/regija
+      type: text
+      required: true
+      placeholder: npr. EU, Sjeverna Amerika, Bliski istok
+    - name: deliveryTimeline
+      label: Željena dostava
+      type: select
+      required: true
+      options:
+        - Unutar 30 days
+        - 30-60 days
+        - 60-90 days
+        - Planiranje unaprijed (90+ dana)
+        - Samo istražujem
+    - name: message
+      label: Dodatni detalji
+      type: textarea
+      required: false
+form_project:
+  title: Projekt RFQ
+  subtitle: Sveobuhvatni projektni upit za odmaralište, maloprodaju ili OEM/ODM programe.
+  fields:
+    - name: fullName
+      label: Puno ime
+      type: text
+      required: true
+    - name: businessEmail
+      label: E-mail
+      type: email
+      required: true
+    - name: companyName
+      label: Naziv tvrtke
+      type: text
+      required: true
+    - name: buyerType
+      label: Vrsta kupca
+      type: select
+      required: true
+      options:
+        - Distributer / uvoznik
+        - Vlasnik robne marke / Privatna robna marka
+        - Hotel/Odmaralište/Glamping
+        - Maloprodajni lanac
+        - ostalo
+    - name: projectType
+      label: Vrsta projekta
+      type: select
+      required: true
+      options:
+        - Odmaralište/hotelski bazeni
+        - Glamping / Park za odmor
+        - Maloprodajni program
+        - Privatna oznaka / OEM
+        - Narudžba dionica trgovca
+        - ostalo
+    - name: poolTypes
+      label: Potrebne vrste bazena
+      type: multiselect
+      required: true
+      options:
+        - Pravokutni Drop Stitch bazeni
+        - Okrugli plavi bazeni
+        - Okrugli sivi bazeni
+        - Bazeni s pokrivačima
+        - Prilagođene veličine
+    - name: fleetSize
+      label: Raspon količine
+      type: text
+      required: true
+      placeholder: npr. 20-50 units tijekom 12 m mjeseci
+    - name: customRequirements
+      label: Potrebe prilagođene konfiguracije
+      type: textarea
+      required: false
+      placeholder: Veličine, boje, korice, zahtjevi za brendiranje...
+    - name: targetMarket
+      label: Ciljano tržište
+      type: text
+      required: true
+    - name: budgetRange
+      label: Raspon proračuna
+      type: select
+      required: false
+      options:
+        - Ispod 10.000 dolara
+        - 10.000 - 50.000 USD
+        - 50.000 - 200.000 USD
+        - 200 000 dolara +
+        - Radije ne reći
+    - name: deliveryTimeline
+      label: Vremenski okvir projekta
+      type: select
+      required: true
+      options:
+        - Hitno (unutar 30 days)
+        - Standardno (30-60 days)
+        - Planirano (60-90 days)
+        - Planiranje budućnosti (90+ dana)
+    - name: message
+      label: Pojedinosti i zahtjevi projekta
+      type: textarea
+      required: false
+      placeholder: Opišite svoj projekt i sve posebne zahtjeve...
+cta:
+  title: Radije razgovarati putem e-pošte?
+  subtitle: Pošaljite svoj upit izravno našem timu na info@felizbay.com, a mi ćemo odgovoriti u roku od 24 hours.
+  actions:
+    - variant: primary
+      text: Pošaljite nam e-poštu izravno
+      href: mailto:info@felizbay.com
+

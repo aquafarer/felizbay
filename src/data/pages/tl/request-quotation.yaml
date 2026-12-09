@@ -1,0 +1,299 @@
+hero_text:
+  tagline: Kumuha ng Quote
+  title: Humiling ng Sipi<br />para sa Iyong Pool Order
+  subtitle: >-
+    Sabihin sa amin ang tungkol sa iyong mga kinakailangan at tutugon ang aming team nang may detalyadong panipi sa loob
+    ng 2 araw ng negosyo.
+steps2_process:
+  title: Paano Ito Gumagana
+  subtitle: Apat na simpleng hakbang mula sa pagtatanong hanggang sa pagsipi.
+  items:
+    - title: 'Hakbang 1: Isumite ang Iyong Mga Kinakailangan'
+      description: >-
+        Punan ang form sa ibaba ng iyong uri ng pool, laki, at dami. Kung mas maraming detalye ang ibibigay mo, mas
+        tumpak ang iyong quotation.
+      icon: tabler:file-text
+    - title: 'Hakbang 2: Nagsusuri at Nagpapayo Kami'
+      description: >-
+        Sinusuri ng aming team ang iyong mga kinakailangan at maaaring makipag-ugnayan sa iyo para sa paglilinaw.
+        Nagbibigay kami ng mga rekomendasyon sa mga laki, kulay, at accessories.
+      icon: tabler:users
+    - title: 'Hakbang 3: Tanggapin ang Iyong Sipi'
+      description: >-
+        Makakatanggap ka ng detalyadong quotation kabilang ang pagpepresyo ng unit, oras ng pag-lead, mga tuntunin sa
+        pagbabayad, at mga opsyon sa pagpapadala. Karaniwan sa loob ng 48 hours.
+      icon: tabler:currency-dollar
+    - title: 'Hakbang 4: Pag-order at Paghahatid'
+      description: >-
+        Pagkatapos ng pagtanggap ng quote, inaayos namin ang produksyon at pagpapadala. Regular na mga update sa buong
+        proseso.
+      icon: tabler:truck-delivery
+content_form:
+  tagline: Form ng Sipi
+  title: Sabihin sa Amin Kung Ano ang Kailangan Mo
+  subtitle: Lahat ng mga field na may * ay kinakailangan.
+  fields:
+    - name: Uri ng Pool
+      type: select
+      options:
+        - Parihabang Drop Stitch Pool
+        - Round Drop Stitch Pool (Asul)
+        - Round Drop Stitch Pool (Grey)
+        - Round Pool na may Cover
+        - Custom na OEM/ODM
+    - name: Laki ng Pool
+      type: text
+      placeholder: hal. 4 m x 2.5 m x 1.2 m, o diameter 3 m
+    - name: Dami
+      type: text
+      placeholder: hal. 50 units
+    - name: Target Market
+      type: text
+      placeholder: hal. Europe, North America, Middle East
+    - name: Bansa ng Paghahatid
+      type: text
+      placeholder: hal. Italy, UAE, USA, Australia
+    - name: Kulay / Tapos
+      type: select
+      options:
+        - Walang Kagustuhan
+        - Asul
+        - Gray
+        - Custom na Kulay
+    - name: Kailangan ng Cover
+      type: select
+      options:
+        - Oo
+        - Hindi
+        - Hindi sigurado
+    - name: Kinakailangan ang Customization
+      type: text
+      placeholder: hal. mga custom na kulay, branding/logo, packaging, mga espesyal na kabit
+    - name: Timeline
+      type: text
+      placeholder: hal. paghahatid sa loob ng 90 days
+    - name: Mga Karagdagang Kinakailangan
+      type: textarea
+      placeholder: Ilarawan ang iyong aplikasyon, mga teknikal na detalye, o anumang mga espesyal na kinakailangan
+    - name: I-upload ang Detalye
+      type: file
+      placeholder: I-upload ang iyong spec sheet, drawing, o reference na dokumento (PDF, mga larawan)
+    - name: Mag-upload ng Logo / Artwork
+      type: file
+      placeholder: I-upload ang iyong logo o likhang sining para sa custom na pagba-brand (AI, EPS, PNG)
+content_rfq_types:
+  tagline: 3-Tier RFQ System
+  title: Piliin ang Tamang<br />Antas ng Pagtatanong
+  subtitle: >-
+    Ang iba't ibang mga order ay nangangailangan ng iba't ibang antas ng detalye. Piliin ang form na tumutugma sa iyong
+    yugto ng pagbili.
+  items:
+    - title: Mabilis na Pagtatanong
+      description: >-
+        5-6 na field, 30 segundo. Para sa paunang pakikipag-ugnayan, pangkalahatang mga katanungan, o pagkakaroon ng
+        pool. Tumutugon kami sa loob ng 24 hours.
+      icon: tabler:bolt
+    - title: Karaniwang RFQ
+      description: >-
+        8-10 field, 2 minutes. Para sa mga partikular na panipi sa pool na may pagpili ng modelo, dami, at mga
+        kinakailangan sa paghahatid. Detalyadong panipi sa loob ng 48 hours.
+      icon: tabler:file-text
+    - title: Proyekto RFQ
+      description: >-
+        10-14 na field, 5 minutes. Para sa mga resort fleet, glamping project, retail program, o OEM/ODM manufacturing
+        na nangangailangan ng custom na configuration. Nakatalagang manager ng proyekto.
+      icon: tabler:clipboard-list
+form_quick:
+  title: Mabilis na Pagtatanong
+  subtitle: Mabilis na pakikipag-ugnayan para sa mga pangkalahatang katanungan at mga paunang kahilingan sa impormasyon.
+  fields:
+    - name: fullName
+      label: Buong Pangalan
+      type: text
+      required: true
+      placeholder: Buong pangalan mo
+    - name: businessEmail
+      label: Email
+      type: email
+      required: true
+      placeholder: you@example.com
+    - name: companyName
+      label: Pangalan ng Kumpanya (opsyonal)
+      type: text
+      required: false
+      placeholder: Ang iyong kumpanya
+    - name: buyerType
+      label: Ako ay isang...
+      type: select
+      required: true
+      options:
+        - Pamilya / Indibidwal na Customer
+        - Distributor / Importer
+        - May-ari ng Brand / Pribadong Label
+        - Hotel / Resort / Glamping
+        - Nagtitingi
+        - Iba pa
+    - name: productInterest
+      label: Pool ng Interes
+      type: multiselect
+      required: true
+      options:
+        - Parihabang Drop Stitch Pool
+        - Round Drop Stitch Pool (Asul)
+        - Round Drop Stitch Pool (Grey)
+        - Pool na may Cover
+        - OEM/ODM Custom
+    - name: message
+      label: Ano ang kailangan mo?
+      type: textarea
+      required: false
+      placeholder: Maikling paglalarawan ng iyong mga kinakailangan...
+form_standard:
+  title: Karaniwang RFQ
+  subtitle: Detalyadong kahilingan sa panipi para sa mga partikular na pool at dami.
+  fields:
+    - name: fullName
+      label: Buong Pangalan
+      type: text
+      required: true
+    - name: businessEmail
+      label: Email
+      type: email
+      required: true
+    - name: companyName
+      label: Pangalan ng Kumpanya
+      type: text
+      required: false
+    - name: buyerType
+      label: Uri ng Mamimili
+      type: select
+      required: true
+      options:
+        - Pamilya / Indibidwal na Customer
+        - Distributor / Importer
+        - May-ari ng Brand / Pribadong Label
+        - Hotel / Resort / Glamping
+        - Nagtitingi
+        - Iba pa
+    - name: productModel
+      label: Modelo / Uri ng Pool
+      type: text
+      required: true
+      placeholder: hal., Parihabang pool, bilog na kulay abong pool na may takip
+    - name: quantity
+      label: Tinatayang Dami
+      type: text
+      required: true
+      placeholder: hal., 10-20 units
+    - name: targetMarket
+      label: Target Market / Rehiyon
+      type: text
+      required: true
+      placeholder: hal., EU, North America, Middle East
+    - name: deliveryTimeline
+      label: Ninanais na Paghahatid
+      type: select
+      required: true
+      options:
+        - Sa loob ng 30 days
+        - 30-60 days
+        - 60-90 days
+        - Pagpaplano nang maaga (90+ araw)
+        - Nagre-research lang
+    - name: message
+      label: Karagdagang Detalye
+      type: textarea
+      required: false
+form_project:
+  title: Proyekto RFQ
+  subtitle: Komprehensibong pagtatanong ng proyekto para sa mga programang resort, retail, o OEM/ODM.
+  fields:
+    - name: fullName
+      label: Buong Pangalan
+      type: text
+      required: true
+    - name: businessEmail
+      label: Email
+      type: email
+      required: true
+    - name: companyName
+      label: Pangalan ng Kumpanya
+      type: text
+      required: true
+    - name: buyerType
+      label: Uri ng Mamimili
+      type: select
+      required: true
+      options:
+        - Distributor / Importer
+        - May-ari ng Brand / Pribadong Label
+        - Hotel / Resort / Glamping
+        - Retail Chain
+        - Iba pa
+    - name: projectType
+      label: Uri ng Proyekto
+      type: select
+      required: true
+      options:
+        - Resort / Hotel Pool
+        - Glamping / Holiday Park
+        - Programa sa Pagtitingi
+        - Pribadong Label / OEM
+        - Order ng Stock ng Dealer
+        - Iba pa
+    - name: poolTypes
+      label: Mga Uri ng Pool Kinakailangan
+      type: multiselect
+      required: true
+      options:
+        - Parihabang Drop Stitch Mga Pool
+        - Round Blue Pools
+        - Round Grey Pool
+        - Mga pool na may mga takip
+        - Mga Custom na Laki
+    - name: fleetSize
+      label: Saklaw ng Dami
+      type: text
+      required: true
+      placeholder: hal., 20-50 units mahigit 12 months
+    - name: customRequirements
+      label: Mga Pangangailangan ng Custom na Configuration
+      type: textarea
+      required: false
+      placeholder: Mga sukat, kulay, takip, mga kinakailangan sa pagba-brand...
+    - name: targetMarket
+      label: Target Market
+      type: text
+      required: true
+    - name: budgetRange
+      label: Saklaw ng Badyet
+      type: select
+      required: false
+      options:
+        - Sa ilalim ng $10,000
+        - $10,000 - $50,000
+        - $50,000 - $200,000
+        - $200,000+
+        - Mas piniling hindi sabihin
+    - name: deliveryTimeline
+      label: Timeline ng Proyekto
+      type: select
+      required: true
+      options:
+        - Apurahan (sa loob ng 30 days)
+        - Karaniwan (30-60 days)
+        - Nakaplano (60-90 days)
+        - Pagpaplano sa hinaharap (90+ araw)
+    - name: message
+      label: Mga Detalye at Kinakailangan ng Proyekto
+      type: textarea
+      required: false
+      placeholder: Ilarawan ang iyong proyekto at anumang partikular na kinakailangan...
+cta:
+  title: Mas gustong talakayin sa pamamagitan ng email?
+  subtitle: Direktang ipadala ang iyong katanungan sa aming koponan sa info@felizbay.com at tutugon kami sa loob ng 24 hours.
+  actions:
+    - variant: primary
+      text: Direktang mag-email sa amin
+      href: mailto:info@felizbay.com
+

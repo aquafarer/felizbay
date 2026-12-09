@@ -1,0 +1,297 @@
+hero_text:
+  tagline: Obțineți o cotație
+  title: Solicitați o cotație<br />pentru comanda dvs. de grup
+  subtitle: >-
+    Spuneți-ne despre cerințele dvs. și echipa noastră vă va răspunde cu o ofertă detaliată în termen de 2 zile
+    lucrătoare.
+steps2_process:
+  title: Cum funcționează
+  subtitle: Patru pași simpli de la cerere la oferta.
+  items:
+    - title: 'Pasul 1: Trimiteți cerințele dvs'
+      description: >-
+        Completați formularul de mai jos cu tipul, dimensiunea și cantitatea dvs. de piscină. Cu cât oferiți mai multe
+        detalii, cu atât oferta dvs. este mai precisă.
+      icon: tabler:file-text
+    - title: 'Pasul 2: revizuim și consiliem'
+      description: >-
+        Echipa noastră vă examinează cerințele și vă poate contacta pentru clarificări. Oferim recomandări cu privire la
+        dimensiuni, culori și accesorii.
+      icon: tabler:users
+    - title: 'Pasul 3: Primiți cotația dvs'
+      description: >-
+        Primiți o ofertă detaliată, inclusiv prețul unitar, timpul de livrare, termenii de plată și opțiunile de
+        expediere. De obicei, în 48 hours.
+      icon: tabler:currency-dollar
+    - title: 'Pasul 4: Comandă și livrare'
+      description: După acceptarea ofertei, aranjam producția și livrarea. Actualizări regulate pe tot parcursul procesului.
+      icon: tabler:truck-delivery
+content_form:
+  tagline: Formular de cotație
+  title: Spune-ne de ce ai nevoie
+  subtitle: Toate câmpurile cu * sunt obligatorii.
+  fields:
+    - name: Tip bazin
+      type: select
+      options:
+        - Bazin dreptunghiular Drop Stitch
+        - Bazinul rundă Drop Stitch (albastru)
+        - Bazinul rundă Drop Stitch (gri)
+        - Piscina rotunda cu capac
+        - OEM/ODM personalizat
+    - name: Dimensiunea piscinei
+      type: text
+      placeholder: de ex. 4 m x 2.5 m x 1.2 m sau diametrul 3 m
+    - name: Cantitate
+      type: text
+      placeholder: de ex. 50 units
+    - name: Piața țintă
+      type: text
+      placeholder: de ex. Europa, America de Nord, Orientul Mijlociu
+    - name: Țara de livrare
+      type: text
+      placeholder: de ex. Italia, UAE, USA, Australia
+    - name: Culoare / Finisaj
+      type: select
+      options:
+        - Fără preferință
+        - Albastru
+        - Gri
+        - Culoare personalizată
+    - name: Acoperă necesară
+      type: select
+      options:
+        - Da
+        - Nu
+        - Nu sunt sigur
+    - name: Personalizare necesară
+      type: text
+      placeholder: de ex. culori personalizate, branding/logo, ambalare, accesorii speciale
+    - name: Cronologie
+      type: text
+      placeholder: de ex. livrare în termen de 90 days
+    - name: Cerințe suplimentare
+      type: textarea
+      placeholder: Descrieți aplicația dvs., specificațiile tehnice sau orice cerințe speciale
+    - name: Încărcați specificația
+      type: file
+      placeholder: Încărcați fișa de specificații, desenul sau documentul de referință (PDF, imagini)
+    - name: Încărcați sigla/opera de artă
+      type: file
+      placeholder: Încărcați sigla sau opera de artă pentru branding personalizat (AI, EPS, PNG)
+content_rfq_types:
+  tagline: Sistem RFQ pe 3 niveluri
+  title: Alegeți<br />nivelul de interogare corect
+  subtitle: >-
+    Comenzile diferite necesită niveluri diferite de detaliu. Selectați formularul care se potrivește cu etapa dvs. de
+    cumpărare.
+  items:
+    - title: Interogare rapidă
+      description: >-
+        5-6 câmpuri, 30 de secunde. Pentru contact inițial, întrebări generale sau disponibilitatea piscinei. Răspundem
+        în termen de 24 hours.
+      icon: tabler:bolt
+    - title: RFQ standard
+      description: >-
+        8-10 câmpuri, 2 mminute. Pentru oferte specifice pentru piscine cu selecția modelului, cantitatea și cerințele
+        de livrare. Ofertă detaliată în 48 hours.
+      icon: tabler:file-text
+    - title: RFQ proiect
+      description: >-
+        10-14 câmpuri, 5 minute. Pentru flote de stațiuni, proiecte de glamping, programe de vânzare cu amănuntul sau
+        producție OEM/ODM care necesită o configurație personalizată. Manager de proiect dedicat desemnat.
+      icon: tabler:clipboard-list
+form_quick:
+  title: Interogare rapidă
+  subtitle: Contact rapid pentru întrebări generale și solicitări de informații inițiale.
+  fields:
+    - name: fullName
+      label: Numele complet
+      type: text
+      required: true
+      placeholder: Numele tău complet
+    - name: businessEmail
+      label: E-mail
+      type: email
+      required: true
+      placeholder: you@example.com
+    - name: companyName
+      label: Numele companiei (opțional)
+      type: text
+      required: false
+      placeholder: Compania ta
+    - name: buyerType
+      label: eu sunt un...
+      type: select
+      required: true
+      options:
+        - Client familial/individual
+        - Distribuitor/Importator
+        - Proprietarul mărcii/Marcă privată
+        - Hotel / Resort / Glamping
+        - Comerciant cu amănuntul
+        - Alte
+    - name: productInterest
+      label: Fondul de interes
+      type: multiselect
+      required: true
+      options:
+        - Bazin dreptunghiular Drop Stitch
+        - Bazinul rundă Drop Stitch (albastru)
+        - Bazinul rundă Drop Stitch (gri)
+        - Piscina cu Acoperire
+        - OEM/{ODM Personalizat
+    - name: message
+      label: De ce ai nevoie?
+      type: textarea
+      required: false
+      placeholder: Scurtă descriere a cerințelor dumneavoastră...
+form_standard:
+  title: RFQ standard
+  subtitle: Cerere detaliată de cotație pentru anumite piscine și cantități.
+  fields:
+    - name: fullName
+      label: Numele complet
+      type: text
+      required: true
+    - name: businessEmail
+      label: E-mail
+      type: email
+      required: true
+    - name: companyName
+      label: Numele companiei
+      type: text
+      required: false
+    - name: buyerType
+      label: Tip de cumpărător
+      type: select
+      required: true
+      options:
+        - Client familial/individual
+        - Distribuitor/Importator
+        - Proprietarul mărcii/Marcă privată
+        - Hotel / Resort / Glamping
+        - Comerciant cu amănuntul
+        - Alte
+    - name: productModel
+      label: Model / Tip bazin
+      type: text
+      required: true
+      placeholder: de exemplu, piscină dreptunghiulară, piscină rotundă gri cu acoperire
+    - name: quantity
+      label: Cantitate estimată
+      type: text
+      required: true
+      placeholder: de ex., 10-20 units
+    - name: targetMarket
+      label: Piața țintă/Regiune
+      type: text
+      required: true
+      placeholder: de exemplu, UE, America de Nord, Orientul Mijlociu
+    - name: deliveryTimeline
+      label: Livrare dorită
+      type: select
+      required: true
+      options:
+        - În 30 days
+        - 30-60 days
+        - 60-90 days
+        - Planificare în avans (90+ zile)
+        - Doar cercetând
+    - name: message
+      label: Detalii suplimentare
+      type: textarea
+      required: false
+form_project:
+  title: RFQ proiect
+  subtitle: Cerere cuprinzătoare de proiecte pentru programe de stațiune, retail sau OEM/ODM.
+  fields:
+    - name: fullName
+      label: Numele complet
+      type: text
+      required: true
+    - name: businessEmail
+      label: E-mail
+      type: email
+      required: true
+    - name: companyName
+      label: Numele companiei
+      type: text
+      required: true
+    - name: buyerType
+      label: Tip de cumpărător
+      type: select
+      required: true
+      options:
+        - Distribuitor/Importator
+        - Proprietarul mărcii/Marcă privată
+        - Hotel / Resort / Glamping
+        - Lanț de vânzare cu amănuntul
+        - Alte
+    - name: projectType
+      label: Tip de proiect
+      type: select
+      required: true
+      options:
+        - Piscine din stațiune/hotel
+        - Glamping / Parc de vacanță
+        - Programul de vânzare cu amănuntul
+        - Etichetă privată / OEM
+        - Comanda stocului dealerului
+        - Alte
+    - name: poolTypes
+      label: Tipuri de piscine necesare
+      type: multiselect
+      required: true
+      options:
+        - Bazine dreptunghiulare Drop Stitch
+        - Piscine albastre rotunde
+        - Piscine rotunde gri
+        - Piscine cu Acoperire
+        - Dimensiuni personalizate
+    - name: fleetSize
+      label: Interval de cantitate
+      type: text
+      required: true
+      placeholder: de ex., 20-50 units peste 12 mluni
+    - name: customRequirements
+      label: Nevoi de configurare personalizată
+      type: textarea
+      required: false
+      placeholder: Dimensiuni, culori, coperți, cerințe de branding...
+    - name: targetMarket
+      label: Piața țintă
+      type: text
+      required: true
+    - name: budgetRange
+      label: Interval de buget
+      type: select
+      required: false
+      options:
+        - Sub 10.000 USD
+        - 10.000 USD - 50.000 USD
+        - 50.000 USD - 200.000 USD
+        - 200.000 USD+
+        - Prefer să nu spun
+    - name: deliveryTimeline
+      label: Cronologia proiectului
+      type: select
+      required: true
+      options:
+        - Urgent (în limita 30 days)
+        - Standard (30-60 days)
+        - Planificat (60-90 days)
+        - Planificare viitoare (90+ zile)
+    - name: message
+      label: Detalii și cerințe ale proiectului
+      type: textarea
+      required: false
+      placeholder: Descrieți proiectul dvs. și orice cerințe specifice...
+cta:
+  title: Preferiți să discutați prin e-mail?
+  subtitle: Trimiteți întrebarea dvs. direct echipei noastre la info@felizbay.com și vă vom răspunde în termen de 24 hours.
+  actions:
+    - variant: primary
+      text: Trimite-ne un e-mail direct
+      href: mailto:info@felizbay.com
+

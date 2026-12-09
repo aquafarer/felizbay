@@ -2,15 +2,24 @@
 // src/pages/[lang]/ and which are root-only (EN-only, no /{lang}/ variant).
 //
 // A route is LOCALIZED when it exists for every language under
-// src/pages/[lang]/: the home page, the 7 core stems (about/contact/...) and
-// the products tree (index + product slugs). /products/specs and
-// /products/compare are EN-only utility pages and stay root-only.
+// src/pages/[lang]/: the home page, the 8 core stems (about/contact/...), the
+// products tree (index + product slugs) and request-quotation. /products/specs
+// and /products/compare are EN-only utility pages and stay root-only.
 //
 // Root-only routes must NOT get hreflang alternates (Layout.astro) or
 // language-switcher links (Header.astro) — those would be dead URLs.
 // Keep this list in sync with the src/pages/[lang]/ route tree.
 
-const LOCALIZED_ROUTE_STEMS = new Set(['/about', '/contact', '/disclaimer', '/faq', '/privacy', '/search', '/terms']);
+const LOCALIZED_ROUTE_STEMS = new Set([
+  '/about',
+  '/contact',
+  '/disclaimer',
+  '/faq',
+  '/privacy',
+  '/request-quotation',
+  '/search',
+  '/terms',
+]);
 
 export function isLocalizedRoute(pathWithoutLang: string): boolean {
   let p = pathWithoutLang.split('?')[0].split('#')[0];

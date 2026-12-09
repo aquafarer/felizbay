@@ -61,10 +61,9 @@ const CATEGORY_LABELS: Record<string, string> = {
 };
 
 // Only these localized pages are actually routed under /{lang}/ (see
-// src/pages/[lang]/*.astro). YAML files like home.yaml / request-quotation.yaml
-// describe the root homepage and the root quotation page — emitting them as
-// /{lang}/home/ or /{lang}/request-quotation/ would create dead URLs.
-const ROUTED_LANG_PAGES = ['about', 'contact'];
+// src/pages/[lang]/*.astro). YAML files like home.yaml describe the root
+// homepage — emitting /{lang}/home/ would create dead URLs.
+const ROUTED_LANG_PAGES = ['about', 'contact', 'request-quotation'];
 
 // Root (English) YAML-backed pages that exist as real routes.
 const ROOT_PAGE_NAMES = ['about', 'contact', 'request-quotation'];

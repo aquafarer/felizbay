@@ -1,0 +1,289 @@
+hero_text:
+  tagline: Затражите понуду
+  title: Затражите понуду<br />за поруџбину у групи
+  subtitle: Реците нам о својим захтевима и наш тим ће одговорити са детаљном понудом у року од 2 радна дана.
+steps2_process:
+  title: Како то ради
+  subtitle: Четири једноставна корака од упита до понуде.
+  items:
+    - title: 'Корак 1: Пошаљите своје захтеве'
+      description: Попуните доњи образац са врстом, величином и количином базена. Што више детаља наведете, тачнија је ваша понуда.
+      icon: tabler:file-text
+    - title: 'Корак 2: Прегледавамо и саветујемо'
+      description: >-
+        Наш тим прегледа ваше захтеве и може да вас контактира ради појашњења. Дајемо препоруке о величинама, бојама и
+        додацима.
+      icon: tabler:users
+    - title: 'Корак 3: Примите понуду'
+      description: >-
+        Добијате детаљну понуду укључујући јединичну цену, време испоруке, услове плаћања и опције испоруке. Обично
+        унутар 48 hours.
+      icon: tabler:currency-dollar
+    - title: 'Корак 4: Наручивање и испорука'
+      description: Након прихватања понуде, организујемо производњу и испоруку. Редовна ажурирања током целог процеса.
+      icon: tabler:truck-delivery
+content_form:
+  tagline: Образац за понуду
+  title: Реците нам шта вам треба
+  subtitle: Сва поља са * су обавезна.
+  fields:
+    - name: Поол Типе
+      type: select
+      options:
+        - Правоугаони Drop Stitch базен
+        - Округли Drop Stitch базен (плави)
+        - Округли Drop Stitch базен (сива)
+        - Округли базен са поклопцем
+        - Прилагођено OEM/ODM
+    - name: Поол Сизе
+      type: text
+      placeholder: нпр. 4 m к 2.5 m к 1.2 m, или пречник 3 m
+    - name: Количина
+      type: text
+      placeholder: нпр. 50 units
+    - name: Циљно тржиште
+      type: text
+      placeholder: нпр. Европа, Северна Америка, Блиски исток
+    - name: Земља испоруке
+      type: text
+      placeholder: нпр. Италија, UAE, USA, Аустралија
+    - name: Боја / завршна обрада
+      type: select
+      options:
+        - Но Преференце
+        - Плава
+        - Греи
+        - Цустом Цолор
+    - name: Цовер Неедед
+      type: select
+      options:
+        - Да
+        - бр
+        - Нисам сигуран
+    - name: Потребно је прилагођавање
+      type: text
+      placeholder: нпр. прилагођене боје, брендирање/лого, паковање, специјална опрема
+    - name: Временска линија
+      type: text
+      placeholder: нпр. испорука у року од 90 days
+    - name: Додатни захтеви
+      type: textarea
+      placeholder: Опишите своју апликацију, техничке спецификације или било које посебне захтеве
+    - name: Уплоад Специфицатион
+      type: file
+      placeholder: Отпремите спецификацију, цртеж или референтни документ (PDF, слике)
+    - name: Отпремите логотип / уметничко дело
+      type: file
+      placeholder: Отпремите свој логотип или уметничко дело за прилагођено брендирање (АИ, EPS, PNG)
+content_rfq_types:
+  tagline: 3-слојни систем РФК
+  title: Изаберите прави{0}}ниво упита
+  subtitle: За различите поруџбине су потребни различити нивои детаља. Изаберите образац који одговара вашој фази куповине.
+  items:
+    - title: Куицк Инкуири
+      description: 5-6 поља, 30 секунди. За почетни контакт, општа питања или доступност базена. Одговарамо у року од 24 hours.
+      icon: tabler:bolt
+    - title: Стандард РФК
+      description: >-
+        8-10 поља, 2 mминута. За специфичне понуде групе са избором модела, количином и захтевима за испоруку. Детаљна
+        понуда унутар 48 hours.
+      icon: tabler:file-text
+    - title: Пројецт РФК
+      description: >-
+        10-14 поља, 5 mминута. За флоте одмаралишта, глампинг пројекте, малопродајне програме или производњу OEM/ODM
+        која захтева прилагођену конфигурацију. Додељен је наменски менаџер пројекта.
+      icon: tabler:clipboard-list
+form_quick:
+  title: Куицк Инкуири
+  subtitle: Брзи контакт за општа питања и почетне захтеве за информацијама.
+  fields:
+    - name: fullName
+      label: Пуно име
+      type: text
+      required: true
+      placeholder: Ваше пуно име
+    - name: businessEmail
+      label: Емаил
+      type: email
+      required: true
+      placeholder: you@example.com
+    - name: companyName
+      label: Назив компаније (опционо)
+      type: text
+      required: false
+      placeholder: Ваша компанија
+    - name: buyerType
+      label: ја сам...
+      type: select
+      required: true
+      options:
+        - Породица / Појединачни купац
+        - Дистрибутер / Увозник
+        - Власник бренда / приватна марка
+        - Хотел / Ресорт / Глампинг
+        - Продавац на мало
+        - Остало
+    - name: productInterest
+      label: Група интереса
+      type: multiselect
+      required: true
+      options:
+        - Правоугаони Drop Stitch базен
+        - Округли Drop Stitch базен (плави)
+        - Округли Drop Stitch базен (сива)
+        - Базен са поклопцем
+        - OEM/ODM Прилагођено
+    - name: message
+      label: шта ти треба?
+      type: textarea
+      required: false
+      placeholder: Кратак опис ваших захтева...
+form_standard:
+  title: Стандард РФК
+  subtitle: Детаљан захтев за понуду за одређене групе и количине.
+  fields:
+    - name: fullName
+      label: Пуно име
+      type: text
+      required: true
+    - name: businessEmail
+      label: Емаил
+      type: email
+      required: true
+    - name: companyName
+      label: Назив компаније
+      type: text
+      required: false
+    - name: buyerType
+      label: Буиер Типе
+      type: select
+      required: true
+      options:
+        - Породица / Појединачни купац
+        - Дистрибутер / Увозник
+        - Власник бренда / приватна марка
+        - Хотел / Ресорт / Глампинг
+        - Продавац на мало
+        - Остало
+    - name: productModel
+      label: Модел / Тип базена
+      type: text
+      required: true
+      placeholder: на пример, правоугаони базен, округли сиви базен са поклопцем
+    - name: quantity
+      label: Процењена количина
+      type: text
+      required: true
+      placeholder: нпр. 10-20 units
+    - name: targetMarket
+      label: Циљно тржиште / регион
+      type: text
+      required: true
+      placeholder: нпр. ЕУ, Северна Америка, Блиски исток
+    - name: deliveryTimeline
+      label: Жељена испорука
+      type: select
+      required: true
+      options:
+        - У року од 30 days
+        - 30-{0}}
+        - 60-{0}}
+        - Планирање унапред (90+ дана)
+        - Само истражујем
+    - name: message
+      label: Додатни детаљи
+      type: textarea
+      required: false
+form_project:
+  title: Пројецт РФК
+  subtitle: Свеобухватни пројектни упит за програме одмаралишта, малопродаје или OEM/ODM програме.
+  fields:
+    - name: fullName
+      label: Пуно име
+      type: text
+      required: true
+    - name: businessEmail
+      label: Емаил
+      type: email
+      required: true
+    - name: companyName
+      label: Назив компаније
+      type: text
+      required: true
+    - name: buyerType
+      label: Буиер Типе
+      type: select
+      required: true
+      options:
+        - Дистрибутер / Увозник
+        - Власник бренда / приватна марка
+        - Хотел / Ресорт / Глампинг
+        - Малопродајни ланац
+        - Остало
+    - name: projectType
+      label: Тип пројекта
+      type: select
+      required: true
+      options:
+        - Ресорт / хотелски базени
+        - Глампинг / Холидаи Парк
+        - Ретаил Програм
+        - Приватна марка / OEM
+        - Дилер Стоцк Ордер
+        - Остало
+    - name: poolTypes
+      label: Обавезни типови базена
+      type: multiselect
+      required: true
+      options:
+        - Правоугаони Drop Stitch базени
+        - Округли плави базени
+        - Округли сиви базени
+        - Базени са покривачима
+        - Прилагођене величине
+    - name: fleetSize
+      label: Распон количине
+      type: text
+      required: true
+      placeholder: нпр. 20-50 units преко 12 m месеци
+    - name: customRequirements
+      label: Потребе за прилагођеном конфигурацијом
+      type: textarea
+      required: false
+      placeholder: Величине, боје, корице, захтеви за брендирање...
+    - name: targetMarket
+      label: Циљно тржиште
+      type: text
+      required: true
+    - name: budgetRange
+      label: Распон буџета
+      type: select
+      required: false
+      options:
+        - Испод 10.000 долара
+        - 10.000 - 50.000 долара
+        - $50,000 - $200,000
+        - $200,000+
+        - Радије не кажем
+    - name: deliveryTimeline
+      label: Временска линија пројекта
+      type: select
+      required: true
+      options:
+        - Хитно (у року од 30 days)
+        - Стандардно (30-60 days)
+        - Планирано (60-{0}})
+        - Будуће планирање (90+ дана)
+    - name: message
+      label: Детаљи пројекта и захтеви
+      type: textarea
+      required: false
+      placeholder: Опишите свој пројекат и све специфичне захтеве...
+cta:
+  title: Желите да разговарате путем е-поште?
+  subtitle: Пошаљите упит директно нашем тиму на info@felizbay.com и ми ћемо одговорити у року од 24 hours.
+  actions:
+    - variant: primary
+      text: Пошаљите нам е-пошту директно
+      href: mailto:info@felizbay.com
+

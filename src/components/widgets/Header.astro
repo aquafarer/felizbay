@@ -11,6 +11,7 @@ import type { CallToAction } from '~/types';
 
 import { getLangFromUrl, removeLang, localizeUseCasePath } from '~/i18n/utils';
 import { localizeHref, entityForHref } from '~/i18n/routing';
+import { defaultLang } from '~/i18n/config';
 import langData from '~/data/site/languages.yaml';
 import { getUiForLang } from '~/i18n/generated/ui-all';
 import { NEWS_LOCALES } from '~/i18n/news-locales';
@@ -327,10 +328,16 @@ const languageDialogTitle = headerUi?.['header.language'] || 'Language';
         </button>
       </div>
       <ul class="pb-3 px-3 grid grid-cols-4 sm:grid-cols-5 gap-1 max-h-[65vh] overflow-y-auto">
-        {(isRootOnlyRoute ? langs.filter((l) => l.locale === currentLocale) : langs).map((l) => (
+        {langs.map((l) => (
           <li>
             <a
-              href={localizeUseCasePath(cleanPath, l.locale)}
+              href={
+                isRootOnlyRoute && l.locale !== currentLocale
+                  ? l.locale === defaultLang
+                    ? '/'
+                    : `/${l.locale}/`
+                  : localizeUseCasePath(cleanPath, l.locale)
+              }
               data-locale={l.locale}
               data-lang-code={l.code}
               data-lang-name={l.name}
@@ -396,8 +403,6 @@ const languageDialogTitle = headerUi?.['header.language'] || 'Language';
         if (!t) return;
         e.preventDefault();
         const locale = t.getAttribute('data-locale') || 'en';
-        const path = window.location.pathname;
-        const host = window.location.hostname;
 
         try {
           localStorage.setItem('locale', locale);
@@ -406,12 +411,13 @@ const languageDialogTitle = headerUi?.['header.language'] || 'Language';
         }
         document.cookie = 'x-user-locale=' + locale + '; path=/; max-age=31536000; SameSite=Lax';
 
-        // Path-based routing for all environments (no subdomain dependency)
-        const langMatch = path.match(/^\/[a-z]{2}(\/|$)/);
-        const newPath = langMatch
-          ? path.replace(/^\/[a-z]{2}(\/|$)/, '/' + locale + '$1')
-          : '/' + locale + (path === '/' ? '' : path);
-        window.location.href = window.location.protocol + '//' + host + newPath;
+        // Navigate via the anchor's prerendered href: it encodes the correct
+        // target per route class (locale swap on localized routes, EN-root
+        // strip, or the locale home on root-only routes). Recomputing the
+        // path from window.location.pathname blindly re-prefixes root-only
+        // routes (/support/ -> /en/support/) and 404s.
+        const href = t.getAttribute('href') || '/' + locale + '/';
+        window.location.href = window.location.protocol + '//' + window.location.hostname + href;
       });
     }
 

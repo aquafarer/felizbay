@@ -1,0 +1,295 @@
+hero_text:
+  tagline: Получете оферта
+  title: Поискайте оферта<br />за вашата поръчка на басейн
+  subtitle: Разкажете ни за вашите изисквания и нашият екип ще ви отговори с подробна оферта в рамките на 2 работни дни.
+steps2_process:
+  title: Как работи
+  subtitle: Четири прости стъпки от запитване до оферта.
+  items:
+    - title: 'Стъпка 1: Изпратете вашите изисквания'
+      description: >-
+        Попълнете формуляра по-долу с типа, размера и количеството на вашия басейн. Колкото повече подробности
+        предоставите, толкова по-точна е вашата оферта.
+      icon: tabler:file-text
+    - title: 'Стъпка 2: Ние преглеждаме и съветваме'
+      description: >-
+        Нашият екип преглежда вашите изисквания и може да се свърже с вас за уточнение. Даваме препоръки за размери,
+        цветове и аксесоари.
+      icon: tabler:users
+    - title: 'Стъпка 3: Получете вашата оферта'
+      description: >-
+        Получавате подробна оферта, включително единична цена, време за доставка, условия на плащане и опции за
+        доставка. Обикновено в рамките на 48 hours.
+      icon: tabler:currency-dollar
+    - title: 'Стъпка 4: Поръчка и доставка'
+      description: След приемане на офертата, ние организираме производството и доставката. Редовни актуализации през целия процес.
+      icon: tabler:truck-delivery
+content_form:
+  tagline: Формуляр за оферта
+  title: Кажете ни от какво се нуждаете
+  subtitle: Всички полета със * са задължителни.
+  fields:
+    - name: Тип басейн
+      type: select
+      options:
+        - Правоъгълен Drop Stitch басейн
+        - Кръгъл Drop Stitch басейн (син)
+        - Кръгъл Drop Stitch басейн (сив)
+        - Кръгъл басейн с покривало
+        - Персонализирано OEM/ODM
+    - name: Размер на басейна
+      type: text
+      placeholder: напр. 4 m x 2.5 m x 1.2 m или диаметър 3 m
+    - name: Количество
+      type: text
+      placeholder: напр. 50 units
+    - name: Целеви пазар
+      type: text
+      placeholder: напр. Европа, Северна Америка, Близък изток
+    - name: Държава на доставка
+      type: text
+      placeholder: напр. Италия, UAE, USA, Австралия
+    - name: Цвят/Покритие
+      type: select
+      options:
+        - Без предпочитание
+        - Синьо
+        - Сив
+        - Персонализиран цвят
+    - name: Необходимо е покритие
+      type: select
+      options:
+        - да
+        - не
+        - Не съм сигурен
+    - name: Изисква се персонализиране
+      type: text
+      placeholder: напр. персонализирани цветове, брандиране/лого, опаковка, специални фитинги
+    - name: Хронология
+      type: text
+      placeholder: напр. доставка в рамките на 90 days
+    - name: Допълнителни изисквания
+      type: textarea
+      placeholder: Опишете вашето приложение, технически спецификации или някакви специални изисквания
+    - name: Спецификация за качване
+      type: file
+      placeholder: Качете вашия спецификационен лист, чертеж или справочен документ (PDF, изображения)
+    - name: Качете лого / произведение на изкуството
+      type: file
+      placeholder: Качете вашето лого или произведение на изкуството за персонализирано брандиране (AI, EPS, PNG)
+content_rfq_types:
+  tagline: 3-степенна RFQ система
+  title: Изберете правилното<br />ниво на запитване
+  subtitle: >-
+    Различните поръчки изискват различни нива на детайлност. Изберете формуляра, който съответства на вашия етап на
+    покупка.
+  items:
+    - title: Бързо запитване
+      description: >-
+        5-6 полета, 30 секунди. За първоначален контакт, общи въпроси или наличност на басейн. Ние отговаряме в рамките
+        на 24 hours.
+      icon: tabler:bolt
+    - title: Стандартен RFQ
+      description: >-
+        8-10 полета, 2 m минути. За конкретни оферти за басейн с изисквания за избор на модел, количество и доставка.
+        Подробна оферта в рамките на 48 hours.
+      icon: tabler:file-text
+    - title: Проект RFQ
+      description: >-
+        10-14 полета, 5 m минути. За паркове от курорти, проекти за глемпинг, програми за търговия на дребно или OEM/ODM
+        производство, изискващо персонализирана конфигурация. Назначен е специален ръководител на проекта.
+      icon: tabler:clipboard-list
+form_quick:
+  title: Бързо запитване
+  subtitle: Бърз контакт за общи въпроси и първоначални заявки за информация.
+  fields:
+    - name: fullName
+      label: Пълно име
+      type: text
+      required: true
+      placeholder: Вашето пълно име
+    - name: businessEmail
+      label: Имейл
+      type: email
+      required: true
+      placeholder: you@example.com
+    - name: companyName
+      label: Име на фирмата (по избор)
+      type: text
+      required: false
+      placeholder: Вашата компания
+    - name: buyerType
+      label: аз съм...
+      type: select
+      required: true
+      options:
+        - Семеен/индивидуален клиент
+        - Дистрибутор/Вносител
+        - Собственик на марката / Частен етикет
+        - Хотел / Курорт / Глемпинг
+        - Търговец на дребно
+        - други
+    - name: productInterest
+      label: Пул от интереси
+      type: multiselect
+      required: true
+      options:
+        - Правоъгълен Drop Stitch басейн
+        - Кръгъл Drop Stitch басейн (син)
+        - Кръгъл Drop Stitch басейн (сив)
+        - Басейн с покривало
+        - OEM/ODM По избор
+    - name: message
+      label: какво ти трябва
+      type: textarea
+      required: false
+      placeholder: Кратко описание на вашите изисквания...
+form_standard:
+  title: Стандартен RFQ
+  subtitle: Подробна заявка за оферта за конкретни пулове и количества.
+  fields:
+    - name: fullName
+      label: Пълно име
+      type: text
+      required: true
+    - name: businessEmail
+      label: Имейл
+      type: email
+      required: true
+    - name: companyName
+      label: Име на компанията
+      type: text
+      required: false
+    - name: buyerType
+      label: Тип купувач
+      type: select
+      required: true
+      options:
+        - Семеен/индивидуален клиент
+        - Дистрибутор/Вносител
+        - Собственик на марката / Частен етикет
+        - Хотел / Курорт / Глемпинг
+        - Търговец на дребно
+        - други
+    - name: productModel
+      label: Басейн Модел / Тип
+      type: text
+      required: true
+      placeholder: напр. Правоъгълен басейн, кръгъл сив басейн с капак
+    - name: quantity
+      label: Очаквано количество
+      type: text
+      required: true
+      placeholder: напр. 10-20 units
+    - name: targetMarket
+      label: Целеви пазар/регион
+      type: text
+      required: true
+      placeholder: например ЕС, Северна Америка, Близкия изток
+    - name: deliveryTimeline
+      label: Желана доставка
+      type: select
+      required: true
+      options:
+        - В рамките на 30 days
+        - 30-60 days
+        - 60-90 days
+        - Планиране напред (90+ дни)
+        - Просто проучвам
+    - name: message
+      label: Допълнителни подробности
+      type: textarea
+      required: false
+form_project:
+  title: Проект RFQ
+  subtitle: Изчерпателно запитване за проекти за курорти, програми за търговия на дребно или OEM/ODM програми.
+  fields:
+    - name: fullName
+      label: Пълно име
+      type: text
+      required: true
+    - name: businessEmail
+      label: Имейл
+      type: email
+      required: true
+    - name: companyName
+      label: Име на компанията
+      type: text
+      required: true
+    - name: buyerType
+      label: Тип купувач
+      type: select
+      required: true
+      options:
+        - Дистрибутор/Вносител
+        - Собственик на марката / Частен етикет
+        - Хотел / Курорт / Глемпинг
+        - Търговска верига
+        - други
+    - name: projectType
+      label: Тип проект
+      type: select
+      required: true
+      options:
+        - Курорт / хотелски басейни
+        - Глемпинг / ваканционен парк
+        - Програма за търговия на дребно
+        - Частен етикет / OEM
+        - Поръчка на склад на дилър
+        - други
+    - name: poolTypes
+      label: Задължителни типове басейни
+      type: multiselect
+      required: true
+      options:
+        - Правоъгълни Drop Stitch басейни
+        - Кръгли сини басейни
+        - Кръгли сиви басейни
+        - Басейни с капаци
+        - Персонализирани размери
+    - name: fleetSize
+      label: Количествен диапазон
+      type: text
+      required: true
+      placeholder: напр. 20-50 units над 12 mмесеца
+    - name: customRequirements
+      label: Нужди от персонализирана конфигурация
+      type: textarea
+      required: false
+      placeholder: Размери, цветове, корици, изисквания за брандиране...
+    - name: targetMarket
+      label: Целеви пазар
+      type: text
+      required: true
+    - name: budgetRange
+      label: Бюджетен диапазон
+      type: select
+      required: false
+      options:
+        - Под $10 000
+        - $10 000 - $50 000
+        - $50 000 - $200 000
+        - $200 000+
+        - Предпочитам да не казвам
+    - name: deliveryTimeline
+      label: График на проекта
+      type: select
+      required: true
+      options:
+        - Спешно (в рамките на 30 days)
+        - Стандартен (30-60 days)
+        - Планирано (60-90 days)
+        - Бъдещо планиране (90+ дни)
+    - name: message
+      label: Подробности и изисквания за проекта
+      type: textarea
+      required: false
+      placeholder: Опишете вашия проект и всякакви специфични изисквания...
+cta:
+  title: Предпочитате да обсъждате по имейл?
+  subtitle: Изпратете вашето запитване директно до нашия екип на info@felizbay.com и ние ще ви отговорим в рамките на 24 hours.
+  actions:
+    - variant: primary
+      text: Пишете ни директно
+      href: mailto:info@felizbay.com
+
