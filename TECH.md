@@ -2725,6 +2725,23 @@ image-dimensions 注册表随构建重生成（52→54：+logo-head.webp/+og-def
 
 ---
 
+### 19.43 运营/生产商二次更名：QINGDAO VATRAD GROUP CO.,LTD → AQUAFARER SPORTS FACTORY + 页脚统一 (2026-12-09)
+
+**需求**（业主）：运营方与生产商统一为 **AQUAFARER SPORTS FACTORY**；页脚底部行改为 `by AQUAFARER SPORTS FACTORY. © 2026 AQUAFARER SPORTS FACTORY.`。地址（NO.40 Yantai Road, Laixi, Qingdao 266600, China）、品牌 Felizbay、城市事实（FOB Qingdao 等）不变。
+
+**盘点**：`VATRAD` 共 165 文件/532 处（src/workers/public，不含 TECH.md 历史）。全部为拉丁原文嵌入 37 语言句子（无音译变体），分布：i18n-config ×111（`home.tldr.summary`/`nav.footNote`/`footer.designedOperated` ×37）、faq.l10n.json ×72、[lang]/contact.astro hqTitle ×37、terms/privacy legal ×111、about 页+YAML ×76、facts.json ×3（legalName/description/legalEntity）、geo/entity.json ×2、ai-worker SYSTEM_PROMPT ×1、navigation.yaml/Footer.astro/schema-graph 注释等。`src/data/site/i18n-config.json` 是源，`public/data/i18n-config.json`（ASSET_BASE 改写后 688KB）与 `public/.well-known/entity.json` 由 build 再生（generate-data-json.mjs L47-56 / generate-geo-files.ts L248-254）。
+
+**页脚链路**：navigation.yaml `footer.footNote` → navigation.ts `footerData.footNote` → Footer.astro navTextMap（EN 原文→`nav.footNote` 键）→ getUiForLang 按语言渲染；`{year}` 占位符由 Footer L113 替换为当前年份。新文案 `by AQUAFARER SPORTS FACTORY. © {year} AQUAFARER SPORTS FACTORY.` → 今日渲染即业主要的 `© 2026`，跨年自动前进；37 语言统一同文（品牌署名行不翻译）。ja 等 locale 无 `nav.footNote` 键属预存缺口（t() 回退 EN 原文=同文案，渲染一致；且 ja 本身在 REMOVED_LOCALES 不出页）。
+
+**执行**（`aquafarer-rebrand.mjs` 主批 + `aquafarer-fixup.mjs` 两轮）：① 先整体替换页脚全句（navigation.yaml + Footer.astro navTextMap 键）与 37 个 `nav.footNote` 值（`("nav\.footNote": ")[^"]*` 值正则）② 再泛替换 `/QINGDAO VATRAD GROUP CO\.,LTD/` → `AQUAFARER SPORTS FACTORY` ③ fixup 覆盖两类残留：privacy ×11 **跨行断名**（`QINGDAO VATRAD
+GROUP CO.,LTD` 等任意空白断点，通用正则 `/QINGDAO[ \t\r\n]+VATRAD[ \t\r\n]+GROUP[ \t\r\n]*CO\.,[ \t\r\n]*LTD/`——§19.38 同类坑复发）+ destructive-testing 混大小写 `Qingdao Vatrad Group` ×1。164 文件 +415/−420；prettier --write 83 文件归一（astro 长行重排）；mojibake 零（脚本内置前后对照，xlsx 二进制误报已排除）。
+
+**验证**：build EXIT=0 全绿（validate-dist PASS、audit-links 0/0/0）；dist 932 文件 **VATRAD=0**、AQUAFARER SPORTS FACTORY ×3533、18 关键页（含 8 语言首页+contact/about/terms/privacy）新名+页脚行全中（ja/index.html 不存在属 REMOVED_LOCALES 预期）；`public/data/i18n-config.json`（148 处）与 `.well-known/entity.json`（2 处）再生干净；`npm run check` EXIT=0 零错误。生产侧验证因 CF WAF 对本机 IP 403 全域封锁暂缓（robots/静态资源同封，业主当日曾在后台操作，见下）。
+
+**附带发现——CF WAF 封锁本机 IP（待业主核查）**：2026-12-09 起 `felizbay.com` 全域（含 robots.txt/静态资源）对本机返回 403 "Attention Required!"（Cloudflare WAF block 页），当日早些时候同 IP 验证脚本尚正常。可能原因：① 高频验证脚本触发频控/IP 信誉自动封锁 ② 业主关闭邮箱混淆时顺手开启了 Bot Fight Mode/安全等级提升/WAF 自定义规则。**风险**：若规则过激会误伤 AI 爬虫（GPTBot 等虽在 CF verified bots 白名单，自定义规则未必豁免），损害 AI 可见性策略。请业主查 CF Dashboard → Security → Events 封锁日志，确认规则只封可疑流量。
+
+---
+
 ## 20. 业务交接：询盘回访模板与待解锁清单 (2026-11-14)
 
 本章为业务侧（销售/管理员）提供两份可直接使用的材料：**询盘回访邮件模板**（配合 `/keystatic/contact-submissions` 使用）与**待解锁数据项的实施方案映射**。技术侧红线：所有未发布数据（蓝/灰零售 SKU 尺寸、灰款溢价原因、加热器兼容清单、B2B 产能）**一律不得在回访中口头补造**，按模板的边界话术处理。

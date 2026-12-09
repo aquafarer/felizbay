@@ -69,7 +69,7 @@ export function organizationNode() {
     },
 
     // ManufacturingBusiness 的生产地点：青岛总部 + 青岛工厂生产。
-    // address 是法律实体（QINGDAO VATRAD GROUP CO.,LTD）的注册地址，
+    // address 是法律实体（AQUAFARER SPORTS FACTORY）的注册地址，
     // location 单独声明中国生产基地，两个实体不再混在一处。
     location: {
       '@type': 'Place',
