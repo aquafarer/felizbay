@@ -2742,6 +2742,18 @@ GROUP CO.,LTD` 等任意空白断点，通用正则 `/QINGDAO[ \t\r\n]+VATRAD[ \
 
 ---
 
+### 19.44 页脚前段文案：by 行 → "Premium Drop Stitch Inflatable Pools Manufacturer" (2026-12-09)
+
+**变更**（业主）：页脚底部行 `by AQUAFARER SPORTS FACTORY. © {year} AQUAFARER SPORTS FACTORY.` 前段改为产品定位语——新行 `Premium Drop Stitch Inflatable Pools Manufacturer. © {year} AQUAFARER SPORTS FACTORY.`（© 段公司名保留，37 语言统一同文，`{year}` 渲染 2026 自动前进）。
+
+**执行**（`footer-manufacturer.mjs` 精确串替换）：navigation.yaml `footer.footNote`、Footer.astro navTextMap 键、src+public 两份 i18n-config `nav.footNote` ×37——共 76 处（1+1+37+37）。
+
+**验证**：build EXIT=0（validate-dist/audit-links PASS）；dist 8 页抽样页脚新行全中；about 页残留 `by AQUAFARER SPORTS FACTORY` 4 处经核均为正文/meta 合法句子（"brand designed and operated by ..."，facts.json description 来源），非页脚。
+
+**中国区域封锁确认**（业主 2026-12-09 告知，解释 §19.43 本机 403→超时）：felizbay.com 屏蔽中国地区访问（CF 区域级规则）。本机直连验证脚本今后不可用，生产验证走 webfetch（境外 IP）抽查 + CI SEO gate（GitHub Actions 跑 prod-smoke 72 断言）；GPTBot 等 AI 爬虫为美国 IP 不受影响；业主国内访问需 VPN。
+
+---
+
 ## 20. 业务交接：询盘回访模板与待解锁清单 (2026-11-14)
 
 本章为业务侧（销售/管理员）提供两份可直接使用的材料：**询盘回访邮件模板**（配合 `/keystatic/contact-submissions` 使用）与**待解锁数据项的实施方案映射**。技术侧红线：所有未发布数据（蓝/灰零售 SKU 尺寸、灰款溢价原因、加热器兼容清单、B2B 产能）**一律不得在回访中口头补造**，按模板的边界话术处理。
