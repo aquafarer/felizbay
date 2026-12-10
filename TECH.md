@@ -2778,6 +2778,26 @@ GROUP CO.,LTD` 等任意空白断点，通用正则 `/QINGDAO[ \t\r\n]+VATRAD[ \
 
 ---
 
+### 19.46 Pool Ideas 全量本地化（15 场景页 + 14 篇深读 MD ×36 语言）(2026-12-10)
+
+**背景**：§19.45 遗留清单中导航曝光最高的英文专属页族。pool-ideas 是数据驱动页（`src/data/pool-ideas.ts` 15 场景 + `src/data/pool-idea-detail/*.md` 14 篇深读 MD），具备完整本地化条件。
+
+**实现**：
+
+- **消费层** `src/lib/pool-ideas-l10n.ts`（新）：读 `src/data/pool-ideas.l10n.json`（lang → { EN 原文 → 译文 }，flat dict，faq.l10n.json 同模式）——`localizePoolIdea`（文本字段替换，slug/series id/relatedGuides 不动）、`tPoolIdea`（页面外壳字符串）、`getPoolIdeasForLang`/`findPoolIdeaForLang`。缺失键 EN fallback。
+- **新路由**：`[lang]/pool-ideas/index.astro`（37 语言）+ `[lang]/pool-ideas/[slug].astro`（37×15=555 路径）。详情页深读 MD 走新 content collection `pool-idea-detail-l10n`（glob `src/data/pool-idea-detail-l10n/**\/*.md`，entry id = `{lang}/{slug}`），`getEntry` l10n 优先、EN 源合集 fallback；`localizeHref` 本地化 products 链接；guides/find-your-pool 保持根链接（后续增量）。
+- **白名单**：`root-only.ts` 加 `/pool-ideas` 子树（`p === '/pool-ideas' || startsWith('/pool-ideas/')`）+ `routing.ts` LOCALIZED_ROUTES 加 `/pool-ideas` → Layout hreflang（38 alternates/页）、Header/Footer nav、语言弹窗（/de/pool-ideas/ 弹窗 → /fr/pool-ideas/ 等）自动生效。
+- **[lang] 首页联动**：hero 轮播、场景卡、"All Pool Ideas" 卡链接改为 `/{lang}/pool-ideas/…`；use_cases 卡片 `card.href`、evidence `cta_href`、compare 表 `row.href` 统一过 `localizeHref`（home.yaml 数据驱动区此前渲染 EN 根链接，已修——/de/ 首页残留 EN-root pool-ideas href 从 5 处降到 0）。
+- **geo 联动**：`generate-geo-files.ts` 每语言追加 `/{lang}/pool-ideas/` 行（译名取 l10n dict）。
+- **翻译管线** `scripts/translate-pool-ideas.ts`（新，`npx tsx` 运行）：三源收集——结构化字段（248 串）+ 页面外壳（31+6 串）+ MD 深读（569 段：frontmatter/正文行/表格单元格，表格按"含 3 连字母且非对齐行"判定可译单元格，型号代码 `S2005`/`SR230815` 等占位保护）。输出 l10n.json（2.16MB）+ 504 个 `{lang}/{slug}.md`。Google 批量端点 + single/MyMemory 降级；缓存 `.cache/pool-ideas-cache.json`。**结果**：847 段 ×36 语言全部完成（1368 次 API 调用，0 失败）；增量重跑幂等（补系列名 6 串仅 36 次调用）。
+- **数字+单位保护副作用**（同 §19.45 既定取舍）："2,000 liters/1.000 bis 2,000 liters" 等单位词在译文保留英文，防数值被翻译引擎改写；德语 "1.000 bis" 与保护串 "2,000 liters" 千分位格式混排，可读性可接受。
+
+**验证**：`npm run check` 0 errors（astro check 4 hints 既有）；build EXIT=0——1338 页（+~590）、validate-dist PASS（1284 sitemap URLs）、audit-links PASS（0 断链/断 hreflang/JSON-LD fail）、fold-canonical folded=17 与基线持平（36/36 非 EN pool-ideas 页 self-canonical，语言检测全过）；/de/pool-ideas/ self-canonical + 38 hreflang + x-default→根；/de/ 详情页德语 MD 正文渲染正常；ar 页 `dir="rtl"`；/de/ 首页残留 EN-root pool-ideas href 0；dist 592 个 pool-ideas 语言页字节级 mojibake 0；l10n.json/MD 文件 U+FFFD 零。
+
+**仍为 root-only（后续增量）**：for-businesses 族 ×7、guides ×36+采购指南、support、returns-and-warranty、products/specs、products/compare、find-your-pool（交互选池器 1354 行）、best-drop-stitch、user-manual。pool-ideas 页内 "Guides & Care" 推荐区链接仍指根 guides（200，EN 内容）。
+
+---
+
 ## 20. 业务交接：询盘回访模板与待解锁清单 (2026-11-14)
 
 本章为业务侧（销售/管理员）提供两份可直接使用的材料：**询盘回访邮件模板**（配合 `/keystatic/contact-submissions` 使用）与**待解锁数据项的实施方案映射**。技术侧红线：所有未发布数据（蓝/灰零售 SKU 尺寸、灰款溢价原因、加热器兼容清单、B2B 产能）**一律不得在回访中口头补造**，按模板的边界话术处理。

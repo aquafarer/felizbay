@@ -7,6 +7,7 @@ import Features2 from '~/components/widgets/Features2.astro';
 import Steps2 from '~/components/widgets/Steps2.astro';
 import FAQs from '~/components/widgets/FAQs.astro';
 import CallToAction from '~/components/widgets/CallToAction.astro';
+import { localizeHref } from '~/i18n/routing';
 import ProductCard from '~/components/widgets/ProductCard.astro';
 import Icon from '~/components/ui/Icon.astro';
 import JsonLd from '~/components/common/JsonLd.astro';
@@ -104,7 +105,7 @@ const heroSlides = scenarioCards.map(({ idea, card }) => ({
   alt: card.alt,
   title: card.title,
   kicker: customerTypes.idea_kicker || 'Pool Idea',
-  href: `/pool-ideas/${idea.slug}/`,
+  href: lang === 'en' ? `/pool-ideas/${idea.slug}/` : `/${lang}/pool-ideas/${idea.slug}/`,
 }));
 
 const evidenceItems = (evidence.items ?? []).map(
@@ -112,7 +113,9 @@ const evidenceItems = (evidence.items ?? []).map(
     title: item.title,
     description: item.description,
     icon: item.icon,
-    callToAction: item.cta ? { text: item.cta, href: item.cta_href, icon: 'tabler:arrow-right' } : undefined,
+    callToAction: item.cta
+      ? { text: item.cta, href: localizeHref(item.cta_href, lang), icon: 'tabler:arrow-right' }
+      : undefined,
   })
 );
 
@@ -180,7 +183,7 @@ const metadata = {
             pills: string[];
           }) => (
             <article class="flex flex-col rounded-2xl overflow-hidden border border-gray-100 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm hover:shadow-lg transition-shadow">
-              <a href={card.href} class="group block overflow-hidden">
+              <a href={localizeHref(card.href, lang)} class="group block overflow-hidden">
                 <img
                   src={card.image}
                   alt={card.alt}
@@ -193,7 +196,7 @@ const metadata = {
               </a>
               <div class="flex flex-1 flex-col p-5">
                 <h3 class="text-lg font-semibold text-gray-900 dark:text-slate-100">
-                  <a href={card.href} class="hover:underline">
+                  <a href={localizeHref(card.href, lang)} class="hover:underline">
                     {card.title}
                   </a>
                 </h3>
@@ -260,7 +263,7 @@ const metadata = {
               (row: { collection: string; sizes: string; best_for: string; href: string }) => (
                 <tr class="border-t border-gray-100 dark:border-slate-700">
                   <td class="px-4 py-3">
-                    <a class="font-medium text-primary hover:underline" href={row.href}>
+                    <a class="font-medium text-primary hover:underline" href={localizeHref(row.href, lang)}>
                       {row.collection}
                     </a>
                   </td>
@@ -303,7 +306,7 @@ const metadata = {
     <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
       {scenarioCards.map(({ idea, card }) => (
         <a
-          href={`/pool-ideas/${idea.slug}/`}
+          href={lang === 'en' ? `/pool-ideas/${idea.slug}/` : `/${lang}/pool-ideas/${idea.slug}/`}
           class="group block rounded-2xl overflow-hidden border border-gray-100 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm hover:shadow-lg transition-shadow"
         >
           <div class="overflow-hidden">
@@ -328,7 +331,7 @@ const metadata = {
         </a>
       ))}
       <a
-        href="/pool-ideas/"
+        href={lang === 'en' ? '/pool-ideas/' : `/${lang}/pool-ideas/`}
         class="group flex flex-col items-center justify-center text-center p-6 rounded-2xl bg-gray-900 dark:bg-slate-800 text-white hover:bg-gray-800 dark:hover:bg-slate-700 transition-colors"
       >
         <Icon name="tabler:pool" class="w-8 h-8 mb-3" />

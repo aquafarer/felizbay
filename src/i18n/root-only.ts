@@ -3,8 +3,9 @@
 //
 // A route is LOCALIZED when it exists for every language under
 // src/pages/[lang]/: the home page, the 8 core stems (about/contact/...), the
-// products tree (index + product slugs) and request-quotation. /products/specs
-// and /products/compare are EN-only utility pages and stay root-only.
+// products tree (index + product slugs), request-quotation, and the pool-ideas
+// tree (index + scenario slugs, §19.46). /products/specs and
+// /products/compare are EN-only utility pages and stay root-only.
 //
 // Root-only routes must NOT get hreflang alternates (Layout.astro) or
 // language-switcher links (Header.astro) — those would be dead URLs.
@@ -30,6 +31,7 @@ export function isLocalizedRoute(pathWithoutLang: string): boolean {
   if (p.startsWith('/products/')) {
     return p !== '/products/specs' && p !== '/products/compare';
   }
+  if (p === '/pool-ideas' || p.startsWith('/pool-ideas/')) return true;
   return false;
 }
 

@@ -5,6 +5,7 @@ import { products } from '../src/data/products';
 import { productTexts } from '../src/data/product-texts';
 import { guides } from '../src/data/guides';
 import { POOL_IDEAS } from '../src/data/pool-ideas';
+import poolIdeasL10n from '../src/data/pool-ideas.l10n.json';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const PUBLIC = path.join(ROOT, 'public');
@@ -145,6 +146,12 @@ function getPageUrls(): string[] {
       const title = extractPageTitle(fs.readFileSync(yamlPath, 'utf8'));
       urls.push(pageLine(`${SITE_URL}/${lang}/${name}/`, title));
     }
+    // Localized pool-ideas index (§19.46) — detail slugs are discoverable
+    // from the index; translated titles come from the l10n dictionary.
+    const dict = (poolIdeasL10n as Record<string, Record<string, string>>)[lang] ?? {};
+    urls.push(
+      pageLine(`${SITE_URL}/${lang}/pool-ideas/`, dict['Pool Ideas & Inspiration'] ?? 'Pool Ideas & Inspiration')
+    );
   }
 
   return urls;
