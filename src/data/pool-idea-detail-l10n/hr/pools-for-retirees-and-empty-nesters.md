@@ -52,4 +52,4 @@ Nikada nije potrebno držanje kante:
 
 ## 6. Pretvorite vrt utočište
 
-Postavljanje obavlja jedna osoba, 15–30 minute posao s uključenom električnom pumpom ([vodič za postavljanje](/guides/inflatable-pool-setup/)) — napuhavanje za sezonu, namakanje dnevno, zatim sklapanje za zimu. Pregledajte [trgovinu](/products/) za gore navedene veličine ili pustite [Pronađi svoj bazen](/find-your-pool/) da suzi raspon u tri pitanja.
+Postavljanje obavlja jedna osoba, 15–30 minuta posao s uključenom električnom pumpom ([vodič za postavljanje](/guides/inflatable-pool-setup/)) — napuhavanje za sezonu, namakanje dnevno, zatim sklapanje za zimu. Pregledajte [trgovinu](/products/) za gore navedene veličine ili pustite [Pronađi svoj bazen](/find-your-pool/) da suzi raspon u tri pitanja.

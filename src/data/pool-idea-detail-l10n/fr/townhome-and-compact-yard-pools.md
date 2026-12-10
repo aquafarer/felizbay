@@ -34,7 +34,7 @@ En déversant plusieurs centaines de litres vers une clôture commune, les voisi
 
 - **Utilisez la vanne de vidange, pas un basculement.** La vanne compatible avec les tuyaux libère l'eau selon un débit contrôlé que vous pouvez acheminer.
 - ** Dirigez l'eau vers des points approuvés ** : un égout pluvial, un nettoyage ou distribuée dans vos propres plates-bandes.
-- **Arrêtez le traitement chimique 48–72 hours avant une vidange** si l'eau se dirige vers les zones de plantation.
+- **Arrêtez le traitement chimique 48–72 heures avant une vidange** si l'eau se dirige vers les zones de plantation.
 - **Drainez progressivement** si votre cour se draine lentement ; l'accumulation contre les murs mitoyens provoque des dégâts et des disputes.
 
 ## 5. Règles de confidentialité, de bruit et HOA
@@ -46,6 +46,6 @@ En déversant plusieurs centaines de litres vers une clôture commune, les voisi
 
 ## 6. La routine du chantier compact
 
-Les petits volumes sont un avantage : des remplissages plus rapides, des produits chimiques moins chers, des vidanges plus rapides. Un rythme hebdomadaire d'écumage, une vérification des tablettes et un fonctionnement de la pompe à filtre permettent de garder l'eau fraîche en quelques minutes par jour. Le [guide d'entretien](/guides/inflatable-pool-maintenance/) présente la routine complète et le [guide d'installation](/guides/inflatable-pool-setup/) décrit l'installation en 15 – 30 minute avec la pompe électrique incluse.
+Les petits volumes sont un avantage : des remplissages plus rapides, des produits chimiques moins chers, des vidanges plus rapides. Un rythme hebdomadaire d'écumage, une vérification des tablettes et un fonctionnement de la pompe à filtre permettent de garder l'eau fraîche en quelques minutes par jour. Le [guide d'entretien](/guides/inflatable-pool-maintenance/) présente la routine complète et le [guide d'installation](/guides/inflatable-pool-setup/) décrit l'installation en 15 – 30 minutes avec la pompe électrique incluse.
 
 Découvrez le peu d'espace dont une vraie piscine a besoin : parcourez la [boutique](/products/) ou répondez à trois questions dans [Trouver votre piscine](/find-your-pool/).

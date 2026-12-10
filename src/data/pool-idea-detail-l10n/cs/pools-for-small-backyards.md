@@ -37,10 +37,10 @@ Malý sklon může v naplněném bazénu způsobit velké problémy.
 
 Voda je extrémně těžká a výpočet celkové hmotnosti je životně důležitý pro bezpečnost, zejména při instalaci na dřevěné paluby nebo dlážděné terasy.
 
-**Hmotnostní rovnice:** 1 liter vody = 1 kilogram (1 galon ≈ 8,34 libry)
+**Hmotnostní rovnice:** 1 litr vody = 1 kilogram (1 galon ≈ 8,34 libry)
 
 - **Příklad výpočtu:**
-  - Kompaktní bazén obsahující 1,500 liters (396 galonů) vody váží **1,500 kg (3 300 liber)** jen ve vodě – plus váha bazénu a osob.
+  - Kompaktní bazén obsahující 1,500 litrů (396 galonů) vody váží **1,500 kg (3 300 liber)** jen ve vodě – plus váha bazénu a osob.
   - To rozloží zatížení přibližně 400 až 700 kg/m² (80 až 140 lb/ft²).
 
 > **Upozornění na kritickou váhu a umístění:** Nikdy nepředpokládejte, že vyvýšené balkóny, terasy v horních patrech nebo standardní obytné dřevěné terasy unesou zatížení naplněného bazénu. Standardní obytné balkony jsou obvykle stavěny pro základní pěší provoz a lehký venkovní nábytek (návrhové zatížení kolem 1,5 až 2,5 kN/m²). Při napouštění bazénu na balkónu nebo terase bez hodnocení hrozí strukturální selhání. Vždy umístěte svůj bazén na pevnou půdu na úrovni země nebo betonové desky nebo se před jeho umístěním na vyvýšený povrch poraďte s kvalifikovaným stavebním inženýrem.

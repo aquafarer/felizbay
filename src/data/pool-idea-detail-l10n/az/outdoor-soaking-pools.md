@@ -60,7 +60,7 @@ Həqiqi açıq havada rahatlığa nail olmaq üçün hovuzun içərisində düş
 Şəxsi islatma hovuzunuzu kristal təmiz saxlamaq üçün bir rutinə əməl edərkən minimum vaxt tələb olunur:
 
 1. **İstifadədən dərhal sonra örtün:** Temperaturu bağlamaq, buxarlanmanı kəsmək və küləkdən gələn tozdan və ya yarpaqlardan qorunmaq üçün islatmadan dərhal sonra həmişə quraşdırılmış termorefektiv örtüyü bağlayın.
-2. **Taymerdə filtrasiya:** Suyun şəffaflığını qorumaq üçün ev təsərrüfatınıza uyğun olan vaxtlarda kartric filtr nasosunuzu gündə 2 ilə 4 hours arasında taymerə quraşdırın.
+2. **Taymerdə filtrasiya:** Suyun şəffaflığını qorumaq üçün ev təsərrüfatınıza uyğun olan vaxtlarda kartric filtr nasosunuzu gündə 2 ilə 4 saat arasında taymerə quraşdırın.
 3. **Zərif sanitarizasiya:** Suyu minimum kimyəvi qoxu ilə təmiz saxlamaq üçün yumşaq xlor və ya bromlu spa tabletləri ilə üzən tablet dispenserindən istifadə edin.
 
 Felizbay açıq hovuzla həyətyanı sahənizə dəbdəbə, əmin-amanlıq və minimalist zəriflik gətirin — bütün yay boyu şəxsi evinizdən qaçış.

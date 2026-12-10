@@ -29,7 +29,7 @@ Tervezés kívülről befelé: külső lábnyom plusz legalább 1 m tiszta, csú
 
 Az izzadság, a fényvédő krém és a kültéri por gyorsan növeli a szerves terhelést:
 
-- **Futtassa a szűrést naponta.** Patronos vagy homokszűrő szivattyú a szabványos csatlakozókon, napi 2–4 hours – hosszabb munkavégzés után.
+- **Futtassa a szűrést naponta.** Patronos vagy homokszűrő szivattyú a szabványos csatlakozókon, napi 2–4 óra – hosszabb munkavégzés után.
 - **Minden edzés előtt lapozzon.** Harminc másodperc hálóval távol tartja a törmeléket az edzési zónától és a pumpától.
 - **A fertőtlenítőszer konzisztens legyen.** A lassan oldódó tablettákkal ellátott lebegő adagoló fenntartja a szintet; sokkolás erős használat után, és kis mennyiségben frissítse, ha a tisztaság csökken.
 - **A munkamenetek között takarja le**, hogy ne kerüljön a törmelék és a hő.
@@ -46,4 +46,4 @@ A részletek a [karbantartási útmutatóban](/guides/inflatable-pool-maintenanc
 
 ## 5. A mozgás nyara
 
-Mivel a beállításhoz egy személy 15–30 minutes kell a mellékelt 1000 W-os szivattyúval ([beállítási útmutató](/guides/inflatable-pool-setup/)), sok háztartás betartja az egyszerű rutint: a szezonnak megfelelő fújás, délelőtti edzések lebonyolítása, mielőtt felmelegszik a nap, és leeresztés, amikor a mozgásszezon véget ér. Böngésszen a [boltban](/products/) a teljes méretű létráért, vagy válaszoljon három kérdésre a [Find Your Pool](/find-your-pool/) oldalon.
+Mivel a beállításhoz egy személy 15–30 perc kell a mellékelt 1000 W-os szivattyúval ([beállítási útmutató](/guides/inflatable-pool-setup/)), sok háztartás betartja az egyszerű rutint: a szezonnak megfelelő fújás, délelőtti edzések lebonyolítása, mielőtt felmelegszik a nap, és leeresztés, amikor a mozgásszezon véget ér. Böngésszen a [boltban](/products/) a teljes méretű létráért, vagy válaszoljon három kérdésre a [Find Your Pool](/find-your-pool/) oldalon.

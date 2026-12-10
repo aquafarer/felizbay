@@ -19,7 +19,7 @@ steps2_process:
     - title: 'Étape 3 : Recevez votre devis'
       description: >-
         Vous recevez un devis détaillé comprenant le prix unitaire, le délai de livraison, les conditions de paiement et
-        les options d'expédition. Généralement dans 48 hours.
+        les options d'expédition. Généralement dans 48 heures.
       icon: tabler:currency-dollar
     - title: "Étape 4\_: Commande et livraison"
       description: >-
@@ -44,7 +44,7 @@ content_form:
       placeholder: par ex. 4 m x 2.5 m x 1.2 m, ou diamètre 3 m
     - name: Quantité
       type: text
-      placeholder: par ex. 50 units
+      placeholder: par ex. 50 unités
     - name: Marché cible
       type: text
       placeholder: par ex. Europe, Amérique du Nord, Moyen-Orient
@@ -69,7 +69,7 @@ content_form:
       placeholder: par ex. couleurs personnalisées, marque/logo, emballage, accessoires spéciaux
     - name: Chronologie
       type: text
-      placeholder: par ex. livraison dans 90 days
+      placeholder: par ex. livraison dans 90 jours
     - name: Exigences supplémentaires
       type: textarea
       placeholder: Décrivez votre application, vos spécifications techniques ou toute exigence particulière
@@ -89,13 +89,18 @@ content_rfq_types:
     - title: Demande rapide
       description: >-
         5-6 champs, 30 secondes. Pour un premier contact, des questions générales ou la disponibilité de la piscine.
-        Nous répondons dans 24 hours.
+        Nous répondons dans 24 heures.
       icon: tabler:bolt
     - title: Demande de prix standard
-      description: "8 à 10\_champs, 2 mminutes. Pour des devis de piscine spécifiques avec sélection de modèle, quantité et exigences de livraison. Devis détaillé dans 48 hours."
+      description: >-
+        8-10 champs, 2 minutes. Pour des devis de piscine spécifiques avec sélection de modèle, quantité et exigences de
+        livraison. Devis détaillé dans 48 heures.
       icon: tabler:file-text
     - title: Demande de prix pour le projet
-      description: "10-14\_champs, 5 mminutes. Pour les flottes de complexes hôteliers, les projets de glamping, les programmes de vente au détail ou la fabrication OEM/ODM nécessitant une configuration personnalisée. Chef de projet dédié assigné."
+      description: >-
+        10-14 champs, 5 minutes. Pour les flottes de complexes hôteliers, les projets de glamping, les programmes de
+        vente au détail ou la fabrication OEM/ODM nécessitant une configuration personnalisée. Chef de projet dédié
+        assigné.
       icon: tabler:clipboard-list
 form_quick:
   title: Demande rapide
@@ -178,7 +183,7 @@ form_standard:
       label: Quantité estimée
       type: text
       required: true
-      placeholder: par exemple, 10-20 units
+      placeholder: par exemple, 10-20 unités
     - name: targetMarket
       label: Marché cible/région
       type: text
@@ -189,9 +194,9 @@ form_standard:
       type: select
       required: true
       options:
-        - Dans 30 days
-        - 30-60 days
-        - 60-90 days
+        - Dans 30 jours
+        - 30-60 jours
+        - 60-90 jours
         - Planification à l'avance (90+ jours)
         - Je fais juste des recherches
     - name: message
@@ -249,7 +254,7 @@ form_project:
       label: Plage de quantité
       type: text
       required: true
-      placeholder: "par exemple, 20 à\_50 units sur 12 mmois"
+      placeholder: "par exemple, 20\_-\_50 unités sur 12\_mois"
     - name: customRequirements
       label: Besoins de configuration personnalisée
       type: textarea
@@ -274,9 +279,9 @@ form_project:
       type: select
       required: true
       options:
-        - Urgent (dans 30 days)
-        - Norme (30-60 days)
-        - Prévu (60-90 days)
+        - Urgent (dans 30 jours)
+        - Norme (30-60 jours)
+        - Prévu (60-90 jours)
         - Planification future (90+ jours)
     - name: message
       label: Détails et exigences du projet
@@ -285,7 +290,7 @@ form_project:
       placeholder: Décrivez votre projet et vos éventuelles exigences spécifiques...
 cta:
   title: Vous préférez discuter par email?
-  subtitle: Envoyez votre demande directement à notre équipe au info@felizbay.com et nous vous répondrons dans les 24 hours.
+  subtitle: Envoyez votre demande directement à notre équipe au info@felizbay.com et nous vous répondrons dans les 24 heures.
   actions:
     - variant: primary
       text: Envoyez-nous un email directement

@@ -15,7 +15,7 @@ Ang Felizbay SPA na mga tub ay nagdaragdag ng dalawang feature na talagang kaila
 
 Isang tapat na punto muna: **pinabagal ng insulasyon ang pagbabago ng temperatura, hindi ito lumilikha nito.** Upang mapanatili ang mga temperatura ng plunge (humigit-kumulang 4–10 °C / 39–50 °F) sa mainit na kapaligiran kailangan mo ng isa sa dalawang diskarte:
 
-- **Ice-based:** magdagdag ng nakabalot na yelo at palitan habang natutunaw ito. Simple at walang kagamitan, ngunit nangangailangan ng disiplinadong pagpapalit ng tubig tuwing 3–7 days dahil walang tumatakbong sanitizer loop.
+- **Ice-based:** magdagdag ng nakabalot na yelo at palitan habang natutunaw ito. Simple at walang kagamitan, ngunit nangangailangan ng disiplinadong pagpapalit ng tubig tuwing 3–7 araw dahil walang tumatakbong sanitizer loop.
 - **Active chilling:** ipares ang tub sa isang panlabas na water chiller sa pamamagitan ng mga karaniwang circulation port. Kumpirmahin ang port compatibility sa iyong chiller vendor bago bumili — tingnan ang mga detalye sa [shop](/products/).
 
 Ang isang fitted, insulated na takip ay hindi mapag-usapan para sa alinmang ruta: nakakandado ito sa temperatura, hinaharangan ang mga labi, pinapanatili ang paggamit ng enerhiya, at pinalalabas ang mga bata at alagang hayop sa isang hindi pinangangasiwaang sisidlan ng tubig.
@@ -37,7 +37,7 @@ Ang pang-araw-araw na single-user plunges ay mababa ang kontaminasyon, ngunit an
 
 - **Skim at takpan pagkatapos ng bawat session.** Ang takip ay ang iyong pangunahing tool sa kalinisan.
 - **Para sa mga pinalamig, na-filter na setup:** patakbuhin ang sistema ng sirkulasyon at sanitizer alinsunod sa patnubay ng vendor ng kagamitan, at regular na subukan ang tubig.
-- **Para sa mga setup na nakabatay sa yelo:** i-drain at i-refill sa isang 3–7 day cycle depende sa paggamit at temperatura ng kapaligiran — ginagawa itong mabilis sa maliliit na volume gamit ang drain valve na tugma sa hose.
+- **Para sa mga setup na nakabatay sa yelo:** i-drain at i-refill sa isang 3–7 araw cycle depende sa paggamit at temperatura ng kapaligiran — ginagawa itong mabilis sa maliliit na volume gamit ang drain valve na tugma sa hose.
 - **Banlawan bago pumasok** kapag dumiretso ka mula sa isang pag-eehersisyo; ang pawis ay ang pangunahing organikong pagkarga.
 
 ## 5. Mga Disclaimer sa Kalusugan at Kaligtasan
@@ -45,7 +45,7 @@ Ang pang-araw-araw na single-user plunges ay mababa ang kontaminasyon, ngunit an
 > **Magbasa bago magsimula ng isang cold-immersion routine.**
 
 - **Kumonsulta muna sa doktor** kung mayroon kang mataas na presyon ng dugo, kondisyon sa puso, mga isyu sa sirkulasyon, buntis, o umiinom ng gamot na nakakaapekto sa sirkulasyon o nagdudulot ng antok. Ang malamig na paglulubog ay naglalagay ng tunay na pisyolohikal na stress sa cardiovascular system.
-- **Huwag kailanman mag-isa o habang may kapansanan.** Iparinig ang isang tao, panatilihing maikli ang mga session sa simula (mga 2–5 minutes), at lumabas kaagad kung nahihilo o masama ang pakiramdam mo.
+- **Huwag kailanman mag-isa o habang may kapansanan.** Iparinig ang isang tao, panatilihing maikli ang mga session sa simula (mga 2–5 minuto), at lumabas kaagad kung nahihilo o masama ang pakiramdam mo.
 - **Hindi isang medikal na aparato.** Ang Felizbay tub ay mga sisidlan ng tubig. Hindi ibinebenta ang mga ito upang masuri, gamutin, gamutin, o maiwasan ang anumang kondisyon, at walang garantisadong resulta sa kalusugan.
 - **Subaybayan ang sisidlan.** Ang isang punong batya ng anumang temperatura ay isang panganib sa pagkalunod para sa mga bata — panatilihin itong nakatakip at hindi naa-access kapag hindi ginagamit.
 

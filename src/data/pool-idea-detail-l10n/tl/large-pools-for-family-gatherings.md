@@ -58,11 +58,11 @@ Ang pag-alis ng libu-libong litro ng tubig ay nangangailangan ng pagpaplano na p
 **Tagal ng pag-alis = kabuuang dami ng tubig sa pool (litro) ÷ bilis ng daloy ng drainage (litro/oras)**
 
 - **Standard gravity hose na koneksyon (15–20 L}/min):**
-  - 5,000 liter pool ≈ **4 hanggang 5.5 hours**
-  - 8,000 liter pool ≈ **6.5 hanggang 9 hours**
-- **Submersible utility pump helper (60–100 L/min):**
-  - 5,000 liter pool ≈ **1 hanggang 1.5 hours**
-  - 8,000 liter pool ≈ **1.5 hanggang 2.5 hours**
+  - 5,000 litro pool ≈ **4 hanggang 5.5 oras**
+  - 8,000 litro pool ≈ **6.5 hanggang 9 oras**
+- **Helper na submersible utility pump (60–100 L/min):**
+  - 5,000 litro pool ≈ **1 hanggang 1.5 oras**
+  - 8,000 litro pool ≈ **1.5 hanggang 2.5 oras**
 
 - **Tip sa kaligtasan ng drainage:** Palaging magpatakbo ng mga drainage hose nang direkta sa mga cleanout drain, storm basin, o distributed lawn zone upang maiwasan ang pagguho ng lupa o pagbaha sa bakuran.
 
@@ -70,10 +70,10 @@ Ang pag-alis ng libu-libong litro ng tubig ay nangangailangan ng pagpaplano na p
 
 Ang mas malalaking pool ay nangangailangan ng pare-parehong pagpapanatili, ngunit ang paghahati-hati ng mga gawain sa mabilis na gawain ay nagpapanatili sa workload na magaan at mapapamahalaan:
 
-- **Araw-araw (5 minutes):**
+- **Araw-araw (5 minuto):**
   - Gumamit ng surface skimmer net para i-clear ang mga lumulutang na dahon, mga insekto, at mga dumi sa labas.
   - Suriin at i-secure ang takip ng pool kapag hindi ginagamit.
-- **Post-party / lingguhan (15–20 minutes):**
+- **Post-party / lingguhan (15–20 minuto):**
   - I-brush ang mga patayong gilid na dingding gamit ang malambot na pool brush.
   - Vacuum pool floor sediment gamit ang handheld underwater vacuum o siphon cleaner.
   - Banlawan ang mga filter ng cartridge o i-backwash ang sand filter pump upang mapanatili ang pinakamataas na rate ng daloy.

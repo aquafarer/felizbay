@@ -60,7 +60,7 @@ Tauchbecken sind im Allgemeinen kostengünstiger und wartungsärmer als herkömm
 Um Ihr privates Schwimmbecken kristallklar zu halten, ist nur minimaler Zeitaufwand erforderlich, wenn Sie eine Routine befolgen:
 
 1. **Sofort nach Gebrauch abdecken:** Befestigen Sie immer direkt nach dem Einweichen eine passende thermoreflektierende Abdeckung, um die Temperatur zu speichern, die Verdunstung zu reduzieren und windgetragenen Staub oder Blätter fernzuhalten.
-2. **Filtration mit Timer:** Stellen Sie Ihre Kartuschenfilterpumpe für 2 bis 4 hours täglich zu Zeiten, die zu Ihrem Haushalt passen, auf einen Timer, um die Klarheit des Wassers aufrechtzuerhalten.
+2. **Filtration mit Timer:** Stellen Sie Ihre Kartuschenfilterpumpe für 2 bis 4 Stunden täglich zu Zeiten, die zu Ihrem Haushalt passen, auf einen Timer, um die Klarheit des Wassers aufrechtzuerhalten.
 3. **Sanfte Desinfektion:** Verwenden Sie einen schwimmenden Tablettenspender mit milden Chlor- oder Brom-Spa-Tabletten, um das Wasser makellos und mit minimalem chemischen Geruch zu halten.
 
 Bringen Sie Luxus, Gelassenheit und minimalistische Eleganz in Ihren Hinterhof mit einem Felizbay-Außenpool – Ihr persönlicher Rückzugsort zu Hause den ganzen Sommer über.

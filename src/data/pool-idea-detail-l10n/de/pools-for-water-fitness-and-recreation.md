@@ -29,7 +29,7 @@ Bevorzugen Sie für Übungen im Stehen eine Wassertiefe von 1,0–1.2 m; Das Arb
 
 Schweiß, Sonnencreme und Staub im Freien erhöhen die organische Belastung schnell:
 
-- **Führen Sie die Filterung täglich durch.** Eine Kartuschen- oder Sandfilterpumpe an den Standardanschlüssen, 2–4 hours pro Tag – länger nach intensiven Trainingseinheiten.
+- **Führen Sie die Filterung täglich durch.** Eine Kartuschen- oder Sandfilterpumpe an den Standardanschlüssen, 2–4 Stunden pro Tag – länger nach intensiven Trainingseinheiten.
 - **Vor jeder Trainingseinheit abschöpfen.** Dreißig Sekunden mit einem Kescher halten Schmutz von der Trainingszone und der Pumpe fern.
 - **Halten Sie das Desinfektionsmittel konstant.** Ein schwimmender Spender mit sich langsam auflösenden Tabletten hält den Füllstand aufrecht; Schock nach starker Beanspruchung und Auffrischung kleiner Mengen, wenn die Klarheit nachlässt.
 - **Zwischen den Sitzungen abdecken**, um Schmutz und Hitze fernzuhalten.
@@ -46,4 +46,4 @@ Ausführliche Informationen finden Sie im [Wartungshandbuch](/guides/inflatable-
 
 ## 5. Ein Sommer voller Bewegung
 
-Da für die Einrichtung mit der mitgelieferten 1000-W-Pumpe ([Einrichtungsanleitung](/guides/inflatable-pool-setup/)) eine Person 15–30 minutes benötigt, halten viele Haushalte ihre Routine einfach: Pumpen Sie das Gerät für die Saison auf, führen Sie morgendliche Sitzungen durch, bevor der Tag heiß wird, und entleeren Sie es, wenn die Bewegungssaison zu Ende geht. Durchsuchen Sie den [Shop](/products/) nach der Leiter in Originalgröße oder beantworten Sie drei Fragen unter [Finden Sie Ihren Pool](/find-your-pool/).
+Da für die Einrichtung mit der mitgelieferten 1000-W-Pumpe ([Einrichtungsanleitung](/guides/inflatable-pool-setup/)) eine Person 15–30 Minuten benötigt, halten viele Haushalte ihre Routine einfach: Pumpen Sie das Gerät für die Saison auf, führen Sie morgendliche Sitzungen durch, bevor der Tag heiß wird, und entleeren Sie es, wenn die Bewegungssaison zu Ende geht. Durchsuchen Sie den [Shop](/products/) nach der Leiter in Originalgröße oder beantworten Sie drei Fragen unter [Finden Sie Ihren Pool](/find-your-pool/).

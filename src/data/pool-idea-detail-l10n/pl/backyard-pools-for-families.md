@@ -25,7 +25,7 @@ Właściwe planowanie przestrzenne to pierwszy krok w kierunku płynnego i przyj
 Podczas organizowania spotkań rodzinnych kluczowe znaczenie ma nośność i objętość wody:
 
 - **Wytyczne dotyczące pojemności:**
-  - **Małe i średnie baseny rodzinne (2–3 osoby):** Mieści około 1000 do 2,000 liters, idealne do przytulnej zabawy rodziców i dzieci.
+  - **Małe i średnie baseny rodzinne (2–3 osoby):** Mieści około 1000 do 2,000 litrów, idealne do przytulnej zabawy rodziców i dzieci.
   - **Przestronne baseny rodzinne (4–6+ osób lub imprezy):** Mieści od 3000 do 6000+ litrów. Dzięki strukturalnej sztywności materiału drop-stitch ściany boczne nie uginają się, nie wyginają ani nie wybrzuszają, nawet przy pełnym wypełnieniu.
 
 - **Doświadczenie wieloosobowe:**
@@ -37,7 +37,7 @@ Zapomnij o kosztownych wykopach na podwórzu i skomplikowanych konstrukcjach. Pr
 
 1. **Oczyść ziemię:** Dokładnie zamiataj i sprawdź obszar, usuwając wszelkie zanieczyszczenia i ostre przedmioty.
 2. **Połóż matę podłogową:** Rozłóż matę ochronną i połóż na niej płasko korpus basenu.
-3. **Szybkie pompowanie:** Podłącz dostarczoną wysokociśnieniową pompę elektryczną, aby napompować ściany i podłogę. W ciągu zaledwie 5 do 10 minutes basen napompuje się do sztywnego, twardego standardu.
+3. **Szybkie pompowanie:** Podłącz dostarczoną wysokociśnieniową pompę elektryczną, aby napompować ściany i podłogę. W ciągu zaledwie 5 do 10 minut basen napompuje się do sztywnego, twardego standardu.
 4. **Napełnij wodą:** Upewnij się, że wszystkie zawory napełniające i korki spustowe są dobrze zamknięte, a następnie rozpocznij napełnianie. Delikatnie wygładź wszelkie fałdy na dnie podczas napełniania basenu.
 
 ## 4. Drenaż i codzienna konserwacja

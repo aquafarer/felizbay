@@ -3,7 +3,7 @@ title: "Water Fitness at Active Family Fun: Gamit ang Iyong Pool para sa Paggala
 description: "Pagpaplano ng bakas ng paa, pagpili ng lalim, pangangalaga sa tubig, at tapat na mga limitasyon sa paggamit para sa recreational water exercise sa bahay."
 ---
 
-Ang tubig ay isang natatanging mapagpatawad na daluyan ng ehersisyo: ang buoyancy ay naglalabas ng mga kasukasuan habang pinapagana ng resistensya ang mga kalamnan, kaya naman ang water aerobics, standing stretches, resistance walking, at splash game ay naging mga staple sa tag-araw para sa mga aktibong sambahayan. Ngunit ang paggamit ng pool na nakabatay sa paggalaw ay may mga partikular na kinakailangan — magagamit na lugar sa sahig, matatag na patayong pader, at maaasahang lalim — na hindi matugunan ng mga laruang inflatables.
+Ang tubig ay isang natatanging medium sa pag-eehersisyo na hindi masyadong nakakapinsala: binabawasan ng pagiging lumulutang ang bigat sa mga kasukasuan habang pinapatibay ng resistance ang mga kalamnan, kaya naman naging pangunahing aktibidad sa tag-araw para sa mga aktibong sambahayan ang water aerobics, mga pag-stretch habang nakatayo, paglalakad na may resistance, at mga laro sa tubig. Pero may mga partikular na kinakailangan ang paggamit ng pool para sa mga aktibidad na may kinalaman sa paggalaw — magagamit na sukat ng sahig, matatag na patayong pader, at maaasahang lalim — na hindi matutugunan ng mga inflatable na laruan.
 
 ## 1. Ano ang Kailangan ng Paggalaw mula sa isang Pool
 
@@ -29,7 +29,7 @@ Para sa nakatayong ehersisyo, pabor sa 1.0–1.2 m lalim ng tubig; ang nakaupo a
 
 Mabilis na pinapataas ng pawis, sunscreen, at panlabas na alikabok ang organikong pagkarga:
 
-- **Patakbuhin ang pagsasala araw-araw.** Isang cartridge o sand filter na bomba sa mga karaniwang port, 2–4 hours isang araw — mas matagal pagkatapos ng mabibigat na session.
+- **Patakbuhin ang pagsasala araw-araw.** Isang cartridge o sand filter na bomba sa mga karaniwang port, 2–4 oras isang araw — mas matagal pagkatapos ng mabibigat na session.
 - **Skim bago ang bawat session.** Tatlumpung segundo na may net ay nagpapanatili ng mga labi sa labas ng workout zone at sa pump.
 - **Panatilihing pare-pareho ang sanitizer.** Ang isang lumulutang na dispenser na may mabagal na pagkatunaw na mga tablet ay nagpapanatili ng mga antas; shock pagkatapos ng mabigat na paggamit at i-refresh ang maliliit na volume kapag bumaba ang kalinawan.
 - **Takpan sa pagitan ng mga session** upang hindi matuyo ang mga labi at uminit.
@@ -46,4 +46,4 @@ Ang buong detalye ay nasa [gabay sa pagpapanatili](/guides/inflatable-pool-maint
 
 ## 5. Isang Tag-init ng Kilusan
 
-Dahil ang pag-setup ay tumatagal ng isang tao ng 15–30 minutes kasama ang kasamang 1000W na pump ([setup guide](/guides/inflatable-pool-setup/)), maraming sambahayan ang nagpapanatili ng isang nakagawiang simple: magpalaki para sa season, magpatakbo ng mga session sa umaga bago uminit ang araw, at mag-drain kapag natapos ang season ng paggalaw. I-browse ang [shop](/products/) para sa buong laki ng hagdan, o sagutin ang tatlong tanong sa [Hanapin ang Iyong Pool](/find-your-pool/).
+Dahil ang pag-setup ay tumatagal ng isang tao ng 15–30 minuto kasama ang kasamang 1000W na pump ([setup guide](/guides/inflatable-pool-setup/)), maraming sambahayan ang nagpapanatili ng isang nakagawiang simple: magpalaki para sa season, magpatakbo ng mga session sa umaga bago uminit ang araw, at mag-drain kapag natapos ang season ng paggalaw. I-browse ang [shop](/products/) para sa buong laki ng hagdan, o sagutin ang tatlong tanong sa [Hanapin ang Iyong Pool](/find-your-pool/).

@@ -44,6 +44,6 @@ I peli degli animali domestici sono la vera storia della manutenzione:
 
 ## 5. Allungamento della stagione
 
-Poiché la piscina si gonfia in 5-15 minutes con la pompa elettrica inclusa e scarica attraverso una valvola compatibile con un tubo da giardino, molti proprietari di animali domestici seguono un ritmo semplice: gonfiare per i mesi caldi, scremare e rabboccare settimanalmente, quindi scaricare, asciugare e ripiegare quando il tempo cambia. La [guida all'installazione](/guides/inflatable-pool-setup/) e la [guida alla manutenzione](/guides/inflatable-pool-maintenance/) trattano i meccanismi.
+Poiché la piscina si gonfia in 5-15 minuti con la pompa elettrica inclusa e scarica attraverso una valvola compatibile con un tubo da giardino, molti proprietari di animali domestici seguono un ritmo semplice: gonfiare per i mesi caldi, scremare e rabboccare settimanalmente, quindi scaricare, asciugare e ripiegare quando il tempo cambia. La [guida all'installazione](/guides/inflatable-pool-setup/) e la [guida alla manutenzione](/guides/inflatable-pool-maintenance/) trattano i meccanismi.
 
 Regala al tuo cane un upgrade estivo: esplora il [negozio](/products/) o utilizza [Trova la tua piscina](/find-your-pool/) per restringere la gamma.

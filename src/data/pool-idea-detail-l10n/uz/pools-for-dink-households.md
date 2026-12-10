@@ -38,7 +38,7 @@ Kichik hajm - bu ikki kishilik hovuzning yashirin hashamati. Barcha suvni parvar
 
 ## 4. Sozlash, sayohat va saqlash
 
-- **Sozlash:** 1000 Vt quvvatga ega elektr nasos qattiq korpusni 5–15 minutesda puflaydi; joylashishni aniqlash va sozlash odatda 15–30 minutes boʻladi va hovuz hajmi va suv taʼminotiga qarab toʻldirish koʻproq vaqt oladi. [Sozlash qoʻllanmasini](/guides/inflatable-pool-setup/) koʻring.
+- **Sozlash:** 1000 Vt quvvatga ega elektr nasos qattiq korpusni 5–15 minutesda puflaydi; joylashishni aniqlash va sozlash odatda 15–30 daqiqa boʻladi va hovuz hajmi va suv taʼminotiga qarab toʻldirish koʻproq vaqt oladi. [Sozlash qoʻllanmasini](/guides/inflatable-pool-setup/) koʻring.
 - **Hafta oxiri ritmi:** mavsum uchun bir marta shishiring va uni ho'llashlar orasida yopib qo'ying yoki chindan ham vaqti-vaqti bilan marosim uchun talabga binoan shishiring.
 - **Sayohat va mavsumdan tashqari:** deflyatsiya qiling, buklang va saqlash sumkasiga soling — qadoqlangan joy garaj tokchasiga yoki katta shkafga to'g'ri keladi va veranda yana sizniki bo'ladi.
 

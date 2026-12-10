@@ -44,6 +44,6 @@ Tierhaare sind die wahre Pflegegeschichte:
 
 ## 5. Die Saison verlängern
 
-Da sich der Pool mit der mitgelieferten Elektropumpe in 5–15 minutes Sekunden aufbläst und über ein mit Gartenschläuchen kompatibles Ventil abpumpt, folgen viele Haustierbesitzer einem einfachen Rhythmus: Für die heißen Monate aufblasen, wöchentlich abschöpfen und auffüllen, dann ablassen, trocknen und verstauen, sobald das Wetter umschlägt. Die [Einrichtungsanleitung](/guides/inflatable-pool-setup/) und die [Wartungsanleitung](/guides/inflatable-pool-maintenance/)] behandeln die Mechanik.
+Da sich der Pool mit der mitgelieferten Elektropumpe in 5–15 Minuten Sekunden aufbläst und über ein mit Gartenschläuchen kompatibles Ventil abpumpt, folgen viele Haustierbesitzer einem einfachen Rhythmus: Für die heißen Monate aufblasen, wöchentlich abschöpfen und auffüllen, dann ablassen, trocknen und verstauen, sobald das Wetter umschlägt. Die [Einrichtungsanleitung](/guides/inflatable-pool-setup/) und die [Wartungsanleitung](/guides/inflatable-pool-maintenance/)] behandeln die Mechanik.
 
 Geben Sie Ihrem Hund ein Sommer-Upgrade – stöbern Sie im [Shop](/products/) oder verwenden Sie [Find Your Pool](/find-your-pool/), um das Sortiment einzugrenzen.

@@ -19,7 +19,7 @@ steps2_process:
     - title: 'Paso 3: Reciba su cotización'
       description: >-
         Recibirá una cotización detallada que incluye precio unitario, plazo de entrega, condiciones de pago y opciones
-        de envío. Normalmente dentro de 48 hours.
+        de envío. Normalmente dentro de 48 horas.
       icon: tabler:currency-dollar
     - title: 'Paso 4: pedido y entrega'
       description: >-
@@ -44,7 +44,7 @@ content_form:
       placeholder: p.ej. 4 m x 2.5 m x 1.2 m, o diámetro 3 m
     - name: Cantidad
       type: text
-      placeholder: p.ej. 50 units
+      placeholder: p.ej. 50 unidades
     - name: Mercado objetivo
       type: text
       placeholder: p.ej. Europa, América del Norte, Medio Oriente
@@ -69,7 +69,7 @@ content_form:
       placeholder: p.ej. colores personalizados, marca/logotipo, embalaje, accesorios especiales
     - name: Línea de tiempo
       type: text
-      placeholder: p.ej. entrega dentro de 90 days
+      placeholder: p.ej. entrega dentro de 90 días
     - name: Requisitos adicionales
       type: textarea
       placeholder: Describa su aplicación, especificaciones técnicas o cualquier requisito especial.
@@ -89,12 +89,12 @@ content_rfq_types:
     - title: Consulta Rápida
       description: >-
         5-6 campos, 30 segundos. Para contacto inicial, preguntas generales o disponibilidad de piscina. Respondemos
-        dentro de 24 hours.
+        dentro de 24 horas.
       icon: tabler:bolt
     - title: Solicitud de cotización estándar
       description: >-
         8-10 campos, 2 minutos. Para cotizaciones de piscinas específicas con selección de modelo, cantidad y requisitos
-        de entrega. Cotización detallada dentro de 48 hours.
+        de entrega. Cotización detallada dentro de 48 horas.
       icon: tabler:file-text
     - title: Solicitud de cotización del proyecto
       description: >-
@@ -182,7 +182,7 @@ form_standard:
       label: Cantidad estimada
       type: text
       required: true
-      placeholder: por ejemplo, 10-20 units
+      placeholder: por ejemplo, 10-20 unidades
     - name: targetMarket
       label: Mercado objetivo/región
       type: text
@@ -193,9 +193,9 @@ form_standard:
       type: select
       required: true
       options:
-        - Dentro de 30 days
-        - 30-60 days
-        - 60-90 days
+        - Dentro de 30 días
+        - 30-60 días
+        - 60-90 días
         - Planificación anticipada (más de 90 días)
         - solo investigando
     - name: message
@@ -253,7 +253,7 @@ form_project:
       label: Rango de cantidad
       type: text
       required: true
-      placeholder: por ejemplo, 20-50 units durante 12 mmeses
+      placeholder: por ejemplo, 20-50 unidades durante 12 meses
     - name: customRequirements
       label: Necesidades de configuración personalizada
       type: textarea
@@ -278,9 +278,9 @@ form_project:
       type: select
       required: true
       options:
-        - Urgente (dentro de 30 days)
-        - Estándar (30-60 days)
-        - Planificado (60-90 days)
+        - Urgente (dentro de 30 días)
+        - Estándar (30-60 días)
+        - Planificado (60-90 días)
         - Planificación futura (más de 90 días)
     - name: message
       label: Detalles y requisitos del proyecto
@@ -289,7 +289,7 @@ form_project:
       placeholder: Describe tu proyecto y cualquier requisito específico...
 cta:
   title: ¿Prefieres discutir por correo electrónico?
-  subtitle: Envíe su consulta directamente a nuestro equipo en info@felizbay.com y le responderemos dentro de 24 hours.
+  subtitle: Envíe su consulta directamente a nuestro equipo en info@felizbay.com y le responderemos dentro de 24 horas.
   actions:
     - variant: primary
       text: Envíenos un correo electrónico directamente

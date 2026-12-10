@@ -34,7 +34,7 @@ Mitmesaja liitri viskamine ühise tara poole on see, kuidas naabritest saavad va
 
 - **Kasutage tühjendusventiili, mitte ümberminekut.** Voolikuga ühilduv klapp vabastab vett kontrollitud vooluga, mida saate suunata.
 - **Otse vesi heakskiidetud punktidesse** – tormi äravool, puhastus või jaotamine teie enda aiapeenardele.
-- **Lõpetage keemiline töötlemine 48–72 hours enne äravoolu**, kui vesi suunatakse istutusaladele.
+- **Lõpetage keemiline töötlemine 48–72 tundi enne äravoolu**, kui vesi suunatakse istutusaladele.
 - **Tühjendage järk-järgult**, kui teie hoov voolab aeglaselt; vastu ühiseid seinu põrnitsemine põhjustab kahju ja vaidlusi.
 
 ## 5. Privaatsuse, müra ja HOA reeglid
@@ -46,6 +46,6 @@ Mitmesaja liitri viskamine ühise tara poole on see, kuidas naabritest saavad va
 
 ## 6. Kompaktne õue rutiin
 
-Väikesed mahud on eeliseks: kiirem täitmine, odavamad kemikaalid, kiirem äravool. Iganädalane koorimisrütm, tahvelarvuti kontroll ja filtripumbaga töötamine hoiavad vee värske mõne minutiga päevas – [hooldusjuhendis](/guides/inflatable-pool-maintenance/) on täielik rutiin ja [seadistusjuhendis](/guides/inflatable-pool-setup/) on kaasasoleva elektripumbaga 15–30 minute paigaldus.
+Väikesed mahud on eeliseks: kiirem täitmine, odavamad kemikaalid, kiirem äravool. Iganädalane koorimisrütm, tahvelarvuti kontroll ja filtripumbaga töötamine hoiavad vee värske mõne minutiga päevas – [hooldusjuhendis](/guides/inflatable-pool-maintenance/) on täielik rutiin ja [seadistusjuhendis](/guides/inflatable-pool-setup/) on kaasasoleva elektripumbaga 15–30 minutit paigaldus.
 
 Vaadake, kui vähe ruumi vajab tõeline bassein – sirvige [poodi](/products/) või vastake kolmele küsimusele jaotises [Find Your Pool](/find-your-pool/).

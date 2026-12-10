@@ -29,7 +29,7 @@ Vingrošanai stāvus dodiet priekšroku 1,0–1.2 m ūdens dziļumam; sēdus un 
 
 Sviedri, saules aizsargkrēms un āra putekļi ātri palielina organisko slodzi:
 
-- **Palaidiet filtrēšanu katru dienu.** Kasetnes vai smilšu filtra sūknis standarta pieslēgvietās, 2–4 hours dienā — ilgāk pēc smagām sesijām.
+- **Palaidiet filtrēšanu katru dienu.** Kasetnes vai smilšu filtra sūknis standarta pieslēgvietās, 2–4 stundas dienā — ilgāk pēc smagām sesijām.
 - **Izsmeļojiet pirms katras sesijas.** Trīsdesmit sekundes, izmantojot tīklu, neļaus netīrumiem nokļūt treniņa zonā un sūknī.
 - **Saglabājiet dezinfekcijas līdzekli konsekventu.** Peldošs dozators ar lēni šķīstošām tabletēm uztur līmeni; satriciniet pēc intensīvas lietošanas un atsvaidziniet mazus apjomus, kad skaidrība samazinās.
 - **Nosedziet starp sesijām**, lai neļautu netīrumiem un karstumam nonākt.

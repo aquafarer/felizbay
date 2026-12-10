@@ -9,7 +9,7 @@ Verhuurbedrijven voor evenementenapparatuur, festivalproducenten en ervaringsmar
 
 Een [drop-stitch zwembad](/guides/what-is-a-drop-stitch-inflatable-pool/) wordt opgeblazen tot een harde structuur met rechte wanden bij een nominale bedrijfsdruk van 4–6 PSI en kan nog steeds worden opgevouwen tot een vrachtwagenvriendelijk pakket:
 
-- **Snel inzetten en aanslaan.** De meegeleverde elektrische pomp van 1000 W blaast de romp op in 5–15 minutes; volledige inzet inclusief positionering is doorgaans 15–30 minutes (de vultijd is afhankelijk van de grootte van het zwembad en de watertoevoer). Teardown keert het om: leeglopen via de high-flow klep, laten leeglopen, opvouwen, laden.
+- **Snel inzetten en aanslaan.** De meegeleverde elektrische pomp van 1000 W blaast de romp op in 5–15 minuten; volledige inzet inclusief positionering is doorgaans 15–30 minuten (de vultijd is afhankelijk van de grootte van het zwembad en de watertoevoer). Teardown keert het om: leeglopen via de high-flow klep, laten leeglopen, opvouwen, laden.
 - **Containerefficiënt.** Leeggelopen pools worden verzonden en opgeslagen in een klein deel van hun opgeblazen volume, zodat een gemengd wagenpark in een bescheiden magazijn- en vrachtwagenruimte past.
 - **Schone zichtlijnen.** Rechte muren, een neutrale buitenkant en geen externe omlijsting. Maak goede foto's voor merkactivaties en festivalachtergronden en accepteer full-wrap graphics in OEM configuraties.
 

@@ -19,7 +19,7 @@ steps2_process:
     - title: '3. samm: saate oma hinnapakkumise'
       description: >-
         Saate üksikasjaliku pakkumise, mis sisaldab ühikuhinda, tarneaega, maksetingimusi ja saatmisvõimalusi.
-        Tavaliselt vahemikus 48 hours.
+        Tavaliselt vahemikus 48 tundi.
       icon: tabler:currency-dollar
     - title: '4. samm: tellimine ja kohaletoimetamine'
       description: >-
@@ -44,7 +44,7 @@ content_form:
       placeholder: nt. 4 m x 2.5 m x 1.2 m või läbimõõt 3 m
     - name: Kogus
       type: text
-      placeholder: nt. 50 units
+      placeholder: nt. 50 ühikut
     - name: Sihtturg
       type: text
       placeholder: nt. Euroopas, Põhja-Ameerikas, Lähis-Idas
@@ -69,7 +69,7 @@ content_form:
       placeholder: nt. kohandatud värvid, kaubamärk/logo, pakend, erivarustus
     - name: Ajaskaala
       type: text
-      placeholder: nt. kohaletoimetamine 90 days jooksul
+      placeholder: nt. kohaletoimetamine 90 päeva jooksul
     - name: Lisanõuded
       type: textarea
       placeholder: Kirjeldage oma rakendust, tehnilisi spetsifikatsioone või mis tahes erinõudeid
@@ -86,17 +86,17 @@ content_rfq_types:
   items:
     - title: Kiire päring
       description: >-
-        5-6 välja, 30 sekundit. Esmase kontakti, üldiste küsimuste või basseini saadavuse korral. Vastame 24 hours
+        5-6 välja, 30 sekundit. Esmase kontakti, üldiste küsimuste või basseini saadavuse korral. Vastame 24 tundi
         jooksul.
       icon: tabler:bolt
     - title: Standardne RFQ
       description: >-
-        8-10 välja, 2 mnutid. Konkreetsete basseinipakkumiste jaoks koos mudelivaliku, koguse ja tarnenõuetega.
-        Üksikasjalik pakkumine vahemikus 48 hours.
+        8-10 välja, 2 minutit. Konkreetsete basseinipakkumiste jaoks koos mudelivaliku, koguse ja tarnenõuetega.
+        Üksikasjalik pakkumine ajavahemikus 48 tundi.
       icon: tabler:file-text
     - title: Projekti RFQ
       description: >-
-        10–14 välja, 5 mnutid. Kohandatud konfiguratsiooni nõudvate kuurordiparkide, glamping-projektide,
+        10-14 põldu, 5 minutit. Kohandatud konfiguratsiooni nõudvate kuurordiparkide, glamping-projektide,
         jaemüügiprogrammide või OEM/ODM tootmise jaoks. Määratud pühendunud projektijuht.
       icon: tabler:clipboard-list
 form_quick:
@@ -180,7 +180,7 @@ form_standard:
       label: Hinnanguline kogus
       type: text
       required: true
-      placeholder: nt 10-20 units
+      placeholder: nt 10-20 ühikut
     - name: targetMarket
       label: Sihtturg/regioon
       type: text
@@ -191,9 +191,9 @@ form_standard:
       type: select
       required: true
       options:
-        - 30 days jooksul
-        - 30-60 days
-        - 60-90 days
+        - 30 päeva jooksul
+        - 30-60 päeva
+        - 60-90 päeva
         - Ette planeerimine (90+ päeva)
         - Lihtsalt uurin
     - name: message
@@ -251,7 +251,7 @@ form_project:
       label: Koguse vahemik
       type: text
       required: true
-      placeholder: nt 20-50 units üle 12 mkuu
+      placeholder: nt 20–50 ühikut 12 kuu jooksul
     - name: customRequirements
       label: Kohandatud konfiguratsiooni vajadused
       type: textarea
@@ -276,9 +276,9 @@ form_project:
       type: select
       required: true
       options:
-        - Kiireloomuline (30 days jooksul)
-        - Standardne (30–60 days)
-        - Plaanitud (60–90 days)
+        - Kiireloomuline (30 päeva jooksul)
+        - Standardne (30–60 päeva)
+        - Plaanitud (60–90 päeva)
         - Tuleviku planeerimine (90+ päeva)
     - name: message
       label: Projekti üksikasjad ja nõuded
@@ -287,7 +287,7 @@ form_project:
       placeholder: Kirjeldage oma projekti ja konkreetseid nõudeid...
 cta:
   title: Kas eelistate arutada meili teel?
-  subtitle: Saatke oma päring otse meie tiimile aadressil info@felizbay.com ja me vastame 24 hours jooksul.
+  subtitle: Saatke oma päring otse meie tiimile aadressil info@felizbay.com ja me vastame 24 tundi jooksul.
   actions:
     - variant: primary
       text: Saatke meile otse e-kiri

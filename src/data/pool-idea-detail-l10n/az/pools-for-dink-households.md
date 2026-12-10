@@ -38,7 +38,7 @@ Kiçik həcm iki nəfərlik hovuzun gizli lüksüdür. Bütün suya qulluq rejim
 
 ## 4. Quraşdırma, Səyahət və Saxlama
 
-- **Quraşdırma:** daxil olan 1000W elektrik nasosu sərt korpusu 5–15 minutes ərzində şişirdir; yerləşdirmə və quraşdırma adətən 15–30 minutes olur və hovuzun ölçüsündən və su təchizatından asılı olaraq doldurma daha uzun çəkir. [quraşdırma təlimatına](/guides/inflatable-pool-setup/) baxın.
+- **Quraşdırma:** daxil olan 1000W elektrik nasosu sərt korpusu 5–15 dəqiqə ərzində şişirdir; yerləşdirmə və quraşdırma adətən 15–30 dəqiqə olur və hovuzun ölçüsündən və su təchizatından asılı olaraq doldurma daha uzun çəkir. [quraşdırma təlimatına](/guides/inflatable-pool-setup/) baxın.
 - **Həftə sonu ritmi:** mövsüm üçün bir dəfə şişirdin və onu islatmalar arasında örtün və ya həqiqətən təsadüfi ritual üçün istəyə görə şişirdin.
 - **Səyahət və mövsümdənkənar:** söndürün, qatlayın və saxlama çantasına yığın — qablaşdırılan yer qaraj rəfinə və ya böyük şkafa uyğun gəlir və veranda yenidən tam sizindir.
 

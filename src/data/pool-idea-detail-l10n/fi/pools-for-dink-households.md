@@ -38,7 +38,7 @@ Pieni tilavuus on kahden hengen uima-altaan piilotettu ylellisyys. Koko vedenhoi
 
 ## 4. Asennus, matkustaminen ja tallennus
 
-- **Asennus:** mukana tuleva 1000 W:n sähköpumppu täyttää jäykän rungon 5–15 minutes; sijoittelu ja asennus on tyypillisesti 15–30 minutes, ja täyttö kestää kauemmin riippuen altaan koosta ja vesihuollosta. Katso [asennusopas](/guides/inflatable-pool-setup/).
+- **Asennus:** mukana tuleva 1000 W:n sähköpumppu täyttää jäykän rungon 5–15 minuuttia; sijoittelu ja asennus on tyypillisesti 15–30 minuuttia, ja täyttö kestää kauemmin riippuen altaan koosta ja vesihuollosta. Katso [asennusopas](/guides/inflatable-pool-setup/).
 - **Viikonlopun rytmi:** täytä kerran kauden aikana ja pidä se peitettynä liotuksen välillä tai täytä tarpeen mukaan todella satunnaista rituaalia varten.
 - **Matkalla ja sesongin ulkopuolella:** Tyhjennä, taita ja pakkaa säilytyspussiin – pakattu jalanjälki sopii autotallin hyllylle tai suureen vaatekaappiin, ja patio on taas täysin sinun.
 

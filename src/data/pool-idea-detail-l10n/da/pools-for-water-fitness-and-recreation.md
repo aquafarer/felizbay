@@ -29,7 +29,7 @@ Til stående træning skal du foretrække 1,0–1.2 m vanddybde; siddende og pla
 
 Sved, solcreme og udendørs støv øger den organiske belastning hurtigt:
 
-- **Kør filtrering dagligt.** En patron- eller sandfilterpumpe på standardportene, 2–4 hours om dagen – længere efter tunge sessioner.
+- **Kør filtrering dagligt.** En patron- eller sandfilterpumpe på standardportene, 2–4 timer om dagen – længere efter tunge sessioner.
 - **Skim før hver session.** Tredive sekunder med et net holder snavs ude af træningszonen og pumpen.
 - **Hold desinfektionsmiddel konsekvent.** En flydende dispenser med langsomt opløselige tabletter holder niveauerne; stød efter hård brug og genopfrisk små mængder, når klarheden falder.
 - **Dæk mellem sessionerne** for at holde snavs og varme ude.
@@ -46,4 +46,4 @@ Alle detaljer findes i [vedligeholdelsesvejledningen](/guides/inflatable-pool-ma
 
 ## 5. En sommer af bevægelse
 
-Fordi opsætningen tager en person 15–30 minutes med den medfølgende 1000W pumpe ([setup guide](/guides/inflatable-pool-setup/)), holder mange husstande en rutine simpel: pust op for sæsonen, kør morgensessioner, før dagen bliver varm, og dræn, når bevægelsessæsonen slutter. Gennemse [butikken](/products/) for at finde stigen i fuld størrelse, eller svar på tre spørgsmål i [Find din pool](/find-your-pool/).
+Fordi opsætningen tager en person 15–30 minutter med den medfølgende 1000W pumpe ([setup guide](/guides/inflatable-pool-setup/)), holder mange husstande en rutine simpel: pust op for sæsonen, kør morgensessioner, før dagen bliver varm, og dræn, når bevægelsessæsonen slutter. Gennemse [butikken](/products/) for at finde stigen i fuld størrelse, eller svar på tre spørgsmål i [Find din pool](/find-your-pool/).

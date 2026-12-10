@@ -34,7 +34,7 @@ Tirar varios cientos de litros hacia una valla compartida es cómo los vecinos s
 
 - **Utilice la válvula de drenaje, no la válvula de vuelco.** La válvula compatible con manguera libera agua en un flujo controlado que puede dirigir.
 - **Dirija el agua a puntos aprobados**: un desagüe pluvial, un sistema de limpieza o distribuya en los parterres de su propio jardín.
-- **Detenga el tratamiento químico 48–72 hours antes de un drenaje** si el agua se dirige a áreas de plantación.
+- **Detenga el tratamiento químico 48–72 horas antes de un drenaje** si el agua se dirige a áreas de plantación.
 - **Drene gradualmente** si su jardín drena lentamente; Estancar contra paredes compartidas causa daños y disputas.
 
 ## 5. Reglas de privacidad, ruido y HOA
@@ -46,6 +46,6 @@ Tirar varios cientos de litros hacia una valla compartida es cómo los vecinos s
 
 ## 6. La rutina del jardín compacto
 
-Los volúmenes pequeños son una ventaja: llenados más rápidos, productos químicos más baratos y drenajes más rápidos. Un ritmo semanal de desnatado, una revisión de la tableta y un funcionamiento de la bomba de filtrado mantienen el agua fresca en minutos al día: la [guía de mantenimiento](/guides/inflatable-pool-maintenance/) tiene la rutina completa y la [guía de configuración](/guides/inflatable-pool-setup/) recorre la instalación de 15 a 30 minute con la bomba eléctrica incluida.
+Los volúmenes pequeños son una ventaja: llenados más rápidos, productos químicos más baratos y drenajes más rápidos. Un ritmo semanal de desnatado, una revisión de la tableta y un funcionamiento de la bomba de filtrado mantienen el agua fresca en minutos al día: la [guía de mantenimiento](/guides/inflatable-pool-maintenance/) tiene la rutina completa y la [guía de configuración](/guides/inflatable-pool-setup/) recorre la instalación de 15 a 30 minutos con la bomba eléctrica incluida.
 
 Vea el poco espacio que necesita una piscina real: explore la [tienda](/products/) o responda tres preguntas en [Encuentre su piscina](/find-your-pool/).

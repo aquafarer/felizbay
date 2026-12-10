@@ -2798,6 +2798,28 @@ GROUP CO.,LTD` 等任意空白断点，通用正则 `/QINGDAO[ \t\r\n]+VATRAD[ \
 
 ---
 
+### 19.47 翻译质量修复：英文单位词 + MyMemory 化石段 + rq 拼接垃圾 (2026-12-11)
+
+**背景**：§19.45/§19.46 新增的 37 语言页面族暴露三类翻译质量缺陷：①译文残留英文单位词（"48 hours"/"20-50 units"——数字单位整体保护的既定取舍在非拉丁语言成为显性可读性问题，且数词形态错误：ru 需要 "48 часов" 而非恒定复数）；②MyMemory 静默部分翻译化石段（首句译 + 余文 EN 回显、甚至空值——pool-ideas 缓存 180/30636、rq 26/4572，uz rq 16 处空值）；③rq 旧 protect 正则缺 `(?![A-Za-z])` 前瞻，"2 minutes" 被 "2 m" 部分吞并成 "{{n}}inutes" 垃圾源文，生产实况：de "2 mMinuten"、ru "2 mминут"、kk/sr "2 mинут"、bg "12 mмесеца"。
+
+**实现**：
+
+- **单位词表** `scripts/unit-words.json` + `scripts/build-unit-words.mjs`（探针建表）：36 语言 ×16 单位（minute/hour/day/week/month/year/liter/gallon/meter/centimeter/inch/foot/pound/kilogram/ton/unit）×3 形（one/few/many）。探针 "7 {pl}"/"2 {pl}"/"1 {sg}" 走 Google，**人工审订 OVERRIDES 20+ 项**（es día 重音、ro 变音与 pound "lire sterline"（误入意大利语）→livră、fi kiloa 语义漂移、sv/no/he gallon→liter 语义漂移、bg/uz/az/sl/tr foot 肢体词、th hour 缩写、ar pound 币种 جنيه→باوند、ar/he one 形数词剥离等）。
+- **applyUnitFix** `scripts/unit-words.mjs`（共享模块）：数词一致选形——FEW_RULE（ru/uk/pl/cs/sk/hr/sr/sl/lt/lv）2-4→few、末位 1 非 11→one、12-14→many；ARABIC_RULE（ar）3-10→many 其余→one；其他 1→one。Unicode 环视词边界（`\b` 对非 ASCII 无效）；先塌缩「EN 形+本语形」相邻重复再替换；SKIP 表（fr "week/tons"、nl "week"、pt "tons"、lv "kilograms"、et "gallon"、tl "pounds/gallons"、sk/sl "meter"——EN 形在本语另有合法用法）；大小写保持；**无数字裸词不替换**（"heating unit" 类复合词硬替 many 形会产生 tl "heating mga yunit" 语法垃圾——首轮实施教训，修复后冒烟 57/57）。
+- **isFossil** `scripts/translate-quality.mjs`（共享模块）三检：≥5 词归一化全等（整段回显）＋源文连续 5-gram（≥25 字符）逐字保留（部分翻译）＋非拉丁语言（ar/he/ru/el/th/bg/sr/uk/kk/fa）连续 ≥4 个英文词残留（EN_RUN_RE——1-2 词借词 Cold Plunge/Glamping/E-mail 是 MT 确定性回显，不判化石）。
+- **双管线加固**（`translate-pool-ideas.ts`/`translate-rq-yaml.mjs`）：缓存预载后化石剔除（evicted map 保原值）→ 批量/逐段结果一律过 isFossil 质量门 → **全通道失败恢复原缓存值**（keptFossil，绝不降级 EN——探针证实 Google 对 "Cold Plunge" 在 ar/he/uk 确定性保留英文，强门只会循环失败+回退变差）→ 无原值可恢复才 failed + exit 1。同时修复 translate_a/t entry 数组拼接（旧 entry[0] 静默截断多句段）。
+- **rq protect 修复**：数字单位正则补前瞻；minutes/months/seconds 不再被部分吞并 → "2 minutes"/"12 months" 交给译者整体直译（Google 语法正确：ru "2 минуты"/"5 минут"/"12 месяцев"）；hours/days/units 仍整体保护 → unprotect 后 applyUnitFix（de "48 Stunden"、bg "12 месеца"、el "48 ώρες"）。受影响缓存键故意失效重译，"2 m"垃圾键成孤儿键不再命中。
+- **后处理**：faq/product-mdx/product-page-content/product-strings/product-fields 5 个 l10n JSON 的 value 过 applyUnitFix（value===key sameAsEn 守卫、裸词不动）——实际仅 1 处真修复（tl faq "20 units"→"20 mga yunit"），证明 §19.44/45/46 期间产出的译文单位词问题集中在 rq/pool-ideas 两个新管线，旧 l10n 文件基本干净。
+- **定点修复**（MD+缓存同步，防重跑回退）：ru "## 6. Проведение окончательного сбора пула"（Google 直译错误"最终泳池收集"）→"Организация незабываемой вечеринки у бассейна"；he "רשימת רשימת טיפול יומית"（复译重复）→"רשימת טיפול יומית"。
+
+**结果**：rq 重跑 36 语言 0 failed（uz 16 空值全修复、tl 2 keptFossil、"2 m"垃圾全量重译、"units" 36 语言全本语化）；pool-ideas 重跑 0 failed 0 kept（58 化石全重译过门：el 12/ru 12/uk 10/ms 9/tl 9/sl 3/he 1/sv 1/th 1，含 ru "Hosting the Ultimate Pool Gathering"→全俄语修复）；单位词矩阵终扫仅剩本语同形词（fr/ro/lt "minutes"、nl "meter"——恒等替换天然无副作用）。
+
+**验证**：冒烟 57/57（含 Slavic/Arabic 数词一致、unit/units、范围 15–30）；mojibake 0/1404 文件；缓存化石复扫 pool-ideas 0/30636、rq 2/4680（文档化确定性回显）；`npm run check` 0 errors；build 1338 页、folded=17 基线、0 断链/断 hreflang。
+
+**已知限制（§19.48 候选）**：①tl Taglish 混排（rq "hal. Europe, North America, Middle East" ×2 + product-mdx/fields 长英文技术链）为塔加洛语规范用法，保留；②"Cold Plunge"/"Glamping"/"Ultimate Pool Gathering" 等借词在非拉丁语言标题保留英文（MT 确定性，需术语表/术语保护轮）；③"Guides & Care" 误译（de "Führungen" 等）待后续；④机翻语义质量（如 ru "Проведение окончательного сбора пула" 直译错）只有抽样人工审订，无系统性方案。
+
+---
+
 ## 20. 业务交接：询盘回访模板与待解锁清单 (2026-11-14)
 
 本章为业务侧（销售/管理员）提供两份可直接使用的材料：**询盘回访邮件模板**（配合 `/keystatic/contact-submissions` 使用）与**待解锁数据项的实施方案映射**。技术侧红线：所有未发布数据（蓝/灰零售 SKU 尺寸、灰款溢价原因、加热器兼容清单、B2B 产能）**一律不得在回访中口头补造**，按模板的边界话术处理。

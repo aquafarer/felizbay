@@ -9,7 +9,7 @@ Wypożyczalnie sprzętu na imprezy, producenci festiwali i agencje marketingu do
 
 [drop-stitch Basen](/guides/what-is-a-drop-stitch-inflatable-pool/) napełnia się, tworząc twardą konstrukcję o prostych ścianach, pod nominalnym ciśnieniem roboczym 4–6 PSI, a mimo to składa się w opakowanie, które można zmieścić w ciężarówce:
 
-- **Szybko rozłóż i uderz.** Dołączona pompa elektryczna o mocy 1000 W nadmuchuje kadłub w ciągu 5–15 minutes; pełne rozłożenie, łącznie z ustawieniem, wynosi zazwyczaj 15–30 minutes (czas napełniania zależy od wielkości basenu i zaopatrzenia w wodę). Rozbiórka odwraca tę sytuację — opróżnij przez zawór wysokiego przepływu, spuść powietrze, złóż, załaduj.
+- **Szybko rozłóż i uderz.** Dołączona pompa elektryczna o mocy 1000 W nadmuchuje kadłub w ciągu 5–15 minut; pełne rozłożenie, łącznie z ustawieniem, wynosi zazwyczaj 15–30 minut (czas napełniania zależy od wielkości basenu i zaopatrzenia w wodę). Rozbiórka odwraca tę sytuację — opróżnij przez zawór wysokiego przepływu, spuść powietrze, złóż, załaduj.
 - **Oszczędność kontenerów.** Opróżnione baseny są transportowane i przechowywane w niewielkiej części ich napompowanej objętości, więc flota mieszana mieści się w skromnej przestrzeni magazynowej i samochodowej.
 - **Czysta widoczność.** Proste ściany, neutralny wygląd zewnętrzny i brak zewnętrznych ramek dobrze sprawdzają się w przypadku aktywacji marki i tła festiwali – a także akceptuj całą grafikę w konfiguracjach OEM.
 

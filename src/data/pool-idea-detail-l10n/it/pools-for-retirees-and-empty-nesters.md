@@ -52,4 +52,4 @@ Non è mai necessario il bucket-bailing:
 
 ## 6. Trasforma il giardino in un rifugio
 
-L'installazione è un lavoro da parte di una sola persona, 15-30 minute con la pompa elettrica inclusa ([guida all'installazione](/guides/inflatable-pool-setup/)): gonfia per la stagione, immergilo ogni giorno, quindi ripiega per l'inverno. Sfoglia il [negozio](/products/) per le dimensioni indicate sopra oppure lascia che [Trova il tuo pool](/find-your-pool/) restringa la gamma in tre domande.
+L'installazione è un lavoro da parte di una sola persona, 15-30 minuti con la pompa elettrica inclusa ([guida all'installazione](/guides/inflatable-pool-setup/)): gonfia per la stagione, immergilo ogni giorno, quindi ripiega per l'inverno. Sfoglia il [negozio](/products/) per le dimensioni indicate sopra oppure lascia che [Trova il tuo pool](/find-your-pool/) restringa la gamma in tre domande.

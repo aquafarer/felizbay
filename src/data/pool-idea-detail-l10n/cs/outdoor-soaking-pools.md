@@ -60,7 +60,7 @@ Napuštěné bazény jsou obecně nákladově efektivnější a vyžadují mén�
 Udržování vašeho soukromého bazénu křišťálově čistého vyžaduje minimální čas při dodržování rutiny:
 
 1. **Přikryjte ihned po použití:** Ihned po namočení vždy zajistěte nasazený termoreflexní kryt, abyste udrželi teplotu, omezili odpařování a ochránili před větrem přenášeným prachem nebo listím.
-2. **Filtrace s časovačem:** Nastavte své kazetové filtrační čerpadlo na časovač na 2 až 4 hours denně v časech, který vyhovuje vaší domácnosti, abyste zachovali čistotu vody.
+2. **Filtrace s časovačem:** Nastavte své kazetové filtrační čerpadlo na časovač na 2 až 4 hodiny denně v časech, který vyhovuje vaší domácnosti, abyste zachovali čistotu vody.
 3. **Jemná dezinfekce:** Použijte plovoucí dávkovač tablet s jemnými chlórovými nebo bromovými lázeňskými tabletami, aby voda zůstala nedotčená s minimálním chemickým zápachem.
 
 Vneste do svého dvorku luxus, klid a minimalistickou eleganci s Felizbay venkovním bazénem – vaše osobní domácí útočiště po celé léto.

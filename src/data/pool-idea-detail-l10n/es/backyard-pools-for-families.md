@@ -25,7 +25,7 @@ Una planificación espacial adecuada es el primer paso hacia una experiencia agr
 Al organizar reuniones familiares, la capacidad de peso y el volumen de agua son consideraciones cruciales:
 
 - **Pautas de capacidad:**
-  - **Piscinas familiares pequeñas y medianas (de 2 a 3 personas):** con capacidad para aproximadamente de 1000 a 2,000 liters, perfectas para un juego acogedor entre padres e hijos.
+  - **Piscinas familiares pequeñas y medianas (de 2 a 3 personas):** con capacidad para aproximadamente de 1000 a 2,000 litros, perfectas para un juego acogedor entre padres e hijos.
   - **Piscinas familiares espaciosas (4 a 6+ personas o grupos):** Capacidad de 3000 a 6000+ litros. Gracias a la rigidez estructural del material drop-stitch, las paredes laterales no se combarán, doblarán ni abultarán incluso cuando se llenen al máximo de su capacidad.
 
 - **Experiencia para varias personas:**
@@ -37,7 +37,7 @@ Olvídese de costosas excavaciones en el jardín o construcciones complejas. Tra
 
 1. **Despeje el terreno:** Barra e inspeccione minuciosamente el área, limpiando cualquier residuo u objeto punzante.
 2. **Coloque la tela para el suelo:** Despliegue la tela protectora para el suelo y coloque el cuerpo de la piscina sobre ella.
-3. **Inflado rápido:** Conecte la bomba eléctrica de alta presión proporcionada para inflar las paredes y el piso. En solo 5 a 10 minutes, la piscina se infla hasta alcanzar un estándar rígido y duro.
+3. **Inflado rápido:** Conecte la bomba eléctrica de alta presión proporcionada para inflar las paredes y el piso. En solo 5 a 10 minutos, la piscina se infla hasta alcanzar un estándar rígido y duro.
 4. **Llene con agua:** Asegúrese de que todas las válvulas de inflado y los tapones de drenaje estén bien cerrados y luego comience a llenar. Alise suavemente los pliegues del fondo a medida que se llena la piscina.
 
 ## 4. Drenaje y mantenimiento diario

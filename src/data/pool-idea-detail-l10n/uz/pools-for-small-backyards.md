@@ -37,10 +37,10 @@ Kichkina nishab to'ldirilgan hovuzda katta muammolarni keltirib chiqarishi mumki
 
 Suv juda og'ir va umumiy og'irlikni hisoblash xavfsizlik uchun juda muhimdir, ayniqsa yog'och taxta yoki asfaltlangan verandalarni o'rnatishda.
 
-**Og'irlik tenglamasi:** 1 liter suv = 1 kilogramm (1 gallon ≈ 8,34 funt)
+**Og'irlik tenglamasi:** 1 litr suv = 1 kilogramm (1 gallon ≈ 8,34 funt)
 
 - **Misol hisoblash:**
-  - 1,500 liters (396 gallon) suvga ega ixcham basseynning ogʻirligi faqat suvda **1,500 kg (3300 funt)**, shuningdek, basseyn va uning ichidagilarning ogʻirligi ham bor.
+  - 1,500 litr (396 gallon) suvga ega ixcham basseynning ogʻirligi faqat suvda **1,500 kg (3300 funt)**, shuningdek, basseyn va uning ichidagilarning ogʻirligi ham bor.
   - Bu taxminan 400 dan 700 kg/m² (80 dan 140 lbs/ft²) gacha bo'lgan yukni taqsimlaydi.
 
 > **Kritik vazn va joylashuvga oid ogohlantirish:** Hech qachon baland balkonlar, yuqori qavatli teraslar yoki turar-joy yog‘ochdan yasalgan taxtalar to‘ldirilgan hovuz yukini ko‘tara oladi, deb o‘ylamang. Standart turar-joy balkonlari odatda oddiy piyodalar harakati va engil tashqi mebellar uchun qurilgan (dizayn yuklari 1,5 dan 2,5 kN / m² gacha). Hovuzni baholanmagan balkonda yoki pastki qavatda to'ldirish strukturaning buzilishi xavfini tug'diradi. Hovuzingizni har doim qattiq, zamin darajasidagi tuproq yoki beton plitalar ustiga qo'ying yoki uni har qanday baland yuzaga qo'yishdan oldin malakali qurilish muhandisi bilan maslahatlashing.

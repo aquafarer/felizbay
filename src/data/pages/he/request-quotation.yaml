@@ -13,7 +13,7 @@ steps2_process:
       description: הצוות שלנו סוקר את הדרישות שלך וייתכן שייצור איתך קשר לבירור. אנו מספקים המלצות על גדלים, צבעים ואביזרים.
       icon: tabler:users
     - title: 'שלב 3: קבל את הצעת המחיר שלך'
-      description: אתה מקבל הצעת מחיר מפורטת הכוללת תמחור יחידה, זמן אספקה, תנאי תשלום ואפשרויות משלוח. בדרך כלל בתוך 48 hours.
+      description: אתה מקבל הצעת מחיר מפורטת הכוללת תמחור יחידה, זמן אספקה, תנאי תשלום ואפשרויות משלוח. בדרך כלל בתוך 48 שעות.
       icon: tabler:currency-dollar
     - title: 'שלב 4: הזמנה ומשלוח'
       description: לאחר קבלת הצעת מחיר, אנו מארגנים ייצור ומשלוח. עדכונים שוטפים לאורך כל התהליך.
@@ -36,7 +36,7 @@ content_form:
       placeholder: לְמָשָׁל 4 m x 2.5 m x 1.2 m, או קוטר 3 m
     - name: כַּמוּת
       type: text
-      placeholder: לְמָשָׁל 50 units
+      placeholder: לְמָשָׁל 50 יחידות
     - name: שוק היעד
       type: text
       placeholder: לְמָשָׁל אירופה, צפון אמריקה, המזרח התיכון
@@ -61,7 +61,7 @@ content_form:
       placeholder: לְמָשָׁל צבעים בהתאמה אישית, מיתוג/לוגו, אריזה, אבזור מיוחד
     - name: ציר זמן
       type: text
-      placeholder: לְמָשָׁל משלוח בתוך 90 days
+      placeholder: לְמָשָׁל משלוח בתוך 90 ימים
     - name: דרישות נוספות
       type: textarea
       placeholder: תאר את היישום שלך, מפרטים טכניים או דרישות מיוחדות כלשהן
@@ -77,16 +77,14 @@ content_rfq_types:
   subtitle: הזמנות שונות זקוקות לרמות שונות של פירוט. בחר את הטופס המתאים לשלב הקנייה שלך.
   items:
     - title: בירור מהיר
-      description: 5-6 שדות, 30 שניות. ליצירת קשר ראשוני, שאלות כלליות או זמינות בריכה. אנו מגיבים בתוך 24 hours.
+      description: 5-6 שדות, 30 שניות. ליצירת קשר ראשוני, שאלות כלליות או זמינות בריכה. אנו מגיבים בתוך 24 שעות.
       icon: tabler:bolt
     - title: הצעת מחיר סטנדרטית
-      description: >-
-        8-10 שדות, 2 mאינטים. להצעות מחיר ספציפיות לבריכה עם בחירת דגם, כמות ודרישות אספקה. הצעת מחיר מפורטת בתוך 48
-        hours.
+      description: 8-10 שדות, 2 דקות. להצעות מחיר ספציפיות לבריכה עם בחירת דגם, כמות ודרישות אספקה. הצעת מחיר מפורטת בתוך 48 שעות.
       icon: tabler:file-text
     - title: הצעה לפרויקט
       description: >-
-        10-14 שדות, 5 mנוטים. עבור ציי נופש, פרויקטי גלמפינג, תוכניות קמעונאות או ייצור של OEM/ODM הדורשים תצורה מותאמת
+        10-14 שדות, 5 דקות. עבור ציי נופש, פרויקטי גלמפינג, תוכניות קמעונאות או ייצור של OEM/ODM הדורשים תצורה מותאמת
         אישית. הוקצה מנהל פרויקט מסור.
       icon: tabler:clipboard-list
 form_quick:
@@ -170,7 +168,7 @@ form_standard:
       label: כמות משוערת
       type: text
       required: true
-      placeholder: למשל, 10-20 units
+      placeholder: למשל, 10-20 יחידות
     - name: targetMarket
       label: שוק יעד / אזור
       type: text
@@ -181,9 +179,9 @@ form_standard:
       type: select
       required: true
       options:
-        - בתוך 30 days
-        - 30-60 days
-        - 60-90 days
+        - בתוך 30 ימים
+        - 30-60 ימים
+        - 60-90 ימים
         - תכנון מראש (90+ ימים)
         - רק במחקר
     - name: message
@@ -241,7 +239,7 @@ form_project:
       label: טווח כמות
       type: text
       required: true
-      placeholder: למשל, 20-50 units מעל 12 mחודשים
+      placeholder: למשל, 20-50 יחידות מעל 12 חודשים
     - name: customRequirements
       label: צרכי תצורה מותאמת אישית
       type: textarea
@@ -266,9 +264,9 @@ form_project:
       type: select
       required: true
       options:
-        - דחוף (בתוך 30 days)
-        - רגיל (30-60 days)
-        - מתוכנן (60-90 days)
+        - דחוף (בתוך 30 ימים)
+        - רגיל (30-60 ימים)
+        - מתוכנן (60-90 ימים)
         - תכנון עתידי (90+ ימים)
     - name: message
       label: פרטי הפרויקט ודרישות
@@ -277,7 +275,7 @@ form_project:
       placeholder: תאר את הפרויקט שלך וכל דרישות ספציפיות...
 cta:
   title: מעדיפים לדון במייל?
-  subtitle: שלח את שאלתך ישירות לצוות שלנו בכתובת info@felizbay.com ואנו נגיב תוך 24 hours.
+  subtitle: שלח את שאלתך ישירות לצוות שלנו בכתובת info@felizbay.com ואנו נגיב תוך 24 שעות.
   actions:
     - variant: primary
       text: שלח לנו דוא"ל ישירות

@@ -19,7 +19,7 @@ Pri kratkoročnih najemih so časovna obdobja med odjavo ob 11.00 in prijavo ob 
   - Pri vzdrževanju vode med večdnevnim bivanjem opremite bazen z visokozmogljivo črpalko s peščenim filtrom (1500+ GPH) in avtomatskim plavajočim klorinatorjem ali brominatorjem.
   - Načrtujte samodejne časovnike črpalke, da se zaženejo med urami, ko ni največ gostov (na primer pozno zvečer ali zgodaj zjutraj), da zagotovite čisto vodo, ko se gost zbudi.
 
-### Obrat 3–4 hour, korak za korakom
+### Obrat 3–4 uri, korak za korakom
 
 Ponovljiva rutina med bivanji ohranja promet znotraj standardnega hišnega okna:
 

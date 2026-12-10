@@ -1,5 +1,5 @@
 ---
-title: "Large Pools for Family Gatherings: The Summer Party Guide"
+title: "Stora pooler för familjesammankomster: Sommarfestguiden"
 description: "Planering av badarkapacitet, filtreringsstorlek, dräneringstider och festunderhåll för stora drop-stitch pooler."
 ---
 
@@ -58,11 +58,11 @@ Att tömma tusentals liter vatten kräver planering för att skydda din trädgå
 **Tömningstid = total poolvattenvolym (liter) ÷ dräneringsflöde (liter/timme)**
 
 - **Standard tyngdkraftsslanganslutning (15–20 L/min):**
-  - 5,000 liter pool ≈ **4 till 5.5 hours**
-  - 8,000 liter pool ≈ **6,5 till 9 hours**
+  - 5,000 liter pool ≈ **4 till 5.5 timmar**
+  - 8,000 liter pool ≈ **6,5 till 9 timmar**
 - **Dsänkbar pumphjälp (60–100 L/min):**
-  - 5,000 liter pool ≈ **1 till 1.5 hours**
-  - 8,000 liter pool ≈ **1,5 till 2.5 hours**
+  - 5,000 liter pool ≈ **1 till 1.5 timme**
+  - 8,000 liter pool ≈ **1,5 till 2.5 timmar**
 
 - **Säkerhetstips för dränering:** Kör alltid dräneringsslangar direkt i saneringsavlopp, stormbassänger eller fördelade gräsmattor för att förhindra jorderosion eller översvämning av trädgården.
 
@@ -70,10 +70,10 @@ Att tömma tusentals liter vatten kräver planering för att skydda din trädgå
 
 Större pooler kräver konsekvent underhåll, men att dela upp uppgifter i snabba rutiner håller arbetsbelastningen lätt och hanterbar:
 
-- **Dagligen (5 minutes):**
+- **Dagligen (5 minuter):**
   - Använd ett ytskimmernät för att rensa bort flytande löv, insekter och utomhusskräp.
   - Kontrollera och säkra poolskyddet när det inte används.
-- **Efterfest/vecka (15–20 minutes):**
+- **Efterfest/vecka (15–20 minuter):**
   - Borsta ner vertikala sidoväggar med en mjuk poolborste.
   - Dammsug poolgolvssediment med en handhållen undervattensdammsugare eller sifonrenare.
   - Skölj patronfilter eller backspola sandfilterpumpen för att bibehålla maximal flödeshastighet.

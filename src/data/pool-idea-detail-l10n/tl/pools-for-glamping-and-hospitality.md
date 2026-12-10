@@ -49,7 +49,7 @@ Ang isa sa pinakamalaking bentahe ng drop-stitch pool para sa eco-resort ay ang 
 Mag-install ng mga pool sa mga seasonal na kahoy na deck, mga compact na gravel pad, o pansamantalang mga tile sa lupa nang hindi nakakasira sa mga protektadong landscape o binabago ang mga contour ng lupain.
 
 - **Mabilis na pag-deploy at imbakan sa labas ng panahon:**
-  - **Setup:** I-inflate sa ilalim ng 10 minutes gamit ang high-pressure commercial electric pump.
+  - **Setup:** I-inflate sa ilalim ng 10 minuto gamit ang high-pressure commercial electric pump.
   - **Winterization:** Sa pagtatapos ng operating season, ganap na alisan ng tubig, i-deflate, at itupi ang pool sa isang compact storage bag upang protektahan ang mga kagamitan sa panahon ng malupit na buwan ng taglamig.
 
 ## 5. Pagsunod sa Komersyal, Mga Lokal na Regulasyon at Kaligtasan
@@ -59,7 +59,7 @@ Ang pagpapatakbo ng mga amenity ng tubig sa mga komersyal na kapaligiran ng hosp
 > **Paunawa sa pagsunod sa komersyal na mabuting pakikitungo:** Ang paglalagay ng mga pool sa mga glamping site, eco-lodge, o komersyal na boutique resort ay nagsasangkot ng mga lokal na regulasyon sa kalusugan, kaligtasan, at pananagutan. Dapat i-verify ng mga operator ang mga lokal na kinakailangan sa pagsunod bago i-install.
 
 - **Mga pamantayan sa kaligtasan at fencing:**
-Maraming hurisdiksyon ang nangangailangan ng komersyal na water feature na magkaroon ng self-closing safety gate, anti-entrapment drain cover, at malinaw na emergency signage ("No Lifeguard on Duty," maximum depth indicators, anti-slip perimeter surfaces).
+Iniaatas sa maraming hurisdiksyon na magkaroon ang mga komersyal na pasilidad na may tubig ng mga self-closing na safety gate, mga takip ng alkantarilya na pumipigil sa pagkaipit, at malilinaw na babala para sa emergency ("Walang Lifeguard na Naka-duty," mga palatandaan ng maximum na lalim, mga hindi madulas na ibabaw sa paligid).
 
 - **Seguro at pamamahala sa peligro:**
 Tiyakin na ang iyong komersyal na ari-arian at pangkalahatang pananagutan ng mga patakaran sa insurance ay tahasang sumasaklaw sa paggamit ng bisita ng mga outdoor water amenities. Palaging magbigay ng locking thermo-protective pool cover kapag ang mga pasilidad ay hindi sinusubaybayan o sarado.

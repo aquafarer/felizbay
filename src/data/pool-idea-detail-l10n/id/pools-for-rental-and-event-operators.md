@@ -9,7 +9,7 @@ Perusahaan persewaan peralatan acara, produser festival, dan agen pemasaran berd
 
 [drop-stitch kolam](/guides/what-is-a-drop-stitch-inflatable-pool/) mengembang menjadi struktur keras berdinding lurus pada tekanan operasi tetapan 4–6 PSI dan masih dapat dilipat menjadi paket yang ramah truk boks:
 
-- **Sebarkan dan serang dengan cepat.** Pompa listrik 1000W yang disertakan akan menggembungkan lambung dalam waktu 5–15 minutes; penerapan penuh termasuk penentuan posisi biasanya 15–30 minutes (waktu pengisian bergantung pada ukuran kolam dan pasokan air). Pembongkaran membalikkannya — tiriskan melalui katup aliran tinggi, kempiskan, lipat, muat.
+- **Sebarkan dan serang dengan cepat.** Pompa listrik 1000W yang disertakan akan menggembungkan lambung dalam waktu 5–15 menit; penerapan penuh termasuk penentuan posisi biasanya 15–30 menit (waktu pengisian bergantung pada ukuran kolam dan pasokan air). Pembongkaran membalikkannya — tiriskan melalui katup aliran tinggi, kempiskan, lipat, muat.
 - **Efisien terhadap kontainer.** Kolam kempis dikirimkan dan disimpan dalam jumlah yang lebih kecil dari volume yang meningkat, sehingga armada campuran dapat muat di gudang dan ruang truk yang sederhana.
 - **Jalur pandang yang bersih.** Dinding lurus, eksterior netral, dan tidak ada bingkai foto eksternal yang cocok untuk aktivasi merek dan latar belakang festival — dan menerima grafis full-wrap dalam konfigurasi OEM.
 

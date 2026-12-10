@@ -60,7 +60,7 @@ Islatma havuzları genellikle geleneksel kalıcı jakuzilerden veya beton daldı
 Özel ıslatma havuzunuzu kristal berraklığında tutmak, bir rutini takip ederken çok az zaman gerektirir:
 
 1. **Kullanımdan hemen sonra örtün:** Sıcaklığı kilitlemek, buharlaşmayı önlemek ve rüzgarla taşınan toz veya yaprakları dışarıda tutmak için her zaman suya batırdıktan hemen sonra takılı bir termo-yansıtıcı kapağı sabitleyin.
-2. **Zamanlayıcıyla filtreleme:** Suyun berraklığını korumak için kartuş filtre pompanızı, evinize uygun zamanlarda günde 2 ila 4 hours arası bir zamanlayıcıya ayarlayın.
+2. **Zamanlayıcıyla filtreleme:** Suyun berraklığını korumak için kartuş filtre pompanızı, evinize uygun zamanlarda günde 2 ila 4 saat arası bir zamanlayıcıya ayarlayın.
 3. **Nazik sanitizasyon:** Suyu minimum kimyasal kokuyla bozulmamış halde tutmak için hafif klor veya brom spa tabletleri içeren yüzen bir tablet dağıtıcısı kullanın.
 
 Tüm yaz boyunca kişisel ev kaçamağınız olan Felizbay açık hava derin havuzuyla arka bahçenize lüks, dinginlik ve minimalist zarafet getirin.

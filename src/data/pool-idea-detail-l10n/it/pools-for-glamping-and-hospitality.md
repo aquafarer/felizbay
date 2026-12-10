@@ -49,7 +49,7 @@ Uno dei maggiori vantaggi delle piscine drop-stitch per eco-resort è la loro na
 Installa piscine su ponti di legno stagionali, zolle di ghiaia compattata o piastrelle di terra temporanee senza danneggiare i paesaggi protetti o alterare i contorni del terreno.
 
 - **Distribuzione rapida e stoccaggio fuori stagione:**
-  - **Configurazione:** Gonfia in meno di 10 minutes utilizzando pompe elettriche commerciali ad alta pressione.
+  - **Configurazione:** Gonfia in meno di 10 minuti utilizzando pompe elettriche commerciali ad alta pressione.
   - **Svernamento:** al termine della stagione operativa, svuotare, sgonfiare e ripiegare completamente la piscina in una borsa compatta per proteggere l'attrezzatura durante i rigidi mesi invernali.
 
 ## 5. Conformità commerciale, normative locali e sicurezza

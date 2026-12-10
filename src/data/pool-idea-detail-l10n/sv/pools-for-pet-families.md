@@ -44,6 +44,6 @@ Husdjurshår är den verkliga underhållsberättelsen:
 
 ## 5. Förlänger säsongen
 
-Eftersom poolen blåses upp på 5–15 minutes med den medföljande elektriska pumpen och dräneras genom en trädgårdsslangskompatibel ventil, kör många husdjursägare en enkel rytm: blås upp för de varma månaderna, skumma och fyll på varje vecka, töm sedan, torka och fäll ihop när vädret vänder. [installationsguiden](/guides/inflatable-pool-setup/) och [underhållsguiden](/guides/inflatable-pool-maintenance/) täcker mekaniken.
+Eftersom poolen blåses upp på 5–15 minuter med den medföljande elektriska pumpen och dräneras genom en trädgårdsslangskompatibel ventil, kör många husdjursägare en enkel rytm: blås upp för de varma månaderna, skumma och fyll på varje vecka, töm sedan, torka och fäll ihop när vädret vänder. [installationsguiden](/guides/inflatable-pool-setup/) och [underhållsguiden](/guides/inflatable-pool-maintenance/) täcker mekaniken.
 
 Ge din hund en sommaruppgradering — bläddra i [butiken](/products/) eller använd [Hitta din pool](/find-your-pool/) för att begränsa utbudet.

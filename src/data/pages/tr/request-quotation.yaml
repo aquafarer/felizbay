@@ -19,7 +19,7 @@ steps2_process:
     - title: 'Adım 3: Teklifinizi Alın'
       description: >-
         Birim fiyatlandırma, teslim süresi, ödeme koşulları ve gönderim seçeneklerini içeren ayrıntılı bir teklif
-        alırsınız. Genellikle 48 hours içindedir.
+        alırsınız. Genellikle 48 saat içindedir.
       icon: tabler:currency-dollar
     - title: 'Adım 4: Sipariş ve Teslimat'
       description: Teklif kabulünden sonra üretim ve nakliyeyi düzenliyoruz. Süreç boyunca düzenli güncellemeler.
@@ -42,7 +42,7 @@ content_form:
       placeholder: örneğin 4 m x 2.5 m x 1.2 m veya çap 3 m
     - name: Miktar
       type: text
-      placeholder: örneğin 50 units
+      placeholder: örneğin 50 adet
     - name: Hedef Pazar
       type: text
       placeholder: örneğin Avrupa, Kuzey Amerika, Orta Doğu
@@ -67,7 +67,7 @@ content_form:
       placeholder: örneğin özel renkler, marka/logo, ambalaj, özel donanımlar
     - name: Zaman çizelgesi
       type: text
-      placeholder: örneğin 90 days içinde teslimat
+      placeholder: örneğin 90 gün içinde teslimat
     - name: Ek Gereksinimler
       type: textarea
       placeholder: Uygulamanızı, teknik özelliklerinizi veya özel gereksinimlerinizi açıklayın
@@ -84,17 +84,17 @@ content_rfq_types:
   items:
     - title: Hızlı Sorgulama
       description: >-
-        5-6 alan, 30 saniye. İlk iletişim, genel sorular veya havuzun kullanılabilirliği için. 24 hours içinde yanıt
+        5-6 alan, 30 saniye. İlk iletişim, genel sorular veya havuzun kullanılabilirliği için. 24 saat içinde yanıt
         veriyoruz.
       icon: tabler:bolt
     - title: Standart RFQ
       description: >-
-        8-10 alan, 2 mdakika. Model seçimi, miktar ve teslimat gerekliliklerini içeren özel havuz teklifleri için. 48
-        hours içinde ayrıntılı teklif.
+        8-10 alan, 2 dakika. Model seçimi, miktar ve teslimat gerekliliklerini içeren özel havuz teklifleri için. 48
+        saat dahilinde ayrıntılı teklif.
       icon: tabler:file-text
     - title: Proje Teklif Talebi
       description: >-
-        10-14 alan, 5 mdakika. Tatil yeri filoları, gösterişli projeler, perakende programları veya özel yapılandırma
+        10-14 alan, 5 dakika. Tatil yeri filoları, gösterişli projeler, perakende programları veya özel yapılandırma
         gerektiren OEM/ODM üretimi için. Özel proje yöneticisi atandı.
       icon: tabler:clipboard-list
 form_quick:
@@ -178,7 +178,7 @@ form_standard:
       label: Tahmini Miktar
       type: text
       required: true
-      placeholder: örneğin, 10-20 units
+      placeholder: örneğin, 10-20 adet
     - name: targetMarket
       label: Hedef Pazar / Bölge
       type: text
@@ -189,9 +189,9 @@ form_standard:
       type: select
       required: true
       options:
-        - 30 days içinde
-        - 30-60 days
-        - 60-90 days
+        - 30 gün içinde
+        - 30-60 gün
+        - 60-90 gün
         - İleriye yönelik planlama (90+ gün)
         - Sadece araştırıyorum
     - name: message
@@ -249,7 +249,7 @@ form_project:
       label: Adet Aralığı
       type: text
       required: true
-      placeholder: ör. 20-50 units / 12 monda bir
+      placeholder: ör. 12 aydan fazla 20-50 adet
     - name: customRequirements
       label: Özel Yapılandırma İhtiyaçları
       type: textarea
@@ -274,9 +274,9 @@ form_project:
       type: select
       required: true
       options:
-        - Acil (30 days içinde)
-        - Standart (30-60 days)
-        - Planlanan (60-90 days)
+        - Acil (30 gün içinde)
+        - Standart (30-60 gün)
+        - Planlanan (60-90 gün)
         - Gelecek planlaması (90+ gün)
     - name: message
       label: Proje Detayları ve Gereksinimler
@@ -285,7 +285,7 @@ form_project:
       placeholder: Projenizi ve özel gereksinimlerinizi açıklayın...
 cta:
   title: E-postayla tartışmayı mı tercih edersiniz?
-  subtitle: Sorunuzu doğrudan info@felizbay.com numaralı telefondan ekibimize gönderin; 24 hours içinde yanıt vereceğiz.
+  subtitle: Sorunuzu doğrudan info@felizbay.com numaralı telefondan ekibimize gönderin; 24 saat içinde yanıt vereceğiz.
   actions:
     - variant: primary
       text: Doğrudan bize e-posta gönderin

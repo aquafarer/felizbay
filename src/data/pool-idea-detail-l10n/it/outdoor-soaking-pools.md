@@ -60,7 +60,7 @@ Le piscine ad immersione sono generalmente più economiche e richiedono meno man
 Mantenere la piscina privata cristallina richiede un tempo minimo quando si segue una routine:
 
 1. **Coprire immediatamente dopo l'uso:** Indossare sempre una copertura termoriflettente adatta subito dopo l'immersione per bloccare la temperatura, ridurre l'evaporazione e tenere lontani la polvere o le foglie trasportate dal vento.
-2. **Filtrazione con timer:** imposta la pompa del filtro a cartuccia su un timer da 2 a 4 hours al giorno negli orari adatti alla tua famiglia per mantenere la limpidezza dell'acqua.
+2. **Filtrazione con timer:** imposta la pompa del filtro a cartuccia su un timer da 2 a 4 ore al giorno negli orari adatti alla tua famiglia per mantenere la limpidezza dell'acqua.
 3. **Sanificazione delicata:** utilizza un dispenser galleggiante per compresse con compresse termali di cloro o bromo delicati per mantenere l'acqua incontaminata con un odore chimico minimo.
 
 Porta lusso, serenità ed eleganza minimalista nel tuo spazio in giardino con una piscina all'aperto Felizbay: il tuo rifugio personale per tutta l'estate.

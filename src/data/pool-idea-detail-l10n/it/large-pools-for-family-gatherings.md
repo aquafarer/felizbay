@@ -58,11 +58,11 @@ Drenare migliaia di litri d'acqua richiede una pianificazione per proteggere il 
 **Tempo di scarico = volume totale dell'acqua della piscina (litri) ÷ portata di scarico (litri/ora)**
 
 - **Collegamento tubo a gravità standard (15–20 L/min):**
-  - 5,000 liter pool ≈ **4 a 5.5 hours**
-  - 8,000 liter pool ≈ **6,5 a 9 hours**
+  - 5,000 litri pool ≈ **4 a 5.5 ore**
+  - 8,000 litri pool ≈ **6,5 a 9 ore**
 - **Aiuto pompa sommergibile (60–100 L/min):**
-  - 5,000 liter pool ≈ **1 a 1.5 hours**
-  - 8,000 liter pool ≈ **1,5 a 2.5 hours**
+  - 5,000 litri pool ≈ **1 a 1.5 ora**
+  - 8,000 litri pool ≈ **1,5 a 2.5 ore**
 
 - **Suggerimento per la sicurezza del drenaggio:** fai sempre scorrere i tubi di drenaggio direttamente negli scarichi di pulizia, nei bacini di raccolta delle tempeste o nelle zone del prato distribuite per prevenire l'erosione del suolo o l'allagamento del giardino.
 
@@ -70,10 +70,10 @@ Drenare migliaia di litri d'acqua richiede una pianificazione per proteggere il 
 
 I pool più grandi richiedono una manutenzione costante, ma la suddivisione delle attività in routine rapide mantiene il carico di lavoro leggero e gestibile:
 
-- **Giornaliero (5 minutes):**
+- **Giornaliero (5 minuti):**
   - Utilizzare una rete per schiumatoio di superficie per eliminare foglie galleggianti, insetti e detriti esterni.
   - Controllare e fissare la copertura della piscina quando non viene utilizzata.
-- **Post-party/settimanale (15-20 minutes):**
+- **Post-party/settimanale (15-20 minuti):**
   - Spazzolare le pareti laterali verticali utilizzando una spazzola morbida per piscine.
   - Aspirare i sedimenti del fondo della piscina utilizzando un aspirapolvere subacqueo portatile o un aspiratore a sifone.
   - Sciacquare i filtri a cartuccia o eseguire il controlavaggio della pompa del filtro a sabbia per mantenere la portata massima.

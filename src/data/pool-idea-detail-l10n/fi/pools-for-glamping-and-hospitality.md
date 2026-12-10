@@ -49,7 +49,7 @@ Yksi drop-stitch eko-lomakohteiden altaiden suurimmista eduista on niiden ei-pys
 Asenna altaat kausiluonteisille puisille kansille, tiivistetyille soratyynyille tai väliaikaisille maalaatoille vahingoittamatta suojeltuja maisemia tai muuttamatta maaston muotoja.
 
 - **Nopea käyttöönotto ja sesongin ulkopuolella säilytys:**
-  - **Asennus:** Täytä alle 10 minutes käyttämällä korkeapaineisia kaupallisia sähköpumppuja.
+  - **Asennus:** Täytä alle 10 minuuttia käyttämällä korkeapaineisia kaupallisia sähköpumppuja.
   - **Talvistaminen:** Käyttökauden lopussa tyhjennä, tyhjennä ja taita allas kompaktiin säilytyspussiin suojataksesi laitteita ankarina talvikuukausina.
 
 ## 5. Kaupallinen vaatimustenmukaisuus, paikalliset määräykset ja turvallisuus

@@ -60,7 +60,7 @@ Kolam rendam umumnya lebih hemat biaya dan perawatannya lebih rendah dibandingka
 Menjaga kolam rendam pribadi Anda tetap jernih membutuhkan waktu minimal saat mengikuti rutinitas:
 
 1. **Tutup segera setelah digunakan:** Selalu pasang penutup termo-reflektif segera setelah direndam untuk mengunci suhu, mengurangi penguapan, dan mencegah debu atau dedaunan yang terbawa angin.
-2. **Filtrasi dengan pengatur waktu:** Atur pompa filter kartrid Anda dengan pengatur waktu selama 2 hingga 4 hours setiap hari pada waktu yang sesuai dengan kebutuhan rumah tangga Anda untuk menjaga kejernihan air.
+2. **Filtrasi dengan pengatur waktu:** Atur pompa filter kartrid Anda dengan pengatur waktu selama 2 hingga 4 jam setiap hari pada waktu yang sesuai dengan kebutuhan rumah tangga Anda untuk menjaga kejernihan air.
 3. **Sanitasi lembut:** Gunakan dispenser tablet mengambang dengan tablet spa klorin atau bromin ringan untuk menjaga air tetap murni dengan sedikit bau kimia.
 
 Hadirkan kemewahan, ketenangan, dan keanggunan minimalis ke ruang halaman belakang Anda dengan Felizbay kolam rendam luar ruangan — liburan pribadi Anda sepanjang musim panas.

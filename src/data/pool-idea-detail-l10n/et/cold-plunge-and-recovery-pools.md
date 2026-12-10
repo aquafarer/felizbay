@@ -15,7 +15,7 @@ Felizbay SPA vannid lisavad kaks funktsiooni, mida sukeldumiseks tegelikult vaja
 
 Esiteks aus punkt: **isolatsioon aeglustab temperatuurimuutusi, mitte ei tekita seda.** Soojas keskkonnas madalate temperatuuride (umbes 4–10 °C / 39–50 °F) hoidmiseks vajate ühte kahest lähenemisviisist.
 
-- **Jääl põhinev:** lisage kottidesse pakitud jää ja asendage see sulamisel. Lihtne ja ilma varustuseta, kuid vajab distsiplineeritud veevahetust iga 3–7 days järel, kuna desinfitseerimisahel ei tööta.
+- **Jääl põhinev:** lisage kottidesse pakitud jää ja asendage see sulamisel. Lihtne ja ilma varustuseta, kuid vajab distsiplineeritud veevahetust iga 3–7 päeva järel, kuna desinfitseerimisahel ei tööta.
 - **Aktiivne jahutamine:** ühendage vann välise vesijahutiga standardsete tsirkulatsiooniportide kaudu. Enne ostmist kontrollige oma jahuti müüjalt pordi ühilduvust – vaadake tehnilisi andmeid [poest](/products/).
 
 Paigaldatud isoleeritud kate ei ole kummalgi marsruudil läbiräägitav: see lukustab temperatuuri, blokeerib prahi, hoiab energiatarbimist madalal ning hoiab lapsi ja lemmikloomi järelevalveta veesoonest eemal.
@@ -45,7 +45,7 @@ Igapäevased ühe kasutaja sukeldumised on vähese saastatusega, kuid väikesed 
 > **Lugege enne külmkümblusrutiini alustamist.**
 
 - **Pöörduge esmalt arsti poole**, kui teil on kõrge vererõhk, südamehaigus, vereringehäired, olete rase või võtate ravimeid, mis mõjutavad vereringet või põhjustavad uimasust. Külmkümblus paneb südame-veresoonkonna süsteemile tõelise füsioloogilise stressi.
-- **Ärge kunagi sukelduge üksi või puudega.** Laske keegi kuuldeulatuses, hoidke seansid alguses lühikesed (umbes 2–5 minutes) ja pearingluse või halva enesetunde korral väljuge kohe.
+- **Ärge kunagi sukelduge üksi või puudega.** Laske keegi kuuldeulatuses, hoidke seansid alguses lühikesed (umbes 2–5 minutit) ja pearingluse või halva enesetunde korral väljuge kohe.
 - **Pole meditsiiniseade.** Felizbay vannid on veesooned. Neid ei müüda ühegi seisundi diagnoosimiseks, raviks, ravimiseks või ennetamiseks ning tervisega seotud tulemus ei ole garanteeritud.
 - **Jälgige anumat.** Mis tahes temperatuuriga täidetud vann on lastele uppumisoht – hoidke seda kaetult ja kättesaamatus kohas, kui seda ei kasutata.
 

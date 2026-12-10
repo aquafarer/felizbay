@@ -44,6 +44,6 @@ Părul de animale este adevărata poveste de întreținere:
 
 ## 5. Prelungirea sezonului
 
-Deoarece piscina se umflă în 5–15 minutes cu pompa electrică inclusă și se scurge printr-o supapă compatibilă cu furtunul de grădină, mulți proprietari de animale de companie rulează un ritm simplu: umflați pentru lunile calde, îndepărtați și completați săptămânal, apoi scurgeți, uscați și pliați în depozit odată ce vremea se întoarce. [Ghidul de configurare](/guides/inflatable-pool-setup/) și [Ghidul de întreținere](/guides/inflatable-pool-maintenance/) acoperă mecanica.
+Deoarece piscina se umflă în 5–15 minute cu pompa electrică inclusă și se scurge printr-o supapă compatibilă cu furtunul de grădină, mulți proprietari de animale de companie rulează un ritm simplu: umflați pentru lunile calde, îndepărtați și completați săptămânal, apoi scurgeți, uscați și pliați în depozit odată ce vremea se întoarce. [Ghidul de configurare](/guides/inflatable-pool-setup/) și [Ghidul de întreținere](/guides/inflatable-pool-maintenance/) acoperă mecanica.
 
 Oferă-ți câinelui tău un upgrade de vară — răsfoiește [magazinul](/products/) sau folosește [Găsește-ți piscina](/find-your-pool/) pentru a restrânge gama.

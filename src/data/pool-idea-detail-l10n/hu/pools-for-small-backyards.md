@@ -40,7 +40,7 @@ A víz rendkívül nehéz, és a teljes tömeg kiszámítása létfontosságú a
 **A tömegegyenlet:** 1 liter víz = 1 kilogramm (1 gallon ≈ 8,34 font)
 
 - **Példa számításra:**
-  - Egy 1,500 liters (396 gallon) vizet tartalmazó kompakt medence **1,500 kg (3300 font)** súlyú önmagában – plusz a medence és a benne ülők súlya.
+  - Egy 1,500 liter (396 gallon) vizet tartalmazó kompakt medence **1,500 kg (3300 font)** súlyú önmagában – plusz a medence és a benne ülők súlya.
   - Ez körülbelül 400–700 kg/m² (80–140 font/ft²) terhelést oszt el.
 
 > **Figyelmeztetés a kritikus súlyra és elhelyezkedésre:** Soha ne gondolja, hogy a megemelt erkélyek, az emeleti teraszok vagy a hagyományos fa teraszok elbírják a feltöltött medence terhelését. A szabványos lakóerkélyek jellemzően az alapvető gyalogosforgalomra és könnyű kerti bútorokra épülnek (1,5-2,5 kN/m² körüli tervezési terhelés). A nem minősített erkélyen vagy fedélzeten lévő medence feltöltése szerkezeti meghibásodást jelent. Mindig szilárd, talajszintű talajra vagy betonlapokra helyezze a medencét, vagy konzultáljon szakképzett építőmérnökkel, mielőtt bármilyen megemelt felületre helyezné.

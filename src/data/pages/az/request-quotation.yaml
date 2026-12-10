@@ -19,7 +19,7 @@ steps2_process:
     - title: 'Addım 3: Təklifinizi alın'
       description: >-
         Siz vahid qiymət, çatdırılma müddəti, ödəniş şərtləri və göndərmə seçimləri daxil olmaqla ətraflı kotirovka
-        alırsınız. Adətən 48 hours daxilində.
+        alırsınız. Adətən 48 saat daxilində.
       icon: tabler:currency-dollar
     - title: 'Addım 4: Sifariş və Çatdırılma'
       description: >-
@@ -44,7 +44,7 @@ content_form:
       placeholder: məs. 4 m x 2.5 m x 1.2 m və ya diametri 3 m
     - name: Kəmiyyət
       type: text
-      placeholder: məs. 50 units
+      placeholder: məs. 50 ədəd
     - name: Hədəf Bazar
       type: text
       placeholder: məs. Avropa, Şimali Amerika, Yaxın Şərq
@@ -69,7 +69,7 @@ content_form:
       placeholder: məs. xüsusi rənglər, brendinq/loqo, qablaşdırma, xüsusi fitinqlər
     - name: Zaman qrafiki
       type: text
-      placeholder: məs. 90 days ərzində çatdırılma
+      placeholder: məs. 90 gün ərzində çatdırılma
     - name: Əlavə Tələblər
       type: textarea
       placeholder: Tətbiqinizi, texniki xüsusiyyətlərinizi və ya hər hansı xüsusi tələblərinizi təsvir edin
@@ -85,16 +85,16 @@ content_rfq_types:
   subtitle: Fərqli sifarişlər müxtəlif səviyyəli detallara ehtiyac duyur. Satınalma mərhələnizə uyğun olan formanı seçin.
   items:
     - title: Sürətli sorğu
-      description: 5-6 sahə, 30 saniyə. İlkin əlaqə, ümumi suallar və ya hovuzun mövcudluğu üçün. 24 hours ərzində cavab veririk.
+      description: 5-6 sahə, 30 saniyə. İlkin əlaqə, ümumi suallar və ya hovuzun mövcudluğu üçün. 24 saat ərzində cavab veririk.
       icon: tabler:bolt
     - title: Standart RFQ
       description: >-
-        8-10 sahə, 2 minutes. Model seçimi, kəmiyyət və çatdırılma tələbləri ilə xüsusi hovuz kotirovkaları üçün. 48
-        hours daxilində ətraflı sitat.
+        8-10 sahə, 2 dəqiqə. Model seçimi, kəmiyyət və çatdırılma tələbləri ilə xüsusi hovuz kotirovkaları üçün. 48 saat
+        daxilində ətraflı sitat.
       icon: tabler:file-text
     - title: Layihə RFQ
       description: >-
-        10-14 sahə, 5 minutes. Kurort parkları, glamping layihələri, pərakəndə satış proqramları və ya fərdi
+        10-14 sahə, 5 dəqiqə. Kurort parkları, glamping layihələri, pərakəndə satış proqramları və ya fərdi
         konfiqurasiya tələb edən OEM/ODM istehsal üçün. Xüsusi layihə meneceri təyin edildi.
       icon: tabler:clipboard-list
 form_quick:
@@ -178,7 +178,7 @@ form_standard:
       label: Təxmini Kəmiyyət
       type: text
       required: true
-      placeholder: məsələn, 10-20 units
+      placeholder: məsələn, 10-20 ədəd
     - name: targetMarket
       label: Hədəf Bazar / Region
       type: text
@@ -189,9 +189,9 @@ form_standard:
       type: select
       required: true
       options:
-        - 30 days daxilində
-        - 30-60 days
-        - 60-90 days
+        - 30 gün daxilində
+        - 30-60 gün
+        - 60-90 gün
         - Qarşıdan planlaşdırma (90+ gün)
         - Sadəcə araşdırma
     - name: message
@@ -249,7 +249,7 @@ form_project:
       label: Kəmiyyət diapazonu
       type: text
       required: true
-      placeholder: məsələn, 20-50 units 12 month üzərində
+      placeholder: məsələn, 12 ay ərzində 20-50 ədəd
     - name: customRequirements
       label: Xüsusi Konfiqurasiya Ehtiyacları
       type: textarea
@@ -274,9 +274,9 @@ form_project:
       type: select
       required: true
       options:
-        - Təcili (30 days daxilində)
-        - Standart (30-60 days)
-        - Planlaşdırılıb (60-90 days)
+        - Təcili (30 gün daxilində)
+        - Standart (30-60 gün)
+        - Planlaşdırılıb (60-90 gün)
         - Gələcək planlaşdırma (90+ gün)
     - name: message
       label: Layihə Təfərrüatları və Tələblər
@@ -285,7 +285,7 @@ form_project:
       placeholder: Layihənizi və hər hansı xüsusi tələbləri təsvir edin...
 cta:
   title: E-poçtla müzakirə etməyi üstün tutursunuz?
-  subtitle: Sorğunuzu info@felizbay.com ünvanında birbaşa komandamıza göndərin və biz 24 hours ərzində cavab verəcəyik.
+  subtitle: Sorğunuzu info@felizbay.com ünvanında birbaşa komandamıza göndərin və biz 24 saat ərzində cavab verəcəyik.
   actions:
     - variant: primary
       text: Bizə birbaşa e-poçt göndərin

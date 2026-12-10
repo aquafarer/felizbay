@@ -21,7 +21,7 @@ steps2_process:
     - title: 'Schritt 3: Erhalten Sie Ihr Angebot'
       description: >-
         Sie erhalten ein detailliertes Angebot mit Stückpreisen, Lieferzeit, Zahlungsbedingungen und Versandoptionen.
-        Normalerweise innerhalb von 48 hours.
+        Normalerweise innerhalb von 48 Stunden.
       icon: tabler:currency-dollar
     - title: 'Schritt 4: Bestellung und Lieferung'
       description: >-
@@ -46,7 +46,7 @@ content_form:
       placeholder: z.B. 4 m x 2.5 m x 1.2 m oder Durchmesser 3 m
     - name: Menge
       type: text
-      placeholder: z.B. 50 units
+      placeholder: z.B. 50 Einheiten
     - name: Zielmarkt
       type: text
       placeholder: z.B. Europa, Nordamerika, Naher Osten
@@ -71,7 +71,7 @@ content_form:
       placeholder: z.B. individuelle Farben, Branding/Logo, Verpackung, Sonderausstattung
     - name: Zeitleiste
       type: text
-      placeholder: z.B. Lieferung innerhalb von 90 days
+      placeholder: z.B. Lieferung innerhalb von 90 Tage
     - name: Zusätzliche Anforderungen
       type: textarea
       placeholder: Beschreiben Sie Ihre Anwendung, technische Spezifikationen oder besondere Anforderungen
@@ -91,16 +91,16 @@ content_rfq_types:
     - title: Schnelle Anfrage
       description: >-
         5-6 Felder, 30 Sekunden. Für den ersten Kontakt, allgemeine Fragen oder die Verfügbarkeit des Pools. Wir
-        antworten innerhalb von 24 hours.
+        antworten innerhalb von 24 Stunden.
       icon: tabler:bolt
     - title: Standard-Anfrage
       description: >-
-        8–10 Felder, 2 mMinuten. Für spezifische Poolangebote mit Modellauswahl, Menge und Lieferanforderungen.
-        Detailliertes Angebot innerhalb von 48 hours.
+        8-10 Felder, 2 Minuten. Für spezifische Poolangebote mit Modellauswahl, Menge und Lieferanforderungen.
+        Detailliertes Angebot innerhalb von 48 Stunden.
       icon: tabler:file-text
     - title: Projektanfrage
       description: >-
-        10–14 Felder, 5 mMinuten. Für Resortflotten, Glamping-Projekte, Einzelhandelsprogramme oder OEM/ODM Fertigungen,
+        10-14 Felder, 5 Minuten. Für Resortflotten, Glamping-Projekte, Einzelhandelsprogramme oder OEM/ODM Fertigungen,
         die eine individuelle Konfiguration erfordern. Dedizierter Projektmanager zugewiesen.
       icon: tabler:clipboard-list
 form_quick:
@@ -184,7 +184,7 @@ form_standard:
       label: Geschätzte Menge
       type: text
       required: true
-      placeholder: "z.\_B. 10-20 units"
+      placeholder: "z.\_B. 10-20 Einheiten"
     - name: targetMarket
       label: Zielmarkt/Region
       type: text
@@ -195,9 +195,9 @@ form_standard:
       type: select
       required: true
       options:
-        - Innerhalb von 30 days
-        - 30-60 days
-        - 60-90 days
+        - Innerhalb von 30 Tage
+        - 30-60 Tage
+        - 60-90 Tage
         - Vorausplanung (90+ Tage)
         - Ich recherchiere nur
     - name: message
@@ -255,7 +255,7 @@ form_project:
       label: Mengenbereich
       type: text
       required: true
-      placeholder: "z.\_B. 20-50 units über 12 mMonate"
+      placeholder: z. B. 20-50 Einheiten über 12 Monate
     - name: customRequirements
       label: Benutzerdefinierte Konfigurationsanforderungen
       type: textarea
@@ -280,9 +280,9 @@ form_project:
       type: select
       required: true
       options:
-        - Dringend (innerhalb von 30 days)
-        - Standard (30-60 days)
-        - Geplant (60-90 days)
+        - Dringend (innerhalb von 30 Tage)
+        - Standard (30-60 Tage)
+        - Geplant (60-90 Tage)
         - Zukunftsplanung (90+ Tage)
     - name: message
       label: Projektdetails und Anforderungen
@@ -292,7 +292,7 @@ form_project:
 cta:
   title: Besprechen Sie lieber per E-Mail?
   subtitle: >-
-    Senden Sie Ihre Anfrage direkt an unser Team unter info@felizbay.com und wir werden innerhalb von 24 hours
+    Senden Sie Ihre Anfrage direkt an unser Team unter info@felizbay.com und wir werden innerhalb von 24 Stunden
     antworten.
   actions:
     - variant: primary

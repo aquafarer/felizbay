@@ -49,7 +49,7 @@ Tõhus veemajandus on kriitilise tähtsusega, kui töötate kõrghooajal või ka
 Paigaldage basseinid hooajalistele puidust tekkidele, tihendatud kruusaalustele või ajutistele maaplaatidele, kahjustamata kaitstud maastikke või muutmata maastiku kontuure.
 
 - **Kiire kasutuselevõtt ja hooajaväline ladustamine:**
-  - **Seadistus:** täitke alla 10 minutes, kasutades kõrgsurvega kaubanduslikke elektripumpasid.
+  - **Seadistus:** täitke alla 10 minutit, kasutades kõrgsurvega kaubanduslikke elektripumpasid.
   - **Talveks muutmine:** Kasutushooaja lõpus tühjendage bassein täielikult, laske see tühjaks ja voldige see kompaktsesse hoiukotti, et kaitsta seadmeid karmidel talvekuudel.
 
 ## 5. Kaubanduslik vastavus, kohalikud eeskirjad ja ohutus

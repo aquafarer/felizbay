@@ -37,10 +37,10 @@ Una piccola pendenza può causare grossi problemi in una piscina piena.
 
 L'acqua è estremamente pesante e il calcolo del peso totale è fondamentale per la sicurezza, in particolare quando si installa su ponti di legno o cortili pavimentati.
 
-**L'equazione del peso:** 1 liter di acqua = 1 chilogrammo (1 gallone ≈ 8,34 libbre)
+**L'equazione del peso:** 1 litro di acqua = 1 chilogrammo (1 gallone ≈ 8,34 libbre)
 
 - **Calcolo di esempio:**
-  - Una piscina compatta che contiene 1,500 liters (396 galloni) d'acqua pesa **1,500 kg (3.300 libbre)** solo in acqua, più il peso della piscina e degli occupanti.
+  - Una piscina compatta che contiene 1,500 litri (396 galloni) d'acqua pesa **1,500 kg (3.300 libbre)** solo in acqua, più il peso della piscina e degli occupanti.
   - Questo distribuisce un carico da circa 400 a 700 kg/m² (da 80 a 140 libbre/piedi²).
 
 > **Avviso di peso critico e posizione:** Non dare mai per scontato che balconi sopraelevati, terrazze ai piani superiori o ponti di legno residenziali standard possano sostenere il carico di una piscina piena. I balconi residenziali standard sono generalmente costruiti per il traffico pedonale di base e per mobili da esterno leggeri (carichi di progetto compresi tra 1,5 e 2,5 kN/m²). Il riempimento di una piscina su un balcone o una terrazza senza classificazione rischia di cedere la struttura. Posizionare sempre la piscina su un terreno solido, a livello del suolo o su lastre di cemento, oppure consultare un ingegnere strutturale qualificato prima di posizionarla su qualsiasi superficie elevata.

@@ -38,7 +38,7 @@ Volume kecil adalah kemewahan tersembunyi dari kolam untuk dua orang. Seluruh ru
 
 ## 4. Penyiapan, Perjalanan, dan Penyimpanan
 
-- **Penyiapan:** pompa listrik 1000W yang disertakan akan menggembungkan lambung kaku dalam waktu 5–15 minutes; penentuan posisi dan penyiapan biasanya 15–30 minutes, dan pengisian memerlukan waktu lebih lama bergantung pada ukuran kolam dan persediaan air. Lihat [panduan penyiapan](/guides/inflatable-pool-setup/).
+- **Penyiapan:** pompa listrik 1000W yang disertakan akan menggembungkan lambung kaku dalam waktu 5–15 menit; penentuan posisi dan penyiapan biasanya 15–30 menit, dan pengisian memerlukan waktu lebih lama bergantung pada ukuran kolam dan persediaan air. Lihat [panduan penyiapan](/guides/inflatable-pool-setup/).
 - **Ritme akhir pekan:** tiup sekali dalam satu musim dan tutupi di antara waktu berendam, atau tiup sesuai permintaan untuk ritual sesekali.
 - **Perjalanan dan di luar musim:** Kempiskan, lipat, dan masukkan ke dalam tas penyimpanan — tapak yang dikemas muat untuk rak garasi atau lemari besar, dan teras sepenuhnya menjadi milik Anda lagi.
 

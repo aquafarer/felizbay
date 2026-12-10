@@ -34,7 +34,7 @@ Wenn man mehrere Hundert Liter in Richtung eines gemeinsamen Zauns schüttet, we
 
 - **Verwenden Sie das Ablassventil, kein Umkippen.** Das schlauchkompatible Ventil gibt Wasser in einem kontrollierten Fluss ab, den Sie leiten können.
 - **Leiten Sie das Wasser zu zugelassenen Stellen** – einem Regenabfluss, einer Reinigungsrinne oder verteilen Sie es über Ihre eigenen Gartenbeete.
-- **Beenden Sie die chemische Behandlung 48–72 hours vor einem Abfluss**, wenn das Wasser in Pflanzflächen geleitet wird.
+- **Beenden Sie die chemische Behandlung 48–72 Stunden vor einem Abfluss**, wenn das Wasser in Pflanzflächen geleitet wird.
 - **Nach und nach entleeren**, wenn Ihr Garten langsam entwässert; Das Grübeln gegen gemeinsame Mauern verursacht Schaden und Streit.
 
 ## 5. Datenschutz-, Lärm- und HOA-Regeln

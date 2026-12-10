@@ -37,10 +37,10 @@ Neliels slīpums var radīt lielas problēmas piepildītā baseinā.
 
 Ūdens ir ārkārtīgi smags, un kopējā svara aprēķināšana ir ļoti svarīga drošībai, it īpaši, uzstādot uz koka klājiem vai bruģētām terasēm.
 
-**Svara vienādojums:** 1 liter ūdens = 1 kilograms (1 galons ≈ 8,34 mārciņas)
+**Svara vienādojums:** 1 litrs ūdens = 1 kilograms (1 galons ≈ 8,34 mārciņas)
 
 - **Aprēķina piemērs:**
-  - Kompakts baseins, kurā ir 1,500 liters (396 galoni) ūdens, sver **1,500 kg (3300 mārciņas)** tikai ūdenī, kā arī baseina un iemītnieku svaru.
+  - Kompakts baseins, kurā ir 1,500 litri (396 galoni) ūdens, sver **1,500 kg (3300 mārciņas)** tikai ūdenī, kā arī baseina un iemītnieku svaru.
   - Tādējādi tiek sadalīta aptuveni 400 līdz 700 kg/m² (80 līdz 140 mārciņas/pēdas²) slodze.
 
 > **Brīdinājums par kritisko svaru un atrašanās vietu:** nekad neuzskatiet, ka paaugstināti balkoni, augšstāva terases vai standarta dzīvojamie koka klāji var izturēt piepildīta baseina slodzi. Standarta dzīvojamo māju balkoni parasti tiek būvēti vienkāršai gājēju satiksmei un vieglām āra mēbelēm (projekta slodze no 1,5 līdz 2,5 kN/m²). Uzpildot baseinu uz nenovērtēta balkona vai klāja, pastāv strukturālas kļūmes. Vienmēr novietojiet savu baseinu uz cietas, zemes līmeņa augsnes vai betona plātnēm vai konsultējieties ar kvalificētu būvinženieri, pirms novietojat to uz jebkuras paaugstinātas virsmas.

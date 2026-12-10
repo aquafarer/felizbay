@@ -60,7 +60,7 @@ Iblødsætningsbassiner er generelt mere omkostningseffektive og mindre vedligeh
 At holde din private iblødsætningspool krystalklar kræver minimal tid, når du følger en rutine:
 
 1. **Dæk umiddelbart efter brug:** Fastgør altid et monteret termoreflekterende betræk lige efter iblødsætning for at låse temperaturen, reducere fordampning og holde vindbåret støv eller blade ude.
-2. **Filtrering på en timer:** Indstil din patronfilterpumpe på en timer til 2 til 4 hours dagligt på tidspunkter, der passer din husstand, for at bevare vandets klarhed.
+2. **Filtrering på en timer:** Indstil din patronfilterpumpe på en timer til 2 til 4 timer dagligt på tidspunkter, der passer din husstand, for at bevare vandets klarhed.
 3. **Skånsom desinficering:** Brug en flydende tabletdispenser med milde klor- eller brom-spa-tabletter for at holde vandet uberørt med minimal kemisk lugt.
 
 Bring luksus, sindsro og minimalistisk elegance til din baghave med en Felizbay udendørs gennemblødende pool - din personlige ferie hjemme hele sommeren.

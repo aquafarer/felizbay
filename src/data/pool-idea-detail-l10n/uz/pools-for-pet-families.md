@@ -44,6 +44,6 @@ Uy hayvonlari sochlari - bu haqiqiy parvarish hikoyasi:
 
 ## 5. Mavsumni uzaytirish
 
-Hovuz kiritilgan elektr nasos bilan 5–15 minutes ichida puflangani va suvni bog 'shlangiga mos keladigan valf orqali oqishi sababli, ko'plab uy hayvonlari egalari oddiy ritmni boshqaradilar: issiq oylar uchun shishiradi, haftada bir marta yog'sizlantiring va to'ldiring, keyin suvni to'kib tashlang, quriting va ob-havo o'zgargandan keyin omborga yig'ing. [Sozlash qoʻllanmasi](/guides/inflatable-pool-setup/) va [texnik xizmat koʻrsatish boʻyicha qoʻllanma](/guides/inflatable-pool-maintenance/) mexanikani qamrab oladi.
+Hovuz kiritilgan elektr nasos bilan 5–15 daqiqa ichida puflangani va suvni bog 'shlangiga mos keladigan valf orqali oqishi sababli, ko'plab uy hayvonlari egalari oddiy ritmni boshqaradilar: issiq oylar uchun shishiradi, haftada bir marta yog'sizlantiring va to'ldiring, keyin suvni to'kib tashlang, quriting va ob-havo o'zgargandan keyin omborga yig'ing. [Sozlash qoʻllanmasi](/guides/inflatable-pool-setup/) va [texnik xizmat koʻrsatish boʻyicha qoʻllanma](/guides/inflatable-pool-maintenance/) mexanikani qamrab oladi.
 
 Itingizga yozgi yangilanishni bering — [doʻkonni](/products/) koʻring yoki diapazonni qisqartirish uchun [Hovuzingizni toping](/find-your-pool/) dan foydalaning.

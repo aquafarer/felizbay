@@ -44,6 +44,6 @@ Chlupy domácích mazlíčků jsou skutečným příběhem údržby:
 
 ## 5. Prodloužení sezóny
 
-Vzhledem k tomu, že se bazén nafoukne za 5–15 minutes pomocí přiloženého elektrického čerpadla a vypustí se ventilem kompatibilním se zahradní hadicí, mnoho majitelů domácích mazlíčků má jednoduchý rytmus: nafoukněte se v horkých měsících, sbírejte a doplňujte každý týden, poté vypusťte, vysušte a složte do skladu, jakmile se počasí změní. Mechaniky pokrývají [průvodce nastavením](/guides/inflatable-pool-setup/) a [průvodce údržbou](/guides/inflatable-pool-maintenance/).
+Vzhledem k tomu, že se bazén nafoukne za 5–15 minut pomocí přiloženého elektrického čerpadla a vypustí se ventilem kompatibilním se zahradní hadicí, mnoho majitelů domácích mazlíčků má jednoduchý rytmus: nafoukněte se v horkých měsících, sbírejte a doplňujte každý týden, poté vypusťte, vysušte a složte do skladu, jakmile se počasí změní. Mechaniky pokrývají [průvodce nastavením](/guides/inflatable-pool-setup/) a [průvodce údržbou](/guides/inflatable-pool-maintenance/).
 
 Dopřejte svému psovi letní upgrade – procházejte [obchod](/products/) nebo použijte [Find Your Pool](/find-your-pool/) k zúžení sortimentu.

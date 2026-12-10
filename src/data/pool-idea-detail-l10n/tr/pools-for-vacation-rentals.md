@@ -19,7 +19,7 @@ Kısa süreli kiralamalarda, saat 11:00'de çıkış yapma ile öğleden sonra 1
   - Birkaç günlük konaklamalarda su bakımı yaparken havuzu yüksek kapasiteli bir kum filtresi pompası (1.500+ GPH) ve otomatik yüzer klorlayıcı veya brominatörle donatın.
   - Misafir uyandığında tertemiz su berraklığı sağlamak için otomatik pompa zamanlayıcılarını misafirin yoğun olmayan saatlerinde (örneğin, gece geç saatlerde veya sabahın erken saatlerinde) çalışacak şekilde programlayın.
 
-### 3–4 hour ciro, adım adım
+### 3–4 saat ciro, adım adım
 
 Tekrarlanabilir konaklamalar arası rutin, ciroları standart bir temizlik aralığı içinde tutar:
 

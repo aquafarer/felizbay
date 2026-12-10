@@ -29,7 +29,7 @@ Voor staande oefeningen geeft u de voorkeur aan een waterdiepte van 1,0–1.2 m;
 
 Zweet, zonnebrandcrème en stof van buiten verhogen de organische belasting snel:
 
-- **Voer de filtratie dagelijks uit.** Een patroon- of zandfilterpomp op de standaardpoorten, 2–4 hours per dag — langer na zware sessies.
+- **Voer de filtratie dagelijks uit.** Een patroon- of zandfilterpomp op de standaardpoorten, 2–4 uur per dag — langer na zware sessies.
 - **Skim voor elke sessie.** Dertig seconden met een net houdt vuil uit de trainingszone en de pomp.
 - **Houd het ontsmettingsmiddel consistent.** Een drijvende dispenser met langzaam oplossende tabletten houdt het niveau op peil; shock na intensief gebruik en ververs kleine volumes wanneer de helderheid afneemt.
 - **Bedek tussen sessies** om vuil en hitte buiten te houden.
@@ -46,4 +46,4 @@ Volledige details vindt u in de [onderhoudsgids](/guides/inflatable-pool-mainten
 
 ## 5. Een zomer vol beweging
 
-Omdat de installatie één persoon van 15–30 minutes kost met de meegeleverde pomp van 1000 W ([installatiegids](/guides/inflatable-pool-setup/)), houden veel huishoudens een eenvoudige routine aan: opblazen voor het seizoen, ochtendsessies houden voordat de dag warmer wordt, en leeg laten lopen wanneer het bewegingsseizoen eindigt. Blader door de [winkel](/products/) voor de volledige ladder, of beantwoord drie vragen in [Vind uw zwembad](/find-your-pool/).
+Omdat de installatie één persoon van 15–30 minuten kost met de meegeleverde pomp van 1000 W ([installatiegids](/guides/inflatable-pool-setup/)), houden veel huishoudens een eenvoudige routine aan: opblazen voor het seizoen, ochtendsessies houden voordat de dag warmer wordt, en leeg laten lopen wanneer het bewegingsseizoen eindigt. Blader door de [winkel](/products/) voor de volledige ladder, of beantwoord drie vragen in [Vind uw zwembad](/find-your-pool/).

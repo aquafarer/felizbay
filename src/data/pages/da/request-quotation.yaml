@@ -19,7 +19,7 @@ steps2_process:
     - title: 'Trin 3: Modtag dit tilbud'
       description: >-
         Du modtager et detaljeret tilbud inklusive enhedspriser, leveringstid, betalingsbetingelser og
-        forsendelsesmuligheder. Typisk inden for 48 hours.
+        forsendelsesmuligheder. Typisk inden for 48 timer.
       icon: tabler:currency-dollar
     - title: 'Trin 4: Bestilling og levering'
       description: Efter tilbudsaccept arrangerer vi produktion og forsendelse. Regelmæssige opdateringer gennem hele processen.
@@ -42,7 +42,7 @@ content_form:
       placeholder: f.eks. 4 m x 2.5 m x 1.2 m eller diameter 3 m
     - name: Mængde
       type: text
-      placeholder: f.eks. 50 units
+      placeholder: f.eks. 50 enheder
     - name: Målmarked
       type: text
       placeholder: f.eks. Europa, Nordamerika, Mellemøsten
@@ -67,7 +67,7 @@ content_form:
       placeholder: f.eks. brugerdefinerede farver, branding/logo, emballage, specialbeslag
     - name: Tidslinje
       type: text
-      placeholder: f.eks. levering inden for 90 days
+      placeholder: f.eks. levering inden for 90 dage
     - name: Yderligere krav
       type: textarea
       placeholder: Beskriv din ansøgning, tekniske specifikationer eller særlige krav
@@ -85,16 +85,16 @@ content_rfq_types:
     - title: Hurtig forespørgsel
       description: >-
         5-6 felter, 30 sekunder. For indledende kontakt, generelle spørgsmål eller pool tilgængelighed. Vi svarer inden
-        for 24 hours.
+        for 24 timer.
       icon: tabler:bolt
     - title: Standard RFQ
       description: >-
-        8-10 felter, 2 mnutter. Til specifikke puljetilbud med modelvalg, mængde og leveringskrav. Detaljeret tilbud
-        inden for 48 hours.
+        8-10 felter, 2 minutter. Til specifikke puljetilbud med modelvalg, mængde og leveringskrav. Detaljeret tilbud
+        inden for 48 timer.
       icon: tabler:file-text
     - title: Projektanbud
       description: >-
-        10-14 felter, 5 mnutter. Til resortflåder, glamping-projekter, detailprogrammer eller OEM/ODM-produktion, der
+        10-14 felter, 5 minutter. Til resortflåder, glamping-projekter, detailprogrammer eller OEM/ODM-produktion, der
         kræver tilpasset konfiguration. Dedikeret projektleder tildelt.
       icon: tabler:clipboard-list
 form_quick:
@@ -178,7 +178,7 @@ form_standard:
       label: Anslået mængde
       type: text
       required: true
-      placeholder: f.eks. 10-20 units
+      placeholder: f.eks. 10-20 enheder
     - name: targetMarket
       label: Målmarked/region
       type: text
@@ -189,9 +189,9 @@ form_standard:
       type: select
       required: true
       options:
-        - Inden for 30 days
-        - 30-60 days
-        - 60-90 days
+        - Inden for 30 dage
+        - 30-60 dage
+        - 60-90 dage
         - Planlægning fremad (90+ dage)
         - Bare research
     - name: message
@@ -249,7 +249,7 @@ form_project:
       label: Mængdeområde
       type: text
       required: true
-      placeholder: f.eks. 20-50 units over 12 mmåneder
+      placeholder: f.eks. 20-50 enheder over 12 måneder
     - name: customRequirements
       label: Brugerdefinerede konfigurationsbehov
       type: textarea
@@ -274,9 +274,9 @@ form_project:
       type: select
       required: true
       options:
-        - Haster (inden for 30 days)
+        - Haster (inden for 30 dage)
         - Standard (30-{0}})
-        - Planlagt (60-90 days)
+        - Planlagt (60-90 dage)
         - Fremtidig planlægning (90+ dage)
     - name: message
       label: Projektdetaljer og krav
@@ -285,7 +285,7 @@ form_project:
       placeholder: Beskriv dit projekt og eventuelle specifikke krav...
 cta:
   title: Foretrækker du at diskutere via e-mail?
-  subtitle: Send din forespørgsel direkte til vores team på info@felizbay.com, så svarer vi inden for 24 hours.
+  subtitle: Send din forespørgsel direkte til vores team på info@felizbay.com, så svarer vi inden for 24 timer.
   actions:
     - variant: primary
       text: Send os en e-mail direkte

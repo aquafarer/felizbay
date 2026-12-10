@@ -44,6 +44,6 @@ Ang buhok ng alagang hayop ay ang totoong kwento ng pagpapanatili:
 
 ## 5. Pagpapahaba ng Season
 
-Dahil ang pool ay tumataas sa 5–15 minutes na may kasamang electric pump at umaagos sa pamamagitan ng isang garden-hose-compatible na balbula, maraming may-ari ng alagang hayop ang nagpapatakbo ng isang simpleng ritmo: magpalobo para sa mga mainit na buwan, mag-skim at mag-top up linggu-linggo, pagkatapos ay patuyuin, patuyuin, at i-fold sa imbakan kapag umikot ang panahon. Sinasaklaw ng [gabay sa pag-setup](/guides/inflatable-pool-setup/) at [gabay sa pagpapanatili](/guides/inflatable-pool-maintenance/) ang mekanika.
+Dahil ang pool ay tumataas sa 5–15 minuto na may kasamang electric pump at umaagos sa pamamagitan ng isang garden-hose-compatible na balbula, maraming may-ari ng alagang hayop ang nagpapatakbo ng isang simpleng ritmo: magpalobo para sa mga mainit na buwan, mag-skim at mag-top up linggu-linggo, pagkatapos ay patuyuin, patuyuin, at i-fold sa imbakan kapag umikot ang panahon. Sinasaklaw ng [gabay sa pag-setup](/guides/inflatable-pool-setup/) at [gabay sa pagpapanatili](/guides/inflatable-pool-maintenance/) ang mekanika.
 
 Bigyan ang iyong aso ng summer upgrade — i-browse ang [shop](/products/) o gamitin ang [Find Your Pool](/find-your-pool/) upang paliitin ang hanay.

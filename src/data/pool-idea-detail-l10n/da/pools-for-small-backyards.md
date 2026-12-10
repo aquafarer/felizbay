@@ -40,7 +40,7 @@ Vand er ekstremt tungt, og beregning af totalvægt er afgørende for sikkerheden
 **Vægtligningen:** 1 liter vand = 1 kilogram (1 gallon ≈ 8,34 pund)
 
 - **Eksempel på beregning:**
-  - En kompakt pool med 1,500 liters (396 gallons) vand vejer **1,500 kg (3.300 lbs)** i vand alene – plus vægten af ​​poolen og passagererne.
+  - En kompakt pool med 1,500 liter (396 gallons) vand vejer **1,500 kg (3.300 lbs)** i vand alene – plus vægten af ​​poolen og passagererne.
   - Dette fordeler en belastning på ca. 400 til 700 kg/m² (80 til 140 lbs/ft²).
 
 > **Advarsel om kritisk vægt og placering:** Gå aldrig ud fra, at forhøjede balkoner, terrasser på øverste etager eller almindelige træterrasser til boliger kan understøtte belastningen af ​​en fyldt pool. Standard boligaltaner er typisk bygget til almindelig gangtrafik og lette udendørsmøbler (designbelastninger omkring 1,5 til 2,5 kN/m²). At fylde en pool på en uklassificeret altan eller dæk risikerer strukturelt svigt. Placer altid din pool på fast, jordnær jord eller betonplader, eller kontakt en kvalificeret bygningsingeniør, før du placerer den på en forhøjet overflade.

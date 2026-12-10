@@ -29,7 +29,7 @@ Para exercícios em pé, prefira profundidade de água de 1,0 a 1.2 m; trabalhar
 
 Suor, protetor solar e poeira externa aumentam rapidamente a carga orgânica:
 
-- **Execute a filtragem diariamente.** Uma bomba de cartucho ou filtro de areia nas portas padrão, 2 a 4 hours por dia — mais tempo após sessões intensas.
+- **Execute a filtragem diariamente.** Uma bomba de cartucho ou filtro de areia nas portas padrão, 2 a 4 horas por dia — mais tempo após sessões intensas.
 - **Leve antes de cada sessão.** Trinta segundos com uma rede mantêm os detritos fora da zona de treino e da bomba.
 - **Mantenha a consistência do desinfetante.** Um dispensador flutuante com comprimidos de dissolução lenta mantém os níveis; choque após uso pesado e atualize pequenos volumes quando a clareza cair.
 - **Cobertura entre as sessões** para evitar a entrada de detritos e calor.

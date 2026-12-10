@@ -19,7 +19,7 @@ Pri krátkodobých prenájmoch sú obdobia medzi odhlásením o 11:00 a prihlás
   - Pri údržbe vody počas viacdňových pobytov vybavte bazén vysokokapacitným pieskovým filtračným čerpadlom (1 500+ GPH) a automatickým plávajúcim chlorátorom alebo brominátorom.
   - Naplánujte spustenie automatických časovačov čerpadiel v čase mimo špičky (napríklad neskoro v noci alebo skoro ráno), aby sa zabezpečila čistá voda po prebudení hosťa.
 
-### Obrat 3 – 4 hour, krok za krokom
+### Obrat 3 – 4 hodiny, krok za krokom
 
 Opakovateľná rutina medzi pobytmi udržuje obraty v štandardnom okne na upratovanie:
 

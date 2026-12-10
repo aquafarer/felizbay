@@ -46,4 +46,4 @@ Pot, opalovací krém a venkovní prach rychle zvyšují organickou zátěž:
 
 ## 5. Léto v pohybu
 
-Vzhledem k tomu, že nastavení zabere jedné osobě 15–30 minutes s přiloženou 1000W pumpou ([průvodce nastavením](/guides/inflatable-pool-setup/)), mnoho domácností dodržuje jednoduchou rutinu: nafoukněte na sezónu, spusťte ranní sezení, než se den oteplí, a vypusťte, když sezóna pohybu skončí. Prohlédněte si [obchod](/products/), kde najdete žebřík v plné velikosti, nebo odpovězte na tři otázky v [Najdi svůj bazén](/find-your-pool/).
+Vzhledem k tomu, že nastavení zabere jedné osobě 15–30 minut s přiloženou 1000W pumpou ([průvodce nastavením](/guides/inflatable-pool-setup/)), mnoho domácností dodržuje jednoduchou rutinu: nafoukněte na sezónu, spusťte ranní sezení, než se den oteplí, a vypusťte, když sezóna pohybu skončí. Prohlédněte si [obchod](/products/), kde najdete žebřík v plné velikosti, nebo odpovězte na tři otázky v [Najdi svůj bazén](/find-your-pool/).

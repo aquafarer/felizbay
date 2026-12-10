@@ -9,7 +9,7 @@ Vermietungsunternehmen für Veranstaltungsausrüstung, Festivalproduzenten und A
 
 Ein [drop-stitch-Pool](/guides/what-is-a-drop-stitch-inflatable-pool/) bläst sich bei seinem Nennbetriebsdruck von 4–6 PSI zu einer harten, geradewandigen Struktur auf und lässt sich dennoch zu einem Kastenwagen-freundlichen Paket zusammenfalten:
 
-- **Schneller Einsatz und Angriff.** Die mitgelieferte 1000-W-Elektropumpe bläst den Rumpf in 5–15 minutes; Der vollständige Einsatz einschließlich Positionierung dauert in der Regel 15–30 minutes (die Füllzeit hängt von der Poolgröße und der Wasserversorgung ab). Beim Teardown ist es umgekehrt: Entleeren durch das High-Flow-Ventil, Entleeren, Falten, Beladen.
+- **Schneller Einsatz und Angriff.** Die mitgelieferte 1000-W-Elektropumpe bläst den Rumpf in 5–15 Minuten; Der vollständige Einsatz einschließlich Positionierung dauert in der Regel 15–30 Minuten (die Füllzeit hängt von der Poolgröße und der Wasserversorgung ab). Beim Teardown ist es umgekehrt: Entleeren durch das High-Flow-Ventil, Entleeren, Falten, Beladen.
 - **Containereffizient.** Entleerte Pools werden mit einem kleinen Bruchteil ihres aufgeblasenen Volumens versendet und gelagert, sodass eine gemischte Flotte in bescheidenen Lager- und LKW-Raum passt.
 - **Saubere Sichtlinien.** Gerade Wände, ein neutrales Äußeres und kein äußerer Rahmen. Foto eignet sich gut für Markenaktivierungen und Festivalhintergründe – und akzeptiert vollflächige Grafiken in OEM-Konfigurationen.
 

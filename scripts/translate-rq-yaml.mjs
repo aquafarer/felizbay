@@ -31,6 +31,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import * as yaml from 'js-yaml';
+import { applyUnitFix } from './unit-words.mjs';
+import { isFossil } from './translate-quality.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const SRC = path.join(ROOT, 'src/data/pages/request-quotation.yaml');
@@ -100,7 +102,12 @@ const PRESERVE_PATTERNS = [
   /\bUAE\b/g,
   /\bUSA\b/g,
   /[\w.+-]+@[\w.-]+\.\w+/g,
-  /\d+(?:[.,]\d+)?\s*(?:m|cm|mm|kg|units?|hours?|days?|PSI|%|×)/gi,
+  // §19.47 修复：补 (?![A-Za-z]) 前瞻——旧版 "2 minutes" 里 "2 m" 被吞成占位符，
+  // 译者拿到 "{{n}}inutes" 垃圾源文，unprotect 后拼出 "2 mMinuten" 类拼接垃圾
+  //（de/ru/el/kk/sr/bg 实测中招）。加前瞻后 minutes/months/seconds 不再被
+  // 部分匹配，整体交给译者直译（Google 语法正确），hours/days/units 仍整体保护
+  // → applyUnitFix 后处理。
+  /\d+(?:[.,]\d+)?\s*(?:m|cm|mm|kg|units?|hours?|days?|PSI|%|×)(?![A-Za-z])/gi,
 ];
 
 let cache = {};
@@ -184,15 +191,35 @@ async function googleBatch(items, lang) {
   const params = items.map((x) => `q=${encodeURIComponent(x.preserved)}`).join('&');
   const data = await fetchJson(`${GOOGLE_BATCH_URL}?client=gtx&sl=en&tl=${lang}&${params}`);
   if (!Array.isArray(data) || data.length !== items.length) throw new Error('batch shape');
-  return data.map((entry) => (Array.isArray(entry) ? entry[0] : entry));
+  // translate_a/t 的 entry 可能是字符串（单句）或数组（多句段/多候选）——
+  // 旧实现取 entry[0] 会静默截断多句段，这里完整拼接（§19.47 修复）
+  return data.map((entry) =>
+    Array.isArray(entry) ? entry.map((x) => (Array.isArray(x) ? x.join('') : String(x))).join('') : String(entry)
+  );
 }
 
-// dict: Map<preserved, translated>；返回本语言缺失段列表
+// dict: Map<preserved, translated>；返回本语言缺失段列表。
+// §19.47 加固：缓存化石剔除（isFossil）+ 批量/逐段结果一律过质量门，
+// 化石拒绝入库、降级下一通道；全通道失败时恢复被剔除的原缓存值
+// （keptFossil，绝不降级为 EN），无原值可恢复的失败大声报告并计入返回值。
 async function fillDict(dict, lang, allSegments) {
+  let fossilEvicted = 0;
+  const evicted = new Map();
+  for (const s of allSegments) {
+    const v = dict.get(s.preserved);
+    if (v !== undefined && isFossil(lang, s.preserved, v)) {
+      dict.delete(s.preserved);
+      evicted.set(s.preserved, v);
+      fossilEvicted++;
+    }
+  }
   const pending = allSegments.filter((s) => !dict.has(s.preserved));
-  if (pending.length === 0) return { pending: 0, failed: 0 };
+  if (pending.length === 0) return { pending: 0, failed: 0, fossilEvicted, keptFossil: 0 };
 
   let failed = 0;
+  let keptFossil = 0;
+  const failedSegs = [];
+  const keptSegs = [];
   const batches = buildBatches(pending);
   for (const batch of batches) {
     let translated = null;
@@ -205,31 +232,57 @@ async function fillDict(dict, lang, allSegments) {
       translated = null;
     }
     if (translated) {
-      batch.forEach((item, i) => dict.set(item.preserved, translated[i]));
-      continue;
+      batch.forEach((item, i) => {
+        const t = translated[i];
+        if (typeof t === 'string' && t && !isFossil(lang, item.preserved, t)) dict.set(item.preserved, t);
+      });
     }
-    // 批量失败 → 逐段回退 single + MyMemory
+    // 批量失败/质量门拒绝的段 → 逐段回退 single + MyMemory（均过质量门）
     for (const item of batch) {
-      let t = null;
+      if (dict.has(item.preserved)) continue;
+      let t;
       try {
         await sleep(RATE_MS);
         t = await googleSingle(item.preserved, lang);
         apiCalls++;
+        if (isFossil(lang, item.preserved, t)) t = null;
       } catch {
         apiCalls++;
+        t = null;
+      }
+      if (!t) {
         try {
           await sleep(RATE_MS);
           t = await myMemory(item.preserved, lang);
           apiCalls++;
+          if (isFossil(lang, item.preserved, t)) t = null;
         } catch {
           apiCalls++;
+          t = null;
         }
       }
-      if (t === null || t === undefined || t === '') failed++;
-      else dict.set(item.preserved, t);
+      if (t === null || t === undefined || t === '') {
+        const orig = evicted.get(item.preserved);
+        if (orig !== undefined) {
+          dict.set(item.preserved, orig);
+          keptFossil++;
+          keptSegs.push(item.preserved);
+        } else {
+          failed++;
+          failedSegs.push(item.preserved);
+        }
+      } else dict.set(item.preserved, t);
     }
   }
-  return { pending: pending.length, failed };
+  if (failedSegs.length > 0) {
+    console.warn(`  !! ${lang}: ${failedSegs.length} segments failed quality gate (left as EN):`);
+    failedSegs.slice(0, 10).forEach((s) => console.warn(`     ${JSON.stringify(String(s).slice(0, 90))}`));
+  }
+  if (keptSegs.length > 0) {
+    console.warn(`  ~ ${lang}: ${keptSegs.length} fossil segments kept as-is (MT deterministic echo):`);
+    keptSegs.slice(0, 5).forEach((s) => console.warn(`     ${JSON.stringify(String(s).slice(0, 90))}`));
+  }
+  return { pending: pending.length, failed, fossilEvicted, keptFossil };
 }
 
 // 遍历 YAML 树收集待译字符串（去重、跳过程序字段）
@@ -250,9 +303,11 @@ function collectStrings(node, inFormApi, acc) {
   if (typeof node === 'string') acc.add(node);
 }
 
-// 用 dict 重建翻译树；dict 缺失时保留 EN 原文
-function applyDict(node, inFormApi, dict) {
-  if (Array.isArray(node)) return node.map((v) => applyDict(v, inFormApi, dict));
+// 用 dict 重建翻译树；dict 缺失时保留 EN 原文。
+// §19.47：unprotect 之后做单位词修复（"48 hours" 在占位符内被整体保护，
+// 翻译通道不触碰，还原后替换为目标语言单位词，数字不动）
+function applyDict(node, inFormApi, dict, lang) {
+  if (Array.isArray(node)) return node.map((v) => applyDict(v, inFormApi, dict, lang));
   if (node && typeof node === 'object') {
     const out = {};
     for (const [k, v] of Object.entries(node)) {
@@ -261,14 +316,14 @@ function applyDict(node, inFormApi, dict) {
         continue;
       }
       const childFormApi = FORM_API_SECTIONS.has(k) || inFormApi;
-      out[k] = applyDict(v, childFormApi, dict);
+      out[k] = applyDict(v, childFormApi, dict, lang);
     }
     return out;
   }
   if (typeof node === 'string') {
     const { out, map } = protect(node);
     const t = dict.get(out);
-    return t ? unprotect(t, map) : node;
+    return t ? applyUnitFix(lang, unprotect(t, map)) : node;
   }
   return node;
 }
@@ -301,6 +356,8 @@ async function main() {
 
   loadCache();
 
+  let totalFailed = 0;
+
   for (const lang of targets) {
     const dict = new Map();
     // cache 预热（幂等重跑不重译）
@@ -309,26 +366,28 @@ async function main() {
       if (k.startsWith(pfx)) dict.set(k.slice(pfx.length), v);
     }
     const cachePreloaded = dict.size;
-    const { pending, failed } = await fillDict(dict, lang, segments);
+    const { pending, failed, fossilEvicted, keptFossil } = await fillDict(dict, lang, segments);
+    totalFailed += failed;
     cacheHits += cachePreloaded;
 
     // 回写缓存
     for (const [k, v] of dict.entries()) cache[`${pfx}${k}`] = v;
     saveCache();
 
-    const result = applyDict(srcData, false, dict);
+    const result = applyDict(srcData, false, dict, lang);
     const dst = path.join(PAGES_DIR, lang, 'request-quotation.yaml');
     const dumped = yaml.dump(result, { lineWidth: 120, noRefs: true });
     fs.mkdirSync(path.dirname(dst), { recursive: true });
     fs.writeFileSync(dst, dumped + '\n', 'utf8');
     const untranslated = segments.filter((s) => !dict.has(s.preserved)).length;
     console.log(
-      `  ${lang}: wrote (cache=${cachePreloaded} new=${pending - failed} failed=${failed}${untranslated > 0 ? ` untranslatedEN=${untranslated}` : ''})`
+      `  ${lang}: wrote (cache=${cachePreloaded} new=${pending - failed} failed=${failed} fossilEvicted=${fossilEvicted} keptFossil=${keptFossil}${untranslated > 0 ? ` untranslatedEN=${untranslated}` : ''})`
     );
   }
 
   saveCache();
-  console.log(`done. apiCalls=${apiCalls} cacheHits=${cacheHits}`);
+  console.log(`done. apiCalls=${apiCalls} cacheHits=${cacheHits} totalFailed=${totalFailed}`);
+  if (totalFailed > 0) process.exitCode = 1;
 }
 
 main().catch((e) => {

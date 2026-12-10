@@ -9,7 +9,7 @@ Las empresas de alquiler de equipos para eventos, los productores de festivales 
 
 Una [drop-stitch piscina](/guides/what-is-a-drop-stitch-inflatable-pool/) se infla hasta formar una estructura dura y de paredes rectas a su presión operativa nominal de 4 a 6 PSI y aun así se pliega en un paquete apto para camiones:
 
-- **Despliegue y ataque rápidos.** La bomba eléctrica de 1000 W incluida infla el casco en 5–15 minutes; El despliegue completo, incluido el posicionamiento, suele ser de 15 a 30 minutes (el tiempo de llenado depende del tamaño de la piscina y del suministro de agua). El desmontaje lo invierte: drena a través de la válvula de alto flujo, desinfla, dobla y carga.
+- **Despliegue y ataque rápidos.** La bomba eléctrica de 1000 W incluida infla el casco en 5–15 minutos; El despliegue completo, incluido el posicionamiento, suele ser de 15 a 30 minutos (el tiempo de llenado depende del tamaño de la piscina y del suministro de agua). El desmontaje lo invierte: drena a través de la válvula de alto flujo, desinfla, dobla y carga.
 - **Eficiente en contenedores.** Las piscinas desinfladas se envían y almacenan en una pequeña fracción de su volumen inflado, por lo que una flota mixta cabe en un modesto espacio de almacén y camión.
 - **Líneas de visión limpias.** Paredes rectas, un exterior neutro y sin marcos externos fotografían bien para activaciones de marca y fondos de festivales, y aceptan gráficos completos en configuraciones OEM.
 

@@ -19,7 +19,7 @@ steps2_process:
     - title: 'Krok 3: Získejte svou cenovou nabídku'
       description: >-
         Obdržíte podrobnou cenovou nabídku včetně jednotkové ceny, dodací lhůty, platebních podmínek a možností dopravy.
-        Obvykle do 48 hours.
+        Obvykle do 48 hodin.
       icon: tabler:currency-dollar
     - title: 'Krok 4: Objednávka a doručení'
       description: Po přijetí nabídky zajistíme výrobu a expedici. Pravidelné aktualizace v průběhu celého procesu.
@@ -42,7 +42,7 @@ content_form:
       placeholder: např. 4 m x 2.5 m x 1.2 m nebo průměr 3 m
     - name: Množství
       type: text
-      placeholder: např. 50 units
+      placeholder: např. 50 jednotek
     - name: Cílový trh
       type: text
       placeholder: např. Evropa, Severní Amerika, Střední východ
@@ -67,7 +67,7 @@ content_form:
       placeholder: např. zakázkové barvy, branding/logo, balení, speciální kování
     - name: Časová osa
       type: text
-      placeholder: např. doručení do 90 days
+      placeholder: např. doručení do 90 dní
     - name: Další požadavky
       type: textarea
       placeholder: Popište svou aplikaci, technické specifikace nebo jakékoli speciální požadavky
@@ -83,16 +83,16 @@ content_rfq_types:
   subtitle: Různé zakázky vyžadují různé úrovně detailů. Vyberte formulář, který odpovídá fázi nákupu.
   items:
     - title: Rychlý dotaz
-      description: 5-6 polí, 30 sekund. Pro první kontakt, obecné dotazy nebo dostupnost bazénu. Odpovídáme do 24 hours.
+      description: 5-6 polí, 30 sekund. Pro první kontakt, obecné dotazy nebo dostupnost bazénu. Odpovídáme do 24 hodiny.
       icon: tabler:bolt
     - title: Standardní RFQ
       description: >-
-        8–10 polí, 2 mminut. Pro konkrétní nabídky bazénů s výběrem modelu, množstvím a požadavky na dodání. Podrobná
-        nabídka v 48 hours.
+        8-10 polí, 2 minuty. Pro konkrétní nabídky bazénů s výběrem modelu, množstvím a požadavky na dodání. Podrobná
+        nabídka v rámci 48 hodin.
       icon: tabler:file-text
     - title: Projektová RFQ
       description: >-
-        10–14 polí, 5 mminuty. Pro rekreační parky, glampingové projekty, maloobchodní programy nebo OEM/ODM výrobu
+        10-14 polí, 5 minut. Pro rekreační parky, glampingové projekty, maloobchodní programy nebo OEM/ODM výrobu
         vyžadující vlastní konfiguraci. Přidělen specializovaný projektový manažer.
       icon: tabler:clipboard-list
 form_quick:
@@ -176,7 +176,7 @@ form_standard:
       label: Odhadované množství
       type: text
       required: true
-      placeholder: např. 10-20 units
+      placeholder: např. 10-20 jednotek
     - name: targetMarket
       label: Cílový trh / region
       type: text
@@ -187,7 +187,7 @@ form_standard:
       type: select
       required: true
       options:
-        - V rámci 30 days
+        - V rámci 30 dní
         - 30-{0}}
         - 60-{0}}
         - Plánování dopředu (90+ dní)
@@ -247,7 +247,7 @@ form_project:
       label: Rozsah množství
       type: text
       required: true
-      placeholder: např. 20-50 units více než 12 mměsíců
+      placeholder: např. 20-{0}} za 12 měsíců
     - name: customRequirements
       label: Potřeby vlastní konfigurace
       type: textarea
@@ -272,7 +272,7 @@ form_project:
       type: select
       required: true
       options:
-        - Naléhavé (do 30 days)
+        - Naléhavé (do 30 dní)
         - Standardní (30-{0}})
         - Plánováno (60-{0}})
         - Plánování do budoucna (90+ dní)
@@ -283,7 +283,7 @@ form_project:
       placeholder: Popište svůj projekt a případné specifické požadavky...
 cta:
   title: Raději diskutovat e-mailem?
-  subtitle: Pošlete svůj dotaz přímo našemu týmu na adresu info@felizbay.com a my vám odpovíme do 24 hours.
+  subtitle: Pošlete svůj dotaz přímo našemu týmu na adresu info@felizbay.com a my vám odpovíme do 24 hodiny.
   actions:
     - variant: primary
       text: Napište nám přímo

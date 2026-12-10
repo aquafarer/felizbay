@@ -9,7 +9,7 @@ Companiile de închiriere de echipamente pentru evenimente, producătorii de fes
 
 O [drop-stitch bazin](/guides/what-is-a-drop-stitch-inflatable-pool/) se umflă până la o structură tare, cu pereți drepti, la presiunea sa de funcționare nominală de 4–6 PSI și încă se pliază într-un pachet care poate fi transportat în camion:
 
-- **Implementare și lovire rapidă.** Pompa electrică de 1000 W inclusă umflă corpul în 5–{0}}; implementarea completă, inclusiv poziționarea, este de obicei 15–30 minutes (timpul de umplere depinde de dimensiunea piscinei și de alimentarea cu apă). Demontarea o inversează — scurgeți prin supapa de debit mare, dezumflați, pliați, încărcați.
+- **Implementare și lovire rapidă.** Pompa electrică de 1000 W inclusă umflă corpul în 5–{0}}; implementarea completă, inclusiv poziționarea, este de obicei 15–30 minute (timpul de umplere depinde de dimensiunea piscinei și de alimentarea cu apă). Demontarea o inversează — scurgeți prin supapa de debit mare, dezumflați, pliați, încărcați.
 - **Eficiente pentru containere.** Piscinele dezumflate sunt expediate și depozitate la o mică parte din volumul lor umflat, astfel încât o flotă mixtă se încadrează într-un spațiu modest de depozitare și camioane.
 - **Linii vizuale curate.** Pereți drepti, un exterior neutru și nicio fotografie cu încadrare externă sunt potrivite pentru activări de mărci și fundaluri de festival - și acceptați grafice complete în configurațiile OEM.
 

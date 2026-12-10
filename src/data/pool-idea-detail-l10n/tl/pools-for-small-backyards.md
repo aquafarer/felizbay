@@ -37,10 +37,10 @@ Ang isang maliit na slope ay maaaring magdulot ng malalaking problema sa isang p
 
 Napakabigat ng tubig, at ang pagkalkula ng kabuuang timbang ay mahalaga para sa kaligtasan, lalo na kapag nagse-set up sa mga kahoy na deck o sementadong patio.
 
-**Ang equation ng timbang:** 1 liter ng tubig = 1 kilo (1 gallon ≈ 8.34 pounds)
+**Ang equation ng timbang:** 1 litro ng tubig = 1 kilo (1 gallon ≈ 8.34 pounds)
 
 - **Halimbawa ng pagkalkula:**
-  - Ang isang compact pool na naglalaman ng 1,500 liters (396 gallons) ng tubig ay tumitimbang **1,500 kg (3,300 lbs)** sa tubig lamang — kasama ang bigat ng pool at mga nakatira.
+  - Ang isang compact pool na naglalaman ng 1,500 litro (396 gallons) ng tubig ay tumitimbang **1,500 kg (3,300 lbs)** sa tubig lamang — kasama ang bigat ng pool at mga nakatira.
   - Namamahagi ito ng load na humigit-kumulang 400 hanggang 700 kg/m² (80 hanggang 140 lbs/ft²).
 
 > **Babala sa kritikal na timbang at lokasyon:** Huwag kailanman ipagpalagay na ang mga nakataas na balkonahe, terrace sa itaas na palapag, o karaniwang mga deck na gawa sa tirahan ay maaaring suportahan ang karga ng isang punong pool. Karaniwang itinatayo ang mga karaniwang balkonahe ng tirahan para sa pangunahing trapiko ng paa at magaan na kasangkapan sa labas (mga nag-load ng disenyo sa paligid ng 1.5 hanggang 2.5 kN/m²). Ang pagpuno ng pool sa isang walang rating na balkonahe o deck ay nanganganib sa pagkabigo sa istruktura. Palaging ilagay ang iyong pool sa solid, ground-level na lupa o mga kongkretong slab, o kumunsulta sa isang kwalipikadong structural engineer bago ito ilagay sa anumang mataas na ibabaw.

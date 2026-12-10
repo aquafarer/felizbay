@@ -9,7 +9,7 @@ Tədbir avadanlığı icarəsi şirkətləri, festival istehsalçıları və tə
 
 [drop-stitch hovuz](/guides/what-is-a-drop-stitch-inflatable-pool/) 4-6 PSI nominal iş təzyiqində sərt, düz divarlı bir quruluşa şişirilir və yenə də yük maşını üçün uyğun bir paketə qatlanır:
 
-- **Sürətli yerləşdirmə və vurma.** Daxil olan 1000W elektrik nasosu korpusu 5–15 minutes müddətdə şişirdir; yerləşdirmə daxil olmaqla tam yerləşdirmə adətən 15–30 minutes təşkil edir (doldurma vaxtı hovuzun ölçüsündən və su təchizatından asılıdır). Sökülmə onu geri qaytarır - yüksək axınlı klapan vasitəsilə boşaltın, söndürün, qatlayın, yükləyin.
+- **Sürətli yerləşdirmə və vurma.** Daxil olan 1000W elektrik nasosu korpusu 5–15 dəqiqə müddətdə şişirdir; yerləşdirmə daxil olmaqla tam yerləşdirmə adətən 15–30 dəqiqə təşkil edir (doldurma vaxtı hovuzun ölçüsündən və su təchizatından asılıdır). Sökülmə onu geri qaytarır - yüksək axınlı klapan vasitəsilə boşaltın, söndürün, qatlayın, yükləyin.
 - **Konteynerdən səmərəli istifadə edir.** Söndürülmüş hovuzlar şişirdilmiş həcminin kiçik bir hissəsində göndərilir və saxlanılır, beləliklə, qarışıq donanma təvazökar anbar və yük maşını məkanına uyğun gəlir.
 - **Təmiz görmə xətləri.** Brend aktivləşdirmələri və festival fonları üçün düz divarlar, neytral eksteryer və heç bir xarici çərçivə fotoşəkili yoxdur — və OEM konfiqurasiyada tam əhatə olunmuş qrafikləri qəbul edin.
 

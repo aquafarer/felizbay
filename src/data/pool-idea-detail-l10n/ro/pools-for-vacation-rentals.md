@@ -19,7 +19,7 @@ Adăugarea unei facilități de piscină la o închiriere de vacanță Airbnb, V
   - Când întrețineți apa pe parcursul sejururilor de mai multe zile, echipați piscina cu o pompă cu filtru de nisip de mare capacitate (1.500+ GPH) și un clorinator sau brominator plutitor automat.
   - Programați temporizatoarele automate ale pompei să funcționeze în afara orelor de vârf ale oaspeților (de exemplu, noaptea târziu sau dimineața devreme) pentru a asigura o limpezime curată a apei la trezirea oaspeților.
 
-### Cifra de afaceri de 3–4 hour, pas cu pas
+### Cifra de afaceri de 3–4 ore, pas cu pas
 
 O rutină repetabilă între sejururi menține fluctuațiile în interiorul unei ferestre standard de menaj:
 

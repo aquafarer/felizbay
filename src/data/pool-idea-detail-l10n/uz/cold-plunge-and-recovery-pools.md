@@ -15,7 +15,7 @@ Felizbay SPA vannalar cho‘milish uchun zarur bo‘lgan ikkita xususiyatni qo�
 
 Avvalo to'g'ri fikr: **izolyatsiya harorat o'zgarishini sekinlashtiradi, uni yaratmaydi.** Issiq muhitda past haroratni (taxminan 4–10 °C / 39–50 °F) ushlab turish uchun sizga ikkita yondashuvdan biri kerak bo'ladi:
 
-- ** Muzga asoslangan: ** qoplarga solingan muz qo'shing va erishi bilan almashtiring. Oddiy va uskunasiz, lekin suvni har 3–7 days marta intizomli almashtirishni talab qiladi, chunki dezinfektsiyalash tizimi ishlamaydi.
+- ** Muzga asoslangan: ** qoplarga solingan muz qo'shing va erishi bilan almashtiring. Oddiy va uskunasiz, lekin suvni har 3–7 kun marta intizomli almashtirishni talab qiladi, chunki dezinfektsiyalash tizimi ishlamaydi.
 - **Faol sovutish:** Vannani tashqi suv sovutgich bilan standart aylanish portlari orqali ulang. Xarid qilishdan oldin chiller sotuvchisi bilan port mosligini tasdiqlang — [doʻkonda](/products/) texnik xususiyatlarni koʻring.
 
 O'rnatilgan, izolyatsiyalangan qopqoq ikkala yo'nalishda ham kelishib bo'lmaydi: u haroratni qulflaydi, qoldiqlarni to'sadi, energiya sarfini kamaytiradi va bolalar va uy hayvonlarini nazoratsiz suv idishidan saqlaydi.
@@ -37,7 +37,7 @@ Kundalik bir foydalanuvchining suvga tushishi kam ifloslanishdir, ammo kichik ha
 
 - **Har bir mashg'ulotdan keyin yog'ni surting va yoping.** Qopqoq sizning asosiy gigiena vositangizdir.
 - **Sovutilgan, filtrlangan qurilmalar uchun:** sirkulyatsiya va dezinfektsiyalash tizimini uskuna sotuvchisi ko'rsatmalariga binoan ishga tushiring va suvni muntazam ravishda sinab ko'ring.
-- **Muzga asoslangan sozlashlar uchun:** foydalanish va atrof-muhit haroratiga qarab 3–7 day siklda suvni to‘kib tashlang va to‘ldiring — kichik hajmlar shlangga mos keladigan drenaj valfi yordamida buni tezlashtiradi.
+- **Muzga asoslangan sozlashlar uchun:** foydalanish va atrof-muhit haroratiga qarab 3–7 kun siklda suvni to‘kib tashlang va to‘ldiring — kichik hajmlar shlangga mos keladigan drenaj valfi yordamida buni tezlashtiradi.
 - **Mashqdan to‘g‘ri kelayotganingizda, kirmasdan oldin yuving**; ter asosiy organik yukdir.
 
 ## 5. Salomatlik va xavfsizlik bo'yicha Ogohlantirishlar
@@ -45,7 +45,7 @@ Kundalik bir foydalanuvchining suvga tushishi kam ifloslanishdir, ammo kichik ha
 > **Sovuq suvga cho'mish tartibini boshlashdan oldin o'qing.**
 
 - **Agar sizda qon bosimi yuqori bo'lsa, yurak xastaligi, qon aylanish tizimi bilan bog'liq muammolar bo'lsa, homilador bo'lsangiz yoki qon aylanishiga ta'sir qiluvchi yoki uyquchanlikka olib keladigan dori-darmonlarni qabul qilsangiz, avval shifokor bilan maslahatlashing. Sovuq suvga cho'mish yurak-qon tomir tizimiga haqiqiy fiziologik stressni keltirib chiqaradi.
-- **Hech qachon yolg‘iz yoki nogiron bo‘lgan holda suvga cho‘mmang.** Kimdir quloqqa yaqin bo‘lsin, seanslarni dastlab qisqa tuting (taxminan 2–5 minutes) va boshingiz aylansa yoki o‘zingizni yomon his qilsangiz, darhol chiqing.
+- **Hech qachon yolg‘iz yoki nogiron bo‘lgan holda suvga cho‘mmang.** Kimdir quloqqa yaqin bo‘lsin, seanslarni dastlab qisqa tuting (taxminan 2–5 daqiqa) va boshingiz aylansa yoki o‘zingizni yomon his qilsangiz, darhol chiqing.
 - **Tibbiy qurilma emas.** Felizbay vannalar suv idishidir. Ular har qanday holatni tashxislash, davolash, davolash yoki oldini olish uchun sotilmaydi va sog'liq uchun hech qanday natija kafolatlanmaydi.
 - **Idishni kuzatib boring.** Har qanday haroratdagi to'ldirilgan vanna bolalar uchun cho'kish xavfini tug'diradi - foydalanilmayotganda uni yopiq holda saqlang va yetib bo'lmaydigan joyda saqlang.
 

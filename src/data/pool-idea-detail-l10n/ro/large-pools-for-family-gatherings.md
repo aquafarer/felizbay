@@ -58,11 +58,11 @@ Drenarea a mii de litri de apă necesită planificare pentru a vă proteja curte
 **Timp de scurgere = volumul total de apă al piscinei (litri) ÷ debitul de scurgere (litri/oră)**
 
 - **Conexiune standard pentru furtun gravitațional (15–20 L/min):**
-  - 5,000 liter grup ≈ **4 până la 5.5 hours**
-  - 8,000 liter grup ≈ **6,5 până la 9 hours**
+  - 5,000 litri grup ≈ **4 până la 5.5 ore**
+  - 8,000 litri grup ≈ **6,5 până la 9 ore**
 - **Ajutor pentru pompă submersibilă (60–100 L/min):**
-  - 5,000 liter grup ≈ **1 până la 1.5 hours**
-  - 8,000 liter grup ≈ **1,5 până la 2.5 hours**
+  - 5,000 litri grup ≈ **1 până la 1.5 oră**
+  - 8,000 litri grup ≈ **1,5 până la 2.5 ore**
 
 - **Sfat de siguranță pentru drenaj:** Întotdeauna treceți furtunurile de drenaj direct în canalele de curățare, bazinele de furtună sau zonele de gazon distribuite pentru a preveni eroziunea solului sau inundarea curții.
 
@@ -70,10 +70,10 @@ Drenarea a mii de litri de apă necesită planificare pentru a vă proteja curte
 
 Piscinele mai mari necesită întreținere consecventă, dar împărțirea sarcinilor în rutine rapide menține volumul de lucru ușor și ușor de gestionat:
 
-- **Zilnic (5 minutes):**
+- **Zilnic (5 minute):**
   - Utilizați o plasă de spălat de suprafață pentru a curăța frunzele plutitoare, insectele și resturile din exterior.
   - Verificați și asigurați capacul piscinei atunci când nu este utilizat.
-- **Pop-petrecere/săptămânal (15–20 minutes):**
+- **Pop-petrecere/săptămânal (15–20 minute):**
   - Periați pereții laterali verticali folosind o perie moale pentru piscină.
   - Aspirați sedimentele din podeaua piscinei folosind un aspirator subacvatic de mână sau un curățător cu sifon.
   - Clătiți filtrele cu cartuș sau spălați în contra-pompa filtrului de nisip pentru a menține debitul maxim.

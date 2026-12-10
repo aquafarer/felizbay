@@ -29,7 +29,7 @@ Pri vadbi stoje raje 1,0–1.2 m globine vode; delo v sedečem položaju in pod 
 
 Znoj, krema za sončenje in zunanji prah hitro povečajo organsko obremenitev:
 
-- **Dnevno zaženite filtracijo.** Kartušna ali peščena filtrirna črpalka na standardnih priključkih, 2–4 hours na dan — dlje po težkih sejah.
+- **Dnevno zaženite filtracijo.** Kartušna ali peščena filtrirna črpalka na standardnih priključkih, 2–4 uri na dan — dlje po težkih sejah.
 - **Posnemite pred vsako vadbo.** Trideset sekund z mrežo zadrži umazanijo v območju vadbe in črpalki.
 - **Razkužilo naj bo dosledno.** Plavajoči razpršilnik s počasi raztapljajočimi se tabletami vzdržuje ravni; šok po močni uporabi in osvežitev majhnih količin, ko jasnost pade.
 - **Med sejami pokrijte**, da preprečite umazanijo in toploto.
@@ -46,4 +46,4 @@ Vse podrobnosti so v [vodniku za vzdrževanje](/guides/inflatable-pool-maintenan
 
 ## 5. Poletje gibanja
 
-Ker namestitev zahteva eno osebo 15–30 minutes s priloženo 1000 W črpalko ([vodnik za namestitev](/guides/inflatable-pool-setup/)), mnoga gospodinjstva ohranjajo preprosto rutino: napihovanje za sezono, izvajanje jutranjih sej, preden se dan segreje, in izpraznitev, ko se sezona gibanja konča. Pobrskajte po [trgovini](/products/) za lestev v polni velikosti ali odgovorite na tri vprašanja v [Poišči svoj bazen](/find-your-pool/).
+Ker namestitev zahteva eno osebo 15–30 minut s priloženo 1000 W črpalko ([vodnik za namestitev](/guides/inflatable-pool-setup/)), mnoga gospodinjstva ohranjajo preprosto rutino: napihovanje za sezono, izvajanje jutranjih sej, preden se dan segreje, in izpraznitev, ko se sezona gibanja konča. Pobrskajte po [trgovini](/products/) za lestev v polni velikosti ali odgovorite na tri vprašanja v [Poišči svoj bazen](/find-your-pool/).

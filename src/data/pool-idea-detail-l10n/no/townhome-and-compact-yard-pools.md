@@ -34,7 +34,7 @@ Standard boligbalkonger, takterrasser og hengende dekk er designet for mennesker
 
 - **Bruk avløpsventilen, ikke en velting.** Den slangekompatible ventilen frigjør vann i en kontrollert strømning du kan dirigere.
 - **Ret vann til godkjente punkter** — et stormavløp, en opprydding eller fordelt på dine egne hagesenger.
-- **Stopp kjemisk behandling 48–72 hours før avløp** hvis vannet er på vei mot planteområder.
+- **Stopp kjemisk behandling 48–72 timer før avløp** hvis vannet er på vei mot planteområder.
 - **Tøm gradvis** hvis hagen din drenerer sakte; grubling mot felles vegger forårsaker skader og tvister.
 
 ## 5. Regler for personvern, støy og HOA
@@ -46,6 +46,6 @@ Standard boligbalkonger, takterrasser og hengende dekk er designet for mennesker
 
 ## 6. Compact-Yard-rutinen
 
-Små volumer er en fordel: raskere fyllinger, billigere kjemikalier, raskere avløp. En ukentlig rytme med skimming, en nettbrettsjekk og en filterpumpekjøring holder vannet friskt på minutter om dagen – [vedlikeholdsguiden](/guides/inflatable-pool-maintenance/) har hele rutinen, og [oppsettguiden](/guides/inflatable-pool-setup/) går gjennom 15–30 minute-installasjonen med den medfølgende elektriske pumpen.
+Små volumer er en fordel: raskere fyllinger, billigere kjemikalier, raskere avløp. En ukentlig rytme med skimming, en nettbrettsjekk og en filterpumpekjøring holder vannet friskt på minutter om dagen – [vedlikeholdsguiden](/guides/inflatable-pool-maintenance/) har hele rutinen, og [oppsettguiden](/guides/inflatable-pool-setup/) går gjennom 15–30 minutter-installasjonen med den medfølgende elektriske pumpen.
 
 Se hvor lite plass et ekte basseng trenger – bla gjennom [butikken](/products/) eller svar på tre spørsmål i [Finn bassenget ditt](/find-your-pool/).

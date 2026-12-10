@@ -38,7 +38,7 @@ Küçük hacim, iki kişilik havuzun gizli lüksüdür. Su bakımı rutininin ta
 
 ## 4. Kurulum, Seyahat ve Depolama
 
-- **Kurulum:** birlikte verilen 1000W elektrikli pompa, sert gövdeyi 5–15 minutes sürede şişirir; konumlandırma ve kurulum genellikle 15–30 minutes'dir ve doldurma, havuz boyutuna ve su kaynağına bağlı olarak daha uzun sürer. [Kurulum kılavuzuna](/guides/inflatable-pool-setup/) bakın.
+- **Kurulum:** birlikte verilen 1000W elektrikli pompa, sert gövdeyi 5–15 dakika sürede şişirir; konumlandırma ve kurulum genellikle 15–30 dakika'dir ve doldurma, havuz boyutuna ve su kaynağına bağlı olarak daha uzun sürer. [Kurulum kılavuzuna](/guides/inflatable-pool-setup/) bakın.
 - **Hafta sonu ritmi:** Sezon için bir kez şişirin ve ıslanmalar arasında kapalı tutun veya gerçekten ara sıra yapılan bir ritüel için talep üzerine şişirin.
 - **Seyahat ve sezon dışı:** havasını söndürün, katlayın ve saklama çantasına koyun; paketlenmiş ayak izi bir garaj rafına veya büyük bir dolaba sığar ve veranda yeniden tamamen sizindir.
 

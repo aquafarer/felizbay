@@ -44,6 +44,6 @@ Dierenhaar is het echte onderhoudsverhaal:
 
 ## 5. Het seizoen verlengen
 
-Omdat het zwembad in 5–15 minutes wordt opgeblazen met de meegeleverde elektrische pomp en leegloopt via een tuinslang-compatibel ventiel, hanteren veel eigenaren van gezelschapsdieren een eenvoudig ritme: opblazen voor de warme maanden, wekelijks afschuimen en bijvullen, vervolgens laten leeglopen, drogen en opbergen zodra het weer omslaat. De [installatiegids](/guides/inflatable-pool-setup/) en de [onderhoudsgids](/guides/inflatable-pool-maintenance/) behandelen de werking ervan.
+Omdat het zwembad in 5–15 minuten wordt opgeblazen met de meegeleverde elektrische pomp en leegloopt via een tuinslang-compatibel ventiel, hanteren veel eigenaren van gezelschapsdieren een eenvoudig ritme: opblazen voor de warme maanden, wekelijks afschuimen en bijvullen, vervolgens laten leeglopen, drogen en opbergen zodra het weer omslaat. De [installatiegids](/guides/inflatable-pool-setup/) en de [onderhoudsgids](/guides/inflatable-pool-maintenance/) behandelen de werking ervan.
 
 Geef uw hond een zomerupgrade: blader door de [winkel](/products/) of gebruik [Vind uw zwembad](/find-your-pool/) om het assortiment te verkleinen.

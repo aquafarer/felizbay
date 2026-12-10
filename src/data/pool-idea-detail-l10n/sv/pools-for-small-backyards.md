@@ -40,7 +40,7 @@ Vatten är extremt tungt, och att beräkna totalvikten är avgörande för säke
 **Viktekvationen:** 1 liter vatten = 1 kilogram (1 gallon ≈ 8,34 pund)
 
 - **Exempel på beräkning:**
-  - En kompakt pool som rymmer 1,500 liters (396 gallons) vatten väger **1,500 kg (3 300 lbs)** enbart i vatten – plus vikten av poolen och de åkande.
+  - En kompakt pool som rymmer 1,500 liter (396 gallon) vatten väger **1,500 kg (3 300 lbs)** enbart i vatten – plus vikten av poolen och de åkande.
   - Detta fördelar en belastning på cirka 400 till 700 kg/m² (80 till 140 lbs/ft²).
 
 > **Varning för kritisk vikt och plats:** Anta aldrig att förhöjda balkonger, terrasser på övre våningen eller vanliga trädäck kan bära belastningen från en fylld pool. Standardbalkonger för bostäder är vanligtvis byggda för enkel gångtrafik och lätta utemöbler (designbelastningar runt 1,5 till 2,5 kN/m²). Att fylla en pool på en oklassificerad balkong eller ett däck riskerar strukturella fel. Placera alltid din pool på fast, marknära jord eller betongplattor, eller rådfråga en kvalificerad konstruktionsingenjör innan du placerar den på någon förhöjd yta.

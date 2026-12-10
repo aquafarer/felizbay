@@ -49,7 +49,7 @@ Einer der größten Vorteile von drop-stitch-Pools für Öko-Resorts ist ihre ni
 Installieren Sie Pools auf saisonalen Holzdecks, verdichteten Kiesflächen oder temporären Bodenfliesen, ohne geschützte Landschaften zu beschädigen oder Geländekonturen zu verändern.
 
 - **Schnelle Bereitstellung und Lagerung außerhalb der Saison:**
-  - **Einrichtung:** Mit handelsüblichen Hochdruck-Elektropumpen in weniger als 10 minutes aufpumpen.
+  - **Einrichtung:** Mit handelsüblichen Hochdruck-Elektropumpen in weniger als 10 Minuten aufpumpen.
   - **Überwinterung:** Entleeren Sie den Pool am Ende der Betriebssaison vollständig, lassen Sie die Luft ab und falten Sie ihn in einen kompakten Aufbewahrungsbeutel, um die Ausrüstung in den harten Wintermonaten zu schützen.
 
 ## 5. Kommerzielle Compliance, lokale Vorschriften und Sicherheit

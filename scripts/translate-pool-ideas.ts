@@ -30,6 +30,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { POOL_IDEAS } from '../src/data/pool-ideas';
+import { applyUnitFix } from './unit-words.mjs';
+import { isFossil } from './translate-quality.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const MD_SRC_DIR = path.join(ROOT, 'src/data/pool-idea-detail');
@@ -234,19 +236,44 @@ async function googleBatch(items: string[], lang: string): Promise<string[]> {
   const params = items.map((x) => `q=${encodeURIComponent(x)}`).join('&');
   const data = await fetchJson(`${GOOGLE_BATCH_URL}?client=gtx&sl=en&tl=${lang}&${params}`);
   if (!Array.isArray(data) || data.length !== items.length) throw new Error('batch shape');
-  return data.map((entry: unknown) => (Array.isArray(entry) ? (entry as any[])[0] : entry)) as string[];
+  // translate_a/t 的 entry 可能是字符串（单句）或数组（多句段/多候选）——
+  // 旧实现取 entry[0] 会静默截断多句段，这里完整拼接（§19.47 修复）
+  return data.map((entry: unknown) =>
+    Array.isArray(entry)
+      ? entry.map((x: unknown) => (Array.isArray(x) ? x.join('') : String(x))).join('')
+      : String(entry)
+  );
 }
 
-// dict: Map<preserved, translated>；翻译缺失段
+// dict: Map<preserved, translated>；翻译缺失段。
+// §19.47 加固：
+//   1. 缓存预载后先剔除化石条目（MyMemory 静默部分翻译/整段回显，isFossil 判定）
+//   2. 批量与逐段结果一律过质量门（isFossil），化石拒绝入库、降级下一通道
+//   3. 全通道失败时恢复被剔除的原缓存值（keptFossil，绝不降级为 EN——
+//      MT 栈对 Cold Plunge 类借词是确定性回显，重译不可能更好，保留现状）
+//   4. 无原值可恢复的失败大声报告并计入返回值（主流程据此置非零退出码）
 async function fillDict(
   dict: Map<string, string>,
   lang: string,
   allSegments: string[]
-): Promise<{ pending: number; failed: number }> {
+): Promise<{ pending: number; failed: number; fossilEvicted: number; keptFossil: number }> {
+  let fossilEvicted = 0;
+  const evicted = new Map<string, string>();
+  for (const s of allSegments) {
+    const v = dict.get(s);
+    if (v !== undefined && isFossil(lang, s, v)) {
+      dict.delete(s);
+      evicted.set(s, v);
+      fossilEvicted++;
+    }
+  }
   const pending = allSegments.filter((s) => !dict.has(s));
-  if (pending.length === 0) return { pending: 0, failed: 0 };
+  if (pending.length === 0) return { pending: 0, failed: 0, fossilEvicted, keptFossil: 0 };
 
   let failed = 0;
+  let keptFossil = 0;
+  const failedSegs: string[] = [];
+  const keptSegs: string[] = [];
   const batches = buildBatches(pending);
   for (const batch of batches) {
     let translated: string[] | null = null;
@@ -259,30 +286,56 @@ async function fillDict(
       translated = null;
     }
     if (translated) {
-      batch.forEach((item, i) => dict.set(item, translated![i]));
-      continue;
+      batch.forEach((item, i) => {
+        const t = translated![i];
+        if (typeof t === 'string' && t && !isFossil(lang, item, t)) dict.set(item, t);
+      });
     }
     for (const item of batch) {
-      let t: string | null = null;
+      if (dict.has(item)) continue;
+      let t: string | null;
       try {
         await sleep(RATE_MS);
         t = await googleSingle(item, lang);
         apiCalls++;
+        if (isFossil(lang, item, t)) t = null;
       } catch {
         apiCalls++;
+        t = null;
+      }
+      if (!t) {
         try {
           await sleep(RATE_MS);
           t = await myMemory(item, lang);
           apiCalls++;
+          if (isFossil(lang, item, t)) t = null;
         } catch {
           apiCalls++;
+          t = null;
         }
       }
-      if (!t) failed++;
-      else dict.set(item, t);
+      if (!t) {
+        const orig = evicted.get(item);
+        if (orig !== undefined) {
+          dict.set(item, orig);
+          keptFossil++;
+          keptSegs.push(item);
+        } else {
+          failed++;
+          failedSegs.push(item);
+        }
+      } else dict.set(item, t);
     }
   }
-  return { pending: pending.length, failed };
+  if (failedSegs.length > 0) {
+    console.warn(`  !! ${lang}: ${failedSegs.length} segments failed quality gate (left as EN):`);
+    failedSegs.slice(0, 10).forEach((s) => console.warn(`     ${JSON.stringify(s.slice(0, 90))}`));
+  }
+  if (keptSegs.length > 0) {
+    console.warn(`  ~ ${lang}: ${keptSegs.length} fossil segments kept as-is (MT deterministic echo):`);
+    keptSegs.slice(0, 5).forEach((s) => console.warn(`     ${JSON.stringify(s.slice(0, 90))}`));
+  }
+  return { pending: pending.length, failed, fossilEvicted, keptFossil };
 }
 
 // ---------- 结构化字符串收集 ----------
@@ -456,6 +509,8 @@ async function main(): Promise<void> {
     ? JSON.parse(fs.readFileSync(L10N_FILE, 'utf8'))
     : {};
 
+  let totalFailed = 0;
+
   for (const lang of targets) {
     const dict = new Map<string, string>();
     const pfx = `en>${lang}::`;
@@ -463,14 +518,22 @@ async function main(): Promise<void> {
       if (k.startsWith(pfx)) dict.set(k.slice(pfx.length), v);
     }
     const cachePreloaded = dict.size;
-    const { pending, failed } = await fillDict(dict, lang, allPreserved);
+    const { pending, failed, fossilEvicted, keptFossil } = await fillDict(dict, lang, allPreserved);
+    totalFailed += failed;
     for (const [k, v] of dict.entries()) cache[`${pfx}${k}`] = v;
     saveCache();
 
+    const dictMisses: string[] = [];
+    // §19.47：unprotect 之后做单位词修复（"48 hours" 在占位符内被整体保护，
+    // 翻译通道不触碰，还原后替换为目标语言单位词，数字不动）
     const tr = (raw: string): string => {
       const { out, map } = protect(raw);
       const t = dict.get(out);
-      return t ? unprotect(t, map) : raw;
+      if (t === undefined) {
+        dictMisses.push(raw);
+        return raw;
+      }
+      return applyUnitFix(lang, unprotect(t, map));
     };
 
     // 3. MD 深读文件
@@ -486,12 +549,17 @@ async function main(): Promise<void> {
     fs.writeFileSync(L10N_FILE, JSON.stringify(l10n, null, 1) + '\n', 'utf8');
 
     const untranslated = allPreserved.filter((s) => !dict.has(s)).length;
+    if (dictMisses.length > 0) {
+      console.warn(`  !! ${lang}: ${dictMisses.length} dict misses rendered as EN (samples):`);
+      dictMisses.slice(0, 5).forEach((s) => console.warn(`     ${JSON.stringify(s.slice(0, 90))}`));
+    }
     console.log(
-      `  ${lang}: md=${mdFiles.length} l10nKeys=${Object.keys(langDict).length} (cache=${cachePreloaded} new=${pending - failed} failed=${failed}${untranslated > 0 ? ` untranslatedEN=${untranslated}` : ''})`
+      `  ${lang}: md=${mdFiles.length} l10nKeys=${Object.keys(langDict).length} (cache=${cachePreloaded} new=${pending - failed} failed=${failed} fossilEvicted=${fossilEvicted} keptFossil=${keptFossil}${untranslated > 0 ? ` untranslatedEN=${untranslated}` : ''})`
     );
   }
 
-  console.log(`done. apiCalls=${apiCalls}`);
+  console.log(`done. apiCalls=${apiCalls} totalFailed=${totalFailed}`);
+  if (totalFailed > 0) process.exitCode = 1;
 }
 
 main().catch((e) => {

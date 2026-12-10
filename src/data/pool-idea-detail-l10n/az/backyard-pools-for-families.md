@@ -25,7 +25,7 @@ Düzgün məkan planlaması problemsiz və xoş həyət hovuzu təcrübəsi üç
 Ailə yığıncaqlarına ev sahibliyi edərkən, çəki tutumu və suyun həcmi mühüm məsələlərdir:
 
 - ** Tutum qaydaları:**
-  - **Kiçik və orta ölçülü ailə hovuzları (2–3 nəfər):** Təxminən 1000-dən 2,000 liters tutmaq, valideyn-uşaqların rahat oyunu üçün mükəmməldir.
+  - **Kiçik və orta ölçülü ailə hovuzları (2–3 nəfər):** Təxminən 1000-dən 2,000 litr tutmaq, valideyn-uşaqların rahat oyunu üçün mükəmməldir.
   - **Geniş ailə hovuzları (4–6+ nəfər və ya partiyalar):** 3000-6000+ litr tutum. drop-stitch materialının konstruktiv sərtliyi sayəsində yan divarlar hətta tutumuna qədər doldurulsa belə əyilməyəcək, bükülməyəcək və qabarıq olmayacaq.
 
 - **Çox nəfərlik təcrübə:**
@@ -37,7 +37,7 @@ Bahalı həyət qazıntılarını və ya mürəkkəb tikinti işlərini unudun. 
 
 1. **Torpağı təmizləyin:** Hər hansı zibil və ya iti əşyaları təmizləyərək ərazini hərtərəfli süpürün və yoxlayın.
 2. **Torpaq örtüyü qoyun:** Qoruyucu torpaq parçasını açın və hovuzun gövdəsini onun üzərinə düz qoyun.
-3. **Sürətli inflyasiya:** Divarları və döşəməni şişirtmək üçün təchiz olunmuş yüksək təzyiqli elektrik nasosunu birləşdirin. Cəmi 5 ilə 10 minutes arasında hovuz sərt, sərt tərəfli standarta qədər şişirilir.
+3. **Sürətli inflyasiya:** Divarları və döşəməni şişirtmək üçün təchiz olunmuş yüksək təzyiqli elektrik nasosunu birləşdirin. Cəmi 5 ilə 10 dəqiqə arasında hovuz sərt, sərt tərəfli standarta qədər şişirilir.
 4. **Su ilə doldurun:** Bütün inflyasiya klapanlarının və drenaj qapaqlarının etibarlı şəkildə bağlandığından əmin olun, sonra doldurmağa başlayın. Hovuz dolduqca alt qatları yumşaq bir şəkildə hamarlayın.
 
 ## 4. Drenaj və Gündəlik Baxım

@@ -58,11 +58,11 @@ Drainer des milliers de litres d’eau nécessite une planification pour protég
 **Temps de vidange = volume total d'eau de la piscine (litres) ÷ débit de drainage (litres/heure)**
 
 - **Raccordement de tuyau par gravité standard (15–20 L/min) :**
-  - 5,000 liter pool ≈ **4 à 5.5 hours**
-  - 8,000 liter bassin ≈ **6,5 à 9 hours**
+  - 5,000 litres pool ≈ **4 à 5.5 heures**
+  - 8,000 litres bassin ≈ **6,5 à 9 heures**
 - **Aide à la pompe utilitaire submersible (60–100 L/min) :**
-  - 5,000 liter pool ≈ **1 à 1.5 hours**
-  - 8,000 liter bassin ≈ **1,5 à 2.5 hours**
+  - 5,000 litres pool ≈ **1 à 1.5 heure**
+  - 8,000 litres bassin ≈ **1,5 à 2.5 heures**
 
 - **Conseil de sécurité en matière de drainage :** Faites toujours passer les tuyaux de drainage directement dans les égouts de nettoyage, les bassins pluviaux ou les zones de pelouse distribuées pour éviter l'érosion du sol ou les inondations de la cour.
 

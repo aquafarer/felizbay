@@ -40,7 +40,7 @@ Water is extreem zwaar en het berekenen van het totale gewicht is van cruciaal b
 **De gewichtsvergelijking:** 1 liter water = 1 kilogram (1 gallon ≈ 8,34 pond)
 
 - **Voorbeeldberekening:**
-  - Een compact zwembad met een inhoud van 1,500 liters (396 gallon) water weegt **1,500 kg (3.300 lbs)** alleen al in water — plus het gewicht van het zwembad en de inzittenden.
+  - Een compact zwembad met een inhoud van 1,500 liter (396 gallons) water weegt **1,500 kg (3.300 lbs)** alleen al in water — plus het gewicht van het zwembad en de inzittenden.
   - Dit verdeelt een belasting van ongeveer 400 tot 700 kg/m² (80 tot 140 lbs/ft²).
 
 > **Waarschuwing voor cruciaal gewicht en locatie:** Ga er nooit van uit dat verhoogde balkons, terrassen op de bovenste verdiepingen of standaard houten terrassen voor woningen de belasting van een gevuld zwembad kunnen dragen. Standaard balkons voor woningen zijn doorgaans gebouwd voor eenvoudig voetverkeer en licht tuinmeubilair (ontwerpbelastingen rond de 1,5 tot 2,5 kN/m²). Het vullen van een zwembad op een niet-geclassificeerd balkon of terras riskeert structureel falen. Plaats uw zwembad altijd op een stevige grond op de begane grond of op betonplaten, of raadpleeg een gekwalificeerde constructeur voordat u het op een verhoogd oppervlak plaatst.

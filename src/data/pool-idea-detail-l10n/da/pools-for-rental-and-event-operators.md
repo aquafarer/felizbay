@@ -9,7 +9,7 @@ Udlejningsfirmaer for begivenhedsudstyr, festivalproducenter og erfaringsmarkeds
 
 En [drop-stitch pool](/guides/what-is-a-drop-stitch-inflatable-pool/) pustes op til en hård, ligevægget struktur ved dets nominelle 4-6 PSI driftstryk og foldes stadig sammen til en kasse-truck-venlig pakke:
 
-- **Hurtig udløsning og slag.** Den medfølgende 1000W elektriske pumpe puster skroget op på 5–15 minutes; fuld udbredelse inklusive positionering er typisk 15–30 minutes (påfyldningstiden afhænger af bassinets størrelse og vandforsyning). Nedrivning vender det - dræn gennem højstrømsventilen, tøm luften ud, fold, fyld.
+- **Hurtig udløsning og slag.** Den medfølgende 1000W elektriske pumpe puster skroget op på 5–15 minutter; fuld udbredelse inklusive positionering er typisk 15–30 minutter (påfyldningstiden afhænger af bassinets størrelse og vandforsyning). Nedrivning vender det - dræn gennem højstrømsventilen, tøm luften ud, fold, fyld.
 - **Beholdereffektiv.** Tømte pools sendes og opbevares ved en lille brøkdel af deres oppustede volumen, så en blandet flåde passer ind i beskedne lager- og lastbilpladser.
 - **Rene sigtlinjer.** Lige vægge, et neutralt ydre og ingen ekstern indramning af fotografier til brandaktiveringer og festivalbaggrunde – og accepter fuld-indpakningsgrafik i OEM-konfigurationer.
 

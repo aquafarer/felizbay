@@ -19,7 +19,7 @@ steps2_process:
     - title: '3. korak: Prejmite svojo ponudbo'
       description: >-
         Prejmete podrobno ponudbo, vključno s ceno na enoto, dobavnim rokom, plačilnimi pogoji in možnostmi pošiljanja.
-        Običajno znotraj 48 hours.
+        Običajno znotraj 48 ur.
       icon: tabler:currency-dollar
     - title: '4. korak: Naročilo in dostava'
       description: Po sprejemu ponudbe uredimo proizvodnjo in pošiljanje. Redne posodobitve v celotnem procesu.
@@ -42,7 +42,7 @@ content_form:
       placeholder: npr. 4 m x 2.5 m x 1.2 m ali premer 3 m
     - name: Količina
       type: text
-      placeholder: npr. 50 units
+      placeholder: npr. 50 enot
     - name: Ciljni trg
       type: text
       placeholder: npr. Evropa, Severna Amerika, Bližnji vzhod
@@ -67,7 +67,7 @@ content_form:
       placeholder: npr. barve po meri, blagovna znamka/logotip, embalaža, posebna oprema
     - name: Časovnica
       type: text
-      placeholder: npr. dostava v 90 days
+      placeholder: npr. dostava v 90 dni
     - name: Dodatne zahteve
       type: textarea
       placeholder: Opišite svojo aplikacijo, tehnične specifikacije ali kakršne koli posebne zahteve
@@ -83,16 +83,16 @@ content_rfq_types:
   subtitle: Različna naročila zahtevajo različne stopnje podrobnosti. Izberite obrazec, ki ustreza vaši fazi nakupa.
   items:
     - title: Hitro povpraševanje
-      description: 5-6 polj, 30 sekund. Za prvi stik, splošna vprašanja ali razpoložljivost bazena. Odgovorimo v 24 hours.
+      description: 5-6 polj, 30 sekund. Za prvi stik, splošna vprašanja ali razpoložljivost bazena. Odgovorimo v 24 uri.
       icon: tabler:bolt
     - title: Standardni RFQ
       description: >-
-        8–10 polj, 2 m minut. Za posebne skupne ponudbe z izbiro modela, količino in zahtevami glede dostave. Podrobna
-        ponudba znotraj 48 hours.
+        8-10 polj, 2 minuti. Za posebne skupne ponudbe z izbiro modela, količino in zahtevami glede dostave. Podrobna
+        ponudba znotraj 48 ur.
       icon: tabler:file-text
     - title: Projekt RFQ
       description: >-
-        10–14 polj, 5 m minut. Za letoviške flote, glamping projekte, maloprodajne programe ali OEM/ODM proizvodnjo, ki
+        10-14 polj, 5 minut. Za letoviške flote, glamping projekte, maloprodajne programe ali OEM/ODM proizvodnjo, ki
         zahteva konfiguracijo po meri. Dodeljen namenski vodja projekta.
       icon: tabler:clipboard-list
 form_quick:
@@ -176,7 +176,7 @@ form_standard:
       label: Ocenjena količina
       type: text
       required: true
-      placeholder: npr. 10-20 units
+      placeholder: npr. 10-20 enot
     - name: targetMarket
       label: Ciljni trg/regija
       type: text
@@ -187,9 +187,9 @@ form_standard:
       type: select
       required: true
       options:
-        - Znotraj 30 days
-        - 30-60 days
-        - 60-90 days
+        - Znotraj 30 dni
+        - 30-60 dni
+        - 60-90 dni
         - Načrtovanje vnaprej (90+ dni)
         - Samo raziskovanje
     - name: message
@@ -247,7 +247,7 @@ form_project:
       label: Razpon količine
       type: text
       required: true
-      placeholder: npr. 20-50 units v 12 mmesecih
+      placeholder: npr. 20-50 enot v 12 mesecih
     - name: customRequirements
       label: Potrebe po konfiguraciji po meri
       type: textarea
@@ -272,9 +272,9 @@ form_project:
       type: select
       required: true
       options:
-        - Nujno (v 30 days)
-        - Standardno (30-60 days)
-        - Načrtovano (60-90 days)
+        - Nujno (v 30 dni)
+        - Standardno (30-60 dni)
+        - Načrtovano (60-90 dni)
         - Načrtovanje prihodnosti (90+ dni)
     - name: message
       label: Podrobnosti in zahteve projekta
@@ -283,7 +283,7 @@ form_project:
       placeholder: Opišite svoj projekt in vse posebne zahteve ...
 cta:
   title: Ali raje razpravljate po e-pošti?
-  subtitle: Pošljite svojo poizvedbo neposredno naši skupini na info@felizbay.com in odgovorili vam bomo v 24 hours.
+  subtitle: Pošljite svojo poizvedbo neposredno naši skupini na info@felizbay.com in odgovorili vam bomo v 24 uri.
   actions:
     - variant: primary
       text: Neposredno nam pošljite e-pošto

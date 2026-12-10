@@ -49,7 +49,7 @@ drop-stitch havuzlarının eko-tatil merkezlerine yönelik en büyük avantajlar
 Havuzları, korunan manzaralara zarar vermeden veya arazi hatlarını değiştirmeden, mevsimlik ahşap döşemeler, sıkıştırılmış çakıl yastıklar veya geçici yer döşemeleri üzerine kurun.
 
 - **Hızlı dağıtım ve sezon dışı depolama:**
-  - **Kurulum:** Yüksek basınçlı ticari elektrikli pompaları kullanarak 10 minutes altında şişirin.
+  - **Kurulum:** Yüksek basınçlı ticari elektrikli pompaları kullanarak 10 dakika altında şişirin.
   - **Kışa hazırlık:** Zorlu kış aylarında ekipmanı korumak için, çalışma sezonunun sonunda havuzu tamamen boşaltın, havasını söndürün ve kompakt bir saklama çantasına katlayın.
 
 ## 5. Ticari Uyumluluk, Yerel Düzenlemeler ve Güvenlik

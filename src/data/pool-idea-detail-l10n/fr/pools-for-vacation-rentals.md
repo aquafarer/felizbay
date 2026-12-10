@@ -19,7 +19,7 @@ Dans les locations de courte durée, les fenêtres de chiffre d'affaires entre l
   - Lorsque vous maintenez l'eau pendant des séjours de plusieurs jours, équipez la piscine d'une pompe de filtre à sable de grande capacité (1 500+ GPH) et d'un chlorateur ou brominateur flottant automatisé.
   - Programmez des minuteries automatiques de pompe pour qu'elles fonctionnent pendant les heures creuses (par exemple, tard dans la nuit ou tôt le matin) pour garantir une eau cristalline au réveil des invités.
 
-### Le chiffre d'affaires 3 – 4 hour, étape par étape
+### Le chiffre d'affaires 3 – 4 heures, étape par étape
 
 Une routine reproductible entre les séjours maintient les chiffres d’affaires dans une fenêtre de ménage standard :
 

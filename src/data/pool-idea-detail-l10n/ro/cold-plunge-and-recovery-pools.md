@@ -37,7 +37,7 @@ Plonjările zilnice pentru un singur utilizator sunt cu o contaminare scăzută,
 
 - **Scurtă și acoperă după fiecare sesiune.** Husa este instrumentul tău principal de igienă.
 - **Pentru instalații răcite, filtrate:** rulați sistemul de circulație și dezinfectare conform instrucțiunilor vânzătorului de echipamente și testați apa în mod regulat.
-- **Pentru configurații pe bază de gheață:** scurgeți și reumpleți pe un ciclu de 3–7 day, în funcție de utilizare și de temperatura ambiantă — volumele mici fac acest lucru rapid cu supapa de scurgere compatibilă cu furtun.
+- **Pentru configurații pe bază de gheață:** scurgeți și reumpleți pe un ciclu de 3–7 zile, în funcție de utilizare și de temperatura ambiantă — volumele mici fac acest lucru rapid cu supapa de scurgere compatibilă cu furtun.
 - **Clătiți înainte de a intra** când vii direct de la un antrenament; transpirația este principala încărcătură organică.
 
 ## 5. Declinarea răspunderii pentru sănătate și siguranță
@@ -45,7 +45,7 @@ Plonjările zilnice pentru un singur utilizator sunt cu o contaminare scăzută,
 > **Citiți înainte de a începe o rutină de scufundare la rece.**
 
 - **Consultați mai întâi un medic** dacă aveți hipertensiune arterială, o afecțiune cardiacă, probleme circulatorii, sunteți însărcinată sau luați medicamente care afectează circulația sau provoacă somnolență. Imersia la rece pune un real stres fiziologic asupra sistemului cardiovascular.
-- **Nu vă aruncați niciodată singur sau în timp ce aveți deficiențe.** Aveți pe cineva la îndemână, mențineți sesiunile scurte la început (în jur de 2–5 minutes) și ieșiți imediat dacă vă simțiți amețit sau rău.
+- **Nu vă aruncați niciodată singur sau în timp ce aveți deficiențe.** Aveți pe cineva la îndemână, mențineți sesiunile scurte la început (în jur de 2–5 minute) și ieșiți imediat dacă vă simțiți amețit sau rău.
 - **Nu este un dispozitiv medical.** Felizbay căzi sunt vase cu apă. Ele nu sunt vândute pentru a diagnostica, trata, vindeca sau preveni orice afecțiune și nu este garantat niciun rezultat de sănătate.
 - **Supraveghează vasul.** O cadă plină la orice temperatură reprezintă un pericol de înec pentru copii - păstrează-l acoperit și inaccesibil atunci când nu este folosit.
 

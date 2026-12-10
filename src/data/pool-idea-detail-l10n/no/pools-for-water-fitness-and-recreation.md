@@ -29,7 +29,7 @@ For stående trening, favoriser 1,0–1.2 m vanndybde; sittende og plaskearbeid 
 
 Svette, solkrem og utendørs støv øker den organiske belastningen raskt:
 
-- **Kjør filtrering daglig.** En patron- eller sandfilterpumpe på standardportene, 2–4 hours om dagen – lenger etter tunge økter.
+- **Kjør filtrering daglig.** En patron- eller sandfilterpumpe på standardportene, 2–4 timer om dagen – lenger etter tunge økter.
 - **Skumme før hver økt.** Tretti sekunder med et nett holder rusk ute av treningssonen og pumpen.
 - **Hold desinficeringsmiddel konsekvent.** En flytende dispenser med sakteoppløselige tabletter opprettholder nivåene; sjokk etter hard bruk og frisk opp små volumer når klarheten synker.
 - **Dekk mellom øktene** for å holde rusk og varme ute.
@@ -46,4 +46,4 @@ Full detalj er i [vedlikeholdsveiledningen](/guides/inflatable-pool-maintenance/
 
 ## 5. En sommer av bevegelse
 
-Fordi oppsettet tar en person 15–30 minutes med den medfølgende 1000W-pumpen ([oppsettveiledning](/guides/inflatable-pool-setup/)), holder mange husstander en enkel rutine: blås opp for sesongen, kjør morgenøkter før dagen blir varm, og tøm når bevegelsessesongen slutter. Bla gjennom [butikken](/products/) for å finne stigen i full størrelse, eller svar på tre spørsmål i [Finn bassenget ditt](/find-your-pool/).
+Fordi oppsettet tar en person 15–30 minutter med den medfølgende 1000W-pumpen ([oppsettveiledning](/guides/inflatable-pool-setup/)), holder mange husstander en enkel rutine: blås opp for sesongen, kjør morgenøkter før dagen blir varm, og tøm når bevegelsessesongen slutter. Bla gjennom [butikken](/products/) for å finne stigen i full størrelse, eller svar på tre spørsmål i [Finn bassenget ditt](/find-your-pool/).

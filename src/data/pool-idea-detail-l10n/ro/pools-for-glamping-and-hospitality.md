@@ -49,7 +49,7 @@ Unul dintre cele mai mari avantaje ale piscinelor drop-stitch pentru stațiuni e
 Instalați piscine pe punți sezoniere din lemn, plăci de pietriș compactat sau plăci temporare de pământ fără a deteriora peisajele protejate sau a modifica contururile terenului.
 
 - **Implementare rapidă și stocare în afara sezonului:**
-  - **Configurare:** umflați sub 10 minutes folosind pompe electrice comerciale de înaltă presiune.
+  - **Configurare:** umflați sub 10 minute folosind pompe electrice comerciale de înaltă presiune.
   - **Iernare:** La sfârșitul sezonului de funcționare, scurgeți complet, dezumflați și pliați piscina într-o pungă compactă de depozitare pentru a proteja echipamentul în timpul lunilor grele de iarnă.
 
 ## 5. Conformitate comercială, reglementări locale și siguranță

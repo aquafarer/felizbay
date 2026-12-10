@@ -58,11 +58,11 @@ Tuhansien litroiden veden tyhjennys vaatii suunnittelua pihan ja kunnallisten vi
 **Tyhjennysaika = altaan veden kokonaistilavuus (litraa) ÷ tyhjennysvirtaus (litraa/tunti)**
 
 - **Vakiopainovoimaletkuliitäntä (15–20 L/min):**
-  - 5,000 liter pooli ≈ **4 - 5.5 hours**
-  - 8,000 liter pooli ≈ **6,5 - 9 hours**
+  - 5,000 litraa pooli ≈ **4 - 5.5 tuntia**
+  - 8,000 litraa pooli ≈ **6,5 - 9 tuntia**
 - **Upotettavan sähköpumpun apulainen (60–100 L/min):**
-  - 5,000 liter pooli ≈ **1 - 1.5 hours**
-  - 8,000 liter pooli ≈ **1,5 - 2.5 hours**
+  - 5,000 litraa pooli ≈ **1 - 1.5 tunti**
+  - 8,000 litraa pooli ≈ **1,5 - 2.5 tuntia**
 
 - **Tyhjennysturvallisuusvinkki:** Vie tyhjennysletkut aina suoraan puhdistusviemäreihin, myrskyaltaisiin tai hajautetuille nurmialueille estääksesi maaperän eroosion tai pihan tulvia.
 
@@ -70,10 +70,10 @@ Tuhansien litroiden veden tyhjennys vaatii suunnittelua pihan ja kunnallisten vi
 
 Suuremmat poolit vaativat jatkuvaa ylläpitoa, mutta tehtävien jakaminen nopeisiin rutiineihin pitää työmäärän kevyenä ja hallittavana:
 
-- **Päivittäin (5 minutes):**
+- **Päivittäin (5 minuuttia):**
   - Käytä pintakeräysverkkoa kelluvien lehtien, hyönteisten ja ulkoilman roskien poistamiseen.
   - Tarkista ja kiinnitä altaan kansi, kun sitä ei käytetä.
-- **Jälkijuhlat / viikoittain (15–20 minutes):**
+- **Jälkijuhlat / viikoittain (15–20 minuuttia):**
   - Harjaa pystysuorat sivuseinät pehmeällä allasharjalla.
   - Imu altaan lattian sedimentti kädessä pidettävällä vedenalaisella pölynimurilla tai sifonilla.
   - Huuhtele patruunasuodattimet tai huuhtele hiekkasuodatinpumppu, jotta virtausnopeus pysyy mahdollisimman suurena.

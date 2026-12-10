@@ -29,7 +29,7 @@ Ayakta egzersiz için 1,0–1.2 m su derinliğini tercih edin; 0.5 m'den itibare
 
 Ter, güneş kremi ve dış mekan tozu organik yükü hızla artırır:
 
-- **Filtrelemeyi her gün çalıştırın.** Standart bağlantı noktalarında bir kartuş veya kum filtresi pompası, günde 2–4 hours - yoğun oturumlardan sonra daha uzun süre.
+- **Filtrelemeyi her gün çalıştırın.** Standart bağlantı noktalarında bir kartuş veya kum filtresi pompası, günde 2–4 saat - yoğun oturumlardan sonra daha uzun süre.
 - **Her seanstan önce tarama yapın.** File ile geçirilen otuz saniye, kalıntıları egzersiz alanından ve pompadan uzak tutar.
 - **Dezenfektanı tutarlı tutun.** Yavaş çözünen tabletlerin bulunduğu yüzen bir dağıtıcı, seviyeleri korur; yoğun kullanımdan sonra şoklayın ve netlik düştüğünde küçük hacimleri yenileyin.
 - **Seanslar arasında üzerini örtün**, döküntüleri ve ısınmayı dışarıda tutun.
@@ -46,4 +46,4 @@ Tüm ayrıntılar [bakım kılavuzunda](/guides/inflatable-pool-maintenance/) bu
 
 ## 5. Hareketli Bir Yaz
 
-Kurulum, birlikte verilen 1000W pompayla ([kurulum kılavuzu](/guides/inflatable-pool-setup/)) bir kişinin 15–30 minutes alması nedeniyle, birçok evde basit bir rutin uygulanır: sezon için şişirin, gün ısınmadan sabah seanslarını çalıştırın ve hareket sezonu sona erdiğinde boşaltın. Tam boyutlu merdiven için [mağazaya](/products/) göz atın veya [Havuzunuzu Bulun](/find-your-pool/) bölümündeki üç soruyu yanıtlayın.
+Kurulum, birlikte verilen 1000W pompayla ([kurulum kılavuzu](/guides/inflatable-pool-setup/)) bir kişinin 15–30 dakika alması nedeniyle, birçok evde basit bir rutin uygulanır: sezon için şişirin, gün ısınmadan sabah seanslarını çalıştırın ve hareket sezonu sona erdiğinde boşaltın. Tam boyutlu merdiven için [mağazaya](/products/) göz atın veya [Havuzunuzu Bulun](/find-your-pool/) bölümündeki üç soruyu yanıtlayın.

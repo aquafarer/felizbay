@@ -29,7 +29,7 @@ W przypadku ćwiczeń na stojąco preferuj głębokość wody 1,0–1.2 m; praca
 
 Pot, filtry przeciwsłoneczne i kurz na zewnątrz szybko podnoszą ładunek organiczny:
 
-- **Uruchamiaj filtrację codziennie.** Pompa z filtrem kasetowym lub piaskowym na standardowych portach, 2–4 hours dziennie — dłużej po intensywnych sesjach.
+- **Uruchamiaj filtrację codziennie.** Pompa z filtrem kasetowym lub piaskowym na standardowych portach, 2–4 godziny dziennie — dłużej po intensywnych sesjach.
 - **Przeglądaj przed każdą sesją.** Trzydzieści sekund z siatką zapobiegnie przedostawaniu się zanieczyszczeń do strefy treningu i pompy.
 - **Utrzymuj konsystencję środka dezynfekującego.** Pływający dozownik z wolno rozpuszczającymi się tabletkami utrzymuje odpowiedni poziom; wstrząsnąć po intensywnym użytkowaniu i odświeżyć małe objętości, gdy spadnie przejrzystość.
 - **Zakrywaj się między sesjami**, aby chronić przed zanieczyszczeniami i ciepłem.
@@ -46,4 +46,4 @@ Szczegółowe informacje znajdują się w [przewodniku konserwacji](/guides/infl
 
 ## 5. Lato Ruchu
 
-Ponieważ konfiguracja zajmuje jedną osobę w wieku 15–30 minutes z dołączoną pompą o mocy 1000 W ([przewodnik konfiguracji](/guides/inflatable-pool-setup/)), w wielu gospodarstwach domowych rutyna jest prosta: napompuj powietrze w zależności od pory roku, biegnij rano, zanim dzień się nagrzeje, i opróżnij zbiornik po zakończeniu sezonu ruchowego. Przeglądaj [sklep](/products/), aby zobaczyć pełnowymiarową drabinę lub odpowiedz na trzy pytania w sekcji [Znajdź swój basen](/find-your-pool/).
+Ponieważ konfiguracja zajmuje jedną osobę w wieku 15–30 minut z dołączoną pompą o mocy 1000 W ([przewodnik konfiguracji](/guides/inflatable-pool-setup/)), w wielu gospodarstwach domowych rutyna jest prosta: napompuj powietrze w zależności od pory roku, biegnij rano, zanim dzień się nagrzeje, i opróżnij zbiornik po zakończeniu sezonu ruchowego. Przeglądaj [sklep](/products/), aby zobaczyć pełnowymiarową drabinę lub odpowiedz na trzy pytania w sekcji [Znajdź swój basen](/find-your-pool/).

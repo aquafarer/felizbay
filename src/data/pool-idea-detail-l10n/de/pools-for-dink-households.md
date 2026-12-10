@@ -38,7 +38,7 @@ Unser [Wartungsleitfaden](/guides/inflatable-pool-maintenance/) deckt die gesamt
 
 ## 4. Einrichtung, Reise und Lagerung
 
-- **Einrichtung:** Die mitgelieferte 1000-W-Elektropumpe bläst den starren Rumpf in 5–15 minutes; Die Positionierung und Einrichtung dauert normalerweise 15–30 minutes, und das Befüllen dauert je nach Poolgröße und Wasserversorgung länger. Weitere Informationen finden Sie in der [Einrichtungsanleitung](/guides/inflatable-pool-setup/).
+- **Einrichtung:** Die mitgelieferte 1000-W-Elektropumpe bläst den starren Rumpf in 5–15 Minuten; Die Positionierung und Einrichtung dauert normalerweise 15–30 Minuten, und das Befüllen dauert je nach Poolgröße und Wasserversorgung länger. Weitere Informationen finden Sie in der [Einrichtungsanleitung](/guides/inflatable-pool-setup/).
 - **Wochenendrhythmus:** Einmal pro Saison aufblasen und zwischen den Einweichvorgängen bedeckt halten, oder bei Bedarf aufblasen für ein wirklich gelegentliches Ritual.
 - **Reisen und in der Nebensaison:** Luft ablassen, zusammenfalten und in die Aufbewahrungstasche packen – die gepackte Stellfläche passt in ein Garagenregal oder einen großen Schrank, und die Terrasse gehört wieder ganz Ihnen.
 

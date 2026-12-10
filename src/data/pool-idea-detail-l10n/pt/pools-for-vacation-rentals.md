@@ -19,7 +19,7 @@ Nos aluguéis de curta duração, os períodos de rotatividade entre o check-out
   - Ao manter a água em estadias de vários dias, equipe a piscina com uma bomba de filtro de areia de alta capacidade (mais de 1.500 GPH) e um clorador ou bromador flutuante automatizado.
   - Programe temporizadores de bomba automáticos para funcionar fora dos horários de pico dos hóspedes (por exemplo, tarde da noite ou de manhã cedo) para garantir a clareza da água cristalina ao acordar o hóspede.
 
-### A rotatividade 3–4 hour, passo a passo
+### A rotatividade 3–4 horas, passo a passo
 
 Uma rotina repetível entre estadias mantém as rotações dentro de uma janela de limpeza padrão:
 

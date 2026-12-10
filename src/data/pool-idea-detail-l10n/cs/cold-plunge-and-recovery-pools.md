@@ -15,7 +15,7 @@ Felizbay SPA vany přidávají dvě funkce, které ponor skutečně potřebuje: 
 
 Nejprve upřímná poznámka: **izolace zpomaluje změny teploty, nevytváří je.** Chcete-li udržet teploty ponoru (zhruba 4–10 °C / 39–{1}}) v teplém prostředí, potřebujete jeden ze dvou přístupů:
 
-- **Na bázi ledu:** přidejte sáčkový led a vyměňujte jej, jakmile roztaje. Jednoduché a bez vybavení, ale vyžaduje disciplinovanou výměnu vody každé 3 – 7 days, protože není spuštěna žádná dezinfekční smyčka.
+- **Na bázi ledu:** přidejte sáčkový led a vyměňujte jej, jakmile roztaje. Jednoduché a bez vybavení, ale vyžaduje disciplinovanou výměnu vody každé 3 – 7 dní, protože není spuštěna žádná dezinfekční smyčka.
 - **Aktivní chlazení:** spárujte vanu s externím chladičem vody prostřednictvím standardních cirkulačních portů. Před nákupem si ověřte kompatibilitu portu u svého dodavatele chladiče – viz specifikace v [obchodě](/products/).
 
 Namontovaný, izolovaný kryt je nesmlouvavý pro žádnou z cest: uzamyká teplotu, blokuje nečistoty, snižuje spotřebu energie a udržuje děti a domácí mazlíčky mimo vodní nádrž bez dozoru.
@@ -37,7 +37,7 @@ Každodenní ponory pro jednoho uživatele jsou málo kontaminované, ale malé 
 
 - **Po každém sezení seberte a zakryjte.** Potah je vaším primárním hygienickým nástrojem.
 - **U chlazených filtrovaných sestav:** spusťte cirkulační a dezinfekční systém podle pokynů dodavatele zařízení a pravidelně testujte vodu.
-- **Pro nastavení na bázi ledu:** vypusťte a znovu naplňte v cyklech 3–7 day v závislosti na použití a okolní teplotě – malé objemy to urychlí s vypouštěcím ventilem kompatibilním s hadicí.
+- **Pro nastavení na bázi ledu:** vypusťte a znovu naplňte v cyklech 3–7 dny v závislosti na použití a okolní teplotě – malé objemy to urychlí s vypouštěcím ventilem kompatibilním s hadicí.
 - **Před vstupem opláchněte**, když přicházíte přímo z tréninku; pot je hlavní organickou zátěží.
 
 ## 5. Prohlášení o ochraně zdraví a bezpečnosti
@@ -45,7 +45,7 @@ Každodenní ponory pro jednoho uživatele jsou málo kontaminované, ale malé 
 > **Přečtěte si před zahájením postupu studeného ponoření.**
 
 - **Nejprve se poraďte s lékařem**, pokud máte vysoký krevní tlak, srdeční onemocnění, problémy s krevním oběhem, jste těhotná nebo užíváte léky, které ovlivňují krevní oběh nebo způsobují ospalost. Studené ponoření představuje skutečný fyziologický tlak na kardiovaskulární systém.
-- **Nikdy se nevrhejte sami nebo když jste oslabení.** Mějte někoho na doslech, zpočátku mějte krátké relace (kolem 2–5 minutes) a pokud se vám točí hlava nebo se necítíte dobře, okamžitě ukončete.
+- **Nikdy se nevrhejte sami nebo když jste oslabení.** Mějte někoho na doslech, zpočátku mějte krátké relace (kolem 2–5 minuty) a pokud se vám točí hlava nebo se necítíte dobře, okamžitě ukončete.
 - **Nejedná se o zdravotnický prostředek.** Felizbay vany jsou nádoby na vodu. Nejsou prodávány k diagnostice, léčbě, léčbě nebo prevenci jakéhokoli stavu a není zaručen žádný zdravotní výsledek.
 - **Na nádobu dohlížejte.** Naplněná vana jakékoli teploty představuje pro děti nebezpečí utonutí – pokud ji nepoužíváte, uchovávejte ji zakrytou a nepřístupnou.
 

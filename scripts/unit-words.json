@@ -1,0 +1,2954 @@
+{
+  "fr": {
+    "minute": {
+      "one": "minute",
+      "few": "minutes",
+      "many": "minutes"
+    },
+    "hour": {
+      "one": "heure",
+      "few": "heures",
+      "many": "heures"
+    },
+    "day": {
+      "one": "jour",
+      "few": "jours",
+      "many": "jours"
+    },
+    "week": {
+      "one": "semaine",
+      "few": "semaines",
+      "many": "semaines"
+    },
+    "month": {
+      "one": "mois",
+      "few": "mois",
+      "many": "mois"
+    },
+    "year": {
+      "one": "an",
+      "few": "ans",
+      "many": "ans"
+    },
+    "liter": {
+      "one": "litre",
+      "few": "litres",
+      "many": "litres"
+    },
+    "gallon": {
+      "one": "gallon",
+      "few": "gallons",
+      "many": "gallons"
+    },
+    "meter": {
+      "one": "mètre",
+      "few": "mètres",
+      "many": "mètres"
+    },
+    "centimeter": {
+      "one": "centimètre",
+      "few": "centimètres",
+      "many": "centimètres"
+    },
+    "inch": {
+      "one": "pouce",
+      "few": "centimètres",
+      "many": "pouces"
+    },
+    "foot": {
+      "one": "pied",
+      "few": "pieds",
+      "many": "pieds"
+    },
+    "pound": {
+      "one": "livre",
+      "few": "livres",
+      "many": "livres"
+    },
+    "kilogram": {
+      "one": "kilogramme",
+      "few": "kilogrammes",
+      "many": "kilogrammes"
+    },
+    "ton": {
+      "one": "tonne",
+      "few": "tonnes",
+      "many": "tonnes"
+    },
+    "unit": {
+      "one": "unité",
+      "few": "unités",
+      "many": "unités"
+    }
+  },
+  "de": {
+    "minute": {
+      "one": "Minute",
+      "few": "Minuten",
+      "many": "Minuten"
+    },
+    "hour": {
+      "one": "Stunde",
+      "few": "Stunden",
+      "many": "Stunden"
+    },
+    "day": {
+      "one": "Tag",
+      "few": "Tage",
+      "many": "Tage"
+    },
+    "week": {
+      "one": "Woche",
+      "few": "Wochen",
+      "many": "Wochen"
+    },
+    "month": {
+      "one": "Monat",
+      "few": "Monate",
+      "many": "Monate"
+    },
+    "year": {
+      "one": "Jahr",
+      "few": "Jahre",
+      "many": "Jahre"
+    },
+    "liter": {
+      "one": "Liter",
+      "few": "Liter",
+      "many": "Liter"
+    },
+    "gallon": {
+      "one": "Gallone",
+      "few": "Gallonen",
+      "many": "Gallonen"
+    },
+    "meter": {
+      "one": "Meter",
+      "few": "Meter",
+      "many": "Meter"
+    },
+    "centimeter": {
+      "one": "Zentimeter",
+      "few": "Zentimeter",
+      "many": "Zentimeter"
+    },
+    "inch": {
+      "one": "Zoll",
+      "few": "Zoll",
+      "many": "Zoll"
+    },
+    "foot": {
+      "one": "Fuß",
+      "few": "Fuß",
+      "many": "Fuß"
+    },
+    "pound": {
+      "one": "Pfund",
+      "few": "Pfund",
+      "many": "Pfund"
+    },
+    "kilogram": {
+      "one": "Kilogramm",
+      "few": "Kilogramm",
+      "many": "Kilogramm"
+    },
+    "ton": {
+      "one": "Tonne",
+      "few": "Tonnen",
+      "many": "Tonnen"
+    },
+    "unit": {
+      "one": "Einheit",
+      "few": "Einheiten",
+      "many": "Einheiten"
+    }
+  },
+  "es": {
+    "minute": {
+      "one": "minuto",
+      "few": "minutos",
+      "many": "minutos"
+    },
+    "hour": {
+      "one": "hora",
+      "few": "horas",
+      "many": "horas"
+    },
+    "day": {
+      "one": "día",
+      "few": "dias",
+      "many": "días"
+    },
+    "week": {
+      "one": "semana",
+      "few": "semanas",
+      "many": "semanas"
+    },
+    "month": {
+      "one": "mes",
+      "few": "meses",
+      "many": "meses"
+    },
+    "year": {
+      "one": "año",
+      "few": "años",
+      "many": "años"
+    },
+    "liter": {
+      "one": "litro",
+      "few": "litros",
+      "many": "litros"
+    },
+    "gallon": {
+      "one": "galón",
+      "few": "galones",
+      "many": "galones"
+    },
+    "meter": {
+      "one": "metro",
+      "few": "metros",
+      "many": "metros"
+    },
+    "centimeter": {
+      "one": "centímetro",
+      "few": "centímetros",
+      "many": "centímetros"
+    },
+    "inch": {
+      "one": "pulgada",
+      "few": "pulgadas",
+      "many": "pulgadas"
+    },
+    "foot": {
+      "one": "pie",
+      "few": "pies",
+      "many": "pies"
+    },
+    "pound": {
+      "one": "libra",
+      "few": "libras",
+      "many": "libras"
+    },
+    "kilogram": {
+      "one": "kilogramo",
+      "few": "kilogramos",
+      "many": "kilogramos"
+    },
+    "ton": {
+      "one": "tonelada",
+      "few": "toneladas",
+      "many": "toneladas"
+    },
+    "unit": {
+      "one": "unidad",
+      "few": "unidades",
+      "many": "unidades"
+    }
+  },
+  "pt": {
+    "minute": {
+      "one": "minuto",
+      "few": "minutos",
+      "many": "minutos"
+    },
+    "hour": {
+      "one": "hora",
+      "few": "horas",
+      "many": "horas"
+    },
+    "day": {
+      "one": "dia",
+      "few": "dias",
+      "many": "dias"
+    },
+    "week": {
+      "one": "semana",
+      "few": "semanas",
+      "many": "semanas"
+    },
+    "month": {
+      "one": "mês",
+      "few": "meses",
+      "many": "meses"
+    },
+    "year": {
+      "one": "ano",
+      "few": "anos",
+      "many": "anos"
+    },
+    "liter": {
+      "one": "litro",
+      "few": "litros",
+      "many": "litros"
+    },
+    "gallon": {
+      "one": "galão",
+      "few": "galões",
+      "many": "galões"
+    },
+    "meter": {
+      "one": "metro",
+      "few": "metros",
+      "many": "metros"
+    },
+    "centimeter": {
+      "one": "centímetro",
+      "few": "centímetros",
+      "many": "centímetros"
+    },
+    "inch": {
+      "one": "polegada",
+      "few": "polegadas",
+      "many": "polegadas"
+    },
+    "foot": {
+      "one": "pé",
+      "few": "pés",
+      "many": "pés"
+    },
+    "pound": {
+      "one": "libra",
+      "few": "libras",
+      "many": "libras"
+    },
+    "kilogram": {
+      "one": "quilograma",
+      "few": "quilogramas",
+      "many": "quilogramas"
+    },
+    "ton": {
+      "one": "tonelada",
+      "few": "toneladas",
+      "many": "toneladas"
+    },
+    "unit": {
+      "one": "unidade",
+      "few": "unidades",
+      "many": "unidades"
+    }
+  },
+  "ar": {
+    "minute": {
+      "one": "دقيقة",
+      "few": "دقيقة",
+      "many": "دقائق"
+    },
+    "hour": {
+      "one": "ساعة",
+      "few": "ساعاتين",
+      "many": "ساعات"
+    },
+    "day": {
+      "one": "يوم",
+      "few": "أيام",
+      "many": "أيام"
+    },
+    "week": {
+      "one": "أسبوع",
+      "few": "أسابيع",
+      "many": "أسابيع"
+    },
+    "month": {
+      "one": "شهر",
+      "few": "شهرين",
+      "many": "أشهر"
+    },
+    "year": {
+      "one": "سنة",
+      "few": "سنتان",
+      "many": "سنوات"
+    },
+    "liter": {
+      "one": "لتر",
+      "few": "لتر",
+      "many": "لتر"
+    },
+    "gallon": {
+      "one": "جالون",
+      "few": "جالون",
+      "many": "جالون"
+    },
+    "meter": {
+      "one": "متر",
+      "few": "متر",
+      "many": "متر"
+    },
+    "centimeter": {
+      "one": "سنتيمتر",
+      "few": "سم",
+      "many": "سنتيمتر"
+    },
+    "inch": {
+      "one": "بوصة",
+      "few": "بوصتان",
+      "many": "بوصة"
+    },
+    "foot": {
+      "one": "قدم",
+      "few": "قدم",
+      "many": "أقدام"
+    },
+    "pound": {
+      "one": "باوند",
+      "few": "جنيه",
+      "many": "باوند"
+    },
+    "kilogram": {
+      "one": "كيلو جرام",
+      "few": "كيلوجرام",
+      "many": "كيلو جرام"
+    },
+    "ton": {
+      "one": "طن",
+      "few": "طن",
+      "many": "طن"
+    },
+    "unit": {
+      "one": "وحدة",
+      "few": "وحدة",
+      "many": "وحدات"
+    }
+  },
+  "it": {
+    "minute": {
+      "one": "minuto",
+      "few": "minuti",
+      "many": "minuti"
+    },
+    "hour": {
+      "one": "ora",
+      "few": "ore",
+      "many": "ore"
+    },
+    "day": {
+      "one": "giorno",
+      "few": "giorni",
+      "many": "giorni"
+    },
+    "week": {
+      "one": "settimana",
+      "few": "settimane",
+      "many": "settimane"
+    },
+    "month": {
+      "one": "mese",
+      "few": "mesi",
+      "many": "mesi"
+    },
+    "year": {
+      "one": "anno",
+      "few": "anni",
+      "many": "anni"
+    },
+    "liter": {
+      "one": "litro",
+      "few": "litri",
+      "many": "litri"
+    },
+    "gallon": {
+      "one": "gallone",
+      "few": "galloni",
+      "many": "galloni"
+    },
+    "meter": {
+      "one": "metro",
+      "few": "metri",
+      "many": "metri"
+    },
+    "centimeter": {
+      "one": "centimetro",
+      "few": "centimetri",
+      "many": "centimetri"
+    },
+    "inch": {
+      "one": "pollice",
+      "few": "pollici",
+      "many": "pollici"
+    },
+    "foot": {
+      "one": "piede",
+      "few": "piedi",
+      "many": "piedi"
+    },
+    "pound": {
+      "one": "libbra",
+      "few": "libbre",
+      "many": "libbre"
+    },
+    "kilogram": {
+      "one": "chilogrammo",
+      "few": "chilogrammi",
+      "many": "chilogrammi"
+    },
+    "ton": {
+      "one": "tonnellata",
+      "few": "tonnellate",
+      "many": "tonnellate"
+    },
+    "unit": {
+      "one": "unità",
+      "few": "unità",
+      "many": "unità"
+    }
+  },
+  "ru": {
+    "minute": {
+      "one": "минута",
+      "few": "минуты",
+      "many": "минут"
+    },
+    "hour": {
+      "one": "час",
+      "few": "часа",
+      "many": "часов"
+    },
+    "day": {
+      "one": "день",
+      "few": "дня",
+      "many": "дней"
+    },
+    "week": {
+      "one": "неделя",
+      "few": "недели",
+      "many": "недель"
+    },
+    "month": {
+      "one": "месяц",
+      "few": "месяца",
+      "many": "месяцев"
+    },
+    "year": {
+      "one": "год",
+      "few": "года",
+      "many": "лет"
+    },
+    "liter": {
+      "one": "литр",
+      "few": "литра",
+      "many": "литров"
+    },
+    "gallon": {
+      "one": "галлон",
+      "few": "галлона",
+      "many": "галлонов"
+    },
+    "meter": {
+      "one": "метр",
+      "few": "метра",
+      "many": "метров"
+    },
+    "centimeter": {
+      "one": "сантиметр",
+      "few": "сантиметра",
+      "many": "сантиметров"
+    },
+    "inch": {
+      "one": "дюйм",
+      "few": "дюйма",
+      "many": "дюймов"
+    },
+    "foot": {
+      "one": "фут",
+      "few": "фута",
+      "many": "футов"
+    },
+    "pound": {
+      "one": "фунт",
+      "few": "фунта",
+      "many": "фунтов"
+    },
+    "kilogram": {
+      "one": "килограмм",
+      "few": "килограмма",
+      "many": "килограммов"
+    },
+    "ton": {
+      "one": "тонна",
+      "few": "тонны",
+      "many": "тонн"
+    },
+    "unit": {
+      "one": "единица",
+      "few": "единицы",
+      "many": "единиц"
+    }
+  },
+  "pl": {
+    "minute": {
+      "one": "minuta",
+      "few": "minuty",
+      "many": "minut"
+    },
+    "hour": {
+      "one": "godzina",
+      "few": "godziny",
+      "many": "godzin"
+    },
+    "day": {
+      "one": "dzień",
+      "few": "dni",
+      "many": "dni"
+    },
+    "week": {
+      "one": "tydzień",
+      "few": "tygodnie",
+      "many": "tygodni"
+    },
+    "month": {
+      "one": "miesiąc",
+      "few": "miesiące",
+      "many": "miesięcy"
+    },
+    "year": {
+      "one": "rok",
+      "few": "lata",
+      "many": "lat"
+    },
+    "liter": {
+      "one": "litr",
+      "few": "litry",
+      "many": "litrów"
+    },
+    "gallon": {
+      "one": "galon",
+      "few": "galony",
+      "many": "galonów"
+    },
+    "meter": {
+      "one": "metr",
+      "few": "metry",
+      "many": "metrów"
+    },
+    "centimeter": {
+      "one": "centymetr",
+      "few": "centymetry",
+      "many": "centymetrów"
+    },
+    "inch": {
+      "one": "cal",
+      "few": "cale",
+      "many": "cali"
+    },
+    "foot": {
+      "one": "stopa",
+      "few": "stopy",
+      "many": "stóp"
+    },
+    "pound": {
+      "one": "funt",
+      "few": "funty",
+      "many": "funtów"
+    },
+    "kilogram": {
+      "one": "kilogram",
+      "few": "kilogramy",
+      "many": "kilogramów"
+    },
+    "ton": {
+      "one": "tona",
+      "few": "tony",
+      "many": "ton"
+    },
+    "unit": {
+      "one": "jednostka",
+      "few": "jednostki",
+      "many": "jednostek"
+    }
+  },
+  "nl": {
+    "minute": {
+      "one": "minuut",
+      "few": "minuten",
+      "many": "minuten"
+    },
+    "hour": {
+      "one": "uur",
+      "few": "uur",
+      "many": "uur"
+    },
+    "day": {
+      "one": "dag",
+      "few": "dagen",
+      "many": "dagen"
+    },
+    "week": {
+      "one": "week",
+      "few": "weken",
+      "many": "weken"
+    },
+    "month": {
+      "one": "maand",
+      "few": "maanden",
+      "many": "maanden"
+    },
+    "year": {
+      "one": "jaar",
+      "few": "jaar",
+      "many": "jaar"
+    },
+    "liter": {
+      "one": "liter",
+      "few": "liter",
+      "many": "liter"
+    },
+    "gallon": {
+      "one": "gallon",
+      "few": "gallons",
+      "many": "gallons"
+    },
+    "meter": {
+      "one": "meter",
+      "few": "meter",
+      "many": "meter"
+    },
+    "centimeter": {
+      "one": "centimeter",
+      "few": "centimeter",
+      "many": "centimeter"
+    },
+    "inch": {
+      "one": "inch",
+      "few": "inch",
+      "many": "inch"
+    },
+    "foot": {
+      "one": "voet",
+      "few": "voet",
+      "many": "voet"
+    },
+    "pound": {
+      "one": "pond",
+      "few": "pond",
+      "many": "pond"
+    },
+    "kilogram": {
+      "one": "kilogram",
+      "few": "kilogram",
+      "many": "kilogram"
+    },
+    "ton": {
+      "one": "ton",
+      "few": "ton",
+      "many": "ton"
+    },
+    "unit": {
+      "one": "eenheid",
+      "few": "eenheden",
+      "many": "eenheden"
+    }
+  },
+  "sv": {
+    "minute": {
+      "one": "minut",
+      "few": "minuter",
+      "many": "minuter"
+    },
+    "hour": {
+      "one": "timme",
+      "few": "timmar",
+      "many": "timmar"
+    },
+    "day": {
+      "one": "dag",
+      "few": "dagar",
+      "many": "dagar"
+    },
+    "week": {
+      "one": "vecka",
+      "few": "veckor",
+      "many": "veckor"
+    },
+    "month": {
+      "one": "månad",
+      "few": "månader",
+      "many": "månader"
+    },
+    "year": {
+      "one": "år",
+      "few": "år",
+      "many": "år"
+    },
+    "liter": {
+      "one": "liter",
+      "few": "liter",
+      "many": "liter"
+    },
+    "gallon": {
+      "one": "gallon",
+      "few": "liter",
+      "many": "gallon"
+    },
+    "meter": {
+      "one": "meter",
+      "few": "meter",
+      "many": "meter"
+    },
+    "centimeter": {
+      "one": "centimeter",
+      "few": "centimeter",
+      "many": "centimeter"
+    },
+    "inch": {
+      "one": "tum",
+      "few": "tum",
+      "many": "tum"
+    },
+    "foot": {
+      "one": "fot",
+      "few": "fot",
+      "many": "fot"
+    },
+    "pound": {
+      "one": "pund",
+      "few": "pund",
+      "many": "pund"
+    },
+    "kilogram": {
+      "one": "kilogram",
+      "few": "kilo",
+      "many": "kilo"
+    },
+    "ton": {
+      "one": "ton",
+      "few": "ton",
+      "many": "ton"
+    },
+    "unit": {
+      "one": "enhet",
+      "few": "enheter",
+      "many": "enheter"
+    }
+  },
+  "no": {
+    "minute": {
+      "one": "minutt",
+      "few": "minutter",
+      "many": "minutter"
+    },
+    "hour": {
+      "one": "time",
+      "few": "timer",
+      "many": "timer"
+    },
+    "day": {
+      "one": "dag",
+      "few": "dager",
+      "many": "dager"
+    },
+    "week": {
+      "one": "uke",
+      "few": "uker",
+      "many": "uker"
+    },
+    "month": {
+      "one": "måned",
+      "few": "måneder",
+      "many": "måneder"
+    },
+    "year": {
+      "one": "år",
+      "few": "år",
+      "many": "år"
+    },
+    "liter": {
+      "one": "liter",
+      "few": "liter",
+      "many": "liter"
+    },
+    "gallon": {
+      "one": "gallon",
+      "few": "liter",
+      "many": "gallon"
+    },
+    "meter": {
+      "one": "meter",
+      "few": "meter",
+      "many": "meter"
+    },
+    "centimeter": {
+      "one": "centimeter",
+      "few": "centimeter",
+      "many": "centimeter"
+    },
+    "inch": {
+      "one": "tomme",
+      "few": "tommer",
+      "many": "tommer"
+    },
+    "foot": {
+      "one": "fot",
+      "few": "fot",
+      "many": "fot"
+    },
+    "pound": {
+      "one": "pund",
+      "few": "pund",
+      "many": "pund"
+    },
+    "kilogram": {
+      "one": "kilogram",
+      "few": "kilo",
+      "many": "kilo"
+    },
+    "ton": {
+      "one": "tonn",
+      "few": "tonn",
+      "many": "tonn"
+    },
+    "unit": {
+      "one": "enhet",
+      "few": "enheter",
+      "many": "enheter"
+    }
+  },
+  "el": {
+    "minute": {
+      "one": "λεπτό",
+      "few": "λεπτά",
+      "many": "λεπτά"
+    },
+    "hour": {
+      "one": "ώρα",
+      "few": "ώρες",
+      "many": "ώρες"
+    },
+    "day": {
+      "one": "ημέρα",
+      "few": "μέρες",
+      "many": "ημέρες"
+    },
+    "week": {
+      "one": "εβδομάδα",
+      "few": "εβδομάδες",
+      "many": "εβδομάδες"
+    },
+    "month": {
+      "one": "μήνα",
+      "few": "μήνες",
+      "many": "μήνες"
+    },
+    "year": {
+      "one": "έτος",
+      "few": "χρόνια",
+      "many": "χρόνια"
+    },
+    "liter": {
+      "one": "λίτρο",
+      "few": "λίτρα",
+      "many": "λίτρα"
+    },
+    "gallon": {
+      "one": "γαλόνι",
+      "few": "γαλόνια",
+      "many": "γαλόνια"
+    },
+    "meter": {
+      "one": "μέτρο",
+      "few": "μέτρα",
+      "many": "μέτρα"
+    },
+    "centimeter": {
+      "one": "εκατοστό",
+      "few": "εκατοστά",
+      "many": "εκατοστά"
+    },
+    "inch": {
+      "one": "ίντσα",
+      "few": "ίντσες",
+      "many": "ίντσες"
+    },
+    "foot": {
+      "one": "πόδι",
+      "few": "πόδια",
+      "many": "πόδια"
+    },
+    "pound": {
+      "one": "λίβρα",
+      "few": "λίρες",
+      "many": "λίρες"
+    },
+    "kilogram": {
+      "one": "κιλό",
+      "few": "κιλά",
+      "many": "κιλά"
+    },
+    "ton": {
+      "one": "τόνος",
+      "few": "τόνοι",
+      "many": "τόνοι"
+    },
+    "unit": {
+      "one": "μονάδα",
+      "few": "μονάδες",
+      "many": "μονάδες"
+    }
+  },
+  "fi": {
+    "minute": {
+      "one": "minuutti",
+      "few": "minuuttia",
+      "many": "minuuttia"
+    },
+    "hour": {
+      "one": "tunti",
+      "few": "tuntia",
+      "many": "tuntia"
+    },
+    "day": {
+      "one": "päivä",
+      "few": "päivää",
+      "many": "päivää"
+    },
+    "week": {
+      "one": "viikko",
+      "few": "viikkoa",
+      "many": "viikkoa"
+    },
+    "month": {
+      "one": "kuukausi",
+      "few": "kuukautta",
+      "many": "kuukautta"
+    },
+    "year": {
+      "one": "vuosi",
+      "few": "vuotta",
+      "many": "vuotta"
+    },
+    "liter": {
+      "one": "litra",
+      "few": "litraa",
+      "many": "litraa"
+    },
+    "gallon": {
+      "one": "gallona",
+      "few": "gallonaa",
+      "many": "gallonaa"
+    },
+    "meter": {
+      "one": "metri",
+      "few": "metriä",
+      "many": "metriä"
+    },
+    "centimeter": {
+      "one": "senttimetri",
+      "few": "senttimetriä",
+      "many": "senttimetriä"
+    },
+    "inch": {
+      "one": "tuumaa",
+      "few": "tuumaa",
+      "many": "tuumaa"
+    },
+    "foot": {
+      "one": "jalka",
+      "few": "jalkaa",
+      "many": "jalkaa"
+    },
+    "pound": {
+      "one": "punta",
+      "few": "kiloa",
+      "many": "puntaa"
+    },
+    "kilogram": {
+      "one": "kilogramma",
+      "few": "kiloa",
+      "many": "kilogrammaa"
+    },
+    "ton": {
+      "one": "tonni",
+      "few": "tonnia",
+      "many": "tonnia"
+    },
+    "unit": {
+      "one": "yksikkö",
+      "few": "yksikköä",
+      "many": "yksikköä"
+    }
+  },
+  "da": {
+    "minute": {
+      "one": "minut",
+      "few": "minutter",
+      "many": "minutter"
+    },
+    "hour": {
+      "one": "time",
+      "few": "timer",
+      "many": "timer"
+    },
+    "day": {
+      "one": "dag",
+      "few": "dage",
+      "many": "dage"
+    },
+    "week": {
+      "one": "uge",
+      "few": "uger",
+      "many": "uger"
+    },
+    "month": {
+      "one": "måned",
+      "few": "måneder",
+      "many": "måneder"
+    },
+    "year": {
+      "one": "år",
+      "few": "år",
+      "many": "år"
+    },
+    "liter": {
+      "one": "liter",
+      "few": "liter",
+      "many": "liter"
+    },
+    "gallon": {
+      "one": "gallon",
+      "few": "gallons",
+      "many": "gallons"
+    },
+    "meter": {
+      "one": "meter",
+      "few": "meter",
+      "many": "meter"
+    },
+    "centimeter": {
+      "one": "centimeter",
+      "few": "centimeter",
+      "many": "centimeter"
+    },
+    "inch": {
+      "one": "tomme",
+      "few": "tommer",
+      "many": "tommer"
+    },
+    "foot": {
+      "one": "fod",
+      "few": "fod",
+      "many": "fod"
+    },
+    "pound": {
+      "one": "pund",
+      "few": "pund",
+      "many": "pund"
+    },
+    "kilogram": {
+      "one": "kilogram",
+      "few": "kg",
+      "many": "kilogram"
+    },
+    "ton": {
+      "one": "ton",
+      "few": "tons",
+      "many": "tons"
+    },
+    "unit": {
+      "one": "enhed",
+      "few": "enheder",
+      "many": "enheder"
+    }
+  },
+  "cs": {
+    "minute": {
+      "one": "minuta",
+      "few": "minuty",
+      "many": "minut"
+    },
+    "hour": {
+      "one": "hodina",
+      "few": "hodiny",
+      "many": "hodin"
+    },
+    "day": {
+      "one": "den",
+      "few": "dny",
+      "many": "dní"
+    },
+    "week": {
+      "one": "týden",
+      "few": "týdny",
+      "many": "týdnů"
+    },
+    "month": {
+      "one": "měsíc",
+      "few": "měsíce",
+      "many": "měsíců"
+    },
+    "year": {
+      "one": "rok",
+      "few": "roky",
+      "many": "let"
+    },
+    "liter": {
+      "one": "litr",
+      "few": "litry",
+      "many": "litrů"
+    },
+    "gallon": {
+      "one": "galon",
+      "few": "galony",
+      "many": "galonů"
+    },
+    "meter": {
+      "one": "metr",
+      "few": "metry",
+      "many": "metrů"
+    },
+    "centimeter": {
+      "one": "centimetr",
+      "few": "centimetry",
+      "many": "centimetrů"
+    },
+    "inch": {
+      "one": "palec",
+      "few": "palce",
+      "many": "palců"
+    },
+    "foot": {
+      "one": "stopa",
+      "few": "stopy",
+      "many": "stop"
+    },
+    "pound": {
+      "one": "libra",
+      "few": "libry",
+      "many": "liber"
+    },
+    "kilogram": {
+      "one": "kilogram",
+      "few": "kilogramy",
+      "many": "kilogramů"
+    },
+    "ton": {
+      "one": "tuna",
+      "few": "tuny",
+      "many": "tun"
+    },
+    "unit": {
+      "one": "jednotka",
+      "few": "jednotky",
+      "many": "jednotek"
+    }
+  },
+  "th": {
+    "minute": {
+      "one": "นาที",
+      "few": "นาที",
+      "many": "นาที"
+    },
+    "hour": {
+      "one": "ชั่วโมง",
+      "few": "ชั่วโมง",
+      "many": "ชั่วโมง"
+    },
+    "day": {
+      "one": "วัน",
+      "few": "วัน",
+      "many": "วัน"
+    },
+    "week": {
+      "one": "สัปดาห์",
+      "few": "สัปดาห์",
+      "many": "สัปดาห์"
+    },
+    "month": {
+      "one": "เดือน",
+      "few": "เดือน",
+      "many": "เดือน"
+    },
+    "year": {
+      "one": "ปี",
+      "few": "ปี",
+      "many": "ปี"
+    },
+    "liter": {
+      "one": "ลิตร",
+      "few": "ลิตร",
+      "many": "ลิตร"
+    },
+    "gallon": {
+      "one": "แกลลอน",
+      "few": "แกลลอน",
+      "many": "แกลลอน"
+    },
+    "meter": {
+      "one": "เมตร",
+      "few": "เมตร",
+      "many": "เมตร"
+    },
+    "centimeter": {
+      "one": "เซนติเมตร",
+      "few": "เซนติเมตร",
+      "many": "เซนติเมตร"
+    },
+    "inch": {
+      "one": "นิ้ว",
+      "few": "นิ้ว",
+      "many": "นิ้ว"
+    },
+    "foot": {
+      "one": "ฟุต",
+      "few": "ฟุต",
+      "many": "ฟุต"
+    },
+    "pound": {
+      "one": "ปอนด์",
+      "few": "ปอนด์",
+      "many": "ปอนด์"
+    },
+    "kilogram": {
+      "one": "กิโลกรัม",
+      "few": "กิโลกรัม",
+      "many": "กิโลกรัม"
+    },
+    "ton": {
+      "one": "ตัน",
+      "few": "ตัน",
+      "many": "ตัน"
+    },
+    "unit": {
+      "one": "ยูนิต",
+      "few": "ยูนิต",
+      "many": "ยูนิต"
+    }
+  },
+  "hr": {
+    "minute": {
+      "one": "minuta",
+      "few": "minute",
+      "many": "minuta"
+    },
+    "hour": {
+      "one": "sat",
+      "few": "sata",
+      "many": "sati"
+    },
+    "day": {
+      "one": "dan",
+      "few": "dana",
+      "many": "dana"
+    },
+    "week": {
+      "one": "tjedan",
+      "few": "tjedna",
+      "many": "tjedana"
+    },
+    "month": {
+      "one": "mjesec",
+      "few": "mjeseca",
+      "many": "mjeseci"
+    },
+    "year": {
+      "one": "godina",
+      "few": "godine",
+      "many": "godina"
+    },
+    "liter": {
+      "one": "litra",
+      "few": "litre",
+      "many": "litara"
+    },
+    "gallon": {
+      "one": "galon",
+      "few": "galona",
+      "many": "galona"
+    },
+    "meter": {
+      "one": "metar",
+      "few": "metra",
+      "many": "metara"
+    },
+    "centimeter": {
+      "one": "centimetar",
+      "few": "centimetra",
+      "many": "centimetara"
+    },
+    "inch": {
+      "one": "inč",
+      "few": "inča",
+      "many": "inča"
+    },
+    "foot": {
+      "one": "stopa",
+      "few": "stope",
+      "many": "stopa"
+    },
+    "pound": {
+      "one": "funta",
+      "few": "funte",
+      "many": "funti"
+    },
+    "kilogram": {
+      "one": "kilogram",
+      "few": "kilograma",
+      "many": "kilograma"
+    },
+    "ton": {
+      "one": "tona",
+      "few": "tone",
+      "many": "tona"
+    },
+    "unit": {
+      "one": "jedinica",
+      "few": "jedinice",
+      "many": "jedinica"
+    }
+  },
+  "tl": {
+    "minute": {
+      "one": "minuto",
+      "few": "minuto",
+      "many": "minuto"
+    },
+    "hour": {
+      "one": "oras",
+      "few": "oras",
+      "many": "oras"
+    },
+    "day": {
+      "one": "araw",
+      "few": "araw",
+      "many": "araw"
+    },
+    "week": {
+      "one": "linggo",
+      "few": "linggo",
+      "many": "linggo"
+    },
+    "month": {
+      "one": "buwan",
+      "few": "buwan",
+      "many": "buwan"
+    },
+    "year": {
+      "one": "taon",
+      "few": "taon",
+      "many": "taon"
+    },
+    "liter": {
+      "one": "litro",
+      "few": "litro",
+      "many": "litro"
+    },
+    "gallon": {
+      "one": "galon",
+      "few": "galon",
+      "many": "galon"
+    },
+    "meter": {
+      "one": "metro",
+      "few": "metro",
+      "many": "metro"
+    },
+    "centimeter": {
+      "one": "sentimetro",
+      "few": "sentimetro",
+      "many": "sentimetro"
+    },
+    "inch": {
+      "one": "pulgada",
+      "few": "pulgada",
+      "many": "pulgada"
+    },
+    "foot": {
+      "one": "talampakan",
+      "few": "talampakan",
+      "many": "talampakan"
+    },
+    "pound": {
+      "one": "libra",
+      "few": "libra",
+      "many": "libra"
+    },
+    "kilogram": {
+      "one": "kilo",
+      "few": "kilo",
+      "many": "kilo"
+    },
+    "ton": {
+      "one": "tonelada",
+      "few": "tonelada",
+      "many": "tonelada"
+    },
+    "unit": {
+      "one": "unit",
+      "few": "units",
+      "many": "mga yunit"
+    }
+  },
+  "hu": {
+    "minute": {
+      "one": "perc",
+      "few": "perc",
+      "many": "perc"
+    },
+    "hour": {
+      "one": "óra",
+      "few": "óra",
+      "many": "óra"
+    },
+    "day": {
+      "one": "nap",
+      "few": "nap",
+      "many": "nap"
+    },
+    "week": {
+      "one": "hét",
+      "few": "hét",
+      "many": "hét"
+    },
+    "month": {
+      "one": "hónap",
+      "few": "hónap",
+      "many": "hónap"
+    },
+    "year": {
+      "one": "év",
+      "few": "év",
+      "many": "év"
+    },
+    "liter": {
+      "one": "liter",
+      "few": "liter",
+      "many": "liter"
+    },
+    "gallon": {
+      "one": "gallon",
+      "few": "gallon",
+      "many": "gallon"
+    },
+    "meter": {
+      "one": "méter",
+      "few": "méter",
+      "many": "méter"
+    },
+    "centimeter": {
+      "one": "centiméter",
+      "few": "centiméter",
+      "many": "centiméter"
+    },
+    "inch": {
+      "one": "hüvelyk",
+      "few": "hüvelyk",
+      "many": "hüvelyk"
+    },
+    "foot": {
+      "one": "láb",
+      "few": "láb",
+      "many": "láb"
+    },
+    "pound": {
+      "one": "font",
+      "few": "font",
+      "many": "font"
+    },
+    "kilogram": {
+      "one": "kilogramm",
+      "few": "kilogramm",
+      "many": "kilogramm"
+    },
+    "ton": {
+      "one": "tonna",
+      "few": "tonna",
+      "many": "tonna"
+    },
+    "unit": {
+      "one": "egység",
+      "few": "egység",
+      "many": "egység"
+    }
+  },
+  "ro": {
+    "minute": {
+      "one": "minut",
+      "few": "minute",
+      "many": "minute"
+    },
+    "hour": {
+      "one": "oră",
+      "few": "ore",
+      "many": "ore"
+    },
+    "day": {
+      "one": "zi",
+      "few": "zile",
+      "many": "zile"
+    },
+    "week": {
+      "one": "săptămână",
+      "few": "saptamani",
+      "many": "săptămâni"
+    },
+    "month": {
+      "one": "lună",
+      "few": "luni",
+      "many": "luni"
+    },
+    "year": {
+      "one": "an",
+      "few": "ani",
+      "many": "ani"
+    },
+    "liter": {
+      "one": "litru",
+      "few": "litri",
+      "many": "litri"
+    },
+    "gallon": {
+      "one": "galon",
+      "few": "galoane",
+      "many": "galoane"
+    },
+    "meter": {
+      "one": "metru",
+      "few": "metri",
+      "many": "metri"
+    },
+    "centimeter": {
+      "one": "centimetru",
+      "few": "centimetri",
+      "many": "centimetri"
+    },
+    "inch": {
+      "one": "inch",
+      "few": "inci",
+      "many": "inci"
+    },
+    "foot": {
+      "one": "picior",
+      "few": "picioare",
+      "many": "picioare"
+    },
+    "pound": {
+      "one": "livră",
+      "few": "lire sterline",
+      "many": "livre"
+    },
+    "kilogram": {
+      "one": "kilogram",
+      "few": "kilograme",
+      "many": "kilograme"
+    },
+    "ton": {
+      "one": "tonă",
+      "few": "tone",
+      "many": "tone"
+    },
+    "unit": {
+      "one": "unitate",
+      "few": "unități",
+      "many": "unități"
+    }
+  },
+  "sk": {
+    "minute": {
+      "one": "minúta",
+      "few": "minúty",
+      "many": "minút"
+    },
+    "hour": {
+      "one": "hodina",
+      "few": "hodiny",
+      "many": "hodín"
+    },
+    "day": {
+      "one": "deň",
+      "few": "dni",
+      "many": "dní"
+    },
+    "week": {
+      "one": "týždeň",
+      "few": "týždne",
+      "many": "týždňov"
+    },
+    "month": {
+      "one": "mesiac",
+      "few": "mesiace",
+      "many": "mesiacov"
+    },
+    "year": {
+      "one": "rok",
+      "few": "roky",
+      "many": "rokov"
+    },
+    "liter": {
+      "one": "liter",
+      "few": "litre",
+      "many": "litrov"
+    },
+    "gallon": {
+      "one": "galón",
+      "few": "galóny",
+      "many": "galónov"
+    },
+    "meter": {
+      "one": "meter",
+      "few": "metre",
+      "many": "metrov"
+    },
+    "centimeter": {
+      "one": "centimeter",
+      "few": "centimetre",
+      "many": "centimetrov"
+    },
+    "inch": {
+      "one": "palec",
+      "few": "palce",
+      "many": "palcov"
+    },
+    "foot": {
+      "one": "stopa",
+      "few": "stopy",
+      "many": "stôp"
+    },
+    "pound": {
+      "one": "libra",
+      "few": "libry",
+      "many": "libier"
+    },
+    "kilogram": {
+      "one": "kilogram",
+      "few": "kilogramy",
+      "many": "kilogramov"
+    },
+    "ton": {
+      "one": "tona",
+      "few": "tony",
+      "many": "ton"
+    },
+    "unit": {
+      "one": "jednotka",
+      "few": "jednotky",
+      "many": "jednotiek"
+    }
+  },
+  "bg": {
+    "minute": {
+      "one": "минута",
+      "few": "минути",
+      "many": "минути"
+    },
+    "hour": {
+      "one": "час",
+      "few": "часа",
+      "many": "часа"
+    },
+    "day": {
+      "one": "ден",
+      "few": "дни",
+      "many": "дни"
+    },
+    "week": {
+      "one": "седмица",
+      "few": "седмици",
+      "many": "седмици"
+    },
+    "month": {
+      "one": "месец",
+      "few": "месеца",
+      "many": "месеца"
+    },
+    "year": {
+      "one": "година",
+      "few": "години",
+      "many": "години"
+    },
+    "liter": {
+      "one": "литър",
+      "few": "литра",
+      "many": "литра"
+    },
+    "gallon": {
+      "one": "галон",
+      "few": "галона",
+      "many": "галона"
+    },
+    "meter": {
+      "one": "метър",
+      "few": "метра",
+      "many": "метра"
+    },
+    "centimeter": {
+      "one": "сантиметър",
+      "few": "сантиметра",
+      "many": "сантиметра"
+    },
+    "inch": {
+      "one": "инч",
+      "few": "инча",
+      "many": "инча"
+    },
+    "foot": {
+      "one": "фут",
+      "few": "фута",
+      "many": "фута"
+    },
+    "pound": {
+      "one": "паунд",
+      "few": "паунда",
+      "many": "паунда"
+    },
+    "kilogram": {
+      "one": "килограм",
+      "few": "килограма",
+      "many": "килограма"
+    },
+    "ton": {
+      "one": "тон",
+      "few": "тона",
+      "many": "тона"
+    },
+    "unit": {
+      "one": "единица",
+      "few": "единици",
+      "many": "единици"
+    }
+  },
+  "sl": {
+    "minute": {
+      "one": "minuta",
+      "few": "minuti",
+      "many": "minut"
+    },
+    "hour": {
+      "one": "ura",
+      "few": "uri",
+      "many": "ur"
+    },
+    "day": {
+      "one": "dan",
+      "few": "dni",
+      "many": "dni"
+    },
+    "week": {
+      "one": "teden",
+      "few": "tedna",
+      "many": "tednov"
+    },
+    "month": {
+      "one": "mesec",
+      "few": "meseca",
+      "many": "mesecev"
+    },
+    "year": {
+      "one": "leto",
+      "few": "leti",
+      "many": "let"
+    },
+    "liter": {
+      "one": "liter",
+      "few": "litra",
+      "many": "litrov"
+    },
+    "gallon": {
+      "one": "galona",
+      "few": "galoni",
+      "many": "galon"
+    },
+    "meter": {
+      "one": "meter",
+      "few": "metra",
+      "many": "metrov"
+    },
+    "centimeter": {
+      "one": "centimeter",
+      "few": "centimetra",
+      "many": "centimetrov"
+    },
+    "inch": {
+      "one": "palec",
+      "few": "palca",
+      "many": "palcev"
+    },
+    "foot": {
+      "one": "čevelj",
+      "few": "čevlji",
+      "many": "čevljev"
+    },
+    "pound": {
+      "one": "funt",
+      "few": "funta",
+      "many": "funtov"
+    },
+    "kilogram": {
+      "one": "kilogram",
+      "few": "kilograma",
+      "many": "kilogramov"
+    },
+    "ton": {
+      "one": "tona",
+      "few": "toni",
+      "many": "ton"
+    },
+    "unit": {
+      "one": "enota",
+      "few": "enoti",
+      "many": "enot"
+    }
+  },
+  "sr": {
+    "minute": {
+      "one": "минут",
+      "few": "минута",
+      "many": "минута"
+    },
+    "hour": {
+      "one": "сат",
+      "few": "сата",
+      "many": "сати"
+    },
+    "day": {
+      "one": "дан",
+      "few": "дана",
+      "many": "дана"
+    },
+    "week": {
+      "one": "недеља",
+      "few": "недеље",
+      "many": "недеља"
+    },
+    "month": {
+      "one": "месец",
+      "few": "месеца",
+      "many": "месеци"
+    },
+    "year": {
+      "one": "година",
+      "few": "године",
+      "many": "година"
+    },
+    "liter": {
+      "one": "литар",
+      "few": "литра",
+      "many": "литара"
+    },
+    "gallon": {
+      "one": "галон",
+      "few": "галона",
+      "many": "галона"
+    },
+    "meter": {
+      "one": "метар",
+      "few": "метра",
+      "many": "метара"
+    },
+    "centimeter": {
+      "one": "центиметар",
+      "few": "центиметра",
+      "many": "центиметара"
+    },
+    "inch": {
+      "one": "инча",
+      "few": "инча",
+      "many": "инча"
+    },
+    "foot": {
+      "one": "стопа",
+      "few": "стопе",
+      "many": "стопа"
+    },
+    "pound": {
+      "one": "фунта",
+      "few": "фунте",
+      "many": "фунти"
+    },
+    "kilogram": {
+      "one": "килограм",
+      "few": "килограма",
+      "many": "килограма"
+    },
+    "ton": {
+      "one": "тона",
+      "few": "тоне",
+      "many": "тона"
+    },
+    "unit": {
+      "one": "јединица",
+      "few": "јединице",
+      "many": "јединица"
+    }
+  },
+  "tr": {
+    "minute": {
+      "one": "dakika",
+      "few": "dakika",
+      "many": "dakika"
+    },
+    "hour": {
+      "one": "saat",
+      "few": "saat",
+      "many": "saat"
+    },
+    "day": {
+      "one": "gün",
+      "few": "gün",
+      "many": "gün"
+    },
+    "week": {
+      "one": "hafta",
+      "few": "hafta",
+      "many": "hafta"
+    },
+    "month": {
+      "one": "ay",
+      "few": "ay",
+      "many": "ay"
+    },
+    "year": {
+      "one": "yıl",
+      "few": "yıl",
+      "many": "yıl"
+    },
+    "liter": {
+      "one": "litre",
+      "few": "litre",
+      "many": "litre"
+    },
+    "gallon": {
+      "one": "galon",
+      "few": "galon",
+      "many": "galon"
+    },
+    "meter": {
+      "one": "metre",
+      "few": "metre",
+      "many": "metre"
+    },
+    "centimeter": {
+      "one": "santimetre",
+      "few": "santimetre",
+      "many": "santimetre"
+    },
+    "inch": {
+      "one": "inç",
+      "few": "inç",
+      "many": "inç"
+    },
+    "foot": {
+      "one": "ayak",
+      "few": "fit",
+      "many": "ayak"
+    },
+    "pound": {
+      "one": "pound",
+      "few": "pound",
+      "many": "pound"
+    },
+    "kilogram": {
+      "one": "kilogram",
+      "few": "kilogram",
+      "many": "kilogram"
+    },
+    "ton": {
+      "one": "ton",
+      "few": "ton",
+      "many": "ton"
+    },
+    "unit": {
+      "one": "adet",
+      "few": "adet",
+      "many": "adet"
+    }
+  },
+  "id": {
+    "minute": {
+      "one": "menit",
+      "few": "menit",
+      "many": "menit"
+    },
+    "hour": {
+      "one": "jam",
+      "few": "jam",
+      "many": "jam"
+    },
+    "day": {
+      "one": "hari",
+      "few": "hari",
+      "many": "hari"
+    },
+    "week": {
+      "one": "minggu",
+      "few": "minggu",
+      "many": "minggu"
+    },
+    "month": {
+      "one": "bulan",
+      "few": "bulan",
+      "many": "bulan"
+    },
+    "year": {
+      "one": "tahun",
+      "few": "tahun",
+      "many": "tahun"
+    },
+    "liter": {
+      "one": "liter",
+      "few": "liter",
+      "many": "liter"
+    },
+    "gallon": {
+      "one": "galon",
+      "few": "galon",
+      "many": "galon"
+    },
+    "meter": {
+      "one": "meter",
+      "few": "meter",
+      "many": "meter"
+    },
+    "centimeter": {
+      "one": "sentimeter",
+      "few": "sentimeter",
+      "many": "sentimeter"
+    },
+    "inch": {
+      "one": "inci",
+      "few": "inci",
+      "many": "inci"
+    },
+    "foot": {
+      "one": "kaki",
+      "few": "kaki",
+      "many": "kaki"
+    },
+    "pound": {
+      "one": "pon",
+      "few": "pon",
+      "many": "pon"
+    },
+    "kilogram": {
+      "one": "kilogram",
+      "few": "kilogram",
+      "many": "kilogram"
+    },
+    "ton": {
+      "one": "ton",
+      "few": "ton",
+      "many": "ton"
+    },
+    "unit": {
+      "one": "buah",
+      "few": "unit",
+      "many": "unit"
+    }
+  },
+  "he": {
+    "minute": {
+      "one": "דקה",
+      "few": "דקות",
+      "many": "דקות"
+    },
+    "hour": {
+      "one": "שעה",
+      "few": "שעות",
+      "many": "שעות"
+    },
+    "day": {
+      "one": "יום",
+      "few": "ימים",
+      "many": "ימים"
+    },
+    "week": {
+      "one": "שבוע",
+      "few": "שבועות",
+      "many": "שבועות"
+    },
+    "month": {
+      "one": "חודש",
+      "few": "חודשים",
+      "many": "חודשים"
+    },
+    "year": {
+      "one": "שנה",
+      "few": "שנים",
+      "many": "שנים"
+    },
+    "liter": {
+      "one": "ליטר",
+      "few": "ליטר",
+      "many": "ליטר"
+    },
+    "gallon": {
+      "one": "גלון",
+      "few": "ליטר",
+      "many": "גלונים"
+    },
+    "meter": {
+      "one": "מטר",
+      "few": "מטר",
+      "many": "מטר"
+    },
+    "centimeter": {
+      "one": "סנטימטר",
+      "few": "סנטימטרים",
+      "many": "סנטימטרים"
+    },
+    "inch": {
+      "one": "אינץ'",
+      "few": "אינץ'",
+      "many": "אינץ'"
+    },
+    "foot": {
+      "one": "רגל",
+      "few": "רגל",
+      "many": "רגל"
+    },
+    "pound": {
+      "one": "פאונד",
+      "few": "פאונד",
+      "many": "פאונד"
+    },
+    "kilogram": {
+      "one": "קילוגרם",
+      "few": "קילוגרם",
+      "many": "קילוגרם"
+    },
+    "ton": {
+      "one": "טון",
+      "few": "טון",
+      "many": "טון"
+    },
+    "unit": {
+      "one": "יחידה",
+      "few": "יחידות",
+      "many": "יחידות"
+    }
+  },
+  "ms": {
+    "minute": {
+      "one": "minit",
+      "few": "minit",
+      "many": "minit"
+    },
+    "hour": {
+      "one": "jam",
+      "few": "jam",
+      "many": "jam"
+    },
+    "day": {
+      "one": "hari",
+      "few": "hari",
+      "many": "hari"
+    },
+    "week": {
+      "one": "minggu",
+      "few": "minggu",
+      "many": "minggu"
+    },
+    "month": {
+      "one": "bulan",
+      "few": "bulan",
+      "many": "bulan"
+    },
+    "year": {
+      "one": "tahun",
+      "few": "tahun",
+      "many": "tahun"
+    },
+    "liter": {
+      "one": "liter",
+      "few": "liter",
+      "many": "liter"
+    },
+    "gallon": {
+      "one": "gelen",
+      "few": "gelen",
+      "many": "gelen"
+    },
+    "meter": {
+      "one": "meter",
+      "few": "meter",
+      "many": "meter"
+    },
+    "centimeter": {
+      "one": "sentimeter",
+      "few": "sentimeter",
+      "many": "sentimeter"
+    },
+    "inch": {
+      "one": "inci",
+      "few": "inci",
+      "many": "inci"
+    },
+    "foot": {
+      "one": "kaki",
+      "few": "kaki",
+      "many": "kaki"
+    },
+    "pound": {
+      "one": "paun",
+      "few": "paun",
+      "many": "paun"
+    },
+    "kilogram": {
+      "one": "kilogram",
+      "few": "kilogram",
+      "many": "kilogram"
+    },
+    "ton": {
+      "one": "tan",
+      "few": "tan",
+      "many": "tan"
+    },
+    "unit": {
+      "one": "unit",
+      "few": "unit",
+      "many": "unit"
+    }
+  },
+  "lt": {
+    "minute": {
+      "one": "minutę",
+      "few": "minutes",
+      "many": "minutes"
+    },
+    "hour": {
+      "one": "valanda",
+      "few": "valandas",
+      "many": "valandos"
+    },
+    "day": {
+      "one": "diena",
+      "few": "dienos",
+      "many": "dienos"
+    },
+    "week": {
+      "one": "savaitė",
+      "few": "savaites",
+      "many": "savaites"
+    },
+    "month": {
+      "one": "mėnuo",
+      "few": "mėn",
+      "many": "mėnesiai"
+    },
+    "year": {
+      "one": "metai",
+      "few": "metai",
+      "many": "metai"
+    },
+    "liter": {
+      "one": "litras",
+      "few": "litrai",
+      "many": "litrai"
+    },
+    "gallon": {
+      "one": "galonas",
+      "few": "galonai",
+      "many": "galonai"
+    },
+    "meter": {
+      "one": "metras",
+      "few": "metrai",
+      "many": "metrai"
+    },
+    "centimeter": {
+      "one": "centimetras",
+      "few": "centimetrai",
+      "many": "centimetrai"
+    },
+    "inch": {
+      "one": "colis",
+      "few": "coliai",
+      "many": "colių"
+    },
+    "foot": {
+      "one": "pėda",
+      "few": "pėdos",
+      "many": "pėdos"
+    },
+    "pound": {
+      "one": "svaras",
+      "few": "svarai",
+      "many": "svarai"
+    },
+    "kilogram": {
+      "one": "kilogramas",
+      "few": "kilogramai",
+      "many": "kilogramai"
+    },
+    "ton": {
+      "one": "tona",
+      "few": "tonos",
+      "many": "tonos"
+    },
+    "unit": {
+      "one": "vienetas",
+      "few": "vienetai",
+      "many": "vienetai"
+    }
+  },
+  "lv": {
+    "minute": {
+      "one": "minūte",
+      "few": "minūtes",
+      "many": "minūtes"
+    },
+    "hour": {
+      "one": "stunda",
+      "few": "stundas",
+      "many": "stundas"
+    },
+    "day": {
+      "one": "diena",
+      "few": "dienas",
+      "many": "dienas"
+    },
+    "week": {
+      "one": "nedēļa",
+      "few": "nedēļas",
+      "many": "nedēļas"
+    },
+    "month": {
+      "one": "mēnesis",
+      "few": "mēneši",
+      "many": "mēneši"
+    },
+    "year": {
+      "one": "gads",
+      "few": "gadi",
+      "many": "gadi"
+    },
+    "liter": {
+      "one": "litrs",
+      "few": "litri",
+      "many": "litri"
+    },
+    "gallon": {
+      "one": "galons",
+      "few": "galoni",
+      "many": "galoni"
+    },
+    "meter": {
+      "one": "metrs",
+      "few": "metri",
+      "many": "metri"
+    },
+    "centimeter": {
+      "one": "centimetrs",
+      "few": "centimetri",
+      "many": "centimetri"
+    },
+    "inch": {
+      "one": "colla",
+      "few": "collas",
+      "many": "collas"
+    },
+    "foot": {
+      "one": "pēda",
+      "few": "pēdas",
+      "many": "pēdas"
+    },
+    "pound": {
+      "one": "mārciņa",
+      "few": "mārciņas",
+      "many": "mārciņas"
+    },
+    "kilogram": {
+      "one": "kilograms",
+      "few": "kilogrami",
+      "many": "kilogrami"
+    },
+    "ton": {
+      "one": "tonna",
+      "few": "tonnas",
+      "many": "tonnas"
+    },
+    "unit": {
+      "one": "vienība",
+      "few": "vienības",
+      "many": "vienības"
+    }
+  },
+  "et": {
+    "minute": {
+      "one": "minut",
+      "few": "minutit",
+      "many": "minutit"
+    },
+    "hour": {
+      "one": "tund",
+      "few": "tundi",
+      "many": "tundi"
+    },
+    "day": {
+      "one": "päev",
+      "few": "päeva",
+      "many": "päeva"
+    },
+    "week": {
+      "one": "nädal",
+      "few": "nädalat",
+      "many": "nädalat"
+    },
+    "month": {
+      "one": "kuu",
+      "few": "kuud",
+      "many": "kuud"
+    },
+    "year": {
+      "one": "aasta",
+      "few": "aastat",
+      "many": "aastat"
+    },
+    "liter": {
+      "one": "liiter",
+      "few": "liitrit",
+      "many": "liitrit"
+    },
+    "gallon": {
+      "one": "gallon",
+      "few": "gallonit",
+      "many": "gallonit"
+    },
+    "meter": {
+      "one": "meeter",
+      "few": "meetrit",
+      "many": "meetrit"
+    },
+    "centimeter": {
+      "one": "sentimeeter",
+      "few": "sentimeetrit",
+      "many": "sentimeetrit"
+    },
+    "inch": {
+      "one": "toll",
+      "few": "tolli",
+      "many": "tolli"
+    },
+    "foot": {
+      "one": "jalg",
+      "few": "jalga",
+      "many": "jalga"
+    },
+    "pound": {
+      "one": "nael",
+      "few": "naela",
+      "many": "naela"
+    },
+    "kilogram": {
+      "one": "kilogrammi",
+      "few": "kilogrammi",
+      "many": "kilogrammi"
+    },
+    "ton": {
+      "one": "tonn",
+      "few": "tonni",
+      "many": "tonni"
+    },
+    "unit": {
+      "one": "ühik",
+      "few": "ühikut",
+      "many": "ühikut"
+    }
+  },
+  "kk": {
+    "minute": {
+      "one": "минут",
+      "few": "минут",
+      "many": "минут"
+    },
+    "hour": {
+      "one": "сағат",
+      "few": "сағат",
+      "many": "сағат"
+    },
+    "day": {
+      "one": "күн",
+      "few": "күн",
+      "many": "күн"
+    },
+    "week": {
+      "one": "апта",
+      "few": "апта",
+      "many": "апта"
+    },
+    "month": {
+      "one": "ай",
+      "few": "ай",
+      "many": "ай"
+    },
+    "year": {
+      "one": "жыл",
+      "few": "жыл",
+      "many": "жыл"
+    },
+    "liter": {
+      "one": "литр",
+      "few": "литр",
+      "many": "литр"
+    },
+    "gallon": {
+      "one": "галлон",
+      "few": "галлон",
+      "many": "галлон"
+    },
+    "meter": {
+      "one": "метр",
+      "few": "метр",
+      "many": "метр"
+    },
+    "centimeter": {
+      "one": "сантиметр",
+      "few": "сантиметр",
+      "many": "сантиметр"
+    },
+    "inch": {
+      "one": "дюйм",
+      "few": "дюйм",
+      "many": "дюйм"
+    },
+    "foot": {
+      "one": "фут",
+      "few": "фут",
+      "many": "фут"
+    },
+    "pound": {
+      "one": "фунт",
+      "few": "фунт",
+      "many": "фунт"
+    },
+    "kilogram": {
+      "one": "килограмм",
+      "few": "килограмм",
+      "many": "килограмм"
+    },
+    "ton": {
+      "one": "тонна",
+      "few": "тонна",
+      "many": "тонна"
+    },
+    "unit": {
+      "one": "бірлік",
+      "few": "бірлік",
+      "many": "бірлік"
+    }
+  },
+  "uz": {
+    "minute": {
+      "one": "daqiqa",
+      "few": "daqiqa",
+      "many": "daqiqa"
+    },
+    "hour": {
+      "one": "soat",
+      "few": "soat",
+      "many": "soat"
+    },
+    "day": {
+      "one": "kun",
+      "few": "kun",
+      "many": "kun"
+    },
+    "week": {
+      "one": "hafta",
+      "few": "hafta",
+      "many": "hafta"
+    },
+    "month": {
+      "one": "oy",
+      "few": "oy",
+      "many": "oy"
+    },
+    "year": {
+      "one": "yil",
+      "few": "yil",
+      "many": "yil"
+    },
+    "liter": {
+      "one": "litr",
+      "few": "litr",
+      "many": "litr"
+    },
+    "gallon": {
+      "one": "gallon",
+      "few": "gallon",
+      "many": "gallon"
+    },
+    "meter": {
+      "one": "metr",
+      "few": "metr",
+      "many": "metr"
+    },
+    "centimeter": {
+      "one": "santimetr",
+      "few": "santimetr",
+      "many": "santimetr"
+    },
+    "inch": {
+      "one": "dyuym",
+      "few": "dyum",
+      "many": "dyuym"
+    },
+    "foot": {
+      "one": "fut",
+      "few": "fut",
+      "many": "fut"
+    },
+    "pound": {
+      "one": "funt",
+      "few": "funt",
+      "many": "funt"
+    },
+    "kilogram": {
+      "one": "kilogramm",
+      "few": "kilogramm",
+      "many": "kilogramm"
+    },
+    "ton": {
+      "one": "tonna",
+      "few": "tonna",
+      "many": "tonna"
+    },
+    "unit": {
+      "one": "birlik",
+      "few": "birlik",
+      "many": "birlik"
+    }
+  },
+  "uk": {
+    "minute": {
+      "one": "хвилина",
+      "few": "хвилини",
+      "many": "хвилин"
+    },
+    "hour": {
+      "one": "година",
+      "few": "години",
+      "many": "годин"
+    },
+    "day": {
+      "one": "день",
+      "few": "дні",
+      "many": "днів"
+    },
+    "week": {
+      "one": "тиждень",
+      "few": "тижні",
+      "many": "тижнів"
+    },
+    "month": {
+      "one": "місяць",
+      "few": "місяці",
+      "many": "місяців"
+    },
+    "year": {
+      "one": "рік",
+      "few": "роки",
+      "many": "років"
+    },
+    "liter": {
+      "one": "літр",
+      "few": "літри",
+      "many": "літрів"
+    },
+    "gallon": {
+      "one": "галон",
+      "few": "галони",
+      "many": "галонів"
+    },
+    "meter": {
+      "one": "метр",
+      "few": "метри",
+      "many": "метрів"
+    },
+    "centimeter": {
+      "one": "сантиметр",
+      "few": "сантиметри",
+      "many": "сантиметрів"
+    },
+    "inch": {
+      "one": "дюйм",
+      "few": "дюйми",
+      "many": "дюймів"
+    },
+    "foot": {
+      "one": "фут",
+      "few": "фути",
+      "many": "футів"
+    },
+    "pound": {
+      "one": "фунт",
+      "few": "фунти",
+      "many": "фунтів"
+    },
+    "kilogram": {
+      "one": "кілограм",
+      "few": "кілограми",
+      "many": "кілограмів"
+    },
+    "ton": {
+      "one": "тонна",
+      "few": "тонни",
+      "many": "тонн"
+    },
+    "unit": {
+      "one": "одиниця",
+      "few": "одиниці",
+      "many": "одиниць"
+    }
+  },
+  "az": {
+    "minute": {
+      "one": "dəqiqə",
+      "few": "dəqiqə",
+      "many": "dəqiqə"
+    },
+    "hour": {
+      "one": "saat",
+      "few": "saat",
+      "many": "saat"
+    },
+    "day": {
+      "one": "gün",
+      "few": "gün",
+      "many": "gün"
+    },
+    "week": {
+      "one": "həftə",
+      "few": "həftə",
+      "many": "həftə"
+    },
+    "month": {
+      "one": "ay",
+      "few": "ay",
+      "many": "ay"
+    },
+    "year": {
+      "one": "il",
+      "few": "il",
+      "many": "il"
+    },
+    "liter": {
+      "one": "litr",
+      "few": "litr",
+      "many": "litr"
+    },
+    "gallon": {
+      "one": "galon",
+      "few": "galon",
+      "many": "galon"
+    },
+    "meter": {
+      "one": "metr",
+      "few": "metr",
+      "many": "metr"
+    },
+    "centimeter": {
+      "one": "santimetr",
+      "few": "santimetr",
+      "many": "santimetr"
+    },
+    "inch": {
+      "one": "düym",
+      "few": "düym",
+      "many": "düym"
+    },
+    "foot": {
+      "one": "fut",
+      "few": "fut",
+      "many": "fut"
+    },
+    "pound": {
+      "one": "funt",
+      "few": "funt",
+      "many": "funt"
+    },
+    "kilogram": {
+      "one": "kiloqram",
+      "few": "kiloqram",
+      "many": "kiloqram"
+    },
+    "ton": {
+      "one": "ton",
+      "few": "ton",
+      "many": "ton"
+    },
+    "unit": {
+      "one": "ədəd",
+      "few": "ədəd",
+      "many": "ədəd"
+    }
+  },
+  "fa": {
+    "minute": {
+      "one": "دقیقه",
+      "few": "دقیقه",
+      "many": "دقیقه"
+    },
+    "hour": {
+      "one": "ساعت",
+      "few": "ساعت",
+      "many": "ساعت"
+    },
+    "day": {
+      "one": "روز",
+      "few": "روز",
+      "many": "روز"
+    },
+    "week": {
+      "one": "هفته",
+      "few": "هفته",
+      "many": "هفته"
+    },
+    "month": {
+      "one": "ماه",
+      "few": "ماه",
+      "many": "ماه"
+    },
+    "year": {
+      "one": "سال",
+      "few": "سال",
+      "many": "سال"
+    },
+    "liter": {
+      "one": "لیتر",
+      "few": "لیتر",
+      "many": "لیتر"
+    },
+    "gallon": {
+      "one": "گالن",
+      "few": "گالن",
+      "many": "گالن"
+    },
+    "meter": {
+      "one": "متر",
+      "few": "متر",
+      "many": "متر"
+    },
+    "centimeter": {
+      "one": "سانتی متر",
+      "few": "سانت",
+      "many": "سانتی متر"
+    },
+    "inch": {
+      "one": "اینچ",
+      "few": "اینچ",
+      "many": "اینچ"
+    },
+    "foot": {
+      "one": "فوت",
+      "few": "فوت",
+      "many": "فوت"
+    },
+    "pound": {
+      "one": "پوند",
+      "few": "پوند",
+      "many": "پوند"
+    },
+    "kilogram": {
+      "one": "کیلوگرم",
+      "few": "کیلوگرم",
+      "many": "کیلوگرم"
+    },
+    "ton": {
+      "one": "تن",
+      "few": "تن",
+      "many": "تن"
+    },
+    "unit": {
+      "one": "واحد",
+      "few": "واحد",
+      "many": "واحد"
+    }
+  }
+}

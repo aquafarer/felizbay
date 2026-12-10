@@ -60,7 +60,7 @@ Bazeni za kupanje općenito su isplativiji i zahtijevaju manje održavanja od tr
 Održavanje vašeg privatnog bazena kristalno čistim zahtijeva minimalno vrijeme uz pridržavanje rutine:
 
 1. **Pokrijte odmah nakon upotrebe:** Uvijek osigurajte postavljenu termoreflektirajuću navlaku odmah nakon namakanja kako biste zadržali temperaturu, spriječili isparavanje i zaštitili od prašine ili lišća nošenih vjetrom.
-2. **Filtriranje na mjeraču vremena:** Postavite svoju pumpu za uložak filtera na mjerač vremena od 2 do 4 hours dnevno u vrijeme koje odgovara vašem kućanstvu kako biste održali bistrinu vode.
+2. **Filtriranje na mjeraču vremena:** Postavite svoju pumpu za uložak filtera na mjerač vremena od 2 do 4 sata dnevno u vrijeme koje odgovara vašem kućanstvu kako biste održali bistrinu vode.
 3. **Nježna dezinfekcija:** Upotrijebite plutajući dozator tableta s blagim spa tabletama klora ili broma kako bi voda ostala netaknuta s minimalnim kemijskim mirisom.
 
 Unesite luksuz, spokoj i minimalističku eleganciju u svoje dvorište s Felizbay vanjskim bazenom za kupanje — vašim osobnim kućnim odmorom tijekom cijelog ljeta.

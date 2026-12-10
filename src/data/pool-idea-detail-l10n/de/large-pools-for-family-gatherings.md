@@ -58,11 +58,11 @@ Das Ablassen von Tausenden Litern Wasser erfordert eine Planung zum Schutz Ihres
 **Ablaufzeit = Gesamtwasservolumen des Pools (Liter) ÷ Abflussrate (Liter/Stunde)**
 
 - **Standard-Schwerkraftschlauchanschluss (15–20 L/min):**
-  - 5,000 liter Pool ≈ **4 bis 5.5 hours**
-  - 8,000 liter-Pool ≈ **6,5 bis 9 hours**
+  - 5,000 liter Pool ≈ **4 bis 5.5 Stunden**
+  - 8,000 liter-Pool ≈ **6,5 bis 9 Stunden**
 - **Hilfsgerät für Tauchpumpe (60–100 L/min):**
-  - 5,000 liter Pool ≈ **1 bis 1.5 hours**
-  - 8,000 liter Pool ≈ **1,5 bis 2.5 hours**
+  - 5,000 liter Pool ≈ **1 bis 1.5 Stunde**
+  - 8,000 liter Pool ≈ **1,5 bis 2.5 Stunden**
 
 - **Sicherheitstipp für die Entwässerung:** Verlegen Sie Entwässerungsschläuche immer direkt in Entwässerungsabflüsse, Regenwasserbecken oder verteilte Rasenflächen, um Bodenerosion oder Überschwemmungen im Garten zu verhindern.
 
@@ -70,10 +70,10 @@ Das Ablassen von Tausenden Litern Wasser erfordert eine Planung zum Schutz Ihres
 
 Größere Pools erfordern eine konsistente Wartung, aber die Aufteilung der Aufgaben in schnelle Routinen hält die Arbeitsbelastung gering und überschaubar:
 
-- **Täglich (5 minutes):**
+- **Täglich (5 Minuten):**
   - Verwenden Sie einen Oberflächenskimmerkescher, um schwimmende Blätter, Insekten und Schmutz im Freien zu entfernen.
   - Überprüfen und sichern Sie die Poolabdeckung, wenn Sie sie nicht verwenden.
-- **Nach der Party / wöchentlich (15–20 minutes):**
+- **Nach der Party / wöchentlich (15–20 Minuten):**
   - Vertikale Seitenwände mit einer weichen Poolbürste abbürsten.
   - Saugen Sie Sedimente am Poolboden mit einem Hand-Unterwasserstaubsauger oder einem Siphonreiniger ab.
   - Spülen Sie die Patronenfilter aus oder spülen Sie die Sandfilterpumpe rückwärts, um die maximale Durchflussrate aufrechtzuerhalten.

@@ -25,7 +25,7 @@ Ispravno prostorno planiranje prvi je korak prema besprijekornom i ugodnom doži
 Kada organizirate obiteljska okupljanja, težina i količina vode ključni su faktori:
 
 - **Smjernice za kapacitet:**
-  - **Mali do srednji obiteljski bazeni (2–3 osobe):** Drže otprilike 1000 do 2,000 liters, savršeno za ugodnu igru ​​roditelja i djeteta.
+  - **Mali do srednji obiteljski bazeni (2–3 osobe):** Drže otprilike 1000 do 2,000 litara, savršeno za ugodnu igru ​​roditelja i djeteta.
   - **Prostrani obiteljski bazeni (4–6+ osoba ili zabave):** Zapremina od 3000 do 6000+ litara. Zahvaljujući strukturnoj krutosti drop-stitch materijala, bočne stijenke se neće savijati, savijati ili izbočiti čak i kada se napune do kraja.
 
 - **Iskustvo za više osoba:**
@@ -37,7 +37,7 @@ Zaboravite na skupe iskope dvorišta ili složenu konstrukciju. Pretvaranje vaš
 
 1. **Očistite tlo:** Temeljito pometite i pregledajte područje, uklanjajući sve ostatke ili oštre predmete.
 2. **Položite tkaninu za tlo:** Razmotajte zaštitnu tkaninu za tlo i položite tijelo bazena ravno preko nje.
-3. **Brzo napuhavanje:** Spojite isporučenu visokotlačnu električnu pumpu za napuhavanje zidova i poda. Za samo 5 do 10 minutes, bazen se napuhava do krutog, tvrdog standarda.
+3. **Brzo napuhavanje:** Spojite isporučenu visokotlačnu električnu pumpu za napuhavanje zidova i poda. Za samo 5 do 10 minuta, bazen se napuhava do krutog, tvrdog standarda.
 4. **Napunite vodom:** Provjerite jesu li svi ventili za napuhavanje i odvodni čepovi dobro zatvoreni, a zatim počnite s punjenjem. Nježno poravnajte sve nabore na dnu kako se bazen puni.
 
 ## 4. Odvodnja i dnevno održavanje

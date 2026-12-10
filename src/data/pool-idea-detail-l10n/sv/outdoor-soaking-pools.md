@@ -60,7 +60,7 @@ Blötläggningspooler är generellt sett mer kostnadseffektiva och mindre underh
 Att hålla din privata badpool kristallklar kräver minimal tid när du följer en rutin:
 
 1. **Täck direkt efter användning:** Fäst alltid ett monterat termoreflekterande lock direkt efter blötläggning för att låsa in temperaturen, minska avdunstning och hålla vindburet damm eller löv borta.
-2. **Filtrering på en timer:** Ställ in din patronfilterpump på en timer för 2 till 4 hours dagligen vid tidpunkter som passar ditt hushåll för att behålla vattnets klarhet.
+2. **Filtrering på en timer:** Ställ in din patronfilterpump på en timer för 2 till 4 timmar dagligen vid tidpunkter som passar ditt hushåll för att behålla vattnets klarhet.
 3. **Miktig sanering:** Använd en flytande tablettdispenser med milda klor- eller brombadtabletter för att hålla vattnet rent med minimal kemisk lukt.
 
 Tillför lyx, lugn och minimalistisk elegans till din bakgård med en Felizbay utomhuspool för blötläggning – din personliga hemresa hela sommaren.

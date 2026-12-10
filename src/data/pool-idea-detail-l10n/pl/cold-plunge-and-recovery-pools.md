@@ -15,7 +15,7 @@ Wanny Felizbay SPA mają dwie funkcje, których naprawdę potrzebuje zanurzenie:
 
 Na początek szczera uwaga: **izolacja spowalnia zmianę temperatury, a nie ją tworzy.** Aby utrzymać niskie temperatury (około 4–10 °C / 39–50 °F) w ciepłym otoczeniu, potrzebujesz jednego z dwóch podejść:
 
-- **Na bazie lodu:** dodaj lód w workach i wymieniaj, gdy się roztopi. Proste i niewymagające użycia sprzętu, ale wymaga regularnych podmian wody co 3–7 days, ponieważ nie działa pętla środka odkażającego.
+- **Na bazie lodu:** dodaj lód w workach i wymieniaj, gdy się roztopi. Proste i niewymagające użycia sprzętu, ale wymaga regularnych podmian wody co 3–7 dni, ponieważ nie działa pętla środka odkażającego.
 - **Aktywne chłodzenie:** połącz wannę z zewnętrznym agregatem chłodniczym poprzez standardowe porty cyrkulacyjne. Przed zakupem sprawdź zgodność portu u dostawcy agregatu chłodniczego — zobacz specyfikację w [sklepie](/products/).
 
 Dopasowana, izolowana pokrywa nie podlega negocjacjom w przypadku żadnej trasy: zatrzymuje temperaturę, blokuje zanieczyszczenia, ogranicza zużycie energii i chroni dzieci i zwierzęta domowe przed dostępem do zbiornika wodnego bez nadzoru.
@@ -37,7 +37,7 @@ Codzienne zanurzenia dla jednego użytkownika powodują niewielkie zanieczyszcze
 
 - **Przeglądaj i przykrywaj po każdej sesji.** Nakładka to Twoje podstawowe narzędzie higieny.
 - **W przypadku zestawów schłodzonych i filtrowanych:** uruchom system cyrkulacji i odkażania zgodnie ze wskazówkami dostawcy sprzętu i regularnie sprawdzaj wodę.
-- **W przypadku konfiguracji wykorzystujących lód:** opróżnianie i ponowne napełnianie w cyklu 3–7 day w zależności od użytkowania i temperatury otoczenia — małe objętości umożliwiają szybkie działanie dzięki zaworowi spustowemu kompatybilnemu z wężem.
+- **W przypadku konfiguracji wykorzystujących lód:** opróżnianie i ponowne napełnianie w cyklu 3–7 dni w zależności od użytkowania i temperatury otoczenia — małe objętości umożliwiają szybkie działanie dzięki zaworowi spustowemu kompatybilnemu z wężem.
 - **Wypłucz przed wejściem**, gdy wracasz prosto z treningu; pot jest głównym ładunkiem organicznym.
 
 ## 5. Zastrzeżenia dotyczące zdrowia i bezpieczeństwa
@@ -45,7 +45,7 @@ Codzienne zanurzenia dla jednego użytkownika powodują niewielkie zanieczyszcze
 > **Przeczytaj przed rozpoczęciem procedury zanurzenia w zimnej wodzie.**
 
 - **Najpierw skonsultuj się z lekarzem**, jeśli masz wysokie ciśnienie krwi, problemy z sercem, problemy z krążeniem, jesteś w ciąży lub bierzesz leki wpływające na krążenie lub powodujące senność. Zimne zanurzenie powoduje prawdziwe obciążenie fizjologiczne dla układu sercowo-naczyniowego.
-- **Nigdy nie nurkuj sam lub gdy jesteś niepełnosprawny.** Miej kogoś w zasięgu słuchu, początkowo rób krótkie sesje (około 2–5 minutes) i natychmiast wyjdź, jeśli poczujesz zawroty głowy lub złe samopoczucie.
+- **Nigdy nie nurkuj sam lub gdy jesteś niepełnosprawny.** Miej kogoś w zasięgu słuchu, początkowo rób krótkie sesje (około 2–5 minuty) i natychmiast wyjdź, jeśli poczujesz zawroty głowy lub złe samopoczucie.
 - **To nie jest wyrób medyczny.** Felizbay Wanny to naczynia na wodę. Nie są sprzedawane w celu diagnozowania, leczenia lub zapobiegania jakimkolwiek schorzeniom i nie gwarantuje się żadnych skutków zdrowotnych.
 - **Nadzoruj naczynie.** Napełniona wanna o dowolnej temperaturze stwarza ryzyko utonięcia dla dzieci – przechowuj ją przykrytą i niedostępną, gdy nie jest używana.
 

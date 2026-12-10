@@ -25,7 +25,7 @@ Ang wastong spatial planning ay ang unang hakbang tungo sa isang maayos at kasiy
 Kapag nagho-host ng mga pagtitipon ng pamilya, ang kapasidad ng timbang at dami ng tubig ay mahalagang mga pagsasaalang-alang:
 
 - **Mga patnubay sa kapasidad:**
-  - **Maliit hanggang katamtamang pool ng pamilya (2–3 tao):** Maghawak ng humigit-kumulang 1,000 hanggang 2,000 liters, perpekto para sa maginhawang paglalaro ng magulang-anak.
+  - **Maliit hanggang katamtamang pool ng pamilya (2–3 tao):** Maghawak ng humigit-kumulang 1,000 hanggang 2,000 litro, perpekto para sa maginhawang paglalaro ng magulang-anak.
   - **Maluluwag na pool ng pamilya (4–6+ tao o party):** Maghawak ng 3,000 hanggang 6,000+ litro. Dahil sa katigasan ng istruktura ng materyal na drop-stitch, ang mga dingding sa gilid ay hindi lumulubog, mabaluktot, o umbok kahit na puno sa kapasidad.
 
 - **Karanasan sa maraming tao:**
@@ -37,7 +37,7 @@ Kalimutan ang tungkol sa magastos na paghuhukay sa bakuran o kumplikadong konstr
 
 1. **Alisin ang lupa:** Maingat na walisin at siyasatin ang lugar, alisin ang anumang mga labi o matutulis na bagay.
 2. **Ilatag ang tela sa lupa:** Ibuka ang pananggalang na tela sa lupa at ilagay ang katawan ng pool sa ibabaw nito.
-3. **Mabilis na implasyon:** Ikonekta ang ibinigay na high-pressure na electric pump upang palakihin ang mga dingding at sahig. Sa loob lamang ng 5 hanggang 10 minutes, ang pool ay lumaki sa isang matibay, matigas na panig na pamantayan.
+3. **Mabilis na implasyon:** Ikonekta ang ibinigay na high-pressure na electric pump upang palakihin ang mga dingding at sahig. Sa loob lamang ng 5 hanggang 10 minuto, ang pool ay lumaki sa isang matibay, matigas na panig na pamantayan.
 4. **Punan ng tubig:** Tiyakin na ang lahat ng inflation valve at drain cap ay ligtas na nakasara, pagkatapos ay simulan ang pagpuno. Dahan-dahang pakinisin ang anumang ibabang fold habang napuno ang pool.
 
 ## 4. Drainage at Pang-araw-araw na Pagpapanatili
@@ -64,4 +64,4 @@ Bagama't puno ng kasiyahan ang mga aktibidad sa tubig, ang kaligtasan ay nananat
 
 ## 6. Bakit Pumili ng Felizbay Drop-Stitch Mga Inflatable Pool?
 
-Pinagsasama-sama ang matalinong pagpaplano ng espasyo, maximum na magagamit na dami ng interior, mabilis na pag-setup, madaling drainage, at walang hirap na paglilinis, ang Felizbay ay nagbibigay ng mga modernong pamilya ng high-performance, premium backyard water solution. Dalhin ang karanasan sa resort sa iyong tahanan ngayong tag-araw, at tamasahin ang mga ligtas, cool, at di malilimutang sandali kasama ang iyong mga mahal sa buhay!
+Sa pamamagitan ng pagsasama-sama ng mahusay na pagpaplano ng espasyo, maximum na magagamit na panloob na volume, mabilis na pag-set up, madaling pag-drain, at walang hirap na paglilinis, nagbibigay ang Felizbay sa mga modernong pamilya ng high-performance at premium na solusyon para sa tubig sa bakuran. Dalhin ang karanasan sa resort mismo sa iyong tahanan ngayong tag-init, at magsaya sa mga ligtas, nakakarelaks, at di-malilimutang sandali kasama ang iyong mga mahal sa buhay!

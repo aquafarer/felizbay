@@ -49,7 +49,7 @@ Uma das maiores vantagens das piscinas drop-stitch para eco-resorts é sua natur
 Instale piscinas em decks de madeira sazonais, plataformas de cascalho compactadas ou ladrilhos temporários sem danificar paisagens protegidas ou alterar os contornos do terreno.
 
 - **Implantação rápida e armazenamento fora de temporada:**
-  - **Configuração:** Encha em menos de 10 minutes usando bombas elétricas comerciais de alta pressão.
+  - **Configuração:** Encha em menos de 10 minutos usando bombas elétricas comerciais de alta pressão.
   - **Preparação para o inverno:** No final da temporada de operação, drene, esvazie completamente e dobre a piscina em um saco de armazenamento compacto para proteger o equipamento durante os meses rigorosos de inverno.
 
 ## 5. Conformidade Comercial, Regulamentações Locais e Segurança

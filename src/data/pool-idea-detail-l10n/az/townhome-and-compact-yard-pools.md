@@ -34,7 +34,7 @@ Bir neçə yüz litri ortaq hasara atmaq qonşuların düşmənə çevrilməsidi
 
 - **İstifadə edən deyil, boşaltma klapanından istifadə edin.** Şlanqla uyğun gələn klapan sizin istiqamətləndirə biləcəyiniz idarə olunan axınla suyu buraxır.
 - **Təsdiq olunmuş məntəqələrə birbaşa su** — fırtına drenajı, təmizlik və ya öz bağ çarpayılarınıza paylanmışdır.
-- **Su əkin sahələrinə gedirsə, drenajdan əvvəl 48–72 hours kimyəvi müalicəni dayandırın.
+- **Su əkin sahələrinə gedirsə, drenajdan əvvəl 48–72 saat kimyəvi müalicəni dayandırın.
 - **Tədricən boşaldın** əgər həyətiniz yavaş-yavaş quruyursa; paylaşılan divarlara qarşı gölməçə zərər və mübahisələrə səbəb olur.
 
 ## 5. Məxfilik, Səs-küy və HOA Qaydaları
@@ -46,6 +46,6 @@ Bir neçə yüz litri ortaq hasara atmaq qonşuların düşmənə çevrilməsidi
 
 ## 6. Kompakt Həyət Rejimi
 
-Kiçik həcmlər üstünlükdür: daha sürətli doldurma, daha ucuz kimyəvi maddələr, daha sürətli drenaj. Həftəlik süzülmə ritmi, planşetin yoxlanılması və filtr nasosunun işləməsi suyu gündə bir neçə dəqiqə ərzində təzə saxlayır — [texniki təlimat](/guides/inflatable-pool-maintenance/) tam rejimə malikdir və [quraşdırma təlimatı](/guides/inflatable-pool-setup/) daxil edilmiş elektrik nasosu ilə 15–30 minute quraşdırmadan keçir.
+Kiçik həcmlər üstünlükdür: daha sürətli doldurma, daha ucuz kimyəvi maddələr, daha sürətli drenaj. Həftəlik süzülmə ritmi, planşetin yoxlanılması və filtr nasosunun işləməsi suyu gündə bir neçə dəqiqə ərzində təzə saxlayır — [texniki təlimat](/guides/inflatable-pool-maintenance/) tam rejimə malikdir və [quraşdırma təlimatı](/guides/inflatable-pool-setup/) daxil edilmiş elektrik nasosu ilə 15–30 dəqiqə quraşdırmadan keçir.
 
 Həqiqi hovuzun nə qədər az yerə ehtiyacı olduğuna baxın — [mağazaya](/products/) nəzər salın və ya [Hovuzunuzu Tapın](/find-your-pool/) bölməsində üç suala cavab verin.

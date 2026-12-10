@@ -38,7 +38,7 @@ Náš [sprievodca údržbou](/guides/inflatable-pool-maintenance/) pokrýva cel�
 
 ## 4. Nastavenie, cestovanie a ukladanie
 
-- **Nastavenie:** priložená 1000W elektrická pumpa nafúkne pevný trup za 5–15 minutes; umiestnenie a nastavenie je zvyčajne 15 – 30 minutes a plnenie trvá dlhšie v závislosti od veľkosti bazéna a prívodu vody. Pozrite si [sprievodcu nastavením](/guides/inflatable-pool-setup/).
+- **Nastavenie:** priložená 1000W elektrická pumpa nafúkne pevný trup za 5–15 minút; umiestnenie a nastavenie je zvyčajne 15 – 30 minút a plnenie trvá dlhšie v závislosti od veľkosti bazéna a prívodu vody. Pozrite si [sprievodcu nastavením](/guides/inflatable-pool-setup/).
 - **Víkendový rytmus:** Nafúknite raz počas sezóny a medzi namáčaním ho nechajte prikryté, alebo nafúknite na požiadanie pre skutočne príležitostný rituál.
 - **Cestujte a mimo sezóny:** vyfúknite, zložte a zbaľte do úložného vrecka – zbalený pôdorys sa zmestí na policu v garáži alebo na veľkú skriňu a terasa je opäť plne vaša.
 

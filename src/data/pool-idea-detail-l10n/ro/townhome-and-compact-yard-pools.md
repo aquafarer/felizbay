@@ -34,7 +34,7 @@ Deversarea a câteva sute de litri către un gard comun este modul în care veci
 
 - **Folosiți supapa de scurgere, nu o răsturnare.** Supapa compatibilă cu furtunul eliberează apă într-un debit controlat pe care îl puteți direcționa.
 - **Apă direcționată către punctele aprobate** — un canal de scurgere de furtună, o curățare sau distribuită în propriile paturi de grădină.
-- **Opriți tratamentul chimic 48–72 hours înainte de scurgere** dacă apa se îndreaptă către zonele de plantare.
+- **Opriți tratamentul chimic 48–72 ore înainte de scurgere** dacă apa se îndreaptă către zonele de plantare.
 - **Scurgeți treptat** dacă curtea dvs. se scurge încet; balonarea împotriva zidurilor comune cauzează daune și dispute.
 
 ## 5. Reguli de confidențialitate, zgomot și HOA

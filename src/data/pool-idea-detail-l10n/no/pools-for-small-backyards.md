@@ -40,7 +40,7 @@ Vann er ekstremt tungt, og beregning av totalvekt er avgjørende for sikkerheten
 **Vektligningen:** 1 liter vann = 1 kilogram (1 gallon ≈ 8,34 pund)
 
 - **Eksempel på beregning:**
-  - Et kompakt basseng som inneholder 1,500 liters (396 gallons) vann veier **1,500 kg (3300 lbs)** i vann alene – pluss vekten av bassenget og beboerne.
+  - Et kompakt basseng som inneholder 1,500 liter (396 gallon) vann veier **1,500 kg (3300 lbs)** i vann alene – pluss vekten av bassenget og beboerne.
   - Dette fordeler en belastning på omtrent 400 til 700 kg/m² (80 til 140 lbs/ft²).
 
 > **Advarsel om kritisk vekt og plassering:** Anta aldri at forhøyede balkonger, terrasser i øvre etasjer eller standard treterrasser kan tåle belastningen til et fylt basseng. Standard boligbalkonger er vanligvis bygget for enkel gangtrafikk og lette utemøbler (designbelastninger rundt 1,5 til 2,5 kN/m²). Å fylle et basseng på en uklassifisert balkong eller dekk risikerer strukturell feil. Plasser alltid bassenget på solid, bakkenivå eller betongplater, eller kontakt en kvalifisert konstruksjonsingeniør før du plasserer det på en forhøyet overflate.

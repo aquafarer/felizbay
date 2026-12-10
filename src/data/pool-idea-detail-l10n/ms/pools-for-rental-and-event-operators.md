@@ -9,7 +9,7 @@ Syarikat penyewaan peralatan acara, pengeluar festival dan agensi pemasaran yang
 
 [drop-stitch Kolam](/guides/what-is-a-drop-stitch-inflatable-pool/) mengembang menjadi struktur keras berdinding lurus pada tekanan operasi berkadar 4–6 PSI dan masih dilipat menjadi pakej mesra trak kotak:
 
-- **Gunakan dan mogok pantas.** Pam elektrik 1000W yang disertakan mengembang badan dalam 5–15 minutes; penggunaan penuh termasuk kedudukan biasanya 15–30 minutes (masa pengisian bergantung pada saiz kolam dan bekalan air). Teardown membalikkannya — longkang melalui injap aliran tinggi, kempis, lipat, beban.
+- **Gunakan dan mogok pantas.** Pam elektrik 1000W yang disertakan mengembang badan dalam 5–15 minit; penggunaan penuh termasuk kedudukan biasanya 15–30 minit (masa pengisian bergantung pada saiz kolam dan bekalan air). Teardown membalikkannya — longkang melalui injap aliran tinggi, kempis, lipat, beban.
 - **Cekap kontena.** Kolam kempis dihantar dan disimpan pada sebahagian kecil daripada volum melambungnya, jadi armada bercampur muat dalam ruang gudang dan trak yang sederhana.
 - **Pemandangan yang bersih.** Dinding lurus, bahagian luar yang neutral dan tiada gambar pembingkaian luaran yang baik untuk pengaktifan jenama dan latar belakang perayaan — dan terima grafik bungkus penuh dalam konfigurasi OEM.
 

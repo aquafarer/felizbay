@@ -52,4 +52,4 @@ Ei ole kunagi vaja ämbrisse panustada:
 
 ## 6. Muutke aed tagasipaigaks
 
-Seadistamine on ühe inimese 15–30 minute töö koos kaasasoleva elektripumbaga ([seadistusjuhend](/guides/inflatable-pool-setup/)) – täitke hooajal täis, leotage iga päev, seejärel keerake talveks kokku. Sirvige [poodi](/products/) ülaltoodud suurusi või laske rakendusel [Find Your Pool](/find-your-pool/) kitsendada valikut kolme küsimusega.
+Seadistamine on ühe inimese 15–30 minutit töö koos kaasasoleva elektripumbaga ([seadistusjuhend](/guides/inflatable-pool-setup/)) – täitke hooajal täis, leotage iga päev, seejärel keerake talveks kokku. Sirvige [poodi](/products/) ülaltoodud suurusi või laske rakendusel [Find Your Pool](/find-your-pool/) kitsendada valikut kolme küsimusega.

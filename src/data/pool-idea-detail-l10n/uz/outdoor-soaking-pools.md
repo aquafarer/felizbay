@@ -60,7 +60,7 @@ Hovuzlar odatda an'anaviy doimiy issiq vannalar yoki beton suvli hovuzlarga qara
 Shaxsiy ho'llangan basseyningizni kristalli tiniq saqlash uchun tartibni bajarishda minimal vaqt kerak bo'ladi:
 
 1. **Foydalanishdan keyin darhol yoping:** Haroratni ushlab turish, bug'lanishni to'xtatish va shamoldan chang yoki barglar tushmasligi uchun har doim namlangandan so'ng darhol o'rnatilgan termoreflektor qopqoqni mahkamlang.
-2. **Taymerda filtrlash:** Suv tiniqligini ta’minlash uchun kartrij filtr nasosini har kuni 2 dan 4 hours gacha bo‘lgan taymerga uyingizga mos keladigan vaqtga sozlang.
+2. **Taymerda filtrlash:** Suv tiniqligini ta’minlash uchun kartrij filtr nasosini har kuni 2 dan 4 soat gacha bo‘lgan taymerga uyingizga mos keladigan vaqtga sozlang.
 3. **Yumshoq sanitarizatsiya:** Suvni minimal kimyoviy hid bilan toza saqlash uchun yumshoq xlor yoki bromli spa tabletkalari bilan suzuvchi planshetli dispenserdan foydalaning.
 
 Felizbay ochiq suv havzasi bilan hovlingizga hashamat, osoyishtalik va minimalist nafislikni olib keling — butun yoz davomida shaxsiy uyingizdan qochish.

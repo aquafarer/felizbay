@@ -15,7 +15,7 @@ Felizbay SPA bak mandi menambahkan dua fitur yang benar-benar dibutuhkan untuk b
 
 Poin pertama yang jujur: **isolasi memperlambat perubahan suhu, bukan menciptakannya.** Untuk mempertahankan suhu yang turun (kira-kira 4–10 °C / 39–50 °F) di lingkungan hangat, Anda memerlukan salah satu dari dua pendekatan:
 
-- **Berbahan dasar es:** tambahkan es dalam kantong dan ganti saat sudah meleleh. Sederhana dan tanpa peralatan, namun memerlukan penggantian air secara disiplin setiap 3–7 days karena tidak ada rangkaian pembersih yang berjalan.
+- **Berbahan dasar es:** tambahkan es dalam kantong dan ganti saat sudah meleleh. Sederhana dan tanpa peralatan, namun memerlukan penggantian air secara disiplin setiap 3–7 hari karena tidak ada rangkaian pembersih yang berjalan.
 - **Pendinginan aktif:** pasangkan bak mandi dengan pendingin air eksternal melalui port sirkulasi standar. Konfirmasikan kompatibilitas port dengan vendor chiller Anda sebelum membeli — lihat spesifikasinya di [toko](/products/).
 
 Penutup yang terpasang dan berinsulasi tidak dapat dinegosiasikan untuk kedua rute: penutup ini mengunci suhu, menghalangi puing-puing, menghemat penggunaan energi, dan menjauhkan anak-anak dan hewan peliharaan dari wadah air tanpa pengawasan.
@@ -37,7 +37,7 @@ Pencelupan pengguna tunggal setiap hari memiliki tingkat kontaminasi yang rendah
 
 - **Balas dan tutupi setelah setiap sesi.** Penutup adalah alat kebersihan utama Anda.
 - **Untuk pengaturan yang didinginkan dan disaring:** jalankan sistem sirkulasi dan pembersih sesuai panduan vendor peralatan, dan uji air secara teratur.
-- **Untuk penyiapan berbahan dasar es:** tiriskan dan isi ulang dalam 3–7 day siklus bergantung pada penggunaan dan suhu sekitar — volume kecil dapat mempercepat proses ini dengan katup pembuangan yang kompatibel dengan selang.
+- **Untuk penyiapan berbahan dasar es:** tiriskan dan isi ulang dalam 3–7 hari siklus bergantung pada penggunaan dan suhu sekitar — volume kecil dapat mempercepat proses ini dengan katup pembuangan yang kompatibel dengan selang.
 - **Bilas sebelum masuk** saat Anda baru saja selesai berolahraga; keringat adalah beban organik utama.
 
 ## 5. Penafian Kesehatan & Keselamatan
@@ -45,7 +45,7 @@ Pencelupan pengguna tunggal setiap hari memiliki tingkat kontaminasi yang rendah
 > **Baca sebelum memulai rutinitas perendaman dingin.**
 
 - **Konsultasikan dengan dokter terlebih dahulu** jika Anda memiliki tekanan darah tinggi, penyakit jantung, masalah peredaran darah, sedang hamil, atau mengonsumsi obat yang memengaruhi sirkulasi atau menyebabkan kantuk. Perendaman dalam air dingin memberikan tekanan fisiologis yang nyata pada sistem kardiovaskular.
-- **Jangan pernah terjun sendirian atau saat ada gangguan.** Minta seseorang berada dalam jangkauan pendengaran, pertahankan sesi singkat pada awalnya (sekitar 2–5 minutes), dan segera keluar jika Anda merasa pusing atau tidak sehat.
+- **Jangan pernah terjun sendirian atau saat ada gangguan.** Minta seseorang berada dalam jangkauan pendengaran, pertahankan sesi singkat pada awalnya (sekitar 2–5 menit), dan segera keluar jika Anda merasa pusing atau tidak sehat.
 - **Bukan alat kesehatan.** Felizbay bak adalah wadah air. Obat-obatan tersebut tidak dijual untuk mendiagnosis, mengobati, menyembuhkan, atau mencegah kondisi apa pun, dan tidak ada jaminan hasil kesehatan.
 - **Awasi kapal.** Bak mandi yang diisi dengan suhu berapa pun dapat menimbulkan bahaya tenggelam bagi anak-anak — jaga agar tetap tertutup dan tidak dapat diakses saat tidak digunakan.
 

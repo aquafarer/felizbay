@@ -44,6 +44,6 @@ Ev heyvanlarının tükləri əsl baxım hekayəsidir:
 
 ## 5. Mövsümün uzadılması
 
-Hovuz daxil olan elektrik nasosu ilə 5–15 minutes ərzində şişdiyi və bağçaya uyğun gələn klapan vasitəsilə boşaldıldığı üçün bir çox ev heyvanı sahibləri sadə bir ritm işlədirlər: isti aylar üçün şişirdin, hər həftə yağlayın və doldurun, sonra hava dəyişdikcə qurudun, qurudun və anbara qatlayın. [Quraşdırma təlimatı](/guides/inflatable-pool-setup/) və [xidmət təlimatı](/guides/inflatable-pool-maintenance/) mexanikanı əhatə edir.
+Hovuz daxil olan elektrik nasosu ilə 5–15 dəqiqə ərzində şişdiyi və bağçaya uyğun gələn klapan vasitəsilə boşaldıldığı üçün bir çox ev heyvanı sahibləri sadə bir ritm işlədirlər: isti aylar üçün şişirdin, hər həftə yağlayın və doldurun, sonra hava dəyişdikcə qurudun, qurudun və anbara qatlayın. [Quraşdırma təlimatı](/guides/inflatable-pool-setup/) və [xidmət təlimatı](/guides/inflatable-pool-maintenance/) mexanikanı əhatə edir.
 
 İtinizə yay yeniləməsi verin — [mağazaya](/products/) baxın və ya çeşidi daraltmaq üçün [Hovuzunuzu Tapın](/find-your-pool/) istifadə edin.

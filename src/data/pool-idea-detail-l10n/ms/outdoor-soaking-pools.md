@@ -60,7 +60,7 @@ Kolam rendaman biasanya lebih menjimatkan kos dan penyelenggaraan yang lebih ren
 Memastikan kolam rendaman peribadi anda jernih memerlukan masa yang minimum apabila mengikuti rutin:
 
 1. **Tutup serta-merta selepas digunakan:** Sentiasa selamatkan penutup termo-reflektif yang dipasang sejurus selepas direndam untuk mengunci suhu, memotong penyejatan dan mengelakkan habuk atau daun bawaan angin.
-2. **Penapisan pada pemasa:** Tetapkan pam penapis kartrij anda pada pemasa selama 2 hingga 4 hours setiap hari pada masa yang sesuai dengan isi rumah anda untuk mengekalkan kejernihan air.
+2. **Penapisan pada pemasa:** Tetapkan pam penapis kartrij anda pada pemasa selama 2 hingga 4 jam setiap hari pada masa yang sesuai dengan isi rumah anda untuk mengekalkan kejernihan air.
 3. **Pembersihan lembut:** Gunakan dispenser tablet terapung dengan klorin lembut atau tablet spa bromin untuk memastikan air bersih dengan bau kimia yang minimum.
 
 Bawa kemewahan, ketenangan dan keanggunan minimalis ke ruang belakang rumah anda dengan Felizbay kolam renang luar — percutian rumah peribadi anda sepanjang musim panas.

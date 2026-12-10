@@ -9,7 +9,7 @@ Rendezvényfelszerelés-kölcsönző cégek, fesztiválproducerek és élményma
 
 A [drop-stitch medence](/guides/what-is-a-drop-stitch-inflatable-pool/) 4–6 PSI névleges üzemi nyomás mellett kemény, egyenes falú szerkezetté fújódik fel, és továbbra is dobozos teherautó-barát csomaggá válik:
 
-- **Gyors telepítés és ütés.** A mellékelt 1000 W-os elektromos szivattyú 5–{0}} alatt fújja fel a hajótestet; a teljes telepítés, beleértve a pozicionálást is, általában 15–30 minutes (a feltöltési idő a medence méretétől és a vízellátástól függ). A Teardown megfordítja – engedje le a nagy átfolyású szelepet, engedje le, hajtsa össze, töltse be.
+- **Gyors telepítés és ütés.** A mellékelt 1000 W-os elektromos szivattyú 5–{0}} alatt fújja fel a hajótestet; a teljes telepítés, beleértve a pozicionálást is, általában 15–30 perc (a feltöltési idő a medence méretétől és a vízellátástól függ). A Teardown megfordítja – engedje le a nagy átfolyású szelepet, engedje le, hajtsa össze, töltse be.
 - **Konténer-hatékony.** A leeresztett medencék felfújt térfogatuk kis töredékét szállítják és tárolják, így a vegyes flotta elfér szerény raktár- és teherautótérben.
 - **Tiszta rálátás.** Egyenes falak, semleges külső és külső keretezés nélküli fénykép alkalmas márkaaktiválásokhoz és fesztiválok hátteréhez – és teljes körű grafikát fogad el OEM konfigurációkban.
 

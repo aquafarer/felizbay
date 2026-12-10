@@ -38,7 +38,7 @@ Naš [vodič za održavanje](/guides/inflatable-pool-maintenance/) pokriva cijel
 
 ## 4. Postavljanje, putovanje i pohrana
 
-- **Postavljanje:** uključena električna pumpa od 1000 W napuhava kruti trup za 5–15 minutes; pozicioniranje i postavljanje je obično 15–30 minutes, a punjenje traje duže ovisno o veličini bazena i opskrbi vodom. Pogledajte [vodič za postavljanje](/guides/inflatable-pool-setup/).
+- **Postavljanje:** uključena električna pumpa od 1000 W napuhava kruti trup za 5–15 minuta; pozicioniranje i postavljanje je obično 15–30 minuta, a punjenje traje duže ovisno o veličini bazena i opskrbi vodom. Pogledajte [vodič za postavljanje](/guides/inflatable-pool-setup/).
 - **Vikend ritam:** napuhajte jednom tijekom sezone i držite ga pokrivenim između namakanja ili napuhajte na zahtjev za doista povremeni ritual.
 - **Putovanja i izvan sezone:** ispuhnite, presavijte i spakirajte u torbu za pohranu — zapakirani otisak stane na policu u garaži ili veliki ormar, a terasa je ponovno u potpunosti vaša.
 

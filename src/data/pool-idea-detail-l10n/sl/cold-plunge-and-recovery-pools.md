@@ -15,7 +15,7 @@ Felizbay SPA kadi dodajo dve funkciji, ki jih potapljanje dejansko potrebuje: **
 
 Najprej iskreno: **izolacija upočasnjuje temperaturne spremembe, ne ustvarja jih.** Za vzdrževanje nizkih temperatur (približno 4–10 °C / 39–50 °F) v toplih okoljih potrebujete enega od dveh pristopov:
 
-- **Na osnovi ledu:** dodajte led v vrečkah in ga zamenjajte, ko se stopi. Enostavno in brez opreme, vendar zahteva disciplinirano menjavo vode vsake 3–7 days, saj ni zanke za razkuževanje.
+- **Na osnovi ledu:** dodajte led v vrečkah in ga zamenjajte, ko se stopi. Enostavno in brez opreme, vendar zahteva disciplinirano menjavo vode vsake 3–7 dni, saj ni zanke za razkuževanje.
 - **Aktivno hlajenje:** združite kad z zunanjim hladilnikom vode prek standardnih obtočnih vrat. Pred nakupom potrdite združljivost vrat pri prodajalcu vašega hladilnika – glejte specifikacije v [trgovini](/products/).
 
 Za nameščeno, izolirano prevleko se ni mogoče pogajati za nobeno pot: zadržuje temperaturo, blokira smeti, zmanjšuje porabo energije in preprečuje otrokom in hišnim ljubljenčkom izven nenadzorovane vodne posode.
@@ -37,7 +37,7 @@ Dnevni potopi za enega uporabnika so nizko onesnaženi, vendar majhne količine 
 
 - **Po vsaki seji posnemite in pokrijte.** Prevleka je vaš glavni higienski pripomoček.
 - **Za ohlajene, filtrirane nastavitve:** zaženite sistem kroženja in razkuževanja po navodilih prodajalca opreme in redno testirajte vodo.
-- **Za naprave, ki temeljijo na ledu:** izpraznite in ponovno napolnite v ciklu 3–7 day, odvisno od uporabe in temperature okolja – majhne količine omogočajo to hitro z odtočnim ventilom, združljivim s cevjo.
+- **Za naprave, ki temeljijo na ledu:** izpraznite in ponovno napolnite v ciklu 3–7 dni, odvisno od uporabe in temperature okolja – majhne količine omogočajo to hitro z odtočnim ventilom, združljivim s cevjo.
 - **Sperite pred vstopom**, ko prihajate naravnost z vadbe; znoj je glavna organska obremenitev.
 
 ## 5. Zavrnitve odgovornosti glede zdravja in varnosti
@@ -45,7 +45,7 @@ Dnevni potopi za enega uporabnika so nizko onesnaženi, vendar majhne količine 
 > **Preberite pred začetkom rutine potapljanja v hladno vodo.**
 
 - **Najprej se posvetujte z zdravnikom**, če imate visok krvni tlak, težave s srcem, težave s krvnim obtokom, ste noseči ali jemljete zdravila, ki vplivajo na krvni obtok ali povzročajo zaspanost. Hladna potopitev povzroča pravi fiziološki stres za srčno-žilni sistem.
-- **Nikoli se ne potapljajte sami ali v prizadetem stanju.** Naj vas nekdo sliši, sprva naj bodo seje kratke (približno 2–5 minutes) in takoj izstopite, če se počutite omotični ali se slabo počutite.
+- **Nikoli se ne potapljajte sami ali v prizadetem stanju.** Naj vas nekdo sliši, sprva naj bodo seje kratke (približno 2–5 minuti) in takoj izstopite, če se počutite omotični ali se slabo počutite.
 - **Ni medicinski pripomoček.** Felizbay kadi so posode za vodo. Ne prodajajo se za diagnosticiranje, zdravljenje, ozdravitev ali preprečevanje kakršnega koli stanja in noben zdravstveni izid ni zagotovljen.
 - **Nadzirajte plovilo.** Napolnjena kad katere koli temperature je nevarnost utopitve za otroke – naj bo pokrita in nedostopna, ko je ne uporabljate.
 

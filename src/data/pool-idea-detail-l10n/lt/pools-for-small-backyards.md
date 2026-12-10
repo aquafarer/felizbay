@@ -37,10 +37,10 @@ Mažas nuolydis gali sukelti didelių problemų užpildytame baseine.
 
 Vanduo yra labai sunkus, todėl saugumui labai svarbu apskaičiuoti bendrą svorį, ypač statant ant medinių denių ar asfaltuotų terasų.
 
-**Svorio lygtis:** 1 liter vandens = 1 kilogramas (1 galonas ≈ 8,34 svaro)
+**Svorio lygtis:** 1 litras vandens = 1 kilogramas (1 galonas ≈ 8,34 svaro)
 
 - **Skaičiavimo pavyzdys:**
-  - Kompaktiškas baseinas, kuriame telpa 1,500 liters (396 galonai) vandens, vien vandenyje sveria **1,500 kg (3 300 svarų)**, pridėjus baseino ir keleivių svorį.
+  - Kompaktiškas baseinas, kuriame telpa 1,500 litrai (396 galonai) vandens, vien vandenyje sveria **1,500 kg (3 300 svarų)**, pridėjus baseino ir keleivių svorį.
   - Taip paskirstoma maždaug 400–700 kg/m² (80–140 svarų/ft²) apkrova.
 
 > **Įspėjimas dėl kritinio svorio ir vietos:** niekada nemanykite, kad pakelti balkonai, viršutinių aukštų terasos ar standartiniai gyvenamieji mediniai deniai gali išlaikyti užpildyto baseino apkrovą. Standartiniai gyvenamieji balkonai paprastai statomi paprastam pėsčiųjų eismui ir lengviems lauko baldams (projektinės apkrovos nuo 1,5 iki 2,5 kN/m²). Užpildžius baseiną neįvertintame balkone arba denyje, kyla pavojus, kad konstrukciniai gedimai. Visada pastatykite baseiną ant kieto, žemėje esančio dirvožemio ar betoninių plokščių arba pasitarkite su kvalifikuotu statybos inžinieriumi prieš statydami jį ant bet kokio pakelto paviršiaus.

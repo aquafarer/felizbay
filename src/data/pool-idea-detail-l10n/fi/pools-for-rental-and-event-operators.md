@@ -9,7 +9,7 @@ Tapahtumavälinevuokraamot, festivaalituottajat ja elämykselliset markkinointit
 
 [drop-stitch allas](/guides/what-is-a-drop-stitch-inflatable-pool/) täyttyy kovaksi, suoraseinämäiseksi rakenteeksi nimelliskäyttöpaineella 4–6 PSI ja taittuu silti laatikkoautoille sopivaksi paketiksi:
 
-- **Nopea käyttöönotto ja iskeminen.** Mukana toimitettu 1000 W:n sähköpumppu täyttää rungon 5–15 minutes; täysi käyttöönotto, mukaan lukien paikannus, on tyypillisesti 15–30 minutes (täyttöaika riippuu altaan koosta ja vesihuollosta). Teardown kääntää sen – tyhjennä korkeavirtausventtiilin läpi, tyhjennä, taita, lataa.
+- **Nopea käyttöönotto ja iskeminen.** Mukana toimitettu 1000 W:n sähköpumppu täyttää rungon 5–15 minuuttia; täysi käyttöönotto, mukaan lukien paikannus, on tyypillisesti 15–30 minuuttia (täyttöaika riippuu altaan koosta ja vesihuollosta). Teardown kääntää sen – tyhjennä korkeavirtausventtiilin läpi, tyhjennä, taita, lataa.
 - **Konttitehokas.** Tyhjennetyt altaat toimitetaan ja säilytetään pienellä osalla täytetystä tilavuudestaan, joten sekalainen laivasto mahtuu vaatimattomaan varasto- ja kuorma-autotilaan.
 - **Puhdat näkymät.** Suorat seinät, neutraali ulkoasu ja ilman ulkoista kehystystä sopivat brändiaktivointiin ja festivaalien taustakuviin – ja hyväksy kattavat grafiikat OEM-kokoonpanoissa.
 

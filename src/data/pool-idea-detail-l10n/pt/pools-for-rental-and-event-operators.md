@@ -9,7 +9,7 @@ Empresas de aluguel de equipamentos para eventos, produtores de festivais e agê
 
 Uma [drop-stitch piscina](/guides/what-is-a-drop-stitch-inflatable-pool/) infla até formar uma estrutura rígida e de paredes retas com sua pressão operacional nominal de 4–6 PSI e ainda se dobra em um pacote adequado para caminhão baú:
 
-- **Implantação e ataque rápidos.** A bomba elétrica de 1000 W incluída infla o casco em 5–15 minutes; a implantação completa, incluindo o posicionamento, normalmente é de 15–30 minutes (o tempo de enchimento depende do tamanho da piscina e do abastecimento de água). A desmontagem inverte – drene através da válvula de alto fluxo, esvazie, dobre, carregue.
+- **Implantação e ataque rápidos.** A bomba elétrica de 1000 W incluída infla o casco em 5–15 minutos; a implantação completa, incluindo o posicionamento, normalmente é de 15–30 minutos (o tempo de enchimento depende do tamanho da piscina e do abastecimento de água). A desmontagem inverte – drene através da válvula de alto fluxo, esvazie, dobre, carregue.
 - **Eficiência em contêineres.** Piscinas vazias são enviadas e armazenadas em uma pequena fração de seu volume inflado, portanto, uma frota mista cabe em armazéns e caminhões modestos.
 - **Linhas de visão limpas.** Paredes retas, exterior neutro e sem enquadramento externo servem para fotografias de ativações de marca e cenários de festivais, além de aceitar gráficos completos em OEM configurações.
 

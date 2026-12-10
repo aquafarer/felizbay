@@ -19,7 +19,7 @@ steps2_process:
     - title: 'Trinn 3: Motta ditt tilbud'
       description: >-
         Du mottar et detaljert tilbud som inkluderer enhetspriser, leveringstid, betalingsbetingelser og
-        fraktalternativer. Vanligvis innenfor 48 hours.
+        fraktalternativer. Vanligvis innenfor 48 timer.
       icon: tabler:currency-dollar
     - title: 'Trinn 4: Bestilling og levering'
       description: Etter tilbudsaksept ordner vi produksjon og frakt. Regelmessige oppdateringer gjennom hele prosessen.
@@ -42,7 +42,7 @@ content_form:
       placeholder: f.eks. 4 m x 2.5 m x 1.2 m, eller diameter 3 m
     - name: Mengde
       type: text
-      placeholder: f.eks. 50 units
+      placeholder: f.eks. 50 enheter
     - name: Målmarked
       type: text
       placeholder: f.eks. Europa, Nord-Amerika, Midtøsten
@@ -67,7 +67,7 @@ content_form:
       placeholder: f.eks. tilpassede farger, merkevarebygging/logo, emballasje, spesialbeslag
     - name: Tidslinje
       type: text
-      placeholder: f.eks. levering innen 90 days
+      placeholder: f.eks. levering innen 90 dager
     - name: Ytterligere krav
       type: textarea
       placeholder: Beskriv søknaden din, tekniske spesifikasjoner eller spesielle krav
@@ -85,16 +85,16 @@ content_rfq_types:
     - title: Rask forespørsel
       description: >-
         5-6 felt, 30 sekunder. For innledende kontakt, generelle spørsmål eller tilgjengelighet av bassenget. Vi svarer
-        innen 24 hours.
+        innen 24 timer.
       icon: tabler:bolt
     - title: Standard tilbudsforespørsel
       description: >-
-        8-10 felt, 2 mnutter. For spesifikke pooltilbud med modellvalg, mengde og leveringskrav. Detaljert tilbud innen
-        48 hours.
+        8-10 felt, 2 minutter. For spesifikke pooltilbud med modellvalg, mengde og leveringskrav. Detaljert tilbud innen
+        48 timer.
       icon: tabler:file-text
     - title: Prosjekt RFQ
       description: >-
-        10-14 felt, 5 mnutter. For ferieanleggsflåter, glampingprosjekter, detaljhandelsprogrammer eller
+        10-14 felt, 5 minutter. For ferieanleggsflåter, glampingprosjekter, detaljhandelsprogrammer eller
         OEM/ODM-produksjon som krever tilpasset konfigurasjon. Dedikert prosjektleder tildelt.
       icon: tabler:clipboard-list
 form_quick:
@@ -178,7 +178,7 @@ form_standard:
       label: Estimert mengde
       type: text
       required: true
-      placeholder: f.eks. 10-20 units
+      placeholder: f.eks. 10-20 enheter
     - name: targetMarket
       label: Målmarked / region
       type: text
@@ -189,9 +189,9 @@ form_standard:
       type: select
       required: true
       options:
-        - Innen 30 days
-        - 30-60 days
-        - 60-90 days
+        - Innen 30 dager
+        - 30-60 dager
+        - 60-90 dager
         - Planlegging fremover (90+ dager)
         - Bare undersøker
     - name: message
@@ -249,7 +249,7 @@ form_project:
       label: Mengdeutvalg
       type: text
       required: true
-      placeholder: f.eks. 20-50 units over 12 mmåneder
+      placeholder: f.eks. 20-50 enheter over 12 måneder
     - name: customRequirements
       label: Tilpasset konfigurasjonsbehov
       type: textarea
@@ -274,9 +274,9 @@ form_project:
       type: select
       required: true
       options:
-        - Haster (innen 30 days)
-        - Standard (30-60 days)
-        - Planlagt (60-90 days)
+        - Haster (innen 30 dager)
+        - Standard (30-60 dager)
+        - Planlagt (60-90 dager)
         - Fremtidig planlegging (90+ dager)
     - name: message
       label: Prosjektdetaljer og krav
@@ -285,7 +285,7 @@ form_project:
       placeholder: Beskriv prosjektet ditt og eventuelle spesifikke krav...
 cta:
   title: Foretrekker du å diskutere på e-post?
-  subtitle: Send forespørselen din direkte til teamet vårt på info@felizbay.com, så svarer vi innen 24 hours.
+  subtitle: Send forespørselen din direkte til teamet vårt på info@felizbay.com, så svarer vi innen 24 timer.
   actions:
     - variant: primary
       text: Send oss ​​en e-post direkte

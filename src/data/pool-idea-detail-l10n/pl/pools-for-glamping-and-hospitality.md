@@ -49,7 +49,7 @@ Jedną z największych zalet basenów drop-stitch dla eko-ośrodków wypoczynkow
 Instaluj baseny na sezonowych drewnianych tarasach, ubitych podkładkach żwirowych lub tymczasowych płytkach gruntowych, nie uszkadzając chronionych krajobrazów ani nie zmieniając konturów terenu.
 
 - **Szybkie wdrożenie i przechowywanie poza sezonem:**
-  - **Konfiguracja:** Napompuj poniżej 10 minutes przy użyciu wysokociśnieniowych komercyjnych pomp elektrycznych.
+  - **Konfiguracja:** Napompuj poniżej 10 minut przy użyciu wysokociśnieniowych komercyjnych pomp elektrycznych.
   - **Zimowanie:** Pod koniec sezonu całkowicie opróżnij basen, wypuść powietrze i złóż go w kompaktową torbę do przechowywania, aby chronić sprzęt podczas surowych zimowych miesięcy.
 
 ## 5. Zgodność handlowa, lokalne przepisy i bezpieczeństwo

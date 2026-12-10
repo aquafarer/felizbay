@@ -34,7 +34,7 @@ At dumpe flere hundrede liter mod et fælles hegn er, hvordan naboer bliver fjen
 
 - **Brug afløbsventilen, ikke en væltning.** Den slangekompatible ventil frigiver vand i et kontrolleret flow, som du kan lede.
 - **Ret vand til godkendte steder** - et stormafløb, en oprensning eller fordelt på dine egne havebede.
-- **Stop kemisk behandling 48–72 hours før et dræn**, hvis vandet er på vej mod planteområder.
+- **Stop kemisk behandling 48–72 timer før et dræn**, hvis vandet er på vej mod planteområder.
 - **Dræn gradvist** hvis din have dræner langsomt; grubler mod fælles vægge forårsager skader og stridigheder.
 
 ## 5. Regler for privatliv, støj og HOA
@@ -46,6 +46,6 @@ At dumpe flere hundrede liter mod et fælles hegn er, hvordan naboer bliver fjen
 
 ## 6. Den kompakte værftsrutine
 
-Små mængder er en fordel: hurtigere påfyldninger, billigere kemikalier, hurtigere afløb. En ugentlig skimmingsrytme, et tablettjek og en filterpumpekørsel holder vandet friskt på få minutter om dagen – [vedligeholdelsesvejledningen](/guides/inflatable-pool-maintenance/) har den fulde rutine, og [opsætningsvejledningen](/guides/inflatable-pool-setup/) gennemgår 15–30 minute installationen med den medfølgende elektriske pumpe.
+Små mængder er en fordel: hurtigere påfyldninger, billigere kemikalier, hurtigere afløb. En ugentlig skimmingsrytme, et tablettjek og en filterpumpekørsel holder vandet friskt på få minutter om dagen – [vedligeholdelsesvejledningen](/guides/inflatable-pool-maintenance/) har den fulde rutine, og [opsætningsvejledningen](/guides/inflatable-pool-setup/) gennemgår 15–30 minutter installationen med den medfølgende elektriske pumpe.
 
 Se, hvor lidt plads en rigtig pool har brug for – gennemse [butikken](/products/) eller svar på tre spørgsmål i [Find din pool](/find-your-pool/).

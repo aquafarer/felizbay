@@ -19,7 +19,7 @@ Qısa müddətli kirayələrdə, 11:00-da yoxlanış və 15:00-da yoxlanış ara
   - Bir neçə gün ərzində su saxlayarkən hovuzu yüksək tutumlu qum filtri nasosu (1500+ GPH) və avtomatlaşdırılmış üzən xlorator və ya brominatorla təchiz edin.
   - Qonaq oyandıqda suyun təmizliyini təmin etmək üçün avtomatik nasos taymerlərini qonaqların qeyri-pik saatlarında (məsələn, gecə və ya səhər erkən) işləmək üçün planlaşdırın.
 
-### 3–4 hour dövriyyə, addım-addım
+### 3–4 saat dövriyyə, addım-addım
 
 Qalmaq arası təkrarlanan rejim dövriyyələri standart ev işləri pəncərəsində saxlayır:
 

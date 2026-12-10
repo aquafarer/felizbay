@@ -25,7 +25,7 @@ Die richtige Raumplanung ist der erste Schritt zu einem reibungslosen und angene
 Bei der Ausrichtung von Familienfeiern sind Gewichtskapazität und Wasservolumen entscheidende Faktoren:
 
 - **Kapazitätsrichtlinien:**
-  - **Kleine bis mittlere Familienpools (2–3 Personen):** Fasst ca. 1.000 bis 2,000 liters, perfekt für gemütliches Eltern-Kind-Spielen.
+  - **Kleine bis mittlere Familienpools (2–3 Personen):** Fasst ca. 1.000 bis 2,000 Liter, perfekt für gemütliches Eltern-Kind-Spielen.
   - **Geräumige Familienpools (4–6+ Personen oder Gruppen):** Fassungsvermögen: 3.000 bis 6.000+ Liter. Dank der strukturellen Steifigkeit des drop-stitch-Materials werden die Seitenwände auch bei voller Befüllung nicht durchhängen, knicken oder ausbeulen.
 
 - **Erfahrung für mehrere Personen:**
@@ -37,7 +37,7 @@ Vergessen Sie kostspielige Gartenausgrabungen oder komplexe Bauarbeiten. Mit Fel
 
 1. **Räumen Sie den Boden:** Fegen und inspizieren Sie den Bereich gründlich und entfernen Sie dabei alle Rückstände und scharfen Gegenstände.
 2. **Legen Sie die Bodenplane aus:** Falten Sie die schützende Bodenplane aus und legen Sie den Poolkörper flach darüber.
-3. **Schnelles Aufpumpen:** Schließen Sie die mitgelieferte Hochdruck-Elektropumpe an, um die Wände und den Boden aufzublasen. In nur 5 bis 10 minutes bläst sich der Pool zu einem starren Standard mit harten Seiten auf.
+3. **Schnelles Aufpumpen:** Schließen Sie die mitgelieferte Hochdruck-Elektropumpe an, um die Wände und den Boden aufzublasen. In nur 5 bis 10 Minuten bläst sich der Pool zu einem starren Standard mit harten Seiten auf.
 4. **Mit Wasser füllen:** Stellen Sie sicher, dass alle Aufblasventile und Ablasskappen sicher geschlossen sind, und beginnen Sie dann mit dem Befüllen. Glätten Sie vorsichtig alle Bodenfalten, während sich der Pool füllt.
 
 ## 4. Entwässerung und tägliche Wartung

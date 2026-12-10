@@ -29,7 +29,7 @@ Pentru exerciții în picioare, favorizați adâncimea apei de 1,0–{0}}; așez
 
 Transpirația, crema de protecție solară și praful exterior cresc rapid încărcătura organică:
 
-- **Filtrați zilnic.** Un cartuș sau o pompă cu filtru de nisip pe porturile standard, 2–4 hours pe zi — mai mult după sesiunile grele.
+- **Filtrați zilnic.** Un cartuș sau o pompă cu filtru de nisip pe porturile standard, 2–4 ore pe zi — mai mult după sesiunile grele.
 - **Scream înainte de fiecare sesiune.** Treizeci de secunde cu o plasă țin resturile în zona de antrenament și în pompă.
 - **Păstrează constant dezinfectantul.** Un dozator plutitor cu tablete care se dizolvă lentă menține nivelurile; șocați după utilizare intensă și reîmprospătați volume mici atunci când claritatea scade.
 - **Acoperiți între sesiuni** pentru a păstra resturile și căldura afară.
@@ -46,4 +46,4 @@ Detaliile complete sunt în [ghidul de întreținere](/guides/inflatable-pool-ma
 
 ## 5. O vară a mișcării
 
-Deoarece configurarea durează o persoană 15–30 minutes cu pompa de 1000 W inclusă ([ghid de configurare](/guides/inflatable-pool-setup/)), multe gospodării păstrează o rutină simplă: umflați pentru sezon, desfășurați sesiuni de dimineață înainte ca ziua să se încălzească și scurgeți când se termină sezonul de mișcare. Răsfoiți în [magazin](/products/) scara de dimensiune completă sau răspundeți la trei întrebări în [Găsește-ți piscina](/find-your-pool/).
+Deoarece configurarea durează o persoană 15–30 minute cu pompa de 1000 W inclusă ([ghid de configurare](/guides/inflatable-pool-setup/)), multe gospodării păstrează o rutină simplă: umflați pentru sezon, desfășurați sesiuni de dimineață înainte ca ziua să se încălzească și scurgeți când se termină sezonul de mișcare. Răsfoiți în [magazin](/products/) scara de dimensiune completă sau răspundeți la trei întrebări în [Găsește-ți piscina](/find-your-pool/).

@@ -25,7 +25,7 @@ Správné územní plánování je prvním krokem k bezproblémovému a příjem
 Při pořádání rodinných setkání jsou zásadními faktory hmotnostní kapacita a objem vody:
 
 - **Pokyny ke kapacitě:**
-  - **Malé až střední rodinné bazény (2–3 osoby):** Pojme přibližně 1 000 až 2,000 liters, ideální pro útulnou hru rodičů a dětí.
+  - **Malé až střední rodinné bazény (2–3 osoby):** Pojme přibližně 1 000 až 2,000 litrů, ideální pro útulnou hru rodičů a dětí.
   - **Prostorné rodinné bazény (4–6+ osob nebo party):** Pojme 3 000 až 6 000+ litrů. Díky strukturální tuhosti materiálu drop-stitch se boční stěny nebudou prohýbat, vyboulit ani vyboulit, ani když jsou naplněny do posledního místa.
 
 - **Zkušenosti pro více lidí:**
@@ -37,7 +37,7 @@ Zapomeňte na nákladné výkopové práce nebo složité stavby. Přeměna vaš
 
 1. **Ukliďte zem:** Důkladně zameťte a prohlédněte oblast a odstraňte veškeré nečistoty nebo ostré předměty.
 2. **Položte zemní tkaninu:** Rozložte ochrannou zemní tkaninu a položte na ni tělo bazénu.
-3. **Rychlé nafouknutí:** Připojte dodané vysokotlaké elektrické čerpadlo k nafouknutí stěn a podlahy. Za pouhých 5 až 10 minutes se bazén nafoukne na pevný standard s pevnými stranami.
+3. **Rychlé nafouknutí:** Připojte dodané vysokotlaké elektrické čerpadlo k nafouknutí stěn a podlahy. Za pouhých 5 až 10 minut se bazén nafoukne na pevný standard s pevnými stranami.
 4. **Naplňte vodou:** Ujistěte se, že všechny nafukovací ventily a vypouštěcí uzávěry jsou bezpečně uzavřeny, a poté začněte plnit. Při napouštění bazénu jemně vyhlaďte všechny záhyby na dně.
 
 ## 4. Odvodnění a každodenní údržba

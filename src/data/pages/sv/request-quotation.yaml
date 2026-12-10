@@ -19,7 +19,7 @@ steps2_process:
     - title: 'Steg 3: Få din offert'
       description: >-
         Du får en detaljerad offert inklusive enhetspris, ledtid, betalningsvillkor och fraktalternativ. Vanligtvis inom
-        48 hours.
+        48 timmar.
       icon: tabler:currency-dollar
     - title: 'Steg 4: Beställning & leverans'
       description: Efter offertacceptans ordnar vi produktion och frakt. Regelbundna uppdateringar under hela processen.
@@ -42,7 +42,7 @@ content_form:
       placeholder: till exempel 4 m x 2.5 m x 1.2 m eller diameter 3 m
     - name: Kvantitet
       type: text
-      placeholder: till exempel 50 units
+      placeholder: till exempel 50 enheter
     - name: Målmarknad
       type: text
       placeholder: till exempel Europa, Nordamerika, Mellanöstern
@@ -67,7 +67,7 @@ content_form:
       placeholder: till exempel anpassade färger, varumärke/logotyp, förpackningar, specialbeslag
     - name: Tidslinje
       type: text
-      placeholder: till exempel leverans inom 90 days
+      placeholder: till exempel leverans inom 90 dagar
     - name: Ytterligare krav
       type: textarea
       placeholder: Beskriv din applikation, tekniska specifikationer eller några speciella krav
@@ -83,16 +83,16 @@ content_rfq_types:
   subtitle: Olika beställningar behöver olika detaljnivåer. Välj det formulär som matchar ditt köpstadium.
   items:
     - title: Snabb förfrågan
-      description: 5-6 fält, 30 sekunder. För första kontakt, allmänna frågor eller pooltillgänglighet. Vi svarar inom 24 hours.
+      description: 5-6 fält, 30 sekunder. För första kontakt, allmänna frågor eller pooltillgänglighet. Vi svarar inom 24 timmar.
       icon: tabler:bolt
     - title: Standardanbud
       description: >-
-        8-10 fält, 2 mnutter. För specifika poolofferter med modellval, kvantitet och leveranskrav. Detaljerad offert
-        inom 48 hours.
+        8-10 fält, 2 minuter. För specifika poolofferter med modellval, kvantitet och leveranskrav. Detaljerad offert
+        inom 48 timmar.
       icon: tabler:file-text
     - title: Projektanbud
       description: >-
-        10-14 fält, 5 mnutter. För resortflottor, glampingprojekt, detaljhandelsprogram eller OEM/ODM-tillverkning som
+        10-14 fält, 5 minuter. För resortflottor, glampingprojekt, detaljhandelsprogram eller OEM/ODM-tillverkning som
         kräver anpassad konfiguration. Dedikerad projektledare tilldelas.
       icon: tabler:clipboard-list
 form_quick:
@@ -176,7 +176,7 @@ form_standard:
       label: Beräknad kvantitet
       type: text
       required: true
-      placeholder: t.ex. 10-20 units
+      placeholder: t.ex. 10-20 enheter
     - name: targetMarket
       label: Målmarknad/region
       type: text
@@ -187,9 +187,9 @@ form_standard:
       type: select
       required: true
       options:
-        - Inom 30 days
-        - 30-60 days
-        - 60-90 days
+        - Inom 30 dagar
+        - 30-60 dagar
+        - 60-90 dagar
         - Planera framåt (90+ dagar)
         - Bara forskar
     - name: message
@@ -247,7 +247,7 @@ form_project:
       label: Kvantitetsintervall
       type: text
       required: true
-      placeholder: t.ex. 20-50 units över 12 mmånader
+      placeholder: t.ex. 20-50 enheter över 12 månader
     - name: customRequirements
       label: Anpassad konfigurationsbehov
       type: textarea
@@ -272,9 +272,9 @@ form_project:
       type: select
       required: true
       options:
-        - Brådskande (inom 30 days)
-        - Standard (30-60 days)
-        - Planerad (60-90 days)
+        - Brådskande (inom 30 dagar)
+        - Standard (30-60 dagar)
+        - Planerad (60-90 dagar)
         - Framtida planering (90+ dagar)
     - name: message
       label: Projektdetaljer och krav
@@ -283,7 +283,7 @@ form_project:
       placeholder: Beskriv ditt projekt och eventuella specifika krav...
 cta:
   title: Föredrar du att diskutera via e-post?
-  subtitle: Skicka din förfrågan direkt till vårt team på info@felizbay.com så svarar vi inom 24 hours.
+  subtitle: Skicka din förfrågan direkt till vårt team på info@felizbay.com så svarar vi inom 24 timmar.
   actions:
     - variant: primary
       text: Maila oss direkt

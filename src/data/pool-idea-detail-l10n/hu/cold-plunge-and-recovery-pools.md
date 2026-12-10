@@ -15,7 +15,7 @@ A Felizbay SPA kádak hozzáadják azt a két funkciót, amelyekre egy merülés
 
 Először is egy őszinte megjegyzés: **a szigetelés lassítja a hőmérséklet-változást, de nem hozza létre azt.** Ahhoz, hogy meleg környezetben tartsa a süllyedő hőmérsékletet (körülbelül 4–10 °C / 39–50 °F), kétféle megközelítésre van szükség:
 
-- **Jégalapú:** adjon hozzá zacskós jeget, és olvadáskor cserélje ki. Egyszerű és felszerelésmentes, de fegyelmezett vízcserét igényel 3–7 days-enként, mivel nincs fertőtlenítő kör.
+- **Jégalapú:** adjon hozzá zacskós jeget, és olvadáskor cserélje ki. Egyszerű és felszerelésmentes, de fegyelmezett vízcserét igényel 3–7 nap-enként, mivel nincs fertőtlenítő kör.
 - **Aktív hűtés:** párosítsa a kádat egy külső vízhűtővel a szabványos keringtető csatlakozókon keresztül. Vásárlás előtt erősítse meg a port kompatibilitását a hűtőkészülék szállítójával – tekintse meg a specifikációkat a [shop{0}} oldalon.
 
 A felszerelt, szigetelt burkolat nem alkuképes egyik útvonalon sem: rögzíti a hőmérsékletet, blokkolja a törmeléket, csökkenti az energiafelhasználást, és távol tartja a gyermekeket és a háziállatokat a felügyelet nélküli vízedénytől.
@@ -45,7 +45,7 @@ A napi egyfelhasználós merülések alacsony szennyeződést okoznak, de a kis 
 > **Olvassa el, mielőtt elkezdi a hideg merítési rutint.**
 
 - **Először forduljon orvoshoz**, ha magas vérnyomása, szívbetegsége, keringési problémája van, terhes, vagy olyan gyógyszert szed, amely befolyásolja a keringést vagy álmosságot okoz. A hideg merítés valódi fiziológiai stresszt okoz a szív- és érrendszerben.
-- **Soha ne ugorjon bele egyedül vagy károsodott állapotban.** Tartson valakit hallótávolságon belül, először tartsa röviden az üléseket (körülbelül 2–5 minutes), és azonnal lépjen ki, ha szédül vagy rosszul érzi magát.
+- **Soha ne ugorjon bele egyedül vagy károsodott állapotban.** Tartson valakit hallótávolságon belül, először tartsa röviden az üléseket (körülbelül 2–5 perc), és azonnal lépjen ki, ha szédül vagy rosszul érzi magát.
 - **Nem orvosi eszköz.** A Felizbay kádak vízedények. Nem árulják őket bármilyen állapot diagnosztizálására, kezelésére, gyógyítására vagy megelőzésére, és semmilyen egészségügyi eredmény nem garantált.
 - **Felügyelje az edényt.** Bármilyen hőmérsékletű feltöltött kád fulladásveszélyt jelent a gyermekek számára – használaton kívül tartsa lefedve és elérhetetlenül.
 

@@ -34,7 +34,7 @@ Vyhozením několika set litrů ke společnému plotu se ze sousedů stávají n
 
 - **Používejte vypouštěcí ventil, nikoli překlápěcí.** Ventil kompatibilní s hadicí uvolňuje vodu řízeným tokem, který můžete směrovat.
 - **Nasměrujte vodu na schválená místa** – dešťový odtok, čištění nebo distribuci na vaše vlastní zahradní záhony.
-- **Zastavte chemické čištění 48–72 hours před vypuštěním**, pokud voda směřuje do oblastí s výsadbou.
+- **Zastavte chemické čištění 48–72 hodin před vypuštěním**, pokud voda směřuje do oblastí s výsadbou.
 - **Vypouštějte postupně**, pokud váš dvůr odtéká pomalu; hloubání proti společným stěnám způsobuje škody a spory.
 
 ## 5. Pravidla ochrany soukromí, hluku a HOA
@@ -46,6 +46,6 @@ Vyhozením několika set litrů ke společnému plotu se ze sousedů stávají n
 
 ## 6. Rutina Compact-Yard
 
-Malé objemy jsou výhodou: rychlejší plnění, levnější chemikálie, rychlejší vypouštění. Týdenní rytmus sbírání, kontrola tabletu a chod filtračního čerpadla udrží vodu čerstvou během několika minut denně – [průvodce údržbou](/guides/inflatable-pool-maintenance/) obsahuje úplný postup a [průvodce nastavením](/guides/inflatable-pool-setup/) vás provede instalací 15–30 minute s přiloženou elektrickou pumpou.
+Malé objemy jsou výhodou: rychlejší plnění, levnější chemikálie, rychlejší vypouštění. Týdenní rytmus sbírání, kontrola tabletu a chod filtračního čerpadla udrží vodu čerstvou během několika minut denně – [průvodce údržbou](/guides/inflatable-pool-maintenance/) obsahuje úplný postup a [průvodce nastavením](/guides/inflatable-pool-setup/) vás provede instalací 15–30 minut s přiloženou elektrickou pumpou.
 
 Podívejte se, jak málo místa potřebuje skutečný bazén – projděte si [obchod](/products/) nebo odpovězte na tři otázky v [Najdi svůj bazén](/find-your-pool/).

@@ -15,7 +15,7 @@ Mengintegrasikan fitur air ke dalam kubah geodesik, tenda safari, rumah mungil, 
 Garis geometris yang bersih dan warna eksterior yang netral memungkinkan kolam Felizbay drop-stitch berintegrasi sempurna dengan dek kayu, paving batu, atau rumput alami tanpa terlihat seperti perangkat keras industri yang mengganggu.
 
 - **Izin spasial & integrasi penghiasan:**
-  - **Pod perendaman kompak:** Tapak berukuran 2.1 m × 1.6 m (SS211608) sangat pas di platform dek tamu pribadi, menawarkan tempat rendam pribadi eksklusif per unit.
+  - **Pod perendaman kompak:** Tapak berukuran 2.1 m × 1.6 m (SS211608) sangat pas di platform dek tamu pribadi, menawarkan tempat rendam pribadi eksklusif per buah.
   - **Kolam pertemuan umum:** Konfigurasi yang lebih besar (4.0 m hingga 5.0 m dan lebih tinggi) berfungsi sangat baik di hub lounge pusat, dekat bar luar ruangan, atau di samping perapian bersama.
   - **Persyaratan izin:** Pastikan dek anti-slip minimal 1,5 meter yang mengelilingi kolam untuk penempatan kursi panjang, arus tamu, dan akses pemeliharaan yang bijaksana.
 
@@ -49,7 +49,7 @@ Salah satu keuntungan terbesar dari drop-stitch kumpulan untuk resor ramah lingk
 Pasang kolam di dek kayu musiman, bantalan kerikil yang dipadatkan, atau ubin tanah sementara tanpa merusak lanskap yang dilindungi atau mengubah kontur medan.
 
 - **Penerapan cepat & penyimpanan di luar musim:**
-  - **Penyiapan:** Mengembang di bawah 10 minutes menggunakan pompa listrik komersial bertekanan tinggi.
+  - **Penyiapan:** Mengembang di bawah 10 menit menggunakan pompa listrik komersial bertekanan tinggi.
   - **Musim Dingin:** Di akhir musim pengoperasian, tiriskan sepenuhnya, kempiskan, dan lipat kolam ke dalam kantong penyimpanan kompak untuk melindungi peralatan selama bulan-bulan musim dingin yang sulit.
 
 ## 5. Kepatuhan Komersial, Peraturan & Keselamatan Setempat

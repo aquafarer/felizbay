@@ -15,7 +15,7 @@ Felizbay SPA vannām ir pievienotas divas funkcijas, kas patiesībā ir vajadzī
 
 Vispirms godīgi: **izolācija palēnina temperatūras izmaiņas, bet tās nerada.** Lai siltā vidē uzturētu zemu temperatūru (aptuveni 4–10 °C / 39–50 °F), ir nepieciešama viena no divām pieejām:
 
-- **Uz ledus bāzes:** pievienojiet ledus maisos un nomainiet, kad tas kūst. Vienkāršs un bez aprīkojuma, taču nepieciešama disciplinēta ūdens maiņa ik pēc 3–7 days, jo nedarbojas dezinfekcijas cilpa.
+- **Uz ledus bāzes:** pievienojiet ledus maisos un nomainiet, kad tas kūst. Vienkāršs un bez aprīkojuma, taču nepieciešama disciplinēta ūdens maiņa ik pēc 3–7 dienas, jo nedarbojas dezinfekcijas cilpa.
 - **Aktīvā dzesēšana:** savienojiet vannu pārī ar ārēju ūdens dzesētāju, izmantojot standarta cirkulācijas portus. Pirms iegādes pārbaudiet pieslēgvietas saderību ar dzesētāja pārdevēju — skatiet specifikācijas [veikalā](/products/).
 
 Uzstādīts, izolēts pārsegs nav apspriežams nevienā maršrutā: tas fiksē temperatūru, bloķē gruvešus, samazina enerģijas patēriņu un neļauj bērniem un mājdzīvniekiem nokļūt neuzraudzītā ūdens traukā.
@@ -37,7 +37,7 @@ Ikdienas ienirt vienam lietotājam ir zems piesārņojuma līmenis, taču neliel
 
 - **Pēc katras sesijas noslaukiet un pārklājiet.** Pārvalks ir jūsu galvenais higiēnas līdzeklis.
 - **Atdzesētiem, filtrētiem iestatījumiem:** palaidiet cirkulācijas un dezinfekcijas sistēmu saskaņā ar aprīkojuma pārdevēja norādījumiem un regulāri pārbaudiet ūdeni.
-- **Iestatījumiem, kuru pamatā ir ledus:** iztukšojiet un uzpildiet 3–7 day ciklu atkarībā no lietošanas un apkārtējās temperatūras — nelieli tilpumi to padara ātrāku, izmantojot ar šļūteni saderīgo iztukšošanas vārstu.
+- **Iestatījumiem, kuru pamatā ir ledus:** iztukšojiet un uzpildiet 3–7 dienas ciklu atkarībā no lietošanas un apkārtējās temperatūras — nelieli tilpumi to padara ātrāku, izmantojot ar šļūteni saderīgo iztukšošanas vārstu.
 - **Izskalojiet pirms ieiešanas**, kad ierodaties tieši no treniņa; sviedri ir galvenā organiskā slodze.
 
 ## 5. Veselības un drošības atruna
@@ -45,7 +45,7 @@ Ikdienas ienirt vienam lietotājam ir zems piesārņojuma līmenis, taču neliel
 > **Izlasiet pirms aukstās iegremdēšanas rutīnas sākšanas.**
 
 - **Vispirms konsultējieties ar ārstu**, ja Jums ir paaugstināts asinsspiediens, sirds slimība, asinsrites traucējumi, esat grūtniece vai lietojat zāles, kas ietekmē asinsriti vai izraisa miegainību. Aukstā iegremdēšana rada reālu fizioloģisku stresu sirds un asinsvadu sistēmai.
-- **Nekad nenirt vienatnē vai ar traucējumiem.** Nodrošiniet kādu personu dzirdes attālumā, seansa sākumā saīsiniet (apmēram 2–5 minutes) un nekavējoties izejiet, ja jūtaties reibonis vai slikta pašsajūta.
+- **Nekad nenirt vienatnē vai ar traucējumiem.** Nodrošiniet kādu personu dzirdes attālumā, seansa sākumā saīsiniet (apmēram 2–5 minūtes) un nekavējoties izejiet, ja jūtaties reibonis vai slikta pašsajūta.
 - **Nav medicīnas ierīce.** Felizbay kubli ir ūdens trauki. Tie netiek pārdoti, lai diagnosticētu, ārstētu, izārstētu vai novērstu jebkādu stāvokli, un netiek garantēts veselības rezultāts.
 - **Uzraugiet trauku.** Piepildīta jebkura temperatūras vanna bērniem var noslīkt — turiet to aizsegtu un nepieejamu, kad to neizmantojat.
 

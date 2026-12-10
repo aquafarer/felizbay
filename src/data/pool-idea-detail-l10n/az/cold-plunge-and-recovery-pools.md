@@ -15,7 +15,7 @@ Felizbay SPA çəlləklər suya dalmaq üçün həqiqətən ehtiyac duyduğu iki
 
 Əvvəlcə dürüst bir məqam: **izolyasiya temperaturun dəyişməsini ləngidir, onu yaratmır.** İsti mühitlərdə aşağı temperaturları (təxminən 4–10 °C / 39–50 °F) saxlamaq üçün iki yanaşmadan birinə ehtiyacınız var:
 
-- **Buz əsaslı:** torbalı buz əlavə edin və əridikcə dəyişdirin. Sadə və avadanlıqsız, lakin təmizləyici dövrə olmadığı üçün hər 3–7 days nizam-intizamlı su dəyişikliyi tələb olunur.
+- **Buz əsaslı:** torbalı buz əlavə edin və əridikcə dəyişdirin. Sadə və avadanlıqsız, lakin təmizləyici dövrə olmadığı üçün hər 3–7 gün nizam-intizamlı su dəyişikliyi tələb olunur.
 - **Aktiv soyutma:** standart dövriyyə portları vasitəsilə vannanı xarici su soyuducusu ilə birləşdirin. Satın almadan əvvəl soyuducu satıcınızla port uyğunluğunu təsdiqləyin — [mağazada](/products/) texniki xüsusiyyətlərə baxın.
 
 Quraşdırılmış, izolyasiya edilmiş örtük hər iki marşrut üçün müzakirə edilə bilməz: o, temperaturu bağlayır, zibilin qarşısını alır, enerji istehlakını azaldır və uşaqları və ev heyvanlarını nəzarətsiz su gəmisindən uzaqlaşdırır.
@@ -37,7 +37,7 @@ Gündəlik tək istifadəçi girişləri az çirklənir, lakin kiçik həcmlər 
 
 - **Hər seansdan sonra üzünüzü yağlayın və örtün.** Qapaq sizin əsas gigiyena alətinizdir.
 - **Soyudulmuş, süzülmüş qurğular üçün:** Avadanlıq satıcısının göstərişinə əsasən sirkulyasiya və dezinfeksiyaedici sistemi işlədin və suyu müntəzəm olaraq yoxlayın.
-- **Buz əsaslı quraşdırmalar üçün:** istifadədən və ətraf mühitin temperaturundan asılı olaraq 3–7 day dövrədə boşaltın və doldurun — kiçik həcmlər şlanqla uyğun gələn boşaltma klapan ilə bunu sürətləndirir.
+- **Buz əsaslı quraşdırmalar üçün:** istifadədən və ətraf mühitin temperaturundan asılı olaraq 3–7 gün dövrədə boşaltın və doldurun — kiçik həcmlər şlanqla uyğun gələn boşaltma klapan ilə bunu sürətləndirir.
 - **Girmədən əvvəl yuyun** bir məşqdən gələndə; tər əsas üzvi yükdür.
 
 ## 5. Sağlamlıq və Təhlükəsizlik İmtinaları
@@ -45,7 +45,7 @@ Gündəlik tək istifadəçi girişləri az çirklənir, lakin kiçik həcmlər 
 > **Soyuq suya daldırma rejiminə başlamazdan əvvəl oxuyun.**
 
 - **Yüksək qan təzyiqiniz, ürək probleminiz, qan dövranı probleminiz varsa, hamiləsinizsə və ya qan dövranını təsir edən və ya yuxululuğa səbəb olan dərmanlar qəbul edirsinizsə, əvvəlcə həkimlə məsləhətləşin. Soyuq suya daldırma ürək-damar sisteminə əsl fizioloji stress qoyur.
-- **Heç vaxt təkbaşına və ya əlil ikən suya batmayın.** Qulaqlarınıza yaxın olan birisi olsun, seansları əvvəlcə qısa saxlayın (təxminən 2–5 minutes) və başgicəllənmə və ya pis hiss etdiyiniz zaman dərhal çıxın.
+- **Heç vaxt təkbaşına və ya əlil ikən suya batmayın.** Qulaqlarınıza yaxın olan birisi olsun, seansları əvvəlcə qısa saxlayın (təxminən 2–5 dəqiqə) və başgicəllənmə və ya pis hiss etdiyiniz zaman dərhal çıxın.
 - **Tibbi cihaz deyil.** Felizbay vannalar su qablarıdır. Onlar hər hansı bir vəziyyəti diaqnoz etmək, müalicə etmək, müalicə etmək və ya qarşısını almaq üçün satılmır və heç bir sağlamlıq nəticəsinə zəmanət verilmir.
 - **Gəmiyə nəzarət edin.** İstənilən temperaturda doldurulmuş çəllək uşaqlar üçün boğulma təhlükəsidir — istifadə edilmədikdə onu örtün və əlçatmaz saxlayın.
 

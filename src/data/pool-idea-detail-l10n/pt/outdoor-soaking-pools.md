@@ -60,7 +60,7 @@ As piscinas de imersão são geralmente mais econômicas e exigem menos manuten�
 Manter a sua piscina privada cristalina requer um tempo mínimo ao seguir uma rotina:
 
 1. **Cobrir imediatamente após o uso:** Sempre prenda uma capa termorrefletiva logo após a imersão para manter a temperatura, reduzir a evaporação e impedir a entrada de poeira ou folhas transportadas pelo vento.
-2. **Filtragem com cronômetro:** Defina a bomba do filtro de cartucho em um cronômetro de 2 a 4 hours diariamente, em horários adequados para sua casa, para manter a clareza da água.
+2. **Filtragem com cronômetro:** Defina a bomba do filtro de cartucho em um cronômetro de 2 a 4 horas diariamente, em horários adequados para sua casa, para manter a clareza da água.
 3. **Higienização suave:** Use um dispensador de comprimidos flutuante com cloro suave ou pastilhas de bromo para manter a água pura com o mínimo de odor químico.
 
 Leve luxo, serenidade e elegância minimalista ao seu quintal com uma Felizbay piscina externa de imersão: seu refúgio pessoal durante todo o verão.

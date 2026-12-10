@@ -58,11 +58,11 @@ Menguras ribuan liter air memerlukan perencanaan untuk melindungi halaman dan si
 **Waktu pengurasan = total volume air kolam (liter) ÷ laju aliran drainase (liter/jam)**
 
 - **Sambungan selang gravitasi standar (15–20 L/mnt):**
-  - 5,000 liter kumpulan ≈ **4 hingga 5.5 hours**
-  - 8,000 liter kumpulan ≈ **6,5 hingga 9 hours**
+  - 5,000 liter kumpulan ≈ **4 hingga 5.5 jam**
+  - 8,000 liter kumpulan ≈ **6,5 hingga 9 jam**
 - **Pembantu pompa utilitas submersible (60–100 L/mnt):**
-  - 5,000 liter kumpulan ≈ **1 hingga 1.5 hours**
-  - 8,000 liter kumpulan ≈ **1,5 hingga 2.5 hours**
+  - 5,000 liter kumpulan ≈ **1 hingga 1.5 jam**
+  - 8,000 liter kumpulan ≈ **1,5 hingga 2.5 jam**
 
 - **Kiat keamanan drainase:** Selalu mengalirkan selang drainase langsung ke saluran pembuangan, kolam badai, atau zona rumput yang tersebar untuk mencegah erosi tanah atau banjir halaman.
 
@@ -70,10 +70,10 @@ Menguras ribuan liter air memerlukan perencanaan untuk melindungi halaman dan si
 
 Kumpulan yang lebih besar memerlukan pemeliharaan yang konsisten, namun membagi tugas menjadi rutinitas yang cepat membuat beban kerja tetap ringan dan mudah dikelola:
 
-- **Harian (5 minutes):**
+- **Harian (5 menit):**
   - Gunakan jaring skimmer permukaan untuk membersihkan dedaunan yang mengambang, serangga, dan kotoran luar ruangan.
   - Periksa dan kencangkan penutup kolam saat tidak digunakan.
-- **Pasca pesta / mingguan (15–20 minutes):**
+- **Pasca pesta / mingguan (15–20 menit):**
   - Sikat dinding samping vertikal menggunakan sikat kolam yang lembut.
   - Vakum sedimen dasar kolam menggunakan penyedot debu bawah air genggam atau pembersih siphon.
   - Bilas filter kartrid atau cuci kembali pompa filter pasir untuk mempertahankan laju aliran maksimum.

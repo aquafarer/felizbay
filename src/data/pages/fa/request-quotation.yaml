@@ -17,7 +17,7 @@ steps2_process:
     - title: 'مرحله 3: پیشنهاد خود را دریافت کنید'
       description: >-
         شما یک نقل قول دقیق از جمله قیمت واحد، زمان تحویل، شرایط پرداخت و گزینه های حمل و نقل دریافت می کنید. معمولاً در
-        48 hours.
+        48 ساعت.
       icon: tabler:currency-dollar
     - title: 'مرحله 4: سفارش و تحویل'
       description: پس از پذیرش نقل قول، تولید و حمل و نقل را ترتیب می دهیم. به روز رسانی منظم در طول فرآیند.
@@ -40,7 +40,7 @@ content_form:
       placeholder: به عنوان مثال 4 m x 2.5 m x 1.2 m یا قطر 3 m
     - name: مقدار
       type: text
-      placeholder: به عنوان مثال 50 units
+      placeholder: به عنوان مثال 50 واحد
     - name: بازار هدف
       type: text
       placeholder: به عنوان مثال اروپا، آمریکای شمالی، خاورمیانه
@@ -65,7 +65,7 @@ content_form:
       placeholder: به عنوان مثال رنگ های سفارشی، نام تجاری / آرم، بسته بندی، اتصالات ویژه
     - name: جدول زمانی
       type: text
-      placeholder: به عنوان مثال تحویل در 90 days
+      placeholder: به عنوان مثال تحویل در 90 روز
     - name: الزامات اضافی
       type: textarea
       placeholder: برنامه، مشخصات فنی یا هر مورد خاص خود را شرح دهید
@@ -81,14 +81,14 @@ content_rfq_types:
   subtitle: سفارشات مختلف به سطوح مختلفی از جزئیات نیاز دارند. فرمی را انتخاب کنید که با مرحله خرید شما مطابقت دارد.
   items:
     - title: استعلام سریع
-      description: 5-6 فیلد، 30 ثانیه. برای تماس اولیه، سوالات عمومی، یا در دسترس بودن استخر. ما در 24 hours پاسخ می دهیم.
+      description: 5-6 فیلد، 30 ثانیه. برای تماس اولیه، سوالات عمومی، یا در دسترس بودن استخر. ما در 24 ساعت پاسخ می دهیم.
       icon: tabler:bolt
     - title: RFQ استاندارد
-      description: 8-10 فیلد، 2 minutes. برای استخرهای خاص با انتخاب مدل، کمیت و الزامات تحویل. نقل قول مفصل در 48 hours.
+      description: 8-10 فیلد، 2 دقیقه. برای استخرهای خاص با انتخاب مدل، کمیت و الزامات تحویل. نقل قول مفصل در 48 ساعت.
       icon: tabler:file-text
     - title: RFQ پروژه
       description: >-
-        10-14 فیلد، 5 mدقیقه. برای ناوگان تفریحی، پروژه‌های گلمنگ، برنامه‌های خرده‌فروشی، یا تولید OEM/ODM که نیاز به
+        10-14 فیلد، 5 دقیقه. برای ناوگان تفریحی، پروژه‌های گلمنگ، برنامه‌های خرده‌فروشی، یا تولید OEM/ODM که نیاز به
         پیکربندی سفارشی دارد. مدیر پروژه اختصاص داده شد.
       icon: tabler:clipboard-list
 form_quick:
@@ -172,7 +172,7 @@ form_standard:
       label: مقدار تخمینی
       type: text
       required: true
-      placeholder: به عنوان مثال، 10-20 units
+      placeholder: به عنوان مثال، 10-20 واحد
     - name: targetMarket
       label: بازار هدف / منطقه
       type: text
@@ -183,7 +183,7 @@ form_standard:
       type: select
       required: true
       options:
-        - در محدوده 30 days
+        - در محدوده 30 روز
         - 30-{0}}
         - 60-{0}}
         - برنامه ریزی از قبل (90+ روز)
@@ -243,7 +243,7 @@ form_project:
       label: محدوده کمیت
       type: text
       required: true
-      placeholder: به عنوان مثال، 20-50 units بیش از 12 mروز
+      placeholder: به عنوان مثال، 20-{0}} بیش از 12 ماه
     - name: customRequirements
       label: نیازهای پیکربندی سفارشی
       type: textarea
@@ -268,9 +268,9 @@ form_project:
       type: select
       required: true
       options:
-        - فوری (در محدوده 30 days)
-        - استاندارد (30-60 days)
-        - برنامه ریزی شده (60-90 days)
+        - فوری (در محدوده 30 روز)
+        - استاندارد (30-60 روز)
+        - برنامه ریزی شده (60-90 روز)
         - برنامه ریزی آینده (90+ روز)
     - name: message
       label: جزئیات و الزامات پروژه
@@ -279,7 +279,7 @@ form_project:
       placeholder: پروژه خود و هر نیاز خاص را شرح دهید...
 cta:
   title: ترجیح می دهید از طریق ایمیل بحث کنید؟
-  subtitle: درخواست خود را مستقیماً به تیم ما در info@felizbay.com ارسال کنید و ما در 24 hours پاسخ خواهیم داد.
+  subtitle: درخواست خود را مستقیماً به تیم ما در info@felizbay.com ارسال کنید و ما در 24 ساعت پاسخ خواهیم داد.
   actions:
     - variant: primary
       text: مستقیماً به ما ایمیل بزنید

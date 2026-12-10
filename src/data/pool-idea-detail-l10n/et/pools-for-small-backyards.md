@@ -37,10 +37,10 @@ Väike kalle võib täis basseinis suuri probleeme tekitada.
 
 Vesi on äärmiselt raske ja kogukaalu arvutamine on ohutuse tagamiseks ülioluline, eriti puidust tekile või sillutatud siseõuele seadmisel.
 
-**Kaaluvõrrand:** 1 liter vett = 1 kilogramm (1 gallon ≈ 8,34 naela)
+**Kaaluvõrrand:** 1 liiter vett = 1 kilogramm (1 gallon ≈ 8,34 naela)
 
 - **Arvutuse näide:**
-  - Kompaktne bassein, mis mahutab 1,500 liters (396 gallonit) vett, kaalub ainuüksi vees **1,500 kg (3300 naela)** – pluss basseini ja reisijate kaal.
+  - Kompaktne bassein, mis mahutab 1,500 liitrit (396 gallonit) vett, kaalub ainuüksi vees **1,500 kg (3300 naela)** – pluss basseini ja reisijate kaal.
   - See jaotab koormuse umbes 400 kuni 700 kg/m² (80 kuni 140 naela/ft²).
 
 > **Kriitilise kaalu ja asukoha hoiatus:** Ärge kunagi eeldage, et kõrgendatud rõdud, ülemise korruse terrassid või tavalised elamute puidust tekid suudavad täita täidetud basseini koormust. Tavalised elamurõdud on tavaliselt ehitatud tavalise jalgsiliikluse ja kerge õuemööbli jaoks (projektikoormus umbes 1,5–2,5 kN/m²). Basseini täitmine hindamata rõdul või tekil võib konstruktsiooni rikkeid. Asetage oma bassein alati tugevale maapinnale või betoonplaatidele või konsulteerige kvalifitseeritud ehitusinseneriga, enne kui asetate selle kõrgele pinnale.

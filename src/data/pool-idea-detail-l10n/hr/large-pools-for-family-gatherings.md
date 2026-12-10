@@ -58,11 +58,11 @@ Ispuštanje tisuća litara vode zahtijeva planiranje zaštite vašeg dvorišta i
 **Vrijeme ispuštanja = ukupni volumen vode u bazenu (litre) ÷ protok drenaže (litre/sat)**
 
 - **Standardni priključak gravitacijskog crijeva (15–20 L/min):**
-  - 5,000 liter skup ≈ **4 do 5.5 hours**
-  - 8,000 liter skup ≈ **6,5 do 9 hours**
+  - 5,000 litara skup ≈ **4 do 5.5 sati**
+  - 8,000 litara skup ≈ **6,5 do 9 sati**
 - **Pomoćna potopna pumpa (60–100 L/min):**
-  - 5,000 liter skup ≈ **1 do 1.5 hours**
-  - 8,000 liter skup ≈ **1,5 do 2.5 hours**
+  - 5,000 litara skup ≈ **1 do 1.5 sat**
+  - 8,000 litara skup ≈ **1,5 do 2.5 sata**
 
 - **Sigurnosni savjet za odvodnju:** Drenažna crijeva uvijek provucite izravno u odvode za čišćenje, kišne bazene ili raspoređene travnjake kako biste spriječili eroziju tla ili poplavu dvorišta.
 
@@ -70,10 +70,10 @@ Ispuštanje tisuća litara vode zahtijeva planiranje zaštite vašeg dvorišta i
 
 Veći skupovi zahtijevaju dosljedno održavanje, ali dijeljenje zadataka u brze rutine održava radno opterećenje laganim i upravljivim:
 
-- **Dnevno (5 minutes):**
+- **Dnevno (5 minuta):**
   - Upotrijebite površinsku mrežu za brisanje kako biste očistili plutajuće lišće, insekte i vanjski otpad.
   - Provjerite i osigurajte pokrivač bazena kada se ne koristi.
-- **Post party/tjedno (15–20 minutes):**
+- **Post party/tjedno (15–20 minuta):**
   - Četkajte okomite bočne stijenke mekom četkom za bazen.
   - Vakuumirajte sediment s dna bazena pomoću ručnog podvodnog usisavača ili sifonskog čistača.
   - Isperite uložne filtre ili isperite pumpu pješčanog filtra za održavanje maksimalnog protoka.

@@ -19,7 +19,7 @@ W przypadku wynajmu krótkoterminowego okna obrotowe pomiędzy wymeldowaniem o 1
   - Podczas utrzymywania wody podczas wielodniowych pobytów wyposaż basen w pompę z filtrem piaskowym o dużej wydajności (ponad 1500 GPH) i automatyczny pływający chlorator lub bromator.
   - Zaplanuj automatyczne uruchamianie timerów pomp poza godzinami szczytu dla gości (na przykład późną nocą lub wczesnym rankiem), aby zapewnić nieskazitelną przejrzystość wody po przebudzeniu gościa.
 
-### Obrót 3–4 hour, krok po kroku
+### Obrót 3–4 godziny, krok po kroku
 
 Powtarzalna procedura pomiędzy pobytami utrzymuje obroty w standardowym oknie sprzątania:
 

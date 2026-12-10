@@ -60,7 +60,7 @@ Upotusaltaat ovat yleensä kustannustehokkaampia ja vähemmän huoltoa vaativia 
 Yksityisen uima-altaan pitäminen kristallin kirkkaana vaatii vain vähän aikaa, kun noudatat rutiinia:
 
 1. **Peitä heti käytön jälkeen:** Kiinnitä aina asennettu lämpöä heijastava kansi heti liotuksen jälkeen lämpötilan lukitsemiseksi, haihtumisen estämiseksi ja tuulen levittämän pölyn tai lehtien poissa.
-2. **Suodatus ajastimella:** Aseta patruunan suodatinpumppu ajastimeen 2–4 hours päivässä kotitaloudellesi sopivina aikoina, jotta veden kirkkaus säilyy.
+2. **Suodatus ajastimella:** Aseta patruunan suodatinpumppu ajastimeen 2–4 tuntia päivässä kotitaloudellesi sopivina aikoina, jotta veden kirkkaus säilyy.
 3. **Hellävarainen desinfiointi:** Käytä kelluvaa tablettiannostelijaa, jossa on mietoja kloori- tai bromikylpytabletteja, jotta vesi pysyy koskemattomana ja kemiallinen haju on minimaalinen.
 
 Tuo ylellisyyttä, seesteisyyttä ja minimalistista eleganssia takapihallesi Felizbay-ulkoaltaalla – henkilökohtainen kotimatkasi koko kesän ajan.

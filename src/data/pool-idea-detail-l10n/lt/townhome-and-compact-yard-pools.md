@@ -34,7 +34,7 @@ Kelių šimtų litrų išmetimas link bendros tvoros kaimynai tampa priešais:
 
 - **Naudokite išleidimo vožtuvą, o ne apverskite.** Su žarna suderinamas vožtuvas išleidžia vandenį kontroliuojamu srautu, kurį galite nukreipti.
 - **Tiesiogiai nuveskite vandenį į patvirtintus taškus** – lietaus kanalizaciją, valymo sistemą arba paskirstykite savo sodo lysvėse.
-- **Sustabdykite cheminį apdorojimą 48–72 hours prieš nutekėjimą**, jei vanduo nukreipiamas į sodinimo vietas.
+- **Sustabdykite cheminį apdorojimą 48–72 valandos prieš nutekėjimą**, jei vanduo nukreipiamas į sodinimo vietas.
 - **Nuleiskite vandenį palaipsniui**, jei jūsų kiemas nusausina lėtai; tvenkimasis į bendras sienas sukelia žalą ir ginčus.
 
 ## 5. Privatumo, triukšmo ir HOA taisyklės
@@ -46,6 +46,6 @@ Kelių šimtų litrų išmetimas link bendros tvoros kaimynai tampa priešais:
 
 ## 6. Kompaktiško kiemo rutina
 
-Maži kiekiai – privalumas: greitesnis užpildymas, pigesnės cheminės medžiagos, greitesnis nutekėjimas. Kassavaitinio nugriebimo ritmas, planšetinio kompiuterio tikrinimas ir filtro siurblio paleidimas užtikrina, kad vanduo būtų šviežias per kelias minutes per dieną – [priežiūros vadovas](/guides/inflatable-pool-maintenance/) turi visą rutiną, o [sąrankos vadovas](/guides/inflatable-pool-setup/) – 15–30 minute su pridedamu elektriniu siurbliu.
+Maži kiekiai – privalumas: greitesnis užpildymas, pigesnės cheminės medžiagos, greitesnis nutekėjimas. Kassavaitinio nugriebimo ritmas, planšetinio kompiuterio tikrinimas ir filtro siurblio paleidimas užtikrina, kad vanduo būtų šviežias per kelias minutes per dieną – [priežiūros vadovas](/guides/inflatable-pool-maintenance/) turi visą rutiną, o [sąrankos vadovas](/guides/inflatable-pool-setup/) – 15–30 minutes su pridedamu elektriniu siurbliu.
 
 Sužinokite, kiek mažai vietos reikia tikram baseinui – naršykite [parduotuvėje](/products/) arba atsakykite į tris klausimus [Find Your Pool](/find-your-pool/).

@@ -58,11 +58,11 @@ Minglab litr suvni to'kish uchun hovli va shahar drenaj tizimlarini himoya qilis
 **Drenaj vaqti = hovuz suvining umumiy hajmi (litr) ÷ drenaj oqimining tezligi (litr/soat)**
 
 - **Standart tortish shlangi ulanishi (15–20 L/min):**
-  - 5,000 liter hovuz ≈ **4 dan 5.5 hours**gacha
-  - 8,000 liter hovuz ≈ **6,5 – 9 hours**
+  - 5,000 litr hovuz ≈ **4 dan 5.5 soat**gacha
+  - 8,000 litr hovuz ≈ **6,5 – 9 soat**
 - **Suv ostidagi nasos yordamchisi (60–100 L/daq):**
-  - 5,000 liter hovuz ≈ **1 dan 1.5 hours**gacha
-  - 8,000 liter hovuz ≈ **1,5 – 2.5 hours**
+  - 5,000 litr hovuz ≈ **1 dan 1.5 soat**gacha
+  - 8,000 litr hovuz ≈ **1,5 – 2.5 soat**
 
 - **Drenaj xavfsizligi bo'yicha maslahat:** Tuproq eroziyasini yoki hovlini suv bosishini oldini olish uchun har doim drenaj shlanglarini to'g'ridan-to'g'ri tozalash drenajlariga, bo'ronli suv havzalariga yoki taqsimlangan maysazorlarga o'tkazing.
 
@@ -70,10 +70,10 @@ Minglab litr suvni to'kish uchun hovli va shahar drenaj tizimlarini himoya qilis
 
 Kattaroq hovuzlar doimiy parvarishlashni talab qiladi, ammo vazifalarni tezkor tartiblarga bo'lish ish yukini engil va boshqarish mumkin bo'ladi:
 
-- **Kundalik (5 minutes):**
+- **Kundalik (5 daqiqa):**
   - Suzuvchi barglar, hasharotlar va tashqi chiqindilarni tozalash uchun sirt skimmer tarmog'idan foydalaning.
   - Foydalanilmayotganda hovuz qopqog'ini tekshiring va mahkamlang.
-- **Bayramdan keyingi / haftalik (15–20 minutes):**
+- **Bayramdan keyingi / haftalik (15–20 daqiqa):**
   - Yumshoq hovuz cho'tkasi yordamida vertikal yon devorlarni tarang.
   - Vakuumli suv osti changyutgichi yoki sifonli tozalagich yordamida hovuz tagidagi cho'kindi.
   - Maksimal oqim tezligini saqlab turish uchun kartrij filtrlarini yuving yoki qum filtri nasosini qayta yuving.

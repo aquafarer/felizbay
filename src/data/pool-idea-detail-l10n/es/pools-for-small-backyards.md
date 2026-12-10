@@ -37,10 +37,10 @@ Una pequeña pendiente puede provocar grandes problemas en una piscina llena.
 
 El agua es extremadamente pesada y calcular el peso total es vital para la seguridad, especialmente cuando se instala sobre terrazas de madera o patios pavimentados.
 
-**La ecuación del peso:** 1 liter de agua = 1 kilogramo (1 galón ≈ 8,34 libras)
+**La ecuación del peso:** 1 litro de agua = 1 kilogramo (1 galón ≈ 8,34 libras)
 
 - **Ejemplo de cálculo:**
-  - Una piscina compacta con capacidad para 1,500 liters (396 galones) de agua pesa **1,500 kg (3300 libras)** solo en agua, más el peso de la piscina y sus ocupantes.
+  - Una piscina compacta con capacidad para 1,500 litros (396 galones) de agua pesa **1,500 kg (3300 libras)** solo en agua, más el peso de la piscina y sus ocupantes.
   - Esto distribuye una carga de aproximadamente 400 a 700 kg/m² (80 a 140 lbs/ft²).
 
 > **Advertencia crítica sobre peso y ubicación:** Nunca asuma que los balcones elevados, las terrazas de los pisos superiores o las terrazas de madera residenciales estándar pueden soportar la carga de una piscina llena. Los balcones residenciales estándar suelen construirse para tránsito peatonal básico y muebles de exterior ligeros (cargas de diseño de entre 1,5 y 2,5 kN/m²). Llenar una piscina en un balcón o terraza sin clasificación corre el riesgo de sufrir una falla estructural. Coloque siempre su piscina sobre suelo sólido a nivel del suelo o sobre losas de concreto, o consulte a un ingeniero estructural calificado antes de colocarla en cualquier superficie elevada.

@@ -58,11 +58,11 @@ Vypouštění tisíců litrů vody vyžaduje plánování ochrany vašeho dvora 
 **Doba vypouštění = celkový objem vody v bazénu (litry) ÷ průtok drenáže (litry/hod.)**
 
 - **Standardní připojení gravitační hadice (15–20 L/min):**
-  - 5,000 liter pool ≈ **4 až 5.5 hours**
-  - 8,000 liter pool ≈ **6,5 až 9 hours**
+  - 5,000 litrů pool ≈ **4 až 5.5 hodin**
+  - 8,000 litrů pool ≈ **6,5 až 9 hodin**
 - **Pomocník s ponorným čerpadlem (60–100 L/min):**
-  - 5,000 liter pool ≈ **1 až 1.5 hours**
-  - 8,000 liter pool ≈ **1,5 až 2.5 hours**
+  - 5,000 litrů pool ≈ **1 až 1.5 hodina**
+  - 8,000 litrů pool ≈ **1,5 až 2.5 hodiny**
 
 - **Bezpečnostní tip na odvodnění:** Odtokové hadice vždy zavádějte přímo do čistících odtoků, dešťových nádrží nebo zón s rozmístěnými trávníky, abyste zabránili erozi půdy nebo zaplavení dvora.
 
@@ -70,10 +70,10 @@ Vypouštění tisíců litrů vody vyžaduje plánování ochrany vašeho dvora 
 
 Větší fondy vyžadují důslednou údržbu, ale rozdělení úkolů do rychlých rutin udržuje pracovní zátěž lehkou a zvládnutelnou:
 
-- **Denně (5 minutes):**
+- **Denně (5 minut):**
   - K odstranění plovoucího listí, hmyzu a venkovních nečistot použijte povrchový skimmer.
   - Zkontrolujte a zajistěte kryt bazénu, když jej nepoužíváte.
-- **Po večírku / týdně (15–20 minutes):**
+- **Po večírku / týdně (15–20 minut):**
   - Okartáčujte svislé boční stěny měkkým bazénovým kartáčem.
   - Usazeniny na podlaze bazénu vysajte pomocí ručního podvodního vysavače nebo čističe sifonu.
   - Vypláchněte patronové filtry nebo propláchněte čerpadlo pískového filtru, abyste udrželi maximální průtok.

@@ -19,7 +19,7 @@ steps2_process:
     - title: 'Krok 3: Otrzymaj wycenę'
       description: >-
         Otrzymasz szczegółową ofertę obejmującą cenę jednostkową, czas realizacji, warunki płatności i opcje wysyłki.
-        Zwykle w ciągu 48 hours.
+        Zwykle w ciągu 48 godzin.
       icon: tabler:currency-dollar
     - title: 'Krok 4: Zamówienie i dostawa'
       description: Po akceptacji wyceny organizujemy produkcję i wysyłkę. Regularne aktualizacje w trakcie całego procesu.
@@ -42,7 +42,7 @@ content_form:
       placeholder: np. 4 m x 2.5 m x 1.2 m lub średnica 3 m
     - name: Ilość
       type: text
-      placeholder: np. 50 units
+      placeholder: np. 50 jednostek
     - name: Rynek docelowy
       type: text
       placeholder: np. Europa, Ameryka Północna, Bliski Wschód
@@ -67,7 +67,7 @@ content_form:
       placeholder: np. niestandardowe kolory, branding/logo, opakowanie, specjalne wyposażenie
     - name: Oś czasu
       type: text
-      placeholder: np. dostawa w ciągu 90 days
+      placeholder: np. dostawa w ciągu 90 dni
     - name: Dodatkowe wymagania
       type: textarea
       placeholder: Opisz swoją aplikację, specyfikacje techniczne lub wszelkie specjalne wymagania
@@ -85,16 +85,16 @@ content_rfq_types:
     - title: Szybkie zapytanie
       description: >-
         5-6 pól, 30 sekund. W przypadku pierwszego kontaktu, pytań ogólnych lub dostępności basenu. Odpowiadamy w ciągu
-        24 hours.
+        24 godziny.
       icon: tabler:bolt
     - title: Standardowe zapytanie ofertowe
       description: >-
-        8–10 pól, 2 minutów. Dla konkretnych ofert basenowych z wyborem modelu, ilością i wymaganiami dotyczącymi
-        dostawy. Szczegółowa wycena w terminie 48 hours.
+        8-10 pól, 2 minuty. Dla konkretnych ofert basenowych z wyborem modelu, ilością i wymaganiami dotyczącymi
+        dostawy. Szczegółowa wycena w terminie 48 godzin.
       icon: tabler:file-text
     - title: Zapytanie ofertowe projektu
       description: >-
-        10–14 pól, 5 minutów. Dla flot ośrodków, projektów glampingowych, programów sprzedaży detalicznej lub produkcji
+        10-14 pól, 5 minut. Dla flot ośrodków, projektów glampingowych, programów sprzedaży detalicznej lub produkcji
         OEM/ODM wymagającej niestandardowej konfiguracji. Przydzielony dedykowany kierownik projektu.
       icon: tabler:clipboard-list
 form_quick:
@@ -178,7 +178,7 @@ form_standard:
       label: Szacowana ilość
       type: text
       required: true
-      placeholder: np. 10-20 units
+      placeholder: np. 10-20 jednostek
     - name: targetMarket
       label: Rynek docelowy/region
       type: text
@@ -189,9 +189,9 @@ form_standard:
       type: select
       required: true
       options:
-        - W ciągu 30 days
-        - 30-60 days
-        - 60-90 days
+        - W ciągu 30 dni
+        - 30-60 dni
+        - 60-90 dni
         - Planowanie z wyprzedzeniem (ponad 90 dni)
         - Po prostu badam
     - name: message
@@ -249,7 +249,7 @@ form_project:
       label: Zakres ilości
       type: text
       required: true
-      placeholder: np. 20-50 units w ciągu 12 mmiesięcy
+      placeholder: np. 20-50 jednostek w ciągu 12 miesięcy
     - name: customRequirements
       label: Niestandardowe potrzeby konfiguracyjne
       type: textarea
@@ -274,9 +274,9 @@ form_project:
       type: select
       required: true
       options:
-        - Pilne (w ciągu 30 days)
-        - Standardowy (30-60 days)
-        - Planowane (60-90 days)
+        - Pilne (w ciągu 30 dni)
+        - Standardowy (30-60 dni)
+        - Planowane (60-90 dni)
         - Planowanie przyszłości (ponad 90 dni)
     - name: message
       label: Szczegóły projektu i wymagania
@@ -285,7 +285,7 @@ form_project:
       placeholder: Opisz swój projekt i wszelkie szczegółowe wymagania...
 cta:
   title: Wolisz rozmawiać przez e-mail?
-  subtitle: Wyślij zapytanie bezpośrednio do naszego zespołu pod adresem info@felizbay.com, a my odpowiemy w ciągu 24 hours.
+  subtitle: Wyślij zapytanie bezpośrednio do naszego zespołu pod adresem info@felizbay.com, a my odpowiemy w ciągu 24 godziny.
   actions:
     - variant: primary
       text: Napisz do nas bezpośrednio

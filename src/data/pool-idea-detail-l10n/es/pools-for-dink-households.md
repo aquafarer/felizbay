@@ -38,7 +38,7 @@ Nuestra [guía de mantenimiento](/guides/inflatable-pool-maintenance/) cubre la 
 
 ## 4. Configuración, viajes y almacenamiento
 
-- **Configuración:** la bomba eléctrica de 1000 W incluida infla el casco rígido en 5–15 minutes; El posicionamiento y la configuración suelen tardar entre 15 y 15 -30 minutes, y el llenado lleva más tiempo según el tamaño de la piscina y el suministro de agua. Consulta la [guía de configuración](/guides/inflatable-pool-setup/).
+- **Configuración:** la bomba eléctrica de 1000 W incluida infla el casco rígido en 5–15 minutos; El posicionamiento y la configuración suelen tardar entre 15 y 15 -30 minutos, y el llenado lleva más tiempo según el tamaño de la piscina y el suministro de agua. Consulta la [guía de configuración](/guides/inflatable-pool-setup/).
 - **Ritmo de fin de semana:** infla una vez por temporada y mantenlo cubierto entre remojos, o infla según demanda para un ritual verdaderamente ocasional.
 - **Viajes y fuera de temporada:** desinfla, pliega y guarda en la bolsa de almacenamiento; el tamaño del paquete cabe en un estante del garaje o en un armario grande, y el patio vuelve a ser completamente tuyo.
 

@@ -15,7 +15,7 @@ Felizbay SPA badekar tilføjer de to funktioner, som et dyk faktisk har brug for
 
 Først et ærligt punkt: **isolering forsinker temperaturændringer, den skaber dem ikke.** For at holde dyktemperaturer (ca. 4–{0}} / 39–50 °F) i varme omgivelser skal du bruge en af ​​to fremgangsmåder:
 
-- **Isbaseret:** tilsæt isposer og udskift det, efterhånden som det smelter. Enkel og udstyrsfri, men kræver disciplinerede vandskift hver 3.–7 days, da der ikke er nogen desinficeringsløkke, der kører.
+- **Isbaseret:** tilsæt isposer og udskift det, efterhånden som det smelter. Enkel og udstyrsfri, men kræver disciplinerede vandskift hver 3.–7 dage, da der ikke er nogen desinficeringsløkke, der kører.
 - **Aktiv køling:** parrer karret med en ekstern vandkøler gennem standard cirkulationsportene. Bekræft portkompatibilitet med din kølemaskineleverandør før køb – se specifikationerne i [butikken](/products/).
 
 Et monteret, isoleret dæksel er ikke til forhandling for begge ruter: det låser temperaturen, blokerer snavs, holder energiforbruget nede og holder børn og kæledyr ude af et vandbeholder uden opsyn.
@@ -37,7 +37,7 @@ Daglige enkeltbrugers dyk er lavkontaminerende, men små mængder kræver stadig
 
 - **Skum og dæk efter hver session.** Betrækket er dit primære hygiejneværktøj.
 - **For kølede, filtrerede opsætninger:** kør cirkulations- og desinfektionssystemet i henhold til udstyrsleverandørens vejledning, og test vandet regelmæssigt.
-- **For isbaserede opsætninger:** tøm og genopfyld i en 3-7 day-cyklus afhængigt af brug og omgivelsestemperatur – små volumener gør dette hurtigt med den slangekompatible afløbsventil.
+- **For isbaserede opsætninger:** tøm og genopfyld i en 3-7 dage-cyklus afhængigt af brug og omgivelsestemperatur – små volumener gør dette hurtigt med den slangekompatible afløbsventil.
 - **Skyl før du går ind** når du kommer direkte fra en træning; sved er den vigtigste organiske belastning.
 
 ## 5. Ansvarsfraskrivelser om sundhed og sikkerhed
@@ -45,7 +45,7 @@ Daglige enkeltbrugers dyk er lavkontaminerende, men små mængder kræver stadig
 > **Læs, før du starter en rutine med kold nedsænkning.**
 
 - **Konsulter først en læge**, hvis du har forhøjet blodtryk, en hjertesygdom, kredsløbsproblemer, er gravid eller tager medicin, der påvirker kredsløbet eller forårsager døsighed. Kold nedsænkning lægger reelt fysiologisk stress på det kardiovaskulære system.
-- **Styr aldrig alene eller mens du er nedsat.** Hav nogen inden for hørevidde, hold sessionerne korte i starten (omkring 2–5 minutes), og forlad straks, hvis du føler dig svimmel eller utilpas.
+- **Styr aldrig alene eller mens du er nedsat.** Hav nogen inden for hørevidde, hold sessionerne korte i starten (omkring 2–5 minutter), og forlad straks, hvis du føler dig svimmel eller utilpas.
 - **Ikke et medicinsk udstyr.** Felizbay badekar er vandkar. De sælges ikke for at diagnosticere, behandle, helbrede eller forebygge nogen tilstand, og der er ingen garanti for sundhedsresultater.
 - **Overvåg beholderen.** Et fyldt kar ved enhver temperatur er en drukningsfare for børn - hold det tildækket og utilgængeligt, når det ikke er i brug.
 

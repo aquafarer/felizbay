@@ -38,7 +38,7 @@ Vår [vedlikeholdsveiledning](/guides/inflatable-pool-maintenance/) dekker hele 
 
 ## 4. Oppsett, reise og lagring
 
-- **Oppsett:** den medfølgende 1000W elektriske pumpen blåser opp det stive skroget på 5–15 minutes; plassering og oppsett er vanligvis 15–30 minutes, og fyllingen tar lengre tid avhengig av bassengstørrelse og vanntilførsel. Se [oppsettveiledningen](/guides/inflatable-pool-setup/).
+- **Oppsett:** den medfølgende 1000W elektriske pumpen blåser opp det stive skroget på 5–15 minutter; plassering og oppsett er vanligvis 15–30 minutter, og fyllingen tar lengre tid avhengig av bassengstørrelse og vanntilførsel. Se [oppsettveiledningen](/guides/inflatable-pool-setup/).
 - **Helgerytme:** blås opp én gang for sesongen og hold den tildekket mellom sugene, eller blås opp etter behov for et virkelig sporadisk ritual.
 - **Reise og lavsesong:** tøm ut luften, brett sammen og pakk inn i oppbevaringsposen – det pakkede fotavtrykket passer til en garasjehylle eller et stort skap, og terrassen er helt din igjen.
 

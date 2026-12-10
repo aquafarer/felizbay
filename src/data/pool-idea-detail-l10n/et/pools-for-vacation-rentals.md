@@ -19,7 +19,7 @@ Lühiajalise üürimise puhul on käibevahemikud kell 11.00 väljaregistreerimis
   - Kui hoiate vett mitmepäevase peatumise ajal, varustage bassein suure võimsusega liivafiltripumbaga (1500+ GPH) ja automaatse ujuva kloori- või broomimisseadmega.
   - Ajastage automaatsed pumba taimerid töötama väljaspool tipptundi (nt hilisõhtul või varahommikul), et tagada külaliste ärkamisel puhas vee selgus.
 
-### Käive 3–4 hour, samm-sammult
+### Käive 3–4 tundi, samm-sammult
 
 Korratav peatumistevaheline rutiin hoiab käibed tavapärase majapidamisakna sees:
 

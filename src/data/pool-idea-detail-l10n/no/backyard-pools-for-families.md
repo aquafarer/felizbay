@@ -25,7 +25,7 @@ Riktig arealplanlegging er det første skrittet mot en sømløs og hyggelig bakg
 Når du holder familiesammenkomster, er vektkapasitet og vannmengde avgjørende hensyn:
 
 - **Retningslinjer for kapasitet:**
-  - **Små til mellomstore familiebassenger (2–3 personer):** Plass til ca. 1000 til 2,000 liters, perfekt for koselig lek mellom foreldre og barn.
+  - **Små til mellomstore familiebassenger (2–3 personer):** Plass til ca. 1000 til 2,000 liter, perfekt for koselig lek mellom foreldre og barn.
   - **Roslige familiebassenger (4–6+ personer eller fester):** Rommer 3000 til 6000+ liter. Takket være den strukturelle stivheten til drop-stitch-materialet, vil ikke sideveggene synke, spenne seg eller bule selv når de er fylt til kapasitet.
 
 - **Multi-person opplevelse:**
@@ -37,7 +37,7 @@ Glem kostbar hagegraving eller kompleks konstruksjon. Å forvandle bakgården ti
 
 1. **Rydd bakken:** Fei og inspiser området grundig, fjern rusk eller skarpe gjenstander.
 2. **Legg bakkeduken:** Brett ut den beskyttende bakkeduken og legg bassengkroppen flatt over den.
-3. **Rask oppblåsing:** Koble til den medfølgende elektriske høytrykkspumpen for å blåse opp veggene og gulvet. På bare 5 til 10 minutes blåses bassenget opp til en stiv standard med harde sider.
+3. **Rask oppblåsing:** Koble til den medfølgende elektriske høytrykkspumpen for å blåse opp veggene og gulvet. På bare 5 til 10 minutter blåses bassenget opp til en stiv standard med harde sider.
 4. **Fyll med vann:** Sørg for at alle oppblåsingsventiler og dreneringslokk er godt lukket, og begynn deretter å fylle. Glatt forsiktig ut eventuelle bunnfolder mens bassenget fylles.
 
 ## 4. Drenering og daglig vedlikehold

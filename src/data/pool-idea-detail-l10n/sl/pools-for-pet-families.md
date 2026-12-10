@@ -44,6 +44,6 @@ Dlake hišnih ljubljenčkov so prava zgodba o vzdrževanju:
 
 ## 5. Podaljšanje sezone
 
-Ker se bazen napihne v 5–15 minutes s priloženo električno črpalko in se izprazni skozi ventil, združljiv z vrtno cevjo, mnogi lastniki hišnih ljubljenčkov vodijo preprost ritem: napihnite za vroče mesece, posnemite in dolijte tedensko, nato pa izpraznite, posušite in zložite v skladišče, ko se vreme spremeni. [Vodnik za namestitev](/guides/inflatable-pool-setup/) in [vodnik za vzdrževanje](/guides/inflatable-pool-maintenance/) pokrivata mehaniko.
+Ker se bazen napihne v 5–15 minut s priloženo električno črpalko in se izprazni skozi ventil, združljiv z vrtno cevjo, mnogi lastniki hišnih ljubljenčkov vodijo preprost ritem: napihnite za vroče mesece, posnemite in dolijte tedensko, nato pa izpraznite, posušite in zložite v skladišče, ko se vreme spremeni. [Vodnik za namestitev](/guides/inflatable-pool-setup/) in [vodnik za vzdrževanje](/guides/inflatable-pool-maintenance/) pokrivata mehaniko.
 
 Privoščite svojemu psu poletno nadgradnjo – pobrskajte po [trgovini](/products/) ali uporabite [Poiščite svoj bazen](/find-your-pool/), da zožite ponudbo.

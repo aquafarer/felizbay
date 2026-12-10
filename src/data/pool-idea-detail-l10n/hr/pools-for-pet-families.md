@@ -44,6 +44,6 @@ Dlaka kućnih ljubimaca prava je priča o održavanju:
 
 ## 5. Produljenje sezone
 
-Budući da se bazen napuhava za 5–15 minutes s priloženom električnom pumpom i ispušta kroz ventil koji je kompatibilan s vrtnim crijevom, mnogi vlasnici kućnih ljubimaca vode jednostavan ritam: napuhavanje za vrućih mjeseci, brisanje i dopunjavanje tjedno, zatim ispuštanje, sušenje i slaganje u spremište kad se vrijeme promijeni. [Vodič za postavljanje](/guides/inflatable-pool-setup/) i [vodič za održavanje](/guides/inflatable-pool-maintenance/) pokrivaju mehaniku.
+Budući da se bazen napuhava za 5–15 minuta s priloženom električnom pumpom i ispušta kroz ventil koji je kompatibilan s vrtnim crijevom, mnogi vlasnici kućnih ljubimaca vode jednostavan ritam: napuhavanje za vrućih mjeseci, brisanje i dopunjavanje tjedno, zatim ispuštanje, sušenje i slaganje u spremište kad se vrijeme promijeni. [Vodič za postavljanje](/guides/inflatable-pool-setup/) i [vodič za održavanje](/guides/inflatable-pool-maintenance/) pokrivaju mehaniku.
 
 Dajte svom psu ljetnu nadogradnju — pregledajte [trgovinu](/products/) ili upotrijebite [Pronađite svoj bazen](/find-your-pool/) da suzite raspon.

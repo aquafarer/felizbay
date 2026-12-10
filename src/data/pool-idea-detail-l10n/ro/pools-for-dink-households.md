@@ -38,7 +38,7 @@ Volumul mic este luxul ascuns al unei piscine pentru două persoane. Întreaga r
 
 ## 4. Configurare, călătorie și stocare
 
-- **Configurare:** pompa electrică de 1000W inclusă umflă corpul rigid în 5–15 minutes; poziționarea și configurarea sunt de obicei 15–30 minutes, iar umplerea durează mai mult în funcție de dimensiunea piscinei și de alimentarea cu apă. Consultați [ghidul de configurare](/guides/inflatable-pool-setup/).
+- **Configurare:** pompa electrică de 1000W inclusă umflă corpul rigid în 5–15 minute; poziționarea și configurarea sunt de obicei 15–30 minute, iar umplerea durează mai mult în funcție de dimensiunea piscinei și de alimentarea cu apă. Consultați [ghidul de configurare](/guides/inflatable-pool-setup/).
 - **Ritm de weekend:** umflați o dată pentru sezon și păstrați-l acoperit între băuturi sau umflați la cerere pentru un ritual cu adevărat ocazional.
 - **Călătorii și în afara sezonului:** dezumflați, pliați și împachetați în geanta de depozitare - amprenta la sol se potrivește unui raft de garaj sau unui dulap mare, iar terasa este din nou complet a dvs.
 

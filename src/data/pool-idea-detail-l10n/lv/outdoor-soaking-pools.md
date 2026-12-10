@@ -60,7 +60,7 @@ Iegremdējamie baseini parasti ir rentablāki, un tiem nepieciešama mazāka apk
 Lai jūsu privātais baseins būtu kristāldzidrs, nepieciešams minimāls laiks, ja ievērojat rutīnu:
 
 1. **Pārklājiet tūlīt pēc lietošanas:** Vienmēr nostipriniet uzstādīto termoatstarojošo vāciņu tūlīt pēc mērcēšanas, lai fiksētu temperatūru, novērstu iztvaikošanu un pasargātu no vēja pārnēsātiem putekļiem vai lapām.
-2. **Filtrēšana ar taimeri:** iestatiet kasetnes filtra sūkni uz taimeri uz 2 līdz 4 hours katru dienu jūsu mājsaimniecībai piemērotā laikā, lai saglabātu ūdens dzidrumu.
+2. **Filtrēšana ar taimeri:** iestatiet kasetnes filtra sūkni uz taimeri uz 2 līdz 4 stundas katru dienu jūsu mājsaimniecībai piemērotā laikā, lai saglabātu ūdens dzidrumu.
 3. **Maiga dezinfekcija:** izmantojiet peldošu tablešu dozatoru ar vieglu hlora vai broma spa tabletēm, lai ūdens būtu neskarts ar minimālu ķīmisko smaku.
 
 Ienesiet greznību, mieru un minimālisma eleganci savā pagalma telpā ar Felizbay āra baseinu — jūsu personīgā atpūta mājās visas vasaras garumā.

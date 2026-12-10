@@ -52,4 +52,4 @@ Heç bir zaman boşalma tələb olunmur:
 
 ## 6. Bağçanı geri çəkilməyə çevirin
 
-Quraşdırma, daxil edilmiş elektrik nasosu ([quraşdırma təlimatı](/guides/inflatable-pool-setup/)) ilə bir nəfərlik, 15–30 minute işdir — mövsüm üçün şişirdin, gündəlik isladın, sonra qış üçün qatlayın. Yuxarıdakı ölçülər üçün [mağazaya](/products/) baxın və ya üç sualda [Hovuzunuzu Tapın](/find-your-pool/) diapazonunu daraltmağa icazə verin.
+Quraşdırma, daxil edilmiş elektrik nasosu ([quraşdırma təlimatı](/guides/inflatable-pool-setup/)) ilə bir nəfərlik, 15–30 dəqiqə işdir — mövsüm üçün şişirdin, gündəlik isladın, sonra qış üçün qatlayın. Yuxarıdakı ölçülər üçün [mağazaya](/products/) baxın və ya üç sualda [Hovuzunuzu Tapın](/find-your-pool/) diapazonunu daraltmağa icazə verin.

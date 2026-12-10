@@ -52,4 +52,4 @@ Er is nooit een emmerstorting nodig:
 
 ## 6. Maak van de tuin een toevluchtsoord
 
-Het opzetten is een taak voor één persoon, 15–30 minute met de meegeleverde elektrische pomp ([installatiegids](/guides/inflatable-pool-setup/)) — oppompen voor het seizoen, dagelijks laten weken en dan opvouwen voor de winter. Blader door de [winkel](/products/) voor de bovenstaande maten, of laat [Find Your Pool](/find-your-pool/) het bereik verkleinen met drie vragen.
+Het opzetten is een taak voor één persoon, 15–30 minuten met de meegeleverde elektrische pomp ([installatiegids](/guides/inflatable-pool-setup/)) — oppompen voor het seizoen, dagelijks laten weken en dan opvouwen voor de winter. Blader door de [winkel](/products/) voor de bovenstaande maten, of laat [Find Your Pool](/find-your-pool/) het bereik verkleinen met drie vragen.

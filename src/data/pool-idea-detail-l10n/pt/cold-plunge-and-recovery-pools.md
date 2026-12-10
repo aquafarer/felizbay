@@ -15,7 +15,7 @@ Felizbay SPA banheiras adicionam os dois recursos que um mergulho realmente prec
 
 Primeiro, um ponto honesto: **o isolamento retarda a mudança de temperatura, não a cria.** Para manter temperaturas de queda (aproximadamente 4–10 °C / 39–50 °F) em ambientes quentes, você precisa de uma de duas abordagens:
 
-- **À base de gelo:** adicione gelo ensacado e substitua à medida que derrete. Simples e sem equipamento, mas requer trocas disciplinadas de água a cada 3–7 days já que não há circuito de desinfetante em execução.
+- **À base de gelo:** adicione gelo ensacado e substitua à medida que derrete. Simples e sem equipamento, mas requer trocas disciplinadas de água a cada 3–7 dias já que não há circuito de desinfetante em execução.
 - **Resfriamento ativo:** emparelhe a banheira com um refrigerador de água externo através das portas de circulação padrão. Confirme a compatibilidade da porta com o fornecedor do seu resfriador antes de comprar — consulte as especificações na [loja](/products/).
 
 Uma cobertura isolada e ajustada não é negociável para qualquer uma das rotas: ela mantém a temperatura, bloqueia detritos, reduz o uso de energia e mantém crianças e animais de estimação fora de um recipiente de água não supervisionado.
@@ -37,7 +37,7 @@ As imersões diárias de um único usuário apresentam baixa contaminação, mas
 
 - **Leve e cubra após cada sessão.** A capa é sua principal ferramenta de higiene.
 - **Para configurações resfriadas e filtradas:** execute o sistema de circulação e desinfetante de acordo com as orientações do fornecedor do equipamento e teste a água regularmente.
-- **Para configurações à base de gelo:** drene e reabasteça em um ciclo de 3 a 7 day, dependendo do uso e da temperatura ambiente. Pequenos volumes tornam isso rápido com a válvula de drenagem compatível com mangueira.
+- **Para configurações à base de gelo:** drene e reabasteça em um ciclo de 3 a 7 dias, dependendo do uso e da temperatura ambiente. Pequenos volumes tornam isso rápido com a válvula de drenagem compatível com mangueira.
 - **Enxágue antes de entrar** quando estiver vindo direto do treino; o suor é a principal carga orgânica.
 
 ## 5. Isenções de responsabilidade de saúde e segurança
@@ -45,7 +45,7 @@ As imersões diárias de um único usuário apresentam baixa contaminação, mas
 > **Leia antes de iniciar uma rotina de imersão a frio.**
 
 - **Consulte um médico primeiro** se você tiver pressão alta, problemas cardíacos, problemas circulatórios, estiver grávida ou tomar medicamentos que afetem a circulação ou causem sonolência. A imersão no frio causa um estresse fisiológico real no sistema cardiovascular.
-- **Nunca mergulhe sozinho ou com deficiência física.** Tenha alguém ao alcance da voz, mantenha as sessões curtas no início (cerca de 2–5 minutes) e saia imediatamente se sentir tonturas ou indisposição.
+- **Nunca mergulhe sozinho ou com deficiência física.** Tenha alguém ao alcance da voz, mantenha as sessões curtas no início (cerca de 2–5 minutos) e saia imediatamente se sentir tonturas ou indisposição.
 - **Não é um dispositivo médico.** Felizbay banheiras são recipientes de água. Eles não são vendidos para diagnosticar, tratar, curar ou prevenir qualquer condição e nenhum resultado de saúde é garantido.
 - **Supervisione a embarcação.** Uma banheira cheia em qualquer temperatura representa risco de afogamento para crianças – mantenha-a coberta e inacessível quando não estiver em uso.
 

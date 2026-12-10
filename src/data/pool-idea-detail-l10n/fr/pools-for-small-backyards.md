@@ -37,10 +37,10 @@ Une petite pente peut poser de gros problèmes dans une piscine remplie.
 
 L'eau est extrêmement lourde et le calcul du poids total est essentiel pour la sécurité, en particulier lors de l'installation sur des terrasses en bois ou des patios pavés.
 
-**L'équation du poids :** 1 liter d'eau = 1 kilogramme (1 gallon ≈ 8,34 livres)
+**L'équation du poids :** 1 litre d'eau = 1 kilogramme (1 gallon ≈ 8,34 livres)
 
 - **Exemple de calcul :**
-  - Une piscine compacte contenant 1,500 liters (396 gallons) d'eau pèse **1,500 kg (3 300 lb)** rien que dans l'eau, plus le poids de la piscine et de ses occupants.
+  - Une piscine compacte contenant 1,500 litres (396 gallons) d'eau pèse **1,500 kg (3 300 lb)** rien que dans l'eau, plus le poids de la piscine et de ses occupants.
   - Cela distribue une charge d'environ 400 à 700 kg/m² (80 à 140 lbs/ft²).
 
 > **Avertissement relatif au poids critique et à l'emplacement :** Ne présumez jamais que les balcons surélevés, les terrasses des étages supérieurs ou les terrasses en bois résidentielles standard peuvent supporter la charge d'une piscine remplie. Les balcons résidentiels standards sont généralement construits pour une circulation piétonnière de base et un mobilier d'extérieur léger (charges de conception d'environ 1,5 à 2,5 kN/m²). Remplir une piscine sur un balcon ou une terrasse non classé risque une défaillance structurelle. Placez toujours votre piscine sur un sol solide au ras du sol ou sur des dalles de béton, ou consultez un ingénieur en structure qualifié avant de la placer sur une surface surélevée.

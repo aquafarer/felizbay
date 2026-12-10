@@ -19,7 +19,7 @@ steps2_process:
     - title: 'Etapa 3: receba sua cotação'
       description: >-
         Você recebe uma cotação detalhada incluindo preço unitário, prazo de entrega, condições de pagamento e opções de
-        envio. Normalmente dentro de 48 hours.
+        envio. Normalmente dentro de 48 horas.
       icon: tabler:currency-dollar
     - title: 'Etapa 4: pedido e entrega'
       description: Após a aceitação do orçamento, organizamos a produção e o envio. Atualizações regulares ao longo do processo.
@@ -42,7 +42,7 @@ content_form:
       placeholder: por exemplo 4 m x 2.5 m x 1.2 m ou diâmetro 3 m
     - name: Quantidade
       type: text
-      placeholder: por exemplo 50 units
+      placeholder: por exemplo 50 unidades
     - name: Mercado-alvo
       type: text
       placeholder: por exemplo Europa, América do Norte, Médio Oriente
@@ -67,7 +67,7 @@ content_form:
       placeholder: por exemplo cores personalizadas, marca/logotipo, embalagem, acessórios especiais
     - name: Linha do tempo
       type: text
-      placeholder: por exemplo entrega dentro de 90 days
+      placeholder: por exemplo entrega dentro de 90 dias
     - name: Requisitos Adicionais
       type: textarea
       placeholder: Descreva sua aplicação, especificações técnicas ou quaisquer requisitos especiais
@@ -87,16 +87,16 @@ content_rfq_types:
     - title: Consulta rápida
       description: >-
         5-6 campos, 30 segundos. Para contato inicial, dúvidas gerais ou disponibilidade de piscina. Respondemos dentro
-        de 24 hours.
+        de 24 horas.
       icon: tabler:bolt
     - title: RFQ padrão
       description: >-
-        8 a 10 campos, 2 mminutos. Para cotações de pool específicas com requisitos de seleção de modelo, quantidade e
-        entrega. Cotação detalhada em 48 hours.
+        8 a 10 campos, 2 minutos. Para cotações de pool específicas com requisitos de seleção de modelo, quantidade e
+        entrega. Cotação detalhada dentro de 48 horas.
       icon: tabler:file-text
     - title: RFQ do projeto
       description: >-
-        10 a 14 campos, 5 mminutos. Para frotas de resorts, projetos de glamping, programas de varejo ou fabricação de
+        10-14 campos, 5 minutos. Para frotas de resorts, projetos de glamping, programas de varejo ou fabricação de
         OEM/ODM que exigem configuração personalizada. Gerente de projeto dedicado designado.
       icon: tabler:clipboard-list
 form_quick:
@@ -180,7 +180,7 @@ form_standard:
       label: Quantidade estimada
       type: text
       required: true
-      placeholder: por exemplo, 10-20 units
+      placeholder: por exemplo, 10-20 unidades
     - name: targetMarket
       label: Mercado alvo/região
       type: text
@@ -191,9 +191,9 @@ form_standard:
       type: select
       required: true
       options:
-        - Dentro de 30 days
-        - 30-60 days
-        - 60-90 days
+        - Dentro de 30 dias
+        - 30-60 dias
+        - 60-90 dias
         - Planejando com antecedência (mais de 90 dias)
         - Apenas pesquisando
     - name: message
@@ -251,7 +251,7 @@ form_project:
       label: Faixa de quantidade
       type: text
       required: true
-      placeholder: por exemplo, 20-50 units ao longo de 12 mmeses
+      placeholder: por exemplo, 20-50 unidades em 12 meses
     - name: customRequirements
       label: Necessidades de configuração personalizada
       type: textarea
@@ -276,9 +276,9 @@ form_project:
       type: select
       required: true
       options:
-        - Urgente (dentro de 30 days)
-        - Padrão (30-60 days)
-        - Planejado (60-90 days)
+        - Urgente (dentro de 30 dias)
+        - Padrão (30-60 dias)
+        - Planejado (60-90 dias)
         - Planejamento futuro (mais de 90 dias)
     - name: message
       label: Detalhes e requisitos do projeto
@@ -287,7 +287,7 @@ form_project:
       placeholder: Descreva seu projeto e quaisquer requisitos específicos...
 cta:
   title: Prefere discutir por e-mail?
-  subtitle: Envie sua consulta diretamente para nossa equipe em info@felizbay.com e responderemos em 24 hours.
+  subtitle: Envie sua consulta diretamente para nossa equipe em info@felizbay.com e responderemos em 24 horas.
   actions:
     - variant: primary
       text: Envie-nos um e-mail diretamente

@@ -15,7 +15,7 @@ Le vasche Felizbay SPA aggiungono le due funzionalità di cui un tuffo ha effett
 
 Innanzitutto un punto onesto: **l'isolamento rallenta il cambiamento di temperatura, non lo crea.** Per mantenere temperature di immersione (circa 4–10 °C / 39–50 °F) in ambienti caldi è necessario uno dei due approcci:
 
-- **A base di ghiaccio:** aggiungi ghiaccio in busta e sostituiscilo man mano che si scioglie. Semplice e senza attrezzature, ma richiede cambi d'acqua disciplinati ogni 3-7 days poiché non è attivo il circuito di disinfezione.
+- **A base di ghiaccio:** aggiungi ghiaccio in busta e sostituiscilo man mano che si scioglie. Semplice e senza attrezzature, ma richiede cambi d'acqua disciplinati ogni 3-7 giorni poiché non è attivo il circuito di disinfezione.
 - **Refrigerazione attiva:** associare la vasca a un refrigeratore d'acqua esterno attraverso le porte di circolazione standard. Verifica la compatibilità delle porte con il fornitore del tuo refrigeratore prima dell'acquisto: consulta le specifiche nel [negozio](/products/).
 
 Una copertura montata e isolata non è negoziabile per entrambi i percorsi: blocca la temperatura, blocca i detriti, riduce il consumo di energia e tiene i bambini e gli animali domestici lontani da un recipiente per l'acqua non sorvegliato.
@@ -37,7 +37,7 @@ Le immersioni giornaliere per utente singolo sono a bassa contaminazione, ma i p
 
 - **Scremare e coprire dopo ogni sessione.** La copertura è il tuo principale strumento di igiene.
 - **Per configurazioni refrigerate e filtrate:** eseguire il sistema di circolazione e sanificazione secondo le indicazioni del fornitore dell'attrezzatura e testare regolarmente l'acqua.
-- **Per configurazioni basate sul ghiaccio:** scarica e riempi con un ciclo di 3-7 day a seconda dell'uso e della temperatura ambiente: i piccoli volumi facilitano l'operazione grazie alla valvola di scarico compatibile con il tubo.
+- **Per configurazioni basate sul ghiaccio:** scarica e riempi con un ciclo di 3-7 giorni a seconda dell'uso e della temperatura ambiente: i piccoli volumi facilitano l'operazione grazie alla valvola di scarico compatibile con il tubo.
 - **Risciacquarsi prima di entrare** quando si arriva direttamente da un allenamento; il sudore è il principale carico organico.
 
 ## 5. Disclaimer su salute e sicurezza
@@ -45,7 +45,7 @@ Le immersioni giornaliere per utente singolo sono a bassa contaminazione, ma i p
 > **Leggere prima di iniziare una routine di immersione nel freddo.**
 
 - **Consulta prima un medico** se soffri di pressione alta, problemi cardiaci, problemi circolatori, sei incinta o prendi farmaci che influenzano la circolazione o provocano sonnolenza. L'immersione nel freddo sottopone il sistema cardiovascolare a un vero stress fisiologico.
-- **Non immergerti mai da solo o mentre sei indebolito.** Avere qualcuno a portata d'orecchio, mantenere le sessioni inizialmente brevi (circa 2-5 minutes) ed uscire immediatamente se si avvertono vertigini o malessere.
+- **Non immergerti mai da solo o mentre sei indebolito.** Avere qualcuno a portata d'orecchio, mantenere le sessioni inizialmente brevi (circa 2-5 minuti) ed uscire immediatamente se si avvertono vertigini o malessere.
 - **Non è un dispositivo medico.** Le Felizbay vasche sono contenitori per l'acqua. Non vengono venduti per diagnosticare, trattare, curare o prevenire alcuna condizione e non è garantito alcun risultato sulla salute.
 - **Supervisionare l'imbarcazione.** Una vasca piena a qualsiasi temperatura rappresenta un pericolo di annegamento per i bambini: tenerla coperta e inaccessibile quando non viene utilizzata.
 

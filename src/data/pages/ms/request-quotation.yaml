@@ -21,7 +21,7 @@ steps2_process:
     - title: 'Langkah 3: Terima Sebut Harga Anda'
       description: >-
         Anda menerima sebut harga terperinci termasuk harga unit, masa utama, syarat pembayaran dan pilihan
-        penghantaran. Biasanya dalam 48 hours.
+        penghantaran. Biasanya dalam 48 jam.
       icon: tabler:currency-dollar
     - title: 'Langkah 4: Pesanan & Penghantaran'
       description: >-
@@ -46,7 +46,7 @@ content_form:
       placeholder: cth. 4 m x 2.5 m x 1.2 m, atau diameter 3 m
     - name: Kuantiti
       type: text
-      placeholder: cth. 50 units
+      placeholder: cth. 50 unit
     - name: Pasaran Sasaran
       type: text
       placeholder: cth. Eropah, Amerika Utara, Timur Tengah
@@ -71,7 +71,7 @@ content_form:
       placeholder: cth. warna tersuai, penjenamaan/logo, pembungkusan, kelengkapan khas
     - name: Garis masa
       type: text
-      placeholder: cth. penghantaran dalam 90 days
+      placeholder: cth. penghantaran dalam 90 hari
     - name: Keperluan Tambahan
       type: textarea
       placeholder: Terangkan aplikasi anda, spesifikasi teknikal atau sebarang keperluan khas
@@ -89,16 +89,16 @@ content_rfq_types:
     anda.
   items:
     - title: Siasatan Pantas
-      description: 5-6 medan, 30 saat. Untuk hubungan awal, soalan umum atau ketersediaan kolam. Kami membalas dalam 24 hours.
+      description: 5-6 medan, 30 saat. Untuk hubungan awal, soalan umum atau ketersediaan kolam. Kami membalas dalam 24 jam.
       icon: tabler:bolt
     - title: RFQ standard
       description: >-
-        8-10 medan, 2 minute. Untuk sebut harga kumpulan khusus dengan pemilihan model, kuantiti dan keperluan
-        penghantaran. Petikan terperinci dalam 48 hours.
+        8-10 bidang, 2 minit. Untuk sebut harga kumpulan khusus dengan pemilihan model, kuantiti dan keperluan
+        penghantaran. Petikan terperinci dalam 48 jam.
       icon: tabler:file-text
     - title: Projek RFQ
       description: >-
-        10-14 medan, 5 minute. Untuk armada peranginan, projek glamping, program runcit atau pembuatan OEM/ODM yang
+        10-14 padang, 5 minit. Untuk armada peranginan, projek glamping, program runcit atau pembuatan OEM/ODM yang
         memerlukan konfigurasi tersuai. Pengurus projek yang berdedikasi ditugaskan.
       icon: tabler:clipboard-list
 form_quick:
@@ -182,7 +182,7 @@ form_standard:
       label: Anggaran Kuantiti
       type: text
       required: true
-      placeholder: cth., 10-20 units
+      placeholder: cth., 10-20 unit
     - name: targetMarket
       label: Pasaran Sasaran / Wilayah
       type: text
@@ -193,9 +193,9 @@ form_standard:
       type: select
       required: true
       options:
-        - Dalam 30 days
-        - 30-60 days
-        - 60-90 days
+        - Dalam 30 hari
+        - 30-60 hari
+        - 60-90 hari
         - Merancang lebih awal (90+ hari)
         - Sekadar meneliti
     - name: message
@@ -253,7 +253,7 @@ form_project:
       label: Julat Kuantiti
       type: text
       required: true
-      placeholder: cth., 20-50 units lebih 12 msebulan
+      placeholder: cth., 20-50 unit lebih 12 bulan
     - name: customRequirements
       label: Keperluan Konfigurasi Tersuai
       type: textarea
@@ -278,9 +278,9 @@ form_project:
       type: select
       required: true
       options:
-        - Segera (dalam 30 days)
-        - Standard (30-60 days)
-        - Terancang (60-90 days)
+        - Segera (dalam 30 hari)
+        - Standard (30-60 hari)
+        - Terancang (60-90 hari)
         - Perancangan masa depan (90+ hari)
     - name: message
       label: Butiran & Keperluan Projek
@@ -289,7 +289,7 @@ form_project:
       placeholder: Terangkan projek anda dan sebarang keperluan khusus...
 cta:
   title: Lebih suka berbincang melalui e-mel?
-  subtitle: Hantar pertanyaan anda terus kepada pasukan kami di info@felizbay.com dan kami akan membalas dalam masa 24 hours.
+  subtitle: Hantar pertanyaan anda terus kepada pasukan kami di info@felizbay.com dan kami akan membalas dalam masa 24 jam.
   actions:
     - variant: primary
       text: Email kami terus

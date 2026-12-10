@@ -49,7 +49,7 @@ Eko-kurortlar üçün drop-stitch hovuzların ən böyük üstünlüklərindən 
 Hovuzları qorunan landşaftlara zərər vermədən və ya ərazi konturlarını dəyişdirmədən mövsümi taxta göyərtələrə, sıxılmış çınqıl yastıqlara və ya müvəqqəti yer plitələrinə quraşdırın.
 
 - **Sürətli yerləşdirmə və mövsümdənkənar saxlama:**
-  - **Quraşdırma:** Yüksək təzyiqli kommersiya elektrik nasoslarından istifadə edərək 10 minutes altında şişirdin.
+  - **Quraşdırma:** Yüksək təzyiqli kommersiya elektrik nasoslarından istifadə edərək 10 dəqiqə altında şişirdin.
   - **Qışlama:** İstismar mövsümünün sonunda, sərt qış aylarında avadanlığı qorumaq üçün hovuzu tamamilə boşaltın, söndürün və yığcam saxlama çantasına qatlayın.
 
 ## 5. Kommersiya Uyğunluğu, Yerli Qaydalar və Təhlükəsizlik

@@ -49,7 +49,7 @@ Ena največjih prednosti drop-stitch bazenov za ekološka letovišča je njihova
 Namestite bazene na sezonske lesene ploščadi, stisnjene gramoznice ali začasne talne ploščice, ne da bi poškodovali zaščiteno pokrajino ali spremenili obrise terena.
 
 - **Hitro uvajanje in shranjevanje izven sezone:**
-  - **Nastavitev:** Napihnite pod 10 minutes z uporabo visokotlačnih komercialnih električnih črpalk.
+  - **Nastavitev:** Napihnite pod 10 minut z uporabo visokotlačnih komercialnih električnih črpalk.
   - **Priprava na prezimovanje:** Na koncu obratovalne sezone bazen popolnoma izpraznite, izpraznite in zložite v kompaktno torbo za shranjevanje, da zaščitite opremo v ostrih zimskih mesecih.
 
 ## 5. Komercialna skladnost, lokalni predpisi in varnost

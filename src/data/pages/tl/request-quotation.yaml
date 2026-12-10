@@ -21,7 +21,7 @@ steps2_process:
     - title: 'Hakbang 3: Tanggapin ang Iyong Sipi'
       description: >-
         Makakatanggap ka ng detalyadong quotation kabilang ang pagpepresyo ng unit, oras ng pag-lead, mga tuntunin sa
-        pagbabayad, at mga opsyon sa pagpapadala. Karaniwan sa loob ng 48 hours.
+        pagbabayad, at mga opsyon sa pagpapadala. Karaniwan sa loob ng 48 oras.
       icon: tabler:currency-dollar
     - title: 'Hakbang 4: Pag-order at Paghahatid'
       description: >-
@@ -46,7 +46,7 @@ content_form:
       placeholder: hal. 4 m x 2.5 m x 1.2 m, o diameter 3 m
     - name: Dami
       type: text
-      placeholder: hal. 50 units
+      placeholder: hal. 50 mga yunit
     - name: Target Market
       type: text
       placeholder: hal. Europe, North America, Middle East
@@ -71,7 +71,7 @@ content_form:
       placeholder: hal. mga custom na kulay, branding/logo, packaging, mga espesyal na kabit
     - name: Timeline
       type: text
-      placeholder: hal. paghahatid sa loob ng 90 days
+      placeholder: hal. paghahatid sa loob ng 90 araw
     - name: Mga Karagdagang Kinakailangan
       type: textarea
       placeholder: Ilarawan ang iyong aplikasyon, mga teknikal na detalye, o anumang mga espesyal na kinakailangan
@@ -91,17 +91,17 @@ content_rfq_types:
     - title: Mabilis na Pagtatanong
       description: >-
         5-6 na field, 30 segundo. Para sa paunang pakikipag-ugnayan, pangkalahatang mga katanungan, o pagkakaroon ng
-        pool. Tumutugon kami sa loob ng 24 hours.
+        pool. Tumutugon kami sa loob ng 24 oras.
       icon: tabler:bolt
     - title: Karaniwang RFQ
       description: >-
-        8-10 field, 2 minutes. Para sa mga partikular na panipi sa pool na may pagpili ng modelo, dami, at mga
-        kinakailangan sa paghahatid. Detalyadong panipi sa loob ng 48 hours.
+        8-10 field, 2 minuto. Para sa mga partikular na panipi sa pool na may pagpili ng modelo, dami, at mga
+        kinakailangan sa paghahatid. Detalyadong panipi sa loob ng 48 oras.
       icon: tabler:file-text
     - title: Proyekto RFQ
       description: >-
-        10-14 na field, 5 minutes. Para sa mga resort fleet, glamping project, retail program, o OEM/ODM manufacturing
-        na nangangailangan ng custom na configuration. Nakatalagang manager ng proyekto.
+        10-14 na mga patlang, 5 minuto. Para sa mga resort fleet, glamping project, retail program, o OEM/ODM
+        manufacturing na nangangailangan ng custom na configuration. Nakatalagang manager ng proyekto.
       icon: tabler:clipboard-list
 form_quick:
   title: Mabilis na Pagtatanong
@@ -184,7 +184,7 @@ form_standard:
       label: Tinatayang Dami
       type: text
       required: true
-      placeholder: hal., 10-20 units
+      placeholder: hal., 10-20 mga yunit
     - name: targetMarket
       label: Target Market / Rehiyon
       type: text
@@ -195,9 +195,9 @@ form_standard:
       type: select
       required: true
       options:
-        - Sa loob ng 30 days
-        - 30-60 days
-        - 60-90 days
+        - Sa loob ng 30 araw
+        - 30-60 araw
+        - 60-90 araw
         - Pagpaplano nang maaga (90+ araw)
         - Nagre-research lang
     - name: message
@@ -255,7 +255,7 @@ form_project:
       label: Saklaw ng Dami
       type: text
       required: true
-      placeholder: hal., 20-50 units mahigit 12 months
+      placeholder: hal., 20-50 mga yunit sa loob ng 12 buwan
     - name: customRequirements
       label: Mga Pangangailangan ng Custom na Configuration
       type: textarea
@@ -280,9 +280,9 @@ form_project:
       type: select
       required: true
       options:
-        - Apurahan (sa loob ng 30 days)
-        - Karaniwan (30-60 days)
-        - Nakaplano (60-90 days)
+        - Apurahan (sa loob ng 30 araw)
+        - Karaniwan (30-60 araw)
+        - Nakaplano (60-90 araw)
         - Pagpaplano sa hinaharap (90+ araw)
     - name: message
       label: Mga Detalye at Kinakailangan ng Proyekto
@@ -291,7 +291,7 @@ form_project:
       placeholder: Ilarawan ang iyong proyekto at anumang partikular na kinakailangan...
 cta:
   title: Mas gustong talakayin sa pamamagitan ng email?
-  subtitle: Direktang ipadala ang iyong katanungan sa aming koponan sa info@felizbay.com at tutugon kami sa loob ng 24 hours.
+  subtitle: Direktang ipadala ang iyong katanungan sa aming koponan sa info@felizbay.com at tutugon kami sa loob ng 24 oras.
   actions:
     - variant: primary
       text: Direktang mag-email sa amin

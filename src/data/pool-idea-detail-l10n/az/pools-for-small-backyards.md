@@ -37,10 +37,10 @@ Kiçik bir yamac dolu hovuzda böyük problemlər yarada bilər.
 
 Su olduqca ağırdır və ümumi çəkinin hesablanması təhlükəsizlik üçün çox vacibdir, xüsusən də taxta göyərtələrdə və ya döşənmiş verandalarda.
 
-**Çəki tənliyi:** 1 liter su = 1 kiloqram (1 gallon ≈ 8,34 funt)
+**Çəki tənliyi:** 1 litr su = 1 kiloqram (1 galon ≈ 8,34 funt)
 
 - **Misal hesablama:**
-  - 1,500 liters (396 gallon) su saxlayan kompakt hovuz təkcə suda **1,500 kg (3,300 funt sterlinq)** ağırlığındadır - üstəgəl hovuzun və sakinlərin çəkisi.
+  - 1,500 litr (396 galon) su saxlayan kompakt hovuz təkcə suda **1,500 kg (3,300 funt sterlinq)** ağırlığındadır - üstəgəl hovuzun və sakinlərin çəkisi.
   - Bu, təxminən 400 - 700 kg/m² (80 - 140 lbs/ft²) yükü paylayır.
 
 > **Kritik çəki və yer xəbərdarlığı:** Heç vaxt yüksək eyvanların, yuxarı mərtəbəli terrasların və ya standart yaşayış taxta göyərtələrinin dolu hovuzun yükünü daşıya biləcəyini düşünməyin. Standart yaşayış eyvanları adətən əsas piyada hərəkəti və yüngül açıq mebel üçün tikilir (dizayn yükü 1,5-2,5 kN/m²). Hovuzu qiymətləndirilməmiş bir eyvanda və ya göyərtədə doldurmaq struktur çatışmazlığı riski daşıyır. Hovuzunuzu həmişə bərk, yer səviyyəli torpaq və ya beton plitələrə qoyun və ya hər hansı yüksək səthə yerləşdirməzdən əvvəl ixtisaslı struktur mühəndisi ilə məsləhətləşin.

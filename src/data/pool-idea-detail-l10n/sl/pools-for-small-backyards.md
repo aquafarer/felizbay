@@ -40,7 +40,7 @@ Voda je izredno težka in izračun skupne teže je ključnega pomena za varnost,
 **Enačba teže:** 1 liter vode = 1 kilogram (1 galona ≈ 8,34 funta)
 
 - **Primer izračuna:**
-  - Kompakten bazen, ki vsebuje 1,500 liters (396 galon) vode, tehta **1,500 kg (3300 lbs)** samo v vodi — plus teža bazena in potnikov.
+  - Kompakten bazen, ki vsebuje 1,500 litrov (396 galon) vode, tehta **1,500 kg (3300 lbs)** samo v vodi — plus teža bazena in potnikov.
   - To porazdeli obremenitev približno 400 do 700 kg/m² (80 do 140 lbs/ft²).
 
 > **Opozorilo o kritični teži in lokaciji:** Nikoli ne domnevajte, da lahko dvignjeni balkoni, terase v zgornjih nadstropjih ali standardne stanovanjske lesene palube prenesejo obremenitev napolnjenega bazena. Standardni stanovanjski balkoni so običajno zgrajeni za navaden peš promet in lahko zunanje pohištvo (proračunske obremenitve okoli 1,5 do 2,5 kN/m²). Polnjenje bazena na neocenjenem balkonu ali krovu tvega strukturno okvaro. Bazen vedno postavite na trdno zemljo ali betonske plošče ali se posvetujte s kvalificiranim gradbenim inženirjem, preden ga postavite na katero koli dvignjeno površino.

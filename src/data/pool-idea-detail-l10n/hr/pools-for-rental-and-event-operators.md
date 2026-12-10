@@ -9,7 +9,7 @@ Tvrtke za iznajmljivanje opreme za događaje, producenti festivala i agencije za
 
 [drop-stitch bazen](/guides/what-is-a-drop-stitch-inflatable-pool/) se napuhava u tvrdu strukturu ravnih stijenki pri nazivnom radnom tlaku od 4–6 PSI i još uvijek se sklapa u paket pogodan za sanduk:
 
-- **Brzo postavljanje i udar.** Uključena električna pumpa od 1000 W napuhava trup za 5–15 minutes; puna implementacija uključujući pozicioniranje obično je 15–30 minutes (vrijeme punjenja ovisi o veličini bazena i opskrbi vodom). Teardown to preokreće - ispustite kroz ventil visokog protoka, ispuhnite, presavijte, punite.
+- **Brzo postavljanje i udar.** Uključena električna pumpa od 1000 W napuhava trup za 5–15 minuta; puna implementacija uključujući pozicioniranje obično je 15–30 minuta (vrijeme punjenja ovisi o veličini bazena i opskrbi vodom). Teardown to preokreće - ispustite kroz ventil visokog protoka, ispuhnite, presavijte, punite.
 - **Učinkovito u pogledu kontejnera.** Ispuhani bazeni otpremaju se i skladište u malom dijelu svoje napuhane zapremine, tako da mješovita flota stane u skromno skladište i prostor za kamione.
 - **Čiste linije pogleda.** Ravni zidovi, neutralna vanjština i bez vanjskog uokvirivanja dobro fotografiraju za aktivacije robnih marki i festivalske pozadine — i prihvaćaju grafike u cijelosti u OEM konfiguracijama.
 

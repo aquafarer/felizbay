@@ -21,7 +21,7 @@ steps2_process:
     - title: 'Langkah 3: Terima Penawaran Anda'
       description: >-
         Anda menerima penawaran terperinci termasuk harga unit, waktu tunggu, syarat pembayaran, dan opsi pengiriman.
-        Biasanya dalam waktu 48 hours.
+        Biasanya dalam waktu 48 jam.
       icon: tabler:currency-dollar
     - title: 'Langkah 4: Pemesanan & Pengiriman'
       description: Setelah penerimaan penawaran, kami mengatur produksi dan pengiriman. Pembaruan rutin sepanjang proses.
@@ -44,7 +44,7 @@ content_form:
       placeholder: misalnya 4 m x 2.5 m x 1.2 m, atau diameter 3 m
     - name: Kuantitas
       type: text
-      placeholder: misalnya 50 units
+      placeholder: misalnya 50 unit
     - name: Target Pasar
       type: text
       placeholder: misalnya Eropa, Amerika Utara, Timur Tengah
@@ -69,7 +69,7 @@ content_form:
       placeholder: misalnya warna khusus, branding/logo, kemasan, perlengkapan khusus
     - name: Garis waktu
       type: text
-      placeholder: misalnya pengiriman dalam waktu 90 days
+      placeholder: misalnya pengiriman dalam waktu 90 hari
     - name: Persyaratan Tambahan
       type: textarea
       placeholder: Jelaskan aplikasi Anda, spesifikasi teknis, atau persyaratan khusus apa pun
@@ -87,16 +87,16 @@ content_rfq_types:
     - title: Pertanyaan Cepat
       description: >-
         5-6 bidang, 30 detik. Untuk kontak awal, pertanyaan umum, atau ketersediaan kolam renang. Kami merespons dalam
-        waktu 24 hours.
+        waktu 24 jam.
       icon: tabler:bolt
     - title: RFQ standar
       description: >-
-        8-10 bidang, 2 minci. Untuk kutipan kumpulan tertentu dengan pemilihan model, kuantitas, dan persyaratan
-        pengiriman. Kutipan terperinci dalam 48 hours.
+        8-10 bidang, 2 menit. Untuk kutipan kumpulan tertentu dengan pemilihan model, kuantitas, dan persyaratan
+        pengiriman. Kutipan terperinci dalam 48 jam.
       icon: tabler:file-text
     - title: Proyek RFQ
       description: >-
-        10-14 bidang, 5 minci. Untuk armada resor, proyek glamping, program ritel, atau OEM/ODM manufaktur yang
+        10-14 bidang, 5 menit. Untuk armada resor, proyek glamping, program ritel, atau OEM/ODM manufaktur yang
         memerlukan konfigurasi khusus. Manajer proyek khusus ditugaskan.
       icon: tabler:clipboard-list
 form_quick:
@@ -180,7 +180,7 @@ form_standard:
       label: Perkiraan Kuantitas
       type: text
       required: true
-      placeholder: misalnya, 10-20 units
+      placeholder: misalnya, 10-20 unit
     - name: targetMarket
       label: Target Pasar/Wilayah
       type: text
@@ -191,9 +191,9 @@ form_standard:
       type: select
       required: true
       options:
-        - Dalam 30 days
-        - 30-60 days
-        - 60-90 days
+        - Dalam 30 hari
+        - 30-60 hari
+        - 60-90 hari
         - Perencanaan ke depan (90+ hari)
         - Hanya meneliti
     - name: message
@@ -251,7 +251,7 @@ form_project:
       label: Rentang Kuantitas
       type: text
       required: true
-      placeholder: misalnya, 20-50 units lebih dari 12 month
+      placeholder: misalnya, 20-50 unit selama 12 bulan
     - name: customRequirements
       label: Kebutuhan Konfigurasi Kustom
       type: textarea
@@ -276,9 +276,9 @@ form_project:
       type: select
       required: true
       options:
-        - Mendesak (dalam waktu 30 days)
-        - Standar (30-60 days)
-        - Direncanakan (60-90 days)
+        - Mendesak (dalam waktu 30 hari)
+        - Standar (30-60 hari)
+        - Direncanakan (60-90 hari)
         - Perencanaan masa depan (90+ hari)
     - name: message
       label: Detail & Persyaratan Proyek
@@ -287,7 +287,7 @@ form_project:
       placeholder: Jelaskan proyek Anda dan persyaratan spesifiknya...
 cta:
   title: Lebih suka berdiskusi melalui email?
-  subtitle: Kirim pertanyaan Anda langsung ke tim kami di info@felizbay.com dan kami akan meresponsnya dalam waktu 24 hours.
+  subtitle: Kirim pertanyaan Anda langsung ke tim kami di info@felizbay.com dan kami akan meresponsnya dalam waktu 24 jam.
   actions:
     - variant: primary
       text: Email kami secara langsung

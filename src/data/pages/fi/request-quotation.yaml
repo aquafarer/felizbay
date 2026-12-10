@@ -19,7 +19,7 @@ steps2_process:
     - title: 'Vaihe 3: Vastaanota tarjous'
       description: >-
         Saat yksityiskohtaisen tarjouksen, joka sisältää yksikköhinnan, toimitusajan, maksuehdot ja toimitusvaihtoehdot.
-        Yleensä sisällä 48 hours.
+        Yleensä sisällä 48 tuntia.
       icon: tabler:currency-dollar
     - title: 'Vaihe 4: Tilaus ja toimitus'
       description: >-
@@ -44,7 +44,7 @@ content_form:
       placeholder: esim. 4 m x 2.5 m x 1.2 m tai halkaisija 3 m
     - name: Määrä
       type: text
-      placeholder: esim. 50 units
+      placeholder: esim. 50 yksikköä
     - name: Kohdemarkkinat
       type: text
       placeholder: esim. Eurooppa, Pohjois-Amerikka, Lähi-itä
@@ -69,7 +69,7 @@ content_form:
       placeholder: esim. mukautetut värit, tuotemerkki/logo, pakkaus, erikoisvarusteet
     - name: Aikajana
       type: text
-      placeholder: esim. toimitusaika 90 days
+      placeholder: esim. toimitusaika 90 päivää
     - name: Lisävaatimukset
       type: textarea
       placeholder: Kuvaile sovelluksesi, tekniset tiedot tai mahdolliset erityisvaatimukset
@@ -87,17 +87,17 @@ content_rfq_types:
     - title: Pikakysely
       description: >-
         5-6 kenttää, 30 sekuntia. Ensikontakteihin, yleisiin kysymyksiin tai uima-altaan saatavuuteen. Vastaamme 24
-        hours kuluessa.
+        tuntia kuluessa.
       icon: tabler:bolt
     - title: Normaali tarjouspyyntö
       description: >-
-        8-10 kenttää, 2 muute. Tietyt allastarjoukset, joissa on mallin valinta, määrä ja toimitusvaatimukset.
-        Yksityiskohtainen tarjous sisällä 48 hours.
+        8-10 kenttää, 2 minuuttia. Tietyt allastarjoukset, joissa on mallin valinta, määrä ja toimitusvaatimukset.
+        Yksityiskohtainen tarjous sisällä 48 tuntia.
       icon: tabler:file-text
     - title: Projektin tarjouspyyntö
       description: >-
-        10-14 kenttää, 5 munut. Lomakeskuksen kalustoille, rakennusprojekteille, vähittäismyyntiohjelmille tai OEM/ODM
-        valmistukseen, joka vaatii mukautetun konfiguroinnin. Nimetty projektipäällikkö.
+        10-14 kenttää, 5 minuuttia. Lomakeskuksen kalustoille, rakennusprojekteille, vähittäismyyntiohjelmille tai
+        OEM/ODM valmistukseen, joka vaatii mukautetun konfiguroinnin. Nimetty projektipäällikkö.
       icon: tabler:clipboard-list
 form_quick:
   title: Pikakysely
@@ -180,7 +180,7 @@ form_standard:
       label: Arvioitu määrä
       type: text
       required: true
-      placeholder: esim. 10-20 units
+      placeholder: esim. 10-20 yksikköä
     - name: targetMarket
       label: Kohdemarkkina/alue
       type: text
@@ -191,9 +191,9 @@ form_standard:
       type: select
       required: true
       options:
-        - 30 days sisällä
-        - 30-60 days
-        - 60-90 days
+        - 30 päivää sisällä
+        - 30-60 päivää
+        - 60-90 päivää
         - Ennakkosuunnittelu (90+ päivää)
         - Vain tutkimassa
     - name: message
@@ -251,7 +251,7 @@ form_project:
       label: Määräalue
       type: text
       required: true
-      placeholder: esim. 20-50 units yli 12 mkk
+      placeholder: esim. 20-50 yksikköä 12 kuukauden aikana
     - name: customRequirements
       label: Mukautetut konfigurointitarpeet
       type: textarea
@@ -276,9 +276,9 @@ form_project:
       type: select
       required: true
       options:
-        - Kiireellinen (30 days sisällä)
-        - Vakio (30-60 days)
-        - Suunniteltu (60-90 days)
+        - Kiireellinen (30 päivää sisällä)
+        - Vakio (30-60 päivää)
+        - Suunniteltu (60-90 päivää)
         - Tulevaisuuden suunnittelu (90+ päivää)
     - name: message
       label: Projektin tiedot ja vaatimukset
@@ -287,7 +287,7 @@ form_project:
       placeholder: Kuvaile projektisi ja mahdolliset erityisvaatimukset...
 cta:
   title: Keskusteletko mieluummin sähköpostitse?
-  subtitle: Lähetä kyselysi suoraan tiimillemme osoitteessa info@felizbay.com, niin vastaamme 24 hours kuluessa.
+  subtitle: Lähetä kyselysi suoraan tiimillemme osoitteessa info@felizbay.com, niin vastaamme 24 tuntia kuluessa.
   actions:
     - variant: primary
       text: Lähetä meille sähköpostia suoraan

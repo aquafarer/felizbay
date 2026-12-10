@@ -52,4 +52,4 @@ Reševanje vedra ni potrebno:
 
 ## 6. Naj bo vrt zatočišče
 
-Nastavitev opravi ena oseba, 15–30 minute delo s priloženo električno črpalko ([vodnik za namestitev](/guides/inflatable-pool-setup/)) — napihnite za sezono, dnevno namočite in nato zložite za zimo. Pobrskajte po [trgovini](/products/) za zgornje velikosti ali pa pustite [Poišči svoj bazen](/find-your-pool/) zožiti obseg s tremi vprašanji.
+Nastavitev opravi ena oseba, 15–30 minut delo s priloženo električno črpalko ([vodnik za namestitev](/guides/inflatable-pool-setup/)) — napihnite za sezono, dnevno namočite in nato zložite za zimo. Pobrskajte po [trgovini](/products/) za zgornje velikosti ali pa pustite [Poišči svoj bazen](/find-your-pool/) zožiti obseg s tremi vprašanji.

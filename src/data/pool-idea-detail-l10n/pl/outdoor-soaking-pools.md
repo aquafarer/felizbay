@@ -60,7 +60,7 @@ Baseny do kąpieli są na ogół tańsze i wymagają mniej konserwacji niż trad
 Utrzymanie krystalicznie czystej wody w prywatnym basenie wymaga minimalnej ilości czasu w przypadku wykonywania rutynowych czynności:
 
 1. **Przykryj natychmiast po użyciu:** Zawsze zakładaj dopasowaną osłonę termoodblaskową zaraz po namoczeniu, aby utrzymać temperaturę, ograniczyć parowanie i chronić przed kurzem lub liśćmi przenoszonymi przez wiatr.
-2. **Filtrowanie na timerze:** Ustaw pompę z filtrem kasetowym na timerze od 2 do 4 hours dziennie w godzinach odpowiadających Twojemu domowi, aby zachować przejrzystość wody.
+2. **Filtrowanie na timerze:** Ustaw pompę z filtrem kasetowym na timerze od 2 do 4 godziny dziennie w godzinach odpowiadających Twojemu domowi, aby zachować przejrzystość wody.
 3. **Delikatna dezynfekcja:** Użyj pływającego dozownika tabletek z łagodnym chlorem lub bromem w postaci tabletek do spa, aby utrzymać nieskazitelną wodę i minimalny zapach chemiczny.
 
 Wprowadź luksus, spokój i minimalistyczną elegancję do swojej przestrzeni przydomowej za pomocą Felizbay zewnętrznego basenu — Twojego osobistego wypoczynku w domu przez całe lato.

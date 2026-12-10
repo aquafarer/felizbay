@@ -44,6 +44,6 @@ Rambut haiwan peliharaan adalah kisah penyelenggaraan sebenar:
 
 ## 5. Memanjangkan Musim
 
-Oleh kerana kolam mengembang dalam 5–15 minutes dengan pam elektrik yang disertakan dan mengalir melalui injap yang serasi dengan hos taman, ramai pemilik haiwan peliharaan menjalankan rentak mudah: mengembang untuk bulan-bulan panas, skim dan tambah nilai setiap minggu, kemudian toskan, keringkan dan masukkan ke dalam storan sebaik sahaja cuaca berubah. [panduan persediaan](/guides/inflatable-pool-setup/) dan [panduan penyelenggaraan](/guides/inflatable-pool-maintenance/) merangkumi mekanik.
+Oleh kerana kolam mengembang dalam 5–15 minit dengan pam elektrik yang disertakan dan mengalir melalui injap yang serasi dengan hos taman, ramai pemilik haiwan peliharaan menjalankan rentak mudah: mengembang untuk bulan-bulan panas, skim dan tambah nilai setiap minggu, kemudian toskan, keringkan dan masukkan ke dalam storan sebaik sahaja cuaca berubah. [panduan persediaan](/guides/inflatable-pool-setup/) dan [panduan penyelenggaraan](/guides/inflatable-pool-maintenance/) merangkumi mekanik.
 
 Beri anjing anda peningkatan musim panas — semak imbas [kedai](/products/) atau gunakan [Cari Kolam Anda](/find-your-pool/) untuk mengecilkan julat.

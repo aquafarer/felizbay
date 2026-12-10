@@ -58,11 +58,11 @@ Mengeluarkan beribu-ribu liter air memerlukan perancangan untuk melindungi halam
 **Masa longkang = jumlah isipadu air kolam (liter) ÷ kadar aliran saliran (liter/jam)**
 
 - **Sambungan hos graviti piawai (15–20 L/min):**
-  - 5,000 liter kolam ≈ **4 hingga 5.5 hours**
-  - 8,000 liter kolam ≈ **6.5 hingga 9 hours**
+  - 5,000 liter kolam ≈ **4 hingga 5.5 jam**
+  - 8,000 liter kolam ≈ **6.5 hingga 9 jam**
 - **Pembantu pam utiliti tenggelam (60–100 L/min):**
-  - 5,000 liter kolam ≈ **1 hingga 1.5 hours**
-  - 8,000 liter kolam ≈ **1.5 hingga 2.5 hours**
+  - 5,000 liter kolam ≈ **1 hingga 1.5 jam**
+  - 8,000 liter kolam ≈ **1.5 hingga 2.5 jam**
 
 - **Petua keselamatan saliran:** Sentiasa jalankan hos saliran terus ke dalam longkang pembersihan, lembangan ribut atau zon rumput teragih untuk mengelakkan hakisan tanah atau banjir halaman.
 
@@ -70,10 +70,10 @@ Mengeluarkan beribu-ribu liter air memerlukan perancangan untuk melindungi halam
 
 Kumpulan yang lebih besar memerlukan penyelenggaraan yang konsisten, tetapi membahagikan tugas kepada rutin pantas memastikan beban kerja ringan dan terurus:
 
-- **Setiap Hari (5 minutes):**
+- **Setiap Hari (5 minit):**
   - Gunakan jaring skimmer permukaan untuk membersihkan daun terapung, serangga dan serpihan luar.
   - Periksa dan selamatkan penutup kolam apabila tidak digunakan.
-- **Pasca parti / mingguan (15–20 minutes):**
+- **Pasca parti / mingguan (15–20 minit):**
   - Berus ke bawah dinding sisi menegak menggunakan berus kolam lembut.
   - Vakum sedimen lantai kolam menggunakan vakum bawah air pegang tangan atau pembersih sifon.
   - Bilas penapis kartrij atau basuh balik pam penapis pasir untuk mengekalkan kadar aliran maksimum.

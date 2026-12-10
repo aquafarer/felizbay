@@ -34,7 +34,7 @@ Birkaç yüz litreyi ortak bir çite boşaltmak, komşuların nasıl düşman ha
 
 - **Devrilme yerine tahliye vanasını kullanın.** Hortumla uyumlu vana, suyu yönlendirebileceğiniz kontrollü bir akışla serbest bırakır.
 - **Suyu onaylı noktalara yönlendirin** — yağmur drenajı, temizleme veya kendi bahçe yataklarınıza dağıtma.
-- **Su ekim alanlarına gidiyorsa, **drenajdan 48–72 hours önce kimyasal arıtmayı durdurun**.
+- **Su ekim alanlarına gidiyorsa, **drenajdan 48–72 saat önce kimyasal arıtmayı durdurun**.
 - Bahçeniz yavaş akıyorsa **kademeli olarak boşaltın**; ortak duvarlara göllenmek, hasara ve tartışmalara neden olur.
 
 ## 5. Gizlilik, Gürültü ve HOA Kuralları
@@ -46,6 +46,6 @@ Birkaç yüz litreyi ortak bir çite boşaltmak, komşuların nasıl düşman ha
 
 ## 6. Kompakt Bahçe Rutini
 
-Küçük hacimler bir avantajdır: daha hızlı doldurma, daha ucuz kimyasallar, daha hızlı boşaltma. Haftalık sıyırma ritmi, tablet kontrolü ve filtre pompası çalıştırması, suyun günde birkaç dakika içinde taze kalmasını sağlar — [bakım kılavuzu](/guides/inflatable-pool-maintenance/) tüm rutini içerir ve [kurulum kılavuzu](/guides/inflatable-pool-setup/), birlikte verilen elektrikli pompayla 15–30 minute kurulumun adımlarını gösterir.
+Küçük hacimler bir avantajdır: daha hızlı doldurma, daha ucuz kimyasallar, daha hızlı boşaltma. Haftalık sıyırma ritmi, tablet kontrolü ve filtre pompası çalıştırması, suyun günde birkaç dakika içinde taze kalmasını sağlar — [bakım kılavuzu](/guides/inflatable-pool-maintenance/) tüm rutini içerir ve [kurulum kılavuzu](/guides/inflatable-pool-setup/), birlikte verilen elektrikli pompayla 15–30 dakika kurulumun adımlarını gösterir.
 
 Gerçek bir havuzun ne kadar az alana ihtiyacı olduğunu görün; [mağazaya](/products/) göz atın veya [Havuzunuzu Bulun](/find-your-pool/) bölümündeki üç soruyu yanıtlayın.

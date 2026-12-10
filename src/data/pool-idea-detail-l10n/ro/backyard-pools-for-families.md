@@ -25,7 +25,7 @@ Planificarea spațială adecvată este primul pas către o experiență perfect�
 Atunci când găzduiți întruniri de familie, capacitatea de greutate și volumul de apă sunt considerații cruciale:
 
 - **Instrucțiuni privind capacitatea:**
-  - **Piscine de familie mici până la mijlocii (2–3 persoane):** Dețin aproximativ 1.000 până la 2,000 liters, perfecte pentru o joacă confortabilă părinte-copil.
+  - **Piscine de familie mici până la mijlocii (2–3 persoane):** Dețin aproximativ 1.000 până la 2,000 litri, perfecte pentru o joacă confortabilă părinte-copil.
   - **Piscine spațioase pentru familii (4–6+ persoane sau petreceri):** Capacitate de la 3.000 la 6.000+ de litri. Datorită rigidității structurale a materialului drop-stitch, pereții laterali nu se vor afunda, nu se vor curba sau nu se vor bomba chiar și atunci când sunt umpluți la capacitate maximă.
 
 - **Experiență cu mai multe persoane:**
@@ -37,7 +37,7 @@ Uitați de excavarea costisitoare în curte sau de construcția complexă. Trans
 
 1. ** Curățați solul:** Măturați și inspectați bine zona, curățând orice resturi sau obiecte ascuțite.
 2. **Așezați pânza de pământ:** Desfaceți cârpa de protecție și așezați corpul piscinei plat deasupra.
-3. **Umflare rapidă:** Conectați pompa electrică de înaltă presiune furnizată pentru a umfla pereții și podeaua. În doar 5 până la 10 minutes, piscina se umflă la un standard rigid, dur.
+3. **Umflare rapidă:** Conectați pompa electrică de înaltă presiune furnizată pentru a umfla pereții și podeaua. În doar 5 până la 10 minute, piscina se umflă la un standard rigid, dur.
 4. **Umpleți cu apă:** Asigurați-vă că toate supapele de umflare și capacele de scurgere sunt bine închise, apoi începeți umplerea. Neteziți ușor orice pliuri de jos pe măsură ce piscina se umple.
 
 ## 4. Drenaj și întreținere zilnică

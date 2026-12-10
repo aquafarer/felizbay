@@ -25,7 +25,7 @@ Une bonne planification spatiale est la première étape vers une expérience de
 Lors de l’organisation de réunions de famille, la capacité de poids et le volume d’eau sont des considérations cruciales :
 
 - **Consignes relatives à la capacité :**
-  - **Piscines familiales petites à moyennes (2 à 3 personnes) :** Peut contenir environ 1 000 à 2,000 liters, parfaites pour un jeu confortable parent-enfant.
+  - **Piscines familiales petites à moyennes (2 à 3 personnes) :** Peut contenir environ 1 000 à 2,000 litres, parfaites pour un jeu confortable parent-enfant.
   - **Piscines familiales spacieuses (4 à 6+ personnes ou groupes) :** Contenir 3 000 à 6 000+ litres. Grâce à la rigidité structurelle du matériau drop-stitch, les parois latérales ne s'affaisseront pas, ne se déformeront pas et ne se gonfleront pas même lorsqu'elles sont remplies à pleine capacité.
 
 - **Expérience à plusieurs :**

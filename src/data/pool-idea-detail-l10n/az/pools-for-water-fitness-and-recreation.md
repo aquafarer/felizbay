@@ -29,7 +29,7 @@ Dayanaraq məşq etmək üçün 1,0–1.2 m su dərinliyinə üstünlük verin; 
 
 Tər, günəş kremi və açıq havada toz üzvi yükü sürətlə artırır:
 
-- **Filtrləməni gündəlik işlədin.** Standart portlarda gündə 2–4 hours kartric və ya qum filtri nasosu — ağır seanslardan sonra daha uzun müddət.
+- **Filtrləməni gündəlik işlədin.** Standart portlarda gündə 2–4 saat kartric və ya qum filtri nasosu — ağır seanslardan sonra daha uzun müddət.
 - **Hər seansdan əvvəl süzün.** Torla otuz saniyə məşq zonasından və nasosdan zibilləri uzaqlaşdırır.
 - **Sanitarlaşdırıcını ardıcıl saxlayın.** Yavaş həll olunan tabletləri olan üzən dispenser səviyyəni saxlayır; ağır istifadədən sonra şoka salın və aydınlıq azaldıqda kiçik həcmləri təzələyin.
 - **Seanslar arasında** örtün ki, zibil və istidən qorunsun.
@@ -46,4 +46,4 @@ Tam təfərrüatlar [xidmət təlimatında](/guides/inflatable-pool-maintenance/
 
 ## 5. Hərəkət Yayı
 
-Daxil edilən 1000 Vt nasos ([quraşdırma təlimatı](/guides/inflatable-pool-setup/)) ilə quraşdırma bir nəfərə 15–30 minutes vaxt apardığı üçün bir çox ev təsərrüfatları sadə iş rejimini saxlayır: mövsüm üçün şişirdin, gün isinməzdən əvvəl səhər seanslarını həyata keçirin və hərəkət mövsümü bitəndə boşaldın. Tam ölçülü nərdivan üçün [mağazaya](/products/) nəzər salın və ya [Hovuzunuzu Tapın](/find-your-pool/) bölməsində üç suala cavab verin.
+Daxil edilən 1000 Vt nasos ([quraşdırma təlimatı](/guides/inflatable-pool-setup/)) ilə quraşdırma bir nəfərə 15–30 dəqiqə vaxt apardığı üçün bir çox ev təsərrüfatları sadə iş rejimini saxlayır: mövsüm üçün şişirdin, gün isinməzdən əvvəl səhər seanslarını həyata keçirin və hərəkət mövsümü bitəndə boşaldın. Tam ölçülü nərdivan üçün [mağazaya](/products/) nəzər salın və ya [Hovuzunuzu Tapın](/find-your-pool/) bölməsində üç suala cavab verin.

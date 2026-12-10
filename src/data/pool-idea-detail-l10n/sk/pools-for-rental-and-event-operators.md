@@ -9,7 +9,7 @@ Požičovne vybavenia na podujatia, producenti festivalov a zážitkové marketi
 
 [drop-stitchbazén{0}} sa nafúkne na tvrdú konštrukciu s rovnými stenami pri menovitom prevádzkovom tlaku 4–6 PSI a stále sa dá zložiť do obalu vhodného pre nákladné autá:
 
-- **Rýchle nasadenie a úder.** Priložená 1000W elektrická pumpa nafúkne trup za 5–15 minutes; úplné nasadenie vrátane umiestnenia je zvyčajne 15 – 30 minutes (čas naplnenia závisí od veľkosti bazéna a zásoby vody). Teardown to obráti – vypustite cez vysokoprietokový ventil, vyfúknite, zložte, zaťažte.
+- **Rýchle nasadenie a úder.** Priložená 1000W elektrická pumpa nafúkne trup za 5–15 minút; úplné nasadenie vrátane umiestnenia je zvyčajne 15 – 30 minút (čas naplnenia závisí od veľkosti bazéna a zásoby vody). Teardown to obráti – vypustite cez vysokoprietokový ventil, vyfúknite, zložte, zaťažte.
 - **Efektívne pri kontajneroch.** Vypustené bazény sa dodávajú a skladujú v malom zlomku ich nafúknutého objemu, takže zmiešaná flotila sa zmestí do skromných priestorov skladu a nákladných áut.
 - **Čisté pohľady.** Rovné steny, neutrálny exteriér a žiadna externá rámová fotografia vhodná na aktiváciu značky a na festivalové kulisy – a akceptujte grafiku v plnom rozsahu v OEM konfiguráciách.
 

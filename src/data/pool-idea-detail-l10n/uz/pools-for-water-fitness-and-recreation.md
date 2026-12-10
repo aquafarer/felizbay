@@ -29,7 +29,7 @@ Tik turgan holda mashq qilish uchun 1,0–1.2 m suv chuqurligini afzal qiling; 0
 
 Ter, quyosh kremi va tashqi chang organik yukni tezda oshiradi:
 
-- **Filtrlashni har kuni bajaring.** Standart portlarda kartrij yoki qum filtrli nasos, kuniga 2–4 hours – og‘ir seanslardan keyin uzoqroq.
+- **Filtrlashni har kuni bajaring.** Standart portlarda kartrij yoki qum filtrli nasos, kuniga 2–4 soat – og‘ir seanslardan keyin uzoqroq.
 - **Har bir mashg‘ulotdan oldin tozalang.** To‘r bilan o‘ttiz soniya mashq zonasi va nasosdagi qoldiqlarni saqlaydi.
 - **Sanitarizatorni doimiy ravishda saqlang.** Sekin eriydigan planshetli suzuvchi dispenser darajani ushlab turadi; og'ir foydalanishdan keyin zarba bering va tiniqlik pasayganda kichik hajmlarni yangilang.
 - **Mashg'ulotlar o'rtasida** qoldiq va issiqlik chiqmasligi uchun yoping.

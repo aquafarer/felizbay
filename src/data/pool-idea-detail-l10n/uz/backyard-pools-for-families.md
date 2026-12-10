@@ -25,7 +25,7 @@ To'g'ri fazoviy rejalashtirish - bu muammosiz va yoqimli hovuz tajribasiga qarat
 Oilaviy yig'ilishlarni o'tkazishda og'irlik hajmi va suv hajmi juda muhim ahamiyatga ega:
 
 - ** Imkoniyatlar bo'yicha ko'rsatmalar:**
-  - **Kichik va oʻrta oilaviy basseynlar (2–3 kishi):** Taxminan 1000 dan 2,000 liters gacha boʻlgan basseynlar ota-onalar va bolalarning qulay oʻyinlari uchun juda mos keladi.
+  - **Kichik va oʻrta oilaviy basseynlar (2–3 kishi):** Taxminan 1000 dan 2,000 litr gacha boʻlgan basseynlar ota-onalar va bolalarning qulay oʻyinlari uchun juda mos keladi.
   - **Keng oilaviy basseynlar (4–6+ kishi yoki ziyofatlar):** 3000 dan 6000+ litrgacha. drop-stitch materialning konstruktiv qattiqligi tufayli yon devorlar sig‘imga to‘ldirilganda ham cho‘kmaydi, bukilmaydi va bo‘rtib ketmaydi.
 
 - **Ko'p kishilik tajriba:**
@@ -37,7 +37,7 @@ Qimmatbaho hovli qazish yoki murakkab qurilishni unuting. Hovlingizni akvaparkga
 
 1. **Yerni tozalang:** Hududni yaxshilab supuring va tekshiring, har qanday qoldiq yoki o'tkir narsalarni tozalang.
 2. **Yer matosini yotqiz:** Himoya tuproqli matoni oching va hovuz korpusini uning ustiga tekis qilib qo'ying.
-3. **Tez inflyatsiya:** Devor va polni puflash uchun taqdim etilgan yuqori bosimli elektr nasosni ulang. 5 dan 10 minutes gacha boʻlgan vaqt ichida basseyn qattiq, qattiq standart darajasiga koʻtariladi.
+3. **Tez inflyatsiya:** Devor va polni puflash uchun taqdim etilgan yuqori bosimli elektr nasosni ulang. 5 dan 10 daqiqa gacha boʻlgan vaqt ichida basseyn qattiq, qattiq standart darajasiga koʻtariladi.
 4. **Suv bilan to'ldiring:** Barcha inflyatsiya klapanlari va drenaj qopqoqlari mahkam yopilganligiga ishonch hosil qiling, so'ngra to'ldirishni boshlang. Hovuzni to'ldirganda pastki burmalarni muloyimlik bilan tekislang.
 
 ## 4. Drenaj va kundalik parvarishlash

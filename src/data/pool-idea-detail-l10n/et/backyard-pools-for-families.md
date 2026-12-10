@@ -25,7 +25,7 @@ See juhend hõlmab kõike, mida peate teadma planeerimise, seadistamise, hooldus
 Perekondlike koosviibimiste korraldamisel on kaalumaht ja veekogus otsustava tähtsusega:
 
 - **Tootmismahu juhised:**
-  - **Väikesed kuni keskmised perebasseinid (2–3 inimest):** mahutavad umbes 1000 kuni 2,000 liters, mis sobivad suurepäraselt hubaseks vanema ja lapse mängimiseks.
+  - **Väikesed kuni keskmised perebasseinid (2–3 inimest):** mahutavad umbes 1000 kuni 2,000 liitrit, mis sobivad suurepäraselt hubaseks vanema ja lapse mängimiseks.
   - **Avar perebasseinid (4–6+ inimest või peod):** Mahutavad 3000 kuni 6000+ liitrit. Tänu materjali drop-stitch konstruktsioonilisele jäikusele ei vaju külgseinad alla, painduvad ega kumerdu isegi siis, kui need on täis täidetud.
 
 - **Kogemus mitme inimesega:**
@@ -37,7 +37,7 @@ Unustage kulukas õue kaevamine või keerukas ehitus. Koduaia muutmine veepargik
 
 1. **Tühjendage maapind:** pühkige ja kontrollige ala põhjalikult, eemaldades sealt praht ja teravad esemed.
 2. **Paigaldage aluslapp:** voldi kaitsev maandusriie lahti ja asetage basseini korpus tasaselt selle peale.
-3. **Kiire täitmine:** Seinte ja põranda pumpamiseks ühendage kaasas olev kõrgsurvepump. Vaid 5 kuni 10 minutes täitub bassein jäiga ja kõva küljega standardiks.
+3. **Kiire täitmine:** Seinte ja põranda pumpamiseks ühendage kaasas olev kõrgsurvepump. Vaid 5 kuni 10 minutit täitub bassein jäiga ja kõva küljega standardiks.
 4. **Täitke veega:** veenduge, et kõik täiteventiilid ja tühjenduskorgid on kindlalt suletud, seejärel alustage täitmist. Siluge basseini täitumisel õrnalt kõik põhjavoldid.
 
 ## 4. Drenaaž ja igapäevane hooldus

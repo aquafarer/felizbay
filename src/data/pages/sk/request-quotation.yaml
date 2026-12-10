@@ -19,7 +19,7 @@ steps2_process:
     - title: 'Krok 3: Prijmite cenovú ponuku'
       description: >-
         Dostanete podrobnú cenovú ponuku vrátane jednotkovej ceny, dodacej lehoty, platobných podmienok a možností
-        dopravy. Zvyčajne v rámci 48 hours.
+        dopravy. Zvyčajne v rámci 48 hodín.
       icon: tabler:currency-dollar
     - title: 'Krok 4: Objednávka a doručenie'
       description: Po prijatí cenovej ponuky zabezpečíme výrobu a odoslanie. Pravidelné aktualizácie počas celého procesu.
@@ -42,7 +42,7 @@ content_form:
       placeholder: napr. 4 m x 2.5 m x 1.2 m alebo priemer 3 m
     - name: Množstvo
       type: text
-      placeholder: napr. 50 units
+      placeholder: napr. 50 jednotiek
     - name: Cieľový trh
       type: text
       placeholder: napr. Európa, Severná Amerika, Blízky východ
@@ -67,7 +67,7 @@ content_form:
       placeholder: napr. vlastné farby, značka/logo, balenie, špeciálne kovania
     - name: Časová os
       type: text
-      placeholder: napr. doručenie do 90 days
+      placeholder: napr. doručenie do 90 dní
     - name: Ďalšie požiadavky
       type: textarea
       placeholder: Popíšte svoju aplikáciu, technické špecifikácie alebo akékoľvek špeciálne požiadavky
@@ -83,16 +83,16 @@ content_rfq_types:
   subtitle: Rôzne objednávky vyžadujú rôzne úrovne detailov. Vyberte formulár, ktorý zodpovedá fáze nákupu.
   items:
     - title: Rýchly dopyt
-      description: 5-6 polí, 30 sekúnd. Pre prvotný kontakt, všeobecné otázky alebo dostupnosť bazéna. Odpovieme do 24 hours.
+      description: 5-6 polí, 30 sekúnd. Pre prvotný kontakt, všeobecné otázky alebo dostupnosť bazéna. Odpovieme do 24 hodiny.
       icon: tabler:bolt
     - title: Štandardná RFQ
       description: >-
-        8 – 10 polí, 2 mminút. Pre špecifické ponuky bazénov s výberom modelu, množstvom a požiadavkami na dodanie.
-        Podrobná cenová ponuka v rámci 48 hours.
+        8-10 polí, 2 minúty. Pre špecifické ponuky bazénov s výberom modelu, množstvom a požiadavkami na dodanie.
+        Podrobná cenová ponuka v rámci 48 hodín.
       icon: tabler:file-text
     - title: Projektová RFQ
       description: >-
-        10-14 polí, 5 mminút. Pre flotily letovísk, glampingové projekty, maloobchodné programy alebo výrobu OEM/ODM
+        10-14 polí, 5 minút. Pre flotily letovísk, glampingové projekty, maloobchodné programy alebo výrobu OEM/ODM
         vyžadujúcu vlastnú konfiguráciu. Pridelený špecializovaný projektový manažér.
       icon: tabler:clipboard-list
 form_quick:
@@ -176,7 +176,7 @@ form_standard:
       label: Odhadované množstvo
       type: text
       required: true
-      placeholder: napr. 10-20 units
+      placeholder: napr. 10-20 jednotiek
     - name: targetMarket
       label: Cieľový trh / región
       type: text
@@ -187,9 +187,9 @@ form_standard:
       type: select
       required: true
       options:
-        - V rámci 30 days
+        - V rámci 30 dní
         - 30-{0}}
-        - 60 – 90 days
+        - 60 – 90 dní
         - Plánovanie dopredu (90+ dní)
         - Len skúmam
     - name: message
@@ -247,7 +247,7 @@ form_project:
       label: Rozsah množstva
       type: text
       required: true
-      placeholder: napr. 20-50 units za 12 mmesiacov
+      placeholder: napr. 20-50 jednotiek počas 12 mesiacov
     - name: customRequirements
       label: Potreby vlastnej konfigurácie
       type: textarea
@@ -272,8 +272,8 @@ form_project:
       type: select
       required: true
       options:
-        - Naliehavé (do 30 days)
-        - Štandardné (30 – 60 days)
+        - Naliehavé (do 30 dní)
+        - Štandardné (30 – 60 dní)
         - Plánované (60-{0}})
         - Plánovanie do budúcnosti (90+ dní)
     - name: message
@@ -283,7 +283,7 @@ form_project:
       placeholder: Popíšte svoj projekt a akékoľvek špecifické požiadavky...
 cta:
   title: Radšej diskutovať e-mailom?
-  subtitle: Pošlite svoju otázku priamo nášmu tímu na adresu info@felizbay.com a my vám odpovieme do 24 hours.
+  subtitle: Pošlite svoju otázku priamo nášmu tímu na adresu info@felizbay.com a my vám odpovieme do 24 hodiny.
   actions:
     - variant: primary
       text: Napíšte nám priamo

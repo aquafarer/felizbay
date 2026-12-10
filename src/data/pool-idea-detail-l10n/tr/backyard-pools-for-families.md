@@ -25,7 +25,7 @@ Doğru mekansal planlama, kesintisiz ve keyifli bir arka bahçe havuzu deneyimin
 Aile toplantılarına ev sahipliği yaparken ağırlık kapasitesi ve su hacmi çok önemli hususlardır:
 
 - **Kapasite yönergeleri:**
-  - **Küçük ve orta boy aile havuzları (2-3 kişi):** Yaklaşık 1.000 - 2,000 liters arası kapasitelidir; rahat ebeveyn-çocuk oyunu için mükemmeldir.
+  - **Küçük ve orta boy aile havuzları (2-3 kişi):** Yaklaşık 1.000 - 2,000 litre arası kapasitelidir; rahat ebeveyn-çocuk oyunu için mükemmeldir.
   - **Geniş aile havuzları (4-6+ kişi veya partiler):** 3.000 ila 6.000+ litre kapasitelidir. drop-stitch malzemesinin yapısal sağlamlığı sayesinde yan duvarlar, kapasiteye kadar doldurulduğunda bile sarkmaz, bükülmez veya şişmez.
 
 - **Çok kişili deneyim:**
@@ -37,7 +37,7 @@ Pahalı bahçe kazılarını veya karmaşık inşaatları unutun. Felizbay ile a
 
 1. **Yeri temizleyin:** Alanı iyice süpürün ve inceleyin, kalıntı veya keskin nesneleri temizleyin.
 2. **Zemin bezini döşeyin:** Koruyucu yer bezini açın ve havuz gövdesini düz bir şekilde üzerine yatırın.
-3. **Hızlı şişirme:** Duvarları ve zemini şişirmek için sağlanan yüksek basınçlı elektrikli pompayı bağlayın. Yalnızca 5 ila 10 minutes içinde havuz katı, sert kenarlı bir standarda şişer.
+3. **Hızlı şişirme:** Duvarları ve zemini şişirmek için sağlanan yüksek basınçlı elektrikli pompayı bağlayın. Yalnızca 5 ila 10 dakika içinde havuz katı, sert kenarlı bir standarda şişer.
 4. **Suyla doldurun:** Tüm şişirme valflerinin ve boşaltma kapaklarının güvenli bir şekilde kapatıldığından emin olun ve ardından doldurmaya başlayın. Havuz doldukça alt katları yavaşça düzeltin.
 
 ## 4. Drenaj ve Günlük Bakım

@@ -58,11 +58,11 @@ Vypustenie tisícok litrov vody si vyžaduje plánovanie ochrany vášho dvora a
 **Čas vypúšťania = celkový objem bazénovej vody (litre) ÷ prietok drenáže (litre/hod)**
 
 - **Štandardné pripojenie gravitačnej hadice (15–20 L/min):**
-  - 5,000 liter bazén ≈ **4 až 5.5 hours**
-  - 8,000 liter bazén ≈ **6,5 až 9 hours**
+  - 5,000 litrov bazén ≈ **4 až 5.5 hodín**
+  - 8,000 litrov bazén ≈ **6,5 až 9 hodín**
 - **Pomocník s ponorným čerpadlom (60 – 100 L/min):**
-  - 5,000 liter bazén ≈ **1 až 1.5 hours**
-  - 8,000 liter bazén ≈ **1,5 až 2.5 hours**
+  - 5,000 litrov bazén ≈ **1 až 1.5 hodina**
+  - 8,000 litrov bazén ≈ **1,5 až 2.5 hodiny**
 
 - **Bezpečnostný tip na odvodnenie:** Odtokové hadice vždy veďte priamo do čistiacich odtokov, dažďových nádrží alebo rozmiestnených oblastí trávnika, aby ste zabránili erózii pôdy alebo zaplaveniu dvorov.
 
@@ -70,10 +70,10 @@ Vypustenie tisícok litrov vody si vyžaduje plánovanie ochrany vášho dvora a
 
 Väčšie fondy vyžadujú dôslednú údržbu, ale rozdelenie úloh na rýchle rutiny umožňuje ľahké a zvládnuteľné pracovné zaťaženie:
 
-- **Denne (5 minutes):**
+- **Denne (5 minút):**
   - Na odstránenie plávajúceho lístia, hmyzu a vonkajšieho odpadu použite sieťku na povrchový zberač.
   - Skontrolujte a zaistite kryt bazéna, keď sa nepoužíva.
-- **Po večierku / týždenne (15 – 20 minutes):**
+- **Po večierku / týždenne (15 – 20 minút):**
   - Očistite zvislé bočné steny pomocou mäkkej bazénovej kefy.
   - Usadeniny na podlahe bazéna vysajte pomocou ručného podvodného vysávača alebo čističa sifónu.
   - Opláchnite kazetové filtre alebo prepláchnite čerpadlo pieskového filtra, aby ste udržali maximálny prietok.

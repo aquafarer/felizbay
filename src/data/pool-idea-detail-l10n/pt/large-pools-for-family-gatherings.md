@@ -58,11 +58,11 @@ A drenagem de milhares de litros de água requer planejamento para proteger seu 
 **Tempo de drenagem = volume total de água da piscina (litros) ÷ vazão de drenagem (litros/hora)**
 
 - **Conexão de mangueira de gravidade padrão (15–20 L/min):**
-  - 5,000 liter conjunto ≈ **4 a 5.5 hours**
-  - 8,000 liter conjunto ≈ **6,5 a 9 hours**
+  - 5,000 litros conjunto ≈ **4 a 5.5 horas**
+  - 8,000 litros conjunto ≈ **6,5 a 9 horas**
 - **Auxiliar de bomba submersível (60–100 L/min):**
-  - 5,000 liter conjunto ≈ **1 a 1.5 hours**
-  - 8,000 liter conjunto ≈ **1,5 a 2.5 hours**
+  - 5,000 litros conjunto ≈ **1 a 1.5 hora**
+  - 8,000 litros conjunto ≈ **1,5 a 2.5 horas**
 
 - **Dica de segurança sobre drenagem:** Sempre coloque as mangueiras de drenagem diretamente em drenos de limpeza, bacias pluviais ou zonas de gramado distribuídas para evitar a erosão do solo ou inundações no quintal.
 
@@ -70,10 +70,10 @@ A drenagem de milhares de litros de água requer planejamento para proteger seu 
 
 Pools maiores exigem manutenção consistente, mas dividir as tarefas em rotinas rápidas mantém a carga de trabalho leve e gerenciável:
 
-- **Diariamente (5 minutes):**
+- **Diariamente (5 minutos):**
   - Use uma rede coletora de superfície para limpar folhas flutuantes, insetos e detritos externos.
   - Verifique e prenda a cobertura da piscina quando não estiver em uso.
-- **Pós-festa / semanalmente (15–20 minutes):**
+- **Pós-festa / semanalmente (15–20 minutos):**
   - Escove as paredes laterais verticais usando uma escova macia para piscina.
   - Aspire os sedimentos do fundo da piscina usando um aspirador subaquático portátil ou limpador de sifão.
   - Enxágue os filtros de cartucho ou lave a bomba do filtro de areia para manter a vazão máxima.

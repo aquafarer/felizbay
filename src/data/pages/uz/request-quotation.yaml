@@ -19,7 +19,7 @@ steps2_process:
     - title: '3-qadam: taklifingizni oling'
       description: >-
         Siz birlik narxini, yetkazib berish muddatini, to'lov shartlarini va etkazib berish variantlarini o'z ichiga
-        olgan batafsil kotirovka olasiz. Odatda 48 hours ichida.
+        olgan batafsil kotirovka olasiz. Odatda 48 soat ichida.
       icon: tabler:currency-dollar
     - title: '4-qadam: Buyurtma va yetkazib berish'
       description: >-
@@ -44,7 +44,7 @@ content_form:
       placeholder: masalan. 4 m x 2.5 m x 1.2 m yoki diametri 3 m
     - name: Miqdori
       type: text
-      placeholder: masalan. 50 units
+      placeholder: masalan. 50 birlik
     - name: Maqsadli bozor
       type: text
       placeholder: masalan. Yevropa, Shimoliy Amerika, Yaqin Sharq
@@ -69,7 +69,7 @@ content_form:
       placeholder: masalan. maxsus ranglar, brending / logotip, qadoqlash, maxsus armatura
     - name: Vaqt jadvali
       type: text
-      placeholder: masalan. 90 days ichida yetkazib berish
+      placeholder: masalan. 90 kun ichida yetkazib berish
     - name: Qo'shimcha talablar
       type: textarea
       placeholder: Arizangizni, texnik xususiyatlaringizni yoki har qanday maxsus talablaringizni tavsiflang
@@ -88,17 +88,17 @@ content_rfq_types:
   items:
     - title: Tez so'rov
       description: >-
-        5-6 maydon, 30 soniya. Dastlabki aloqa, umumiy savollar yoki hovuz mavjudligi uchun. 24 hours ichida javob
+        5-6 maydon, 30 soniya. Dastlabki aloqa, umumiy savollar yoki hovuz mavjudligi uchun. 24 soat ichida javob
         beramiz.
       icon: tabler:bolt
     - title: Standart RFQ
       description: >-
-        8-10 maydon, 2 mdaqiqa. Model tanlash, miqdor va yetkazib berish talablari bilan maxsus hovuz kotirovkalari
-        uchun. 48 hours ichida batafsil kotirovka.
+        8-10 maydon, 2 daqiqa. Model tanlash, miqdor va yetkazib berish talablari bilan maxsus hovuz kotirovkalari
+        uchun. 48 soat ichida batafsil kotirovka.
       icon: tabler:file-text
     - title: Loyiha RFQ
       description: >-
-        10-14 maydon, 5 mdak. Dam olish maskanlari parki, glamping loyihalari, chakana savdo dasturlari yoki maxsus
+        10-14 maydon, 5 daqiqa. Dam olish maskanlari parki, glamping loyihalari, chakana savdo dasturlari yoki maxsus
         konfiguratsiyani talab qiluvchi OEM/ODM ishlab chiqarish uchun. Maxsus loyiha menejeri tayinlandi.
       icon: tabler:clipboard-list
 form_quick:
@@ -109,38 +109,38 @@ form_quick:
       label: To'liq ism
       type: text
       required: true
-      placeholder: Your full name
+      placeholder: To'liq ismingiz
     - name: businessEmail
       label: Elektron pochta
       type: email
       required: true
       placeholder: you@example.com
     - name: companyName
-      label: Company Name (optional)
+      label: Kompaniya nomi (ixtiyoriy)
       type: text
       required: false
-      placeholder: Your company
+      placeholder: Sizning kompaniyangiz
     - name: buyerType
-      label: I am a...
+      label: men...
       type: select
       required: true
       options:
         - Oila / individual mijoz
-        - Distributor / Importer
+        - Distribyutor / import qiluvchi
         - Brend egasi / xususiy yorliq
         - Mehmonxona / Dam olish maskani / Glamping
-        - Retailer
+        - Chakana sotuvchi
         - Boshqa
     - name: productInterest
-      label: Pool of Interest
+      label: Qiziqishlar hovuzi
       type: multiselect
       required: true
       options:
         - Toʻrtburchak Drop Stitch Hovuz
         - Drop Stitch-tur basseyn (koʻk)
         - Drop Stitch-raund Hovuz (kulrang)
-        - Pool with Cover
-        - OEM/ODM Custom
+        - Qopqoqli basseyn
+        - OEM/ODM Maxsus
     - name: message
       label: Sizga nima kerak?
       type: textarea
@@ -163,18 +163,18 @@ form_standard:
       type: text
       required: false
     - name: buyerType
-      label: Buyer Type
+      label: Xaridor turi
       type: select
       required: true
       options:
         - Oila / individual mijoz
-        - Distributor / Importer
+        - Distribyutor / import qiluvchi
         - Brend egasi / xususiy yorliq
         - Mehmonxona / Dam olish maskani / Glamping
-        - Retailer
+        - Chakana sotuvchi
         - Boshqa
     - name: productModel
-      label: Pool Model / Type
+      label: Hovuz modeli / turi
       type: text
       required: true
       placeholder: masalan, to'rtburchakli hovuz, qopqoqli dumaloq kulrang hovuz
@@ -182,20 +182,20 @@ form_standard:
       label: Taxminiy miqdor
       type: text
       required: true
-      placeholder: e.g., 10-20 units
+      placeholder: masalan, 10-20 birlik
     - name: targetMarket
       label: Maqsadli bozor / mintaqa
       type: text
       required: true
       placeholder: masalan, Evropa Ittifoqi, Shimoliy Amerika, Yaqin Sharq
     - name: deliveryTimeline
-      label: Desired Delivery
+      label: Istalgan yetkazib berish
       type: select
       required: true
       options:
-        - Within 30 days
-        - 30-60 days
-        - 60-90 days
+        - 30 kun ichida
+        - 30-60 kun
+        - 60-90 kun
         - Oldindan rejalashtirish (90+ kun)
         - Faqat tadqiqot
     - name: message
@@ -219,11 +219,11 @@ form_project:
       type: text
       required: true
     - name: buyerType
-      label: Buyer Type
+      label: Xaridor turi
       type: select
       required: true
       options:
-        - Distributor / Importer
+        - Distribyutor / import qiluvchi
         - Brend egasi / xususiy yorliq
         - Mehmonxona / Dam olish maskani / Glamping
         - Chakana savdo tarmog'i
@@ -253,7 +253,7 @@ form_project:
       label: Miqdor diapazoni
       type: text
       required: true
-      placeholder: masalan, 20-50 units 12 monthdan ortiq
+      placeholder: masalan, 12 oy ichida 20-50 birlik
     - name: customRequirements
       label: Maxsus konfiguratsiya ehtiyojlari
       type: textarea
@@ -278,9 +278,9 @@ form_project:
       type: select
       required: true
       options:
-        - Shoshilinch (30 days ichida)
-        - Standart (30-60 days)
-        - Rejalashtirilgan (60-90 days)
+        - Shoshilinch (30 kun ichida)
+        - Standart (30-60 kun)
+        - Rejalashtirilgan (60-90 kun)
         - Kelajakni rejalashtirish (90+ kun)
     - name: message
       label: Loyiha tafsilotlari va talablar
@@ -289,7 +289,7 @@ form_project:
       placeholder: Loyihangizni va har qanday maxsus talablarni tavsiflang ...
 cta:
   title: Elektron pochta orqali muhokama qilishni afzal ko'rasizmi?
-  subtitle: So‘rovingizni bevosita info@felizbay.com manzili orqali jamoamizga yuboring, biz 24 hours ichida javob beramiz.
+  subtitle: So‘rovingizni bevosita info@felizbay.com manzili orqali jamoamizga yuboring, biz 24 soat ichida javob beramiz.
   actions:
     - variant: primary
       text: Bizga to'g'ridan-to'g'ri elektron pochta xabarini yuboring

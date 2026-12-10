@@ -9,7 +9,7 @@ Pasākumu aprīkojuma nomas uzņēmumi, festivālu producenti un pieredzes bagā
 
 [drop-stitch baseins](/guides/what-is-a-drop-stitch-inflatable-pool/) tiek piepūsts līdz cietai, taisnu sienu struktūrai ar nominālo 4–6 PSI darba spiedienu un joprojām tiek salocīts kravas kastē piemērotā iepakojumā:
 
-- **Ātra izvēršana un trieciens.** Komplektācijā iekļautais 1000 W elektriskais sūknis piepūš korpusu 5–{0}}; pilna izvietošana, ieskaitot pozicionēšanu, parasti ir 15–30 minutes (uzpildīšanas laiks ir atkarīgs no baseina lieluma un ūdens padeves). Teardown to apvērš — iztukšojiet caur augstas plūsmas vārstu, iztukšojiet, salokiet, ielādējiet.
+- **Ātra izvēršana un trieciens.** Komplektācijā iekļautais 1000 W elektriskais sūknis piepūš korpusu 5–{0}}; pilna izvietošana, ieskaitot pozicionēšanu, parasti ir 15–30 minūtes (uzpildīšanas laiks ir atkarīgs no baseina lieluma un ūdens padeves). Teardown to apvērš — iztukšojiet caur augstas plūsmas vārstu, iztukšojiet, salokiet, ielādējiet.
 - **Konteinera efektivitāte.** Deflācijas baseini tiek piegādāti un uzglabāti ar nelielu daļu no piepūstā tilpuma, tāpēc jaukta flote var ietilpt pieticīgā noliktavā un kravas automašīnā.
 - **Tīras skata līnijas.** Taisnas sienas, neitrāla ārpuse un bez ārējas kadrēšanas piemērotas fotogrāfijas zīmola aktivizēšanai un festivālu fona attēliem — un pieņem pilnu grafisko attēlu OEM konfigurācijās.
 

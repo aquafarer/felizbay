@@ -19,7 +19,7 @@ Dalam sewaan jangka pendek, tingkap pusing ganti antara daftar keluar pada 11:00
   - Apabila menyelenggara air sepanjang penginapan berbilang hari, lengkapkan kolam dengan pam penapis pasir berkapasiti tinggi (1,500+ GPH) dan klorinator atau brominator terapung automatik.
   - Jadualkan pemasa pam automatik untuk dijalankan semasa waktu tetamu di luar puncak (contohnya, lewat malam atau awal pagi) untuk memastikan kejernihan air yang bersih selepas tetamu bangun.
 
-### Perolehan 3–4 hour, langkah demi langkah
+### Perolehan 3–4 jam, langkah demi langkah
 
 Rutin antara penginapan yang boleh diulang mengekalkan perolehan di dalam tingkap pengemasan standard:
 

@@ -15,7 +15,7 @@ Het integreren van een waterpartij in geodetische koepels, safaritenten, kleine 
 Strakke geometrische lijnen en neutrale buitentinten zorgen ervoor dat Felizbay drop-stitch zwembaden naadloos kunnen worden geïntegreerd met houten terrassen, stenen bestrating of natuurlijk gras, zonder dat het op opdringerige industriële hardware lijkt.
 
 - **Ruimtelijke vrije ruimte en terrasintegratie:**
-  - **Compacte inweekpods:** Een voetafdruk van 2.1 m × 1.6 m (SS211608) past netjes op privégastdekplatforms en biedt een exclusieve privé-inweekruimte per unit.
+  - **Compacte inweekpods:** Een voetafdruk van 2.1 m × 1.6 m (SS211608) past netjes op privégastdekplatforms en biedt een exclusieve privé-inweekruimte per eenheid.
   - **Gemeenschappelijke verzamelzwembaden:** Grotere configuraties (4.0 m tot 5.0 m en hoger) werken uitzonderlijk goed in centrale loungeruimtes, in de buurt van buitenbars of naast gedeelde vuurkorven.
   - **Vrijheidsvereisten:** Zorg voor minimaal 1,5 meter vrij, antislipdek rond het zwembad voor het plaatsen van ligstoelen, het doorstromen van gasten en discrete onderhoudstoegang.
 
@@ -49,7 +49,7 @@ Een van de grootste voordelen van drop-stitch zwembaden voor ecoresorts is hun n
 Installeer zwembaden op seizoensgebonden houten terrassen, verdichte grindpaden of tijdelijke grondtegels zonder beschermde landschappen te beschadigen of de contouren van het terrein te veranderen.
 
 - **Snelle implementatie en opslag buiten het seizoen:**
-  - **Opstelling:** Opblazen onder 10 minutes met behulp van commerciële elektrische hogedrukpompen.
+  - **Opstelling:** Opblazen onder 10 minuten met behulp van commerciële elektrische hogedrukpompen.
   - **Overwintering:** Aan het einde van het gebruiksseizoen moet u het zwembad volledig laten leeglopen, leeg laten lopen en in een compacte opbergtas opvouwen om de uitrusting tijdens strenge wintermaanden te beschermen.
 
 ## 5. Commerciële naleving, lokale regelgeving en veiligheid

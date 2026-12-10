@@ -29,7 +29,7 @@ Untuk olahraga berdiri, pilihlah kedalaman air 1,0–1.2 m; duduk dan bermain ai
 
 Keringat, tabir surya, dan debu luar ruangan meningkatkan beban organik dengan cepat:
 
-- **Jalankan pemfilteran setiap hari.** Kartrid atau pompa filter pasir pada port standar, 2–4 hours hari — lebih lama setelah sesi berat.
+- **Jalankan pemfilteran setiap hari.** Kartrid atau pompa filter pasir pada port standar, 2–4 jam hari — lebih lama setelah sesi berat.
 - **Skim sebelum setiap sesi.** Tiga puluh detik dengan jaring akan mencegah kotoran masuk ke zona latihan dan pompa.
 - **Jaga agar pembersih tetap konsisten.** Dispenser mengambang dengan tablet yang larut lambat mempertahankan tingkatnya; guncangan setelah penggunaan berat dan segarkan volume kecil saat kejernihan turun.
 - **Tutup di antara sesi** untuk mencegah masuknya kotoran dan panas.
@@ -46,4 +46,4 @@ Detail selengkapnya ada di [panduan pemeliharaan](/guides/inflatable-pool-mainte
 
 ## 5. Pergerakan Musim Panas
 
-Karena penyiapan membutuhkan waktu 15 orang–30 minutes dengan pompa 1000W yang disertakan ([panduan penyiapan](/guides/inflatable-pool-setup/)), banyak rumah tangga yang melakukan rutinitas sederhana: mengembang sesuai musim, menjalankan sesi pagi sebelum hari mulai panas, dan menguras air saat musim perpindahan berakhir. Jelajahi [toko](/products/) untuk melihat tangga berukuran penuh, atau jawab tiga pertanyaan di [Temukan Kolam Anda](/find-your-pool/).
+Karena penyiapan membutuhkan waktu 15 orang–30 menit dengan pompa 1000W yang disertakan ([panduan penyiapan](/guides/inflatable-pool-setup/)), banyak rumah tangga yang melakukan rutinitas sederhana: mengembang sesuai musim, menjalankan sesi pagi sebelum hari mulai panas, dan menguras air saat musim perpindahan berakhir. Jelajahi [toko](/products/) untuk melihat tangga berukuran penuh, atau jawab tiga pertanyaan di [Temukan Kolam Anda](/find-your-pool/).

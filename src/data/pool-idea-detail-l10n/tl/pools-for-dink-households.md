@@ -38,7 +38,7 @@ Sinasaklaw ng aming [gabay sa pagpapanatili](/guides/inflatable-pool-maintenance
 
 ## 4. Setup, Paglalakbay, at Imbakan
 
-- **Setup:** ang kasamang 1000W electric pump ay nagpapalaki sa matibay na katawan ng barko sa 5–15 minutes; ang pagpoposisyon at pag-setup ay karaniwang 15–30 minutes, at mas tumatagal ang pagpuno depende sa laki ng pool at supply ng tubig. Tingnan ang [gabay sa pag-setup](/guides/inflatable-pool-setup/).
+- **Setup:** ang kasamang 1000W electric pump ay nagpapalaki sa matibay na katawan ng barko sa 5–15 minuto; ang pagpoposisyon at pag-setup ay karaniwang 15–30 minuto, at mas tumatagal ang pagpuno depende sa laki ng pool at supply ng tubig. Tingnan ang [gabay sa pag-setup](/guides/inflatable-pool-setup/).
 - **Weekend ritmo:** magpalaki nang isang beses para sa season at panatilihin itong sakop sa pagitan ng pagbabad, o pataasin kapag hinihiling para sa isang tunay na paminsan-minsang ritwal.
 - **Paglalakbay at off-season:** deflate, fold, at pack sa storage bag — ang naka-pack na footprint ay kasya sa isang garage shelf o isang malaking closet, at ang patio ay ganap na sa iyo muli.
 

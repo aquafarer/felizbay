@@ -52,4 +52,4 @@ Der er aldrig behov for spandsikring:
 
 ## 6. Gør haven til et tilflugtssted
 
-Opsætning er et job for én person, 15–30 minute med den medfølgende elektriske pumpe ([opsætningsvejledning](/guides/inflatable-pool-setup/)) – pust op til sæsonen, læg i blød dagligt, og fold derefter sammen til vinter. Gennemse [butikken](/products/) for størrelserne ovenfor, eller lad [Find din pool](/find-your-pool/) indsnævre udvalget i tre spørgsmål.
+Opsætning er et job for én person, 15–30 minutter med den medfølgende elektriske pumpe ([opsætningsvejledning](/guides/inflatable-pool-setup/)) – pust op til sæsonen, læg i blød dagligt, og fold derefter sammen til vinter. Gennemse [butikken](/products/) for størrelserne ovenfor, eller lad [Find din pool](/find-your-pool/) indsnævre udvalget i tre spørgsmål.

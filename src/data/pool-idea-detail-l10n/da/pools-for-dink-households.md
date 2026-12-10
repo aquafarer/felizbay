@@ -38,7 +38,7 @@ Vores [vedligeholdelsesvejledning](/guides/inflatable-pool-maintenance/) dækker
 
 ## 4. Opsætning, rejser og opbevaring
 
-- **Opsætning:** den medfølgende 1000W elektriske pumpe puster det stive skrog op på 5–15 minutes; placering og opsætning er typisk 15–30 minutes, og påfyldning tager længere tid afhængigt af bassinstørrelse og vandforsyning. Se [opsætningsvejledningen](/guides/inflatable-pool-setup/).
+- **Opsætning:** den medfølgende 1000W elektriske pumpe puster det stive skrog op på 5–15 minutter; placering og opsætning er typisk 15–30 minutter, og påfyldning tager længere tid afhængigt af bassinstørrelse og vandforsyning. Se [opsætningsvejledningen](/guides/inflatable-pool-setup/).
 - **Weekendrytme:** pustes op én gang for sæsonen, og hold den tildækket mellem iblødsætningerne, eller pust op efter behov for et virkelig lejlighedsvist ritual.
 - **Rejser og uden for sæsonen:** tøm luften ud, fold og pak i opbevaringstasken - det pakkede fodaftryk passer til en garagehylde eller et stort skab, og terrassen er helt din igen.
 

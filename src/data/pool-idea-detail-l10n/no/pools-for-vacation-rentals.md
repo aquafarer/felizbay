@@ -19,7 +19,7 @@ Ved korttidsleie er omsetningsvinduene mellom utsjekking kl. 11.00 og innsjekkin
   - Når du vedlikeholder vann på flere dagers opphold, utstyr bassenget med en høykapasitets sandfilterpumpe (1500+ GPH) og en automatisk flytende kloreringsmaskin eller brominator.
   - Planlegg automatiske pumpetimere til å kjøre i løpet av høytrafikktiden (for eksempel sent på kvelden eller tidlig morgen) for å sikre uberørt vannklarhet når gjesten våkner.
 
-### 3–4 hour omsetning, trinn for trinn
+### 3–4 timer omsetning, trinn for trinn
 
 En repeterbar rutine mellom opphold holder omsetningen innenfor et standard rengjøringsvindu:
 

@@ -34,7 +34,7 @@ Useiden satojen litteiden kaataminen yhteistä aitaa kohti on, kuinka naapureist
 
 - **Käytä tyhjennysventtiiliä, älä kaatumista.** Letkun kanssa yhteensopiva venttiili vapauttaa vettä kontrolloidussa virtauksessa, jonka voit ohjata.
 - **Suora vesi hyväksyttyihin paikkoihin** – myrskyviemäriin, siivoukseen tai jaettuna omien puutarhapenkkiesi kesken.
-- **Lopeta kemiallinen käsittely 48–72 hours ennen viemäriä**, jos vesi suuntautuu istutusalueille.
+- **Lopeta kemiallinen käsittely 48–72 tuntia ennen viemäriä**, jos vesi suuntautuu istutusalueille.
 - **Tyhjennä asteittain** jos pihasi tyhjenee hitaasti; yhteisiä seiniä vasten pomppiminen aiheuttaa vahinkoa ja riitoja.
 
 ## 5. Yksityisyys-, melu- ja HOA-säännöt
@@ -46,6 +46,6 @@ Useiden satojen litteiden kaataminen yhteistä aitaa kohti on, kuinka naapureist
 
 ## 6. Kompakti piha-rutiini
 
-Pienet tilavuudet ovat etu: nopeammat täyttömäärät, halvemmat kemikaalit, nopeammat tyhjennykset. Viikoittainen kuorintarytmi, tabletin tarkistus ja suodatinpumpun käyttö pitävät veden tuoreena minuuteissa päivässä – [huoltooppaassa](/guides/inflatable-pool-maintenance/) on koko rutiini, ja [asennusopas](/guides/inflatable-pool-setup/) käy läpi 15–30 minute asennuksen mukana tulevan sähköpumpun kanssa.
+Pienet tilavuudet ovat etu: nopeammat täyttömäärät, halvemmat kemikaalit, nopeammat tyhjennykset. Viikoittainen kuorintarytmi, tabletin tarkistus ja suodatinpumpun käyttö pitävät veden tuoreena minuuteissa päivässä – [huoltooppaassa](/guides/inflatable-pool-maintenance/) on koko rutiini, ja [asennusopas](/guides/inflatable-pool-setup/) käy läpi 15–30 minuuttia asennuksen mukana tulevan sähköpumpun kanssa.
 
 Katso, kuinka vähän tilaa todellinen uima-allas tarvitsee – selaa [kauppaa](/products/) tai vastaa kolmeen kysymykseen [Find Your Pool](/find-your-pool/) -osiossa.

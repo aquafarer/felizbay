@@ -52,4 +52,4 @@ Ingen bøttesikring er noen gang nødvendig:
 
 ## 6. Gjør hagen til et fristed
 
-Oppsettet er en jobb for én person, 15–30 minute med den medfølgende elektriske pumpen ([oppsettveiledning](/guides/inflatable-pool-setup/)) – blås opp for sesongen, bløtlegg hver dag, og legg deretter sammen for vinteren. Bla gjennom [butikken](/products/) for størrelsene ovenfor, eller la [Finn bassenget ditt](/find-your-pool/) begrense utvalget i tre spørsmål.
+Oppsettet er en jobb for én person, 15–30 minutter med den medfølgende elektriske pumpen ([oppsettveiledning](/guides/inflatable-pool-setup/)) – blås opp for sesongen, bløtlegg hver dag, og legg deretter sammen for vinteren. Bla gjennom [butikken](/products/) for størrelsene ovenfor, eller la [Finn bassenget ditt](/find-your-pool/) begrense utvalget i tre spørsmål.

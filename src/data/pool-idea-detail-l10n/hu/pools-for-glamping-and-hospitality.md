@@ -49,7 +49,7 @@ A(z) drop-stitch medencék egyik legnagyobb előnye az öko-üdülőhelyek szám
 Telepítse a medencéket szezonális fa fedélzetekre, tömörített kavicslapokra vagy ideiglenes talajburkolatokra anélkül, hogy károsítaná a védett tájakat vagy megváltoztatná a terep kontúrjait.
 
 - **Gyors telepítés és szezonon kívüli tárolás:**
-  - **Beállítás:** Fújja be 10 minutes alatti nagynyomású, kereskedelmi forgalomban lévő elektromos szivattyúkkal.
+  - **Beállítás:** Fújja be 10 perc alatti nagynyomású, kereskedelmi forgalomban lévő elektromos szivattyúkkal.
   - **Télesítés:** Az üzemi szezon végén teljesen ürítse ki, engedje le és hajtsa össze a medencét egy kompakt tárolózsákba, hogy megvédje a felszerelést a kemény téli hónapokban.
 
 ## 5. Kereskedelmi megfelelőség, helyi előírások és biztonság

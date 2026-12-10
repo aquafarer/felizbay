@@ -19,7 +19,7 @@ Lyhytaikaisessa vuokrauksessa liikevaihdon ikkunat klo 11.00 uloskirjautumisen j
   - Kun ylläpidät vettä usean päivän oleskelun aikana, varusta allas suuritehoisella hiekkasuodatinpumpulla (1500+ GPH) ja automaattisella kelluvalla klooraus- tai bromauslaitteella.
   - Ajoita automaattiset pumppuajastimet toimimaan ruuhka-ajan ulkopuolella (esimerkiksi myöhään illalla tai aikaisin aamulla) varmistaaksesi puhtaan veden kirkkauden vieraiden herätessä.
 
-### Liikevaihto 3–4 hour, askel askeleelta
+### Liikevaihto 3–4 tuntia, askel askeleelta
 
 Toistettava oleskelujen välinen rutiini pitää liikevaihdot normaalin siivousikkunan sisällä:
 

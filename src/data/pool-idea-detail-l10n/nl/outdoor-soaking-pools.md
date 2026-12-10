@@ -60,7 +60,7 @@ Dompelbaden zijn over het algemeen kosteneffectiever en onderhoudsarmer dan trad
 Het kristalhelder houden van uw privézwembad vergt minimale tijd bij het volgen van een routine:
 
 1. **Bedek onmiddellijk na gebruik:** Zet altijd direct na het weken een passende thermo-reflecterende hoes vast om de temperatuur vast te houden, verdamping tegen te gaan en door de wind verspreid stof of bladeren buiten te houden.
-2. **Filtratie op een timer:** Zet uw patroonfilterpomp op een timer van 2 tot 4 hours per dag op tijdstippen die bij uw huishouden passen, om de helderheid van het water te behouden.
+2. **Filtratie op een timer:** Zet uw patroonfilterpomp op een timer van 2 tot 4 uur per dag op tijdstippen die bij uw huishouden passen, om de helderheid van het water te behouden.
 3. **Zachte ontsmetting:** Gebruik een drijvende tabletdispenser met milde chloor- of broomspatabletten om het water zuiver te houden met minimale chemische geur.
 
 Breng luxe, rust en minimalistische elegantie in uw achtertuin met een Felizbay buitenbad: uw persoonlijke thuisuitje de hele zomer lang.

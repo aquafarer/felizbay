@@ -9,7 +9,7 @@ Tadbir uskunalarini ijaraga beruvchi kompaniyalar, festival ishlab chiqaruvchila
 
 [drop-stitch hovuz](/guides/what-is-a-drop-stitch-inflatable-pool/) 4–6 PSI ish bosimida qattiq, toʻgʻri devorli konstruksiyaga oʻtadi va yuk mashinasi uchun qulay boʻlgan paketga aylanadi:
 
-- **Tez o'rnatish va zarba berish.** O'rnatilgan 1000 Vt elektr nasosi korpusni 5–15 minutesda puflaydi; to'liq joylashtirish, shu jumladan joylashishni aniqlash odatda 15–30 minutes (to'ldirish vaqti hovuz hajmi va suv ta'minotiga bog'liq). Yirtib tashlash uni o'zgartiradi - yuqori oqimli valf orqali to'kib tashlang, deflyatsiya qiling, buklang, yuklang.
+- **Tez o'rnatish va zarba berish.** O'rnatilgan 1000 Vt elektr nasosi korpusni 5–15 minutesda puflaydi; to'liq joylashtirish, shu jumladan joylashishni aniqlash odatda 15–30 daqiqa (to'ldirish vaqti hovuz hajmi va suv ta'minotiga bog'liq). Yirtib tashlash uni o'zgartiradi - yuqori oqimli valf orqali to'kib tashlang, deflyatsiya qiling, buklang, yuklang.
 - **Konteynerdan tejamkor.** To‘ldiriladigan hovuzlar o‘zlarining kattalashtirilgan hajmining kichik bir qismida jo‘natiladi va saqlanadi, shuning uchun aralash flot oddiy omborxona va yuk mashinalari maydoniga mos keladi.
 - **Toza ko‘rish chiziqlari.** To‘g‘ri devorlar, neytral tashqi ko‘rinish va brendni faollashtirish va festival fonlari uchun tashqi ramkasiz suratlar — OEM konfiguratsiyalarda to‘liq o‘ralgan grafiklarni qabul qiling.
 

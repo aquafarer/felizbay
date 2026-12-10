@@ -19,14 +19,14 @@ Sa mga panandaliang pagrenta, masikip ang mga turnover window sa pagitan ng pag-
   - Kapag nagpapanatili ng tubig sa maraming araw na pananatili, lagyan ang pool ng high-capacity na sand filter pump (1,500+ GPH) at isang automated na lumulutang na chlorinator o brominator.
   - Mag-iskedyul ng mga awtomatikong timer ng pump na tatakbo sa mga oras ng bisita na wala sa peak (halimbawa, gabi o madaling araw) para matiyak ang malinis na tubig sa paggising ng bisita.
 
-### Ang 3–4 hour turnover, hakbang-hakbang
+### Ang 3–4 oras turnover, hakbang-hakbang
 
 Ang isang paulit-ulit na gawain sa pagitan ng pananatili ay nagpapanatili ng mga turnover sa loob ng karaniwang window ng housekeeping:
 
 1. **Pag-check-out:** sagarin ang ibabaw, suklayin ang mga dingding, at subukan ang tubig.
 2. **I-refresh o gamutin:** maaaring magpatakbo ng buong drain-and-refill sa pamamagitan ng mga high-flow drain valve (praktikal para sa mas maliliit na pool) o maglapat ng banayad na shock treatment at i-restart ang filter loop.
 3. **Inspect:** valve seal, wall pressure, at drain function — sa pagitan ng bawat pananatili, hindi lang kapag may mukhang mali.
-4. **Check-in:** fitted cover off, water clear, house-rules card na makikita sa pool.
+4. **Pag‑check in:** Nakabaklas ang naka‑fit na takip, malinis ang tubig, at nakikita ang card ng mga alituntunin sa tuluyan sa tabi ng pool.
 
 ## 2. Structural Durability para sa High-Frequency Commercial Use
 

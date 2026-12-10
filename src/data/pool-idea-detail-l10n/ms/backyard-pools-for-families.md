@@ -25,7 +25,7 @@ Perancangan spatial yang betul ialah langkah pertama ke arah pengalaman kolam be
 Apabila menganjurkan perhimpunan keluarga, kapasiti berat dan isipadu air adalah pertimbangan penting:
 
 - **Garis panduan kapasiti:**
-  - **Kolam keluarga kecil hingga sederhana (2–3 orang):** Pegang kira-kira 1,000 hingga 2,000 liters, sesuai untuk permainan ibu bapa dan anak yang selesa.
+  - **Kolam keluarga kecil hingga sederhana (2–3 orang):** Pegang kira-kira 1,000 hingga 2,000 liter, sesuai untuk permainan ibu bapa dan anak yang selesa.
   - **Kolam keluarga yang luas (4–6+ orang atau parti):** Muatkan 3,000 hingga 6,000+ liter. Terima kasih kepada ketegaran struktur bahan drop-stitch, dinding sisi tidak akan melorot, bergayut atau membonjol walaupun diisi sehingga kapasiti.
 
 - **Pengalaman berbilang orang:**
@@ -37,7 +37,7 @@ Lupakan tentang penggalian halaman yang mahal atau pembinaan yang kompleks. Meng
 
 1. **Kosongkan tanah:** Sapu dan periksa kawasan itu dengan teliti, bersihkan sebarang serpihan atau objek tajam.
 2. **Letakkan kain tanah:** Buka lipat kain tanah pelindung dan letakkan badan kolam rata di atasnya.
-3. **Inflasi pantas:** Sambungkan pam elektrik tekanan tinggi yang disediakan untuk mengembang dinding dan lantai. Hanya dalam 5 hingga 10 minutes, kolam mengembang kepada standard yang tegar dan keras.
+3. **Inflasi pantas:** Sambungkan pam elektrik tekanan tinggi yang disediakan untuk mengembang dinding dan lantai. Hanya dalam 5 hingga 10 minit, kolam mengembang kepada standard yang tegar dan keras.
 4. **Isi dengan air:** Pastikan semua injap inflasi dan penutup longkang ditutup dengan selamat, kemudian mula mengisi. Perlahan-lahan lancarkan mana-mana lipatan bawah apabila kolam penuh.
 
 ## 4. Saliran & Penyelenggaraan Harian

@@ -60,7 +60,7 @@ Les piscines à trempage sont généralement plus rentables et nécessitent moin
 Garder votre piscine privée limpide nécessite un minimum de temps si vous suivez une routine :
 
 1. **Couvrir immédiatement après utilisation :** Fixez toujours une couverture thermoréfléchissante ajustée juste après le trempage pour bloquer la température, réduire l'évaporation et empêcher la poussière ou les feuilles transportées par le vent d'entrer.
-2. **Filtration avec minuterie :** Réglez votre pompe de filtre à cartouche sur une minuterie de 2 à 4 hours par jour à des heures qui conviennent à votre foyer pour maintenir la clarté de l'eau.
+2. **Filtration avec minuterie :** Réglez votre pompe de filtre à cartouche sur une minuterie de 2 à 4 heures par jour à des heures qui conviennent à votre foyer pour maintenir la clarté de l'eau.
 3. **Désinfection douce :** Utilisez un distributeur de comprimés flottants avec des comprimés de spa doux au chlore ou au brome pour garder l'eau impeccable avec une odeur chimique minimale.
 
 Apportez luxe, sérénité et élégance minimaliste à votre jardin avec une piscine extérieure Felizbay : votre escapade personnelle à la maison tout l'été.

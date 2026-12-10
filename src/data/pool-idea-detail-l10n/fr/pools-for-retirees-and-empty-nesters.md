@@ -52,4 +52,4 @@ Aucun renflouement de seau n’est jamais nécessaire :
 
 ## 6. Faites du jardin une retraite
 
-L'installation nécessite 15 – 30 minute tâches pour une seule personne avec la pompe électrique incluse ([guide d'installation ](/guides/inflatable-pool-setup/)) : gonflez pour la saison, faites tremper quotidiennement, puis repliez-la pour l'hiver. Parcourez la [boutique](/products/) pour connaître les tailles ci-dessus ou laissez [Trouver votre piscine](/find-your-pool/) affiner la gamme en trois questions.
+L'installation nécessite 15 – 30 minutes tâches pour une seule personne avec la pompe électrique incluse ([guide d'installation ](/guides/inflatable-pool-setup/)) : gonflez pour la saison, faites tremper quotidiennement, puis repliez-la pour l'hiver. Parcourez la [boutique](/products/) pour connaître les tailles ci-dessus ou laissez [Trouver votre piscine](/find-your-pool/) affiner la gamme en trois questions.

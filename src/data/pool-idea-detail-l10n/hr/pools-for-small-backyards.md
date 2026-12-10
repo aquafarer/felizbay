@@ -37,10 +37,10 @@ Mali nagib može uzrokovati velike probleme u napunjenom bazenu.
 
 Voda je iznimno teška, a izračun ukupne težine ključan je za sigurnost, osobito pri postavljanju na drvene palube ili popločane terase.
 
-**Jednadžba težine:** 1 liter vode = 1 kilogram (1 galon ≈ 8,34 funti)
+**Jednadžba težine:** 1 litra vode = 1 kilogram (1 galon ≈ 8,34 funti)
 
 - **Primjer izračuna:**
-  - Kompaktni bazen koji drži 1,500 liters (396 galona) vode teži **1,500 kg (3300 lbs)** samo u vodi — plus težina bazena i putnika.
+  - Kompaktni bazen koji drži 1,500 litara (396 galona) vode teži **1,500 kg (3300 lbs)** samo u vodi — plus težina bazena i putnika.
   - Ovo raspoređuje opterećenje od približno 400 do 700 kg/m² (80 do 140 lbs/ft²).
 
 > **Upozorenje o kritičnoj težini i lokaciji:** Nikad nemojte pretpostavljati da povišeni balkoni, terase na katovima ili standardne stambene drvene terase mogu podnijeti opterećenje napunjenog bazena. Standardni stambeni balkoni obično se grade za osnovni pješački promet i lagani vanjski namještaj (proračunska opterećenja oko 1,5 do 2,5 kN/m²). Punjenje bazena na neocjenjenom balkonu ili terasi riskira strukturalni kvar. Uvijek postavite svoj bazen na čvrsto tlo na razini tla ili betonske ploče ili se posavjetujte s kvalificiranim građevinskim inženjerom prije postavljanja na bilo koju povišenu površinu.

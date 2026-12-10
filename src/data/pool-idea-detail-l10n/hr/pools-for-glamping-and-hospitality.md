@@ -49,7 +49,7 @@ Jedna od najvećih prednosti drop-stitch bazena za eko-odmarališta je njihova n
 Postavite bazene na sezonske drvene palube, zbijene šljunčane podloge ili privremene podloge bez oštećenja zaštićenih krajolika ili mijenjanja obrisa terena.
 
 - **Brzo postavljanje i skladištenje izvan sezone:**
-  - **Postavljanje:** Napuhavanje ispod 10 minutes pomoću visokotlačnih komercijalnih električnih pumpi.
+  - **Postavljanje:** Napuhavanje ispod 10 minuta pomoću visokotlačnih komercijalnih električnih pumpi.
   - **Priprema za zimu:** Na kraju radne sezone potpuno ispraznite, ispuhnite i složite bazen u kompaktnu torbu za pohranu kako biste zaštitili opremu tijekom oštrih zimskih mjeseci.
 
 ## 5. Komercijalna usklađenost, lokalni propisi i sigurnost

@@ -25,7 +25,7 @@ Korrekt fysisk planering är det första steget mot en sömlös och njutbar bakg
 När du är värd för familjesammankomster är viktkapacitet och vattenvolym avgörande överväganden:
 
 - **Riktlinjer för kapacitet:**
-  - **Små till medelstora familjepooler (2–3 personer):** Rymmer cirka 1 000 till 2,000 liters, perfekt för mysig lek mellan föräldrar och barn.
+  - **Små till medelstora familjepooler (2–3 personer):** Rymmer cirka 1 000 till 2,000 liter, perfekt för mysig lek mellan föräldrar och barn.
   - **Rymliga familjepooler (4–6+ personer eller fester):** Rymmer 3 000 till 6 000+ liter. Tack vare drop-stitch-materialets strukturella styvhet kommer sidoväggarna inte att sjunka, bucklas eller bukta ens när de är fyllda.
 
 - **Multi-person erfarenhet:**
@@ -37,7 +37,7 @@ Glöm kostsam gårdsgrävning eller komplex konstruktion. Att förvandla din bak
 
 1. **Rensa marken:** Sopa och inspektera området noggrant och rensa bort skräp eller vassa föremål.
 2. **Lägg markduken:** Vik ut den skyddande markduken och lägg poolkroppen platt över den.
-3. **Snabb uppblåsning:** Anslut den medföljande elektriska högtryckspumpen för att blåsa upp väggarna och golvet. På bara 5 till 10 minutes blåser poolen upp till en styv standard med hårda sidor.
+3. **Snabb uppblåsning:** Anslut den medföljande elektriska högtryckspumpen för att blåsa upp väggarna och golvet. På bara 5 till 10 minuter blåser poolen upp till en styv standard med hårda sidor.
 4. **Fyll på vatten:** Se till att alla uppblåsningsventiler och dräneringslock är ordentligt stängda och börja sedan fylla. Släta försiktigt ut eventuella bottenveck när poolen fylls.
 
 ## 4. Dränering och dagligt underhåll

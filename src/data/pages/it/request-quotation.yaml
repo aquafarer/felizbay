@@ -19,7 +19,7 @@ steps2_process:
     - title: 'Passaggio 3: ricevi il tuo preventivo'
       description: >-
         Riceverai un preventivo dettagliato che include prezzo unitario, tempi di consegna, termini di pagamento e
-        opzioni di spedizione. Solitamente entro 48 hours.
+        opzioni di spedizione. Solitamente entro 48 ore.
       icon: tabler:currency-dollar
     - title: 'Passaggio 4: ordine e consegna'
       description: >-
@@ -44,7 +44,7 @@ content_form:
       placeholder: per esempio. 4 m x 2.5 m x 1.2 m o diametro 3 m
     - name: Quantità
       type: text
-      placeholder: per esempio. 50 units
+      placeholder: per esempio. 50 unità
     - name: Mercato di riferimento
       type: text
       placeholder: per esempio. Europa, Nord America, Medio Oriente
@@ -69,7 +69,7 @@ content_form:
       placeholder: per esempio. colori personalizzati, marchio/logo, packaging, allestimenti speciali
     - name: Cronologia
       type: text
-      placeholder: per esempio. consegna entro 90 days
+      placeholder: per esempio. consegna entro 90 giorni
     - name: Requisiti aggiuntivi
       type: textarea
       placeholder: Descrivi la tua applicazione, le specifiche tecniche o eventuali requisiti speciali
@@ -89,12 +89,12 @@ content_rfq_types:
     - title: Richiesta rapida
       description: >-
         5-6 campi, 30 secondi. Per contatto iniziale, domande generali o disponibilità della piscina. Rispondiamo entro
-        24 hours.
+        24 ore.
       icon: tabler:bolt
     - title: Richiesta di offerta standard
       description: >-
         8-10 campi, 2 minuti. Per preventivi specifici per pool con selezione del modello, quantità e requisiti di
-        consegna. Preventivo dettagliato entro 48 hours.
+        consegna. Preventivo dettagliato entro 48 ore.
       icon: tabler:file-text
     - title: Richiesta di offerta di progetto
       description: >-
@@ -182,7 +182,7 @@ form_standard:
       label: Quantità stimata
       type: text
       required: true
-      placeholder: ad es., 10-20 units
+      placeholder: ad es., 10-20 unità
     - name: targetMarket
       label: Mercato/regione di destinazione
       type: text
@@ -193,9 +193,9 @@ form_standard:
       type: select
       required: true
       options:
-        - Entro 30 days
-        - 30-60 days
-        - 60-90 days
+        - Entro 30 giorni
+        - 30-60 giorni
+        - 60-90 giorni
         - Pianificazione anticipata (oltre 90 giorni)
         - Sto solo facendo ricerche
     - name: message
@@ -253,7 +253,7 @@ form_project:
       label: Intervallo di quantità
       type: text
       required: true
-      placeholder: ad esempio, 20-50 units su 12 mmesi
+      placeholder: ad esempio, 20-50 unità in 12 mesi
     - name: customRequirements
       label: Esigenze di configurazione personalizzata
       type: textarea
@@ -278,9 +278,9 @@ form_project:
       type: select
       required: true
       options:
-        - Urgente (entro 30 days)
-        - Standard (30-60 days)
-        - Pianificato (60-90 days)
+        - Urgente (entro 30 giorni)
+        - Standard (30-60 giorni)
+        - Pianificato (60-90 giorni)
         - Pianificazione futura (oltre 90 giorni)
     - name: message
       label: Dettagli e requisiti del progetto
@@ -289,7 +289,7 @@ form_project:
       placeholder: Descrivi il tuo progetto e le eventuali esigenze specifiche...
 cta:
   title: Preferisci discutere via e-mail?
-  subtitle: Invia la tua richiesta direttamente al nostro team all'indirizzo info@felizbay.com e ti risponderemo entro 24 hours.
+  subtitle: Invia la tua richiesta direttamente al nostro team all'indirizzo info@felizbay.com e ti risponderemo entro 24 ore.
   actions:
     - variant: primary
       text: Inviaci un'e-mail direttamente

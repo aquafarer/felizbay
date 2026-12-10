@@ -49,7 +49,7 @@ En af de største fordele ved drop-stitch pools til øko-resorts er deres ikke-p
 Installer pools på sæsonbestemte trædæk, komprimerede gruspuder eller midlertidige jordfliser uden at beskadige beskyttede landskaber eller ændre terrænets konturer.
 
 - **Hurtig implementering og opbevaring uden for sæsonen:**
-  - **Opsætning:** Pust op under 10 minutes ved hjælp af kommercielle højtrykspumper.
+  - **Opsætning:** Pust op under 10 minutter ved hjælp af kommercielle højtrykspumper.
   - **Vinterisering:** Ved slutningen af ​​driftssæsonen skal du tømme poolen helt, tømme luften og folde poolen sammen i en kompakt opbevaringstaske for at beskytte udstyr i barske vintermåneder.
 
 ## 5. Kommerciel overholdelse, lokale regler og sikkerhed

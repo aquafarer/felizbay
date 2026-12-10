@@ -44,6 +44,6 @@ Kæledyrshår er den virkelige vedligeholdelseshistorie:
 
 ## 5. Forlænger sæsonen
 
-Fordi poolen pustes op på 5–15 minutes med den medfølgende elektriske pumpe og drænes gennem en haveslange-kompatibel ventil, kører mange kæledyrsejere en simpel rytme: pust op i de varme måneder, skum og fyld op hver uge, dræn derefter, tør og fold til opbevaring, når vejret vender. [Opsætningsvejledningen](/guides/inflatable-pool-setup/) og [vedligeholdelsesvejledningen](/guides/inflatable-pool-maintenance/) dækker mekanikken.
+Fordi poolen pustes op på 5–15 minutter med den medfølgende elektriske pumpe og drænes gennem en haveslange-kompatibel ventil, kører mange kæledyrsejere en simpel rytme: pust op i de varme måneder, skum og fyld op hver uge, dræn derefter, tør og fold til opbevaring, når vejret vender. [Opsætningsvejledningen](/guides/inflatable-pool-setup/) og [vedligeholdelsesvejledningen](/guides/inflatable-pool-maintenance/) dækker mekanikken.
 
 Giv din hund en sommeropgradering – gennemse [butikken](/products/) eller brug [Find din pool](/find-your-pool/) for at indsnævre rækkevidden.

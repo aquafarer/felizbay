@@ -19,7 +19,7 @@ A rövid távú bérléseknél a 11:00 órai kijelentkezés és a 15:00 órai be
   - Ha többnapos tartózkodás esetén vizet tart fenn, szerelje fel a medencét nagy kapacitású homokszűrő szivattyúval (1500+ GPH) és egy automata úszó klórozóval vagy brómozóval.
   - Ütemezze be az automatikus szivattyú-időzítőket a csúcsidőn kívüli órákra (például késő este vagy kora reggel), hogy a vendégek felébredésekor tiszta víztisztaságot biztosítson.
 
-### A 3–4 hour forgalom, lépésről lépésre
+### A 3–4 óra forgalom, lépésről lépésre
 
 A megismételhető tartózkodások közötti rutin a forgalmat egy normál háztartási ablakon belül tartja:
 

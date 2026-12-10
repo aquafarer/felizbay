@@ -52,4 +52,4 @@ Nikdy nie je potrebné skladať vedro:
 
 ## 6. Urobte zo záhrady útočisko
 
-Nastavenie je práca pre jednu osobu, 15 – 30 minute s priloženou elektrickou pumpou ([sprievodca nastavením](/guides/inflatable-pool-setup/)) – nafúkajte na sezónu, denne namočte a potom na zimu zložte. Prehliadnite si v [obchode](/products/) vyššie uvedené veľkosti alebo nechajte [Find Your Pool](/find-your-pool/) zúžiť rozsah v troch otázkach.
+Nastavenie je práca pre jednu osobu, 15 – 30 minút s priloženou elektrickou pumpou ([sprievodca nastavením](/guides/inflatable-pool-setup/)) – nafúkajte na sezónu, denne namočte a potom na zimu zložte. Prehliadnite si v [obchode](/products/) vyššie uvedené veľkosti alebo nechajte [Find Your Pool](/find-your-pool/) zúžiť rozsah v troch otázkach.

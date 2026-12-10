@@ -40,7 +40,7 @@ Wasser ist extrem schwer und die Berechnung des Gesamtgewichts ist aus Sicherhei
 **Die Gewichtsgleichung:** 1 liter Wasser = 1 Kilogramm (1 Gallone ≈ 8,34 Pfund)
 
 - **Beispielrechnung:**
-  - Ein kompakter Pool, der 1,500 liters (396 Gallonen) Wasser fasst, wiegt allein im Wasser **1,500 kg (3.300 Pfund)** – zuzüglich des Gewichts des Pools und seiner Bewohner.
+  - Ein kompakter Pool, der 1,500 Liter (396 Gallonen) Wasser fasst, wiegt allein im Wasser **1,500 kg (3.300 Pfund)** – zuzüglich des Gewichts des Pools und seiner Bewohner.
   - Dadurch wird eine Last von ca. 400 bis 700 kg/m² (80 bis 140 lbs/ft²) verteilt.
 
 > **Kritische Gewichts- und Standortwarnung:** Gehen Sie niemals davon aus, dass erhöhte Balkone, Terrassen im Obergeschoss oder Standard-Holzdecks für Wohngebäude die Last eines gefüllten Pools tragen können. Standard-Wohnbalkone werden in der Regel für einfachen Fußgängerverkehr und leichte Außenmöbel gebaut (Bemessungslasten etwa 1,5 bis 2,5 kN/m²). Das Befüllen eines Pools auf einem nicht bewerteten Balkon oder einer Terrasse birgt das Risiko eines Strukturversagens. Stellen Sie Ihren Pool immer auf festen, ebenerdigen Boden oder Betonplatten auf oder wenden Sie sich an einen qualifizierten Statiker, bevor Sie ihn auf einer erhöhten Oberfläche aufstellen.

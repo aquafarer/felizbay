@@ -49,7 +49,7 @@ Salah satu kelebihan terbesar kolam drop-stitch untuk resort eko ialah sifat pen
 Pasang kolam pada geladak kayu bermusim, pad batu kelikir yang dipadatkan atau jubin tanah sementara tanpa merosakkan landskap terlindung atau mengubah kontur rupa bumi.
 
 - **Pengaturan pantas & storan luar musim:**
-  - **Persediaan:** Tiup di bawah 10 minutes menggunakan pam elektrik komersial tekanan tinggi.
+  - **Persediaan:** Tiup di bawah 10 minit menggunakan pam elektrik komersial tekanan tinggi.
   - **Musim Sejuk:** Pada penghujung musim operasi, toskan sepenuhnya, kempiskan dan lipat kolam ke dalam beg penyimpanan padat untuk melindungi peralatan semasa musim sejuk yang teruk.
 
 ## 5. Pematuhan Komersial, Peraturan Tempatan & Keselamatan

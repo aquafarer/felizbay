@@ -38,7 +38,7 @@ Vår [underhållsguide](/guides/inflatable-pool-maintenance/) täcker hela rutin
 
 ## 4. Installation, resor och förvaring
 
-- **Inställning:** den medföljande 1000W elektriska pumpen blåser upp det styva skrovet på 5–15 minutes; placering och inställning är vanligtvis 15–30 minutes, och fyllningen tar längre tid beroende på poolstorlek och vattentillförsel. Se [installationsguiden](/guides/inflatable-pool-setup/).
+- **Inställning:** den medföljande 1000W elektriska pumpen blåser upp det styva skrovet på 5–15 minuter; placering och inställning är vanligtvis 15–30 minuter, och fyllningen tar längre tid beroende på poolstorlek och vattentillförsel. Se [installationsguiden](/guides/inflatable-pool-setup/).
 - **Helgrytm:** blås upp en gång för säsongen och håll den täckt mellan blötläggningarna, eller blås upp på begäran för en verkligt enstaka ritual.
 - **Resor och lågsäsong:** töm ut luften, vik ihop och packa ner i förvaringsväskan - det packade fotavtrycket passar en garagehylla eller en stor garderob, och uteplatsen är helt din igen.
 

@@ -52,4 +52,4 @@ Hindi kailanman kailangan ng bucket-bailing:
 
 ## 6. Gawing Retreat ang Hardin
 
-Ang pag-setup ay isang trabahong isang tao, 15–30 minute na may kasamang electric pump ([gabay sa pag-setup](/guides/inflatable-pool-setup/)) — magpalaki para sa season, magbabad araw-araw, pagkatapos ay tiklop para sa taglamig. I-browse ang [shop](/products/) para sa mga laki sa itaas, o hayaang paliitin ng [Find Your Pool](/find-your-pool/) ang hanay sa tatlong tanong.
+Ang pag-setup ay isang trabahong isang tao, 15–30 minuto na may kasamang electric pump ([gabay sa pag-setup](/guides/inflatable-pool-setup/)) — magpalaki para sa season, magbabad araw-araw, pagkatapos ay tiklop para sa taglamig. I-browse ang [shop](/products/) para sa mga laki sa itaas, o hayaang paliitin ng [Find Your Pool](/find-your-pool/) ang hanay sa tatlong tanong.

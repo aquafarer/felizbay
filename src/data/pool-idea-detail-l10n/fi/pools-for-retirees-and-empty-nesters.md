@@ -52,4 +52,4 @@ Yhtään kauhaa ei tarvita:
 
 ## 6. Tee puutarhasta pakopaikka
 
-Asennus on yhden henkilön, 15–30 minute työ, jossa mukana toimitettu sähköpumppu ([asennusopas](/guides/inflatable-pool-setup/)) – täytä se kauden mukaan, liota päivittäin ja taita sitten kokoon talveksi. Selaa [myymälästä](/products/) yllä olevia kokoja tai anna [Find Your Pool](/find-your-pool/) kaventaa valikoimaa kolmella kysymyksellä.
+Asennus on yhden henkilön, 15–30 minuuttia työ, jossa mukana toimitettu sähköpumppu ([asennusopas](/guides/inflatable-pool-setup/)) – täytä se kauden mukaan, liota päivittäin ja taita sitten kokoon talveksi. Selaa [myymälästä](/products/) yllä olevia kokoja tai anna [Find Your Pool](/find-your-pool/) kaventaa valikoimaa kolmella kysymyksellä.

@@ -15,7 +15,7 @@ Felizbay SPA küvetler, dalmanın gerçekte ihtiyaç duyduğu iki özelliği ekl
 
 Öncelikle dürüst bir nokta: **yalıtım sıcaklık değişimini yavaşlatır, yaratmaz.** Sıcak ortamlarda dalma sıcaklıklarını (kabaca 4–10 °C / 39–50 °F) tutmak için iki yaklaşımdan birine ihtiyacınız vardır:
 
-- **Buz bazlı:** torbalanmış buz ekleyin ve eridikçe değiştirin. Basit ve ekipman gerektirmez, ancak çalışan bir dezenfektan döngüsü olmadığından her 3–7 days'de bir disiplinli su değişimi gerektirir.
+- **Buz bazlı:** torbalanmış buz ekleyin ve eridikçe değiştirin. Basit ve ekipman gerektirmez, ancak çalışan bir dezenfektan döngüsü olmadığından her 3–7 gün'de bir disiplinli su değişimi gerektirir.
 - **Aktif soğutma:** küveti standart sirkülasyon portları aracılığıyla harici bir su soğutucuyla eşleştirin. Satın almadan önce soğutucu satıcınızla bağlantı noktası uyumluluğunu doğrulayın; [mağazada](/products/) teknik özelliklere bakın.
 
 Takılı, yalıtımlı bir kapak her iki yol için de tartışılamaz: sıcaklığı kilitler, döküntüleri engeller, enerji kullanımını düşük tutar ve çocukları ve evcil hayvanları denetimsiz bir su tankından uzak tutar.
@@ -37,7 +37,7 @@ Günlük tek kullanıcılı dalma işlemleri düşük düzeyde kontaminasyona ne
 
 - **Her seanstan sonra sıyırın ve üzerini örtün.** Örtü birincil hijyen aracınızdır.
 - **Soğutulmuş, filtrelenmiş kurulumlar için:** sirkülasyon ve dezenfektan sistemini ekipman satıcısının talimatlarına göre çalıştırın ve suyu düzenli olarak test edin.
-- **Buz bazlı kurulumlar için:** kullanıma ve ortam sıcaklığına bağlı olarak 3–7 day döngüde boşaltın ve yeniden doldurun; küçük hacimler, hortumla uyumlu boşaltma vanasıyla bunu hızlandırır.
+- **Buz bazlı kurulumlar için:** kullanıma ve ortam sıcaklığına bağlı olarak 3–7 gün döngüde boşaltın ve yeniden doldurun; küçük hacimler, hortumla uyumlu boşaltma vanasıyla bunu hızlandırır.
 - Antrenmandan hemen sonra geliyorsanız **girmeden önce durulayın**; ter ana organik yüktür.
 
 ## 5. Sağlık ve Güvenlik Sorumluluk Reddi Beyanları
@@ -45,7 +45,7 @@ Günlük tek kullanıcılı dalma işlemleri düşük düzeyde kontaminasyona ne
 > **Soğuğa daldırma rutinine başlamadan önce okuyun.**
 
 - **Yüksek tansiyonunuz, kalp rahatsızlığınız, dolaşım sorunlarınız varsa, hamileyseniz veya dolaşımı etkileyen ya da uyuşukluğa neden olan ilaç kullanıyorsanız **öncelikle bir doktora danışın**. Soğuğa daldırma, kardiyovasküler sistem üzerinde gerçek bir fizyolojik stres yaratır.
-- **Asla tek başınıza veya engelliyken dalmayın.** Birisini işitme mesafesi içinde bulundurun, ilk başta seansları kısa tutun (2–5 minutes civarı) ve başınız dönerse veya kendinizi kötü hissederseniz hemen çıkın.
+- **Asla tek başınıza veya engelliyken dalmayın.** Birisini işitme mesafesi içinde bulundurun, ilk başta seansları kısa tutun (2–5 dakika civarı) ve başınız dönerse veya kendinizi kötü hissederseniz hemen çıkın.
 - **Tıbbi cihaz değildir.** Felizbay küvet su kabıdır. Herhangi bir durumu teşhis etmek, tedavi etmek, iyileştirmek veya önlemek için satılmazlar ve hiçbir sağlık sonucu garanti edilmez.
 - **Kabınızı denetleyin.** Herhangi bir sıcaklıktaki dolu bir küvet çocuklar için boğulma tehlikesi oluşturur; kullanılmadığı zaman kapalı ve erişilemez bir yerde saklayın.
 

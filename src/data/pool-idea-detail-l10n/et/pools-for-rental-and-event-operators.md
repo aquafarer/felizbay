@@ -9,7 +9,7 @@ description: "Kasutuselevõtu kiirus, vastupidavus avalikus kasutuses, veemajand
 
 [drop-stitch bassein](/guides/what-is-a-drop-stitch-inflatable-pool/) pumbatakse täis kõvaks sirge seinaga konstruktsiooniks oma töörõhul 4–6 PSI ja volditakse siiski kokku kasti jaoks sobivaks pakendiks:
 
-- **Kiire kasutuselevõtt ja löök.** Kaasasolev 1000 W elektripump pumpab kere täis 5–15 minutes; täielik kasutuselevõtt koos positsioneerimisega on tavaliselt 15–30 minutes (täitmisaeg sõltub basseini suurusest ja veevarustusest). Teardown muudab selle ümber – tühjendage läbi suure vooluga klapi, tühjendage, voltige kokku, laadige.
+- **Kiire kasutuselevõtt ja löök.** Kaasasolev 1000 W elektripump pumpab kere täis 5–15 minutit; täielik kasutuselevõtt koos positsioneerimisega on tavaliselt 15–30 minutit (täitmisaeg sõltub basseini suurusest ja veevarustusest). Teardown muudab selle ümber – tühjendage läbi suure vooluga klapi, tühjendage, voltige kokku, laadige.
 - **Konteineritõhusus.** Tühjendatud basseinid tarnitakse ja ladustatakse väikese osa täispuhutud mahust, nii et kombineeritud laevastik mahub tagasihoidlikku lao- ja veokiruumi.
 - **Puhtad vaatejooned.** Sirged seinad, neutraalne välisilme ja välise kadreerimiseta foto sobivad brändi aktiveerimiseks ja festivalide taustaks – ja aktsepteerige täielikku graafikat OEM konfiguratsioonis.
 

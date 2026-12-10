@@ -25,7 +25,7 @@ Asianmukainen aluesuunnittelu on ensimmäinen askel kohti saumatonta ja nautinno
 Kun järjestät perhejuhlia, painokapasiteetti ja vesimäärä ovat tärkeitä näkökohtia:
 
 - **Kapasiteettiohjeet:**
-  - **Pienet ja keskikokoiset perhealtaat (2–3 henkilöä):** mahtuu noin 1 000 - 2,000 liters, täydellinen mukavaan vanhemman ja lapsen leikkiin.
+  - **Pienet ja keskikokoiset perhealtaat (2–3 henkilöä):** mahtuu noin 1 000 - 2,000 litraa, täydellinen mukavaan vanhemman ja lapsen leikkiin.
   - **Tilaavat perhealtaat (4–6+ henkilöä tai juhlat):** Tilavuus 3 000–6 000+ litraa. drop-stitch-materiaalin rakenteellisen jäykkyyden ansiosta sivuseinät eivät painu, lommaudu tai pullistu, vaikka ne olisivat täynnä.
 
 - **Monihenkilökokemus:**
@@ -37,7 +37,7 @@ Unohda kalliit pihan kaivutyöt tai monimutkainen rakentaminen. Takapihasi muutt
 
 1. **Tyhjennä maaperä:** Lakaise ja tarkasta alue perusteellisesti ja poista kaikki roskat ja terävät esineet.
 2. **Aseta maadoitusliina:** Avaa suojakangas ja aseta allasrunko tasaisesti sen päälle.
-3. **Nopea täyttö:** Liitä mukana toimitettu korkeapaineinen sähköpumppu täyttääksesi seinät ja lattia. Vain 5–10 minutes allas täyttyy jäykän, kovapintaisen standardin mukaisesti.
+3. **Nopea täyttö:** Liitä mukana toimitettu korkeapaineinen sähköpumppu täyttääksesi seinät ja lattia. Vain 5–10 minuuttia allas täyttyy jäykän, kovapintaisen standardin mukaisesti.
 4. **Täytä vedellä:** Varmista, että kaikki täyttöventtiilit ja tyhjennyskorkit ovat kunnolla kiinni, ja aloita sitten täyttö. Tasoita varovasti kaikki pohjataitos, kun allas täyttyy.
 
 ## 4. Viemäröinti ja päivittäinen huolto

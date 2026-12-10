@@ -25,7 +25,7 @@ Una corretta pianificazione spaziale è il primo passo verso un’esperienza di 
 Quando si ospitano riunioni di famiglia, la capacità di peso e il volume dell'acqua sono considerazioni cruciali:
 
 - **Linee guida sulla capacità:**
-  - **Piscine per famiglie di piccole e medie dimensioni (2-3 persone):** possono contenere da circa 1.000 a 2,000 liters, perfette per il gioco accogliente genitori-figli.
+  - **Piscine per famiglie di piccole e medie dimensioni (2-3 persone):** possono contenere da circa 1.000 a 2,000 litri, perfette per il gioco accogliente genitori-figli.
   - **Spaziose piscine per famiglie (4–6+ persone o gruppi):** Capacità da 3.000 a 6.000+ litri. Grazie alla rigidità strutturale del materiale drop-stitch, le pareti laterali non si afflosceranno, non si deformeranno o non si gonfieranno anche se riempite al massimo.
 
 - **Esperienza multi-persona:**
@@ -37,7 +37,7 @@ Dimenticatevi costosi scavi in ​​cantiere o costruzioni complesse. Trasforma
 
 1. **Ripulisci il terreno:** spazza e ispeziona accuratamente l'area, rimuovendo eventuali detriti o oggetti appuntiti.
 2. **Stendere il telo di fondo:** Aprire il telo protettivo di fondo e adagiarvi sopra il corpo della piscina.
-3. **Gonfiaggio rapido:** Collega la pompa elettrica ad alta pressione in dotazione per gonfiare le pareti e il pavimento. In soli 5 giorni alle 10 minutes, la piscina si gonfia secondo uno standard rigido e rigido.
+3. **Gonfiaggio rapido:** Collega la pompa elettrica ad alta pressione in dotazione per gonfiare le pareti e il pavimento. In soli 5 giorni alle 10 minuti, la piscina si gonfia secondo uno standard rigido e rigido.
 4. **Riempire con acqua:** assicurarsi che tutte le valvole di gonfiaggio e i tappi di scarico siano chiusi saldamente, quindi iniziare a riempire. Leviga delicatamente le pieghe del fondo man mano che la piscina si riempie.
 
 ## 4. Drenaggio e manutenzione quotidiana

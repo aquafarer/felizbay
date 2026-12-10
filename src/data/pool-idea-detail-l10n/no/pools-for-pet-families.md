@@ -44,6 +44,6 @@ Dyrehår er den virkelige vedlikeholdshistorien:
 
 ## 5. Forlenger sesongen
 
-Fordi bassenget blåses opp på 5–15 minutes med den medfølgende elektriske pumpen og dreneres gjennom en hageslange-kompatibel ventil, kjører mange kjæledyrseiere en enkel rytme: blås opp for de varme månedene, skum og fyll på ukentlig, tøm deretter, tørk og brett inn til oppbevaring når været snur. [oppsettsveiledningen](/guides/inflatable-pool-setup/) og [vedlikeholdsveiledningen](/guides/inflatable-pool-maintenance/) dekker mekanikken.
+Fordi bassenget blåses opp på 5–15 minutter med den medfølgende elektriske pumpen og dreneres gjennom en hageslange-kompatibel ventil, kjører mange kjæledyrseiere en enkel rytme: blås opp for de varme månedene, skum og fyll på ukentlig, tøm deretter, tørk og brett inn til oppbevaring når været snur. [oppsettsveiledningen](/guides/inflatable-pool-setup/) og [vedlikeholdsveiledningen](/guides/inflatable-pool-maintenance/) dekker mekanikken.
 
 Gi hunden din en sommeroppgradering – bla gjennom [butikken](/products/) eller bruk [Finn bassenget ditt](/find-your-pool/) for å begrense utvalget.

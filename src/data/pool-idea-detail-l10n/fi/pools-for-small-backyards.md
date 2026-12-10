@@ -37,10 +37,10 @@ Pieni kaltevuus voi aiheuttaa suuria ongelmia täytetyssä altaassa.
 
 Vesi on äärimmäisen raskasta, ja kokonaispainon laskeminen on turvallisuuden kannalta elintärkeää, varsinkin puisille kansille tai päällystetyille patioille asennettaessa.
 
-**Painoyhtälö:** 1 liter vettä = 1 kilogramma (1 gallona ≈ 8,34 paunaa)
+**Painoyhtälö:** 1 litra vettä = 1 kilogramma (1 gallona ≈ 8,34 paunaa)
 
 - **Esimerkkilaskelma:**
-  - Kompakti uima-allas, jossa on 1,500 liters (396 gallonaa) vettä, painaa **1,500 kg (3 300 paunaa)** pelkästään vedessä – plus altaan ja matkustajien paino.
+  - Kompakti uima-allas, jossa on 1,500 litraa (396 gallonaa) vettä, painaa **1,500 kg (3 300 paunaa)** pelkästään vedessä – plus altaan ja matkustajien paino.
   - Tämä jakaa kuorman noin 400–700 kg/m² (80–140 lbs/ft²).
 
 > **Kriittisen painon ja sijainnin varoitus:** Älä koskaan oleta, että korotetut parvekkeet, ylempien kerrosten terassit tai tavalliset asuinrakennusten puiset kannet kestävät täytetyn altaan kuormituksen. Vakioasuntojen parvekkeet rakennetaan tyypillisesti peruskävelyliikenteelle ja kevyille ulkokalustuksille (suunnittelukuormat noin 1,5-2,5 kN/m²). Altaan täyttäminen luokittelemattomalla parvekkeella tai kannella vaarantaa rakenteellisen vaurion. Sijoita allas aina kiinteälle, maanpinnan tasolle tai betonilaatoille tai neuvottele pätevän rakennesuunnittelijan kanssa ennen kuin asetat sen korkealle pinnalle.

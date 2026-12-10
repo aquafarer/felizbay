@@ -58,11 +58,11 @@ Spuszczenie tysięcy litrów wody wymaga planowania ochrony podwórka i miejskic
 **Czas opróżniania = całkowita objętość wody w basenie (litry) ÷ natężenie przepływu wody (litry/godz.)**
 
 - **Standardowe przyłącze węża grawitacyjnego (15–20 L/min):**
-  - 5,000 liter pula ≈ **4 do 5.5 hours**
-  - 8,000 liter pula ≈ **6,5 do 9 hours**
+  - 5,000 litrów pula ≈ **4 do 5.5 godzin**
+  - 8,000 litrów pula ≈ **6,5 do 9 godzin**
 - ** Pomocnicza pompa głębinowa (60–100 L/min):**
-  - 5,000 liter pula ≈ **1 do 1.5 hours**
-  - 8,000 liter pula ≈ **1,5 do 2.5 hours**
+  - 5,000 litrów pula ≈ **1 do 1.5 godzina**
+  - 8,000 litrów pula ≈ **1,5 do 2.5 godziny**
 
 - **Wskazówka dotycząca bezpieczeństwa drenażu:** Zawsze prowadź węże drenażowe bezpośrednio do kanalizacji czyszczącej, basenów burzowych lub rozproszonych trawników, aby zapobiec erozji gleby lub zalaniu ogrodu.
 
@@ -70,10 +70,10 @@ Spuszczenie tysięcy litrów wody wymaga planowania ochrony podwórka i miejskic
 
 Większe pule wymagają spójnej konserwacji, ale podział zadań na szybkie procedury sprawia, że ​​obciążenie pracą jest niewielkie i łatwe do zarządzania:
 
-- **Codziennie (5 minutes):**
+- **Codziennie (5 minut):**
   - Użyj siatki skimmera powierzchniowego, aby usunąć pływające liście, owady i zanieczyszczenia zewnętrzne.
   - Sprawdź i zabezpiecz pokrywę basenu, gdy nie jest używana.
-- **Po imprezie / co tydzień (15–20 minutes):**
+- **Po imprezie / co tydzień (15–20 minut):**
   - Wyczyść pionowe ściany boczne za pomocą miękkiej szczotki basenowej.
   - Odkurz osad z dna basenu za pomocą ręcznego odkurzacza podwodnego lub odkurzacza syfonowego.
   - Przepłucz filtry kasetowe lub przepłucz pompę filtra piaskowego, aby utrzymać maksymalne natężenie przepływu.

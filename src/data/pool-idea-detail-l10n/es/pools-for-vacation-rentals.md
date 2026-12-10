@@ -19,7 +19,7 @@ En alquileres a corto plazo, las ventanas de rotación entre el check out a las 
   - Cuando realice el mantenimiento del agua durante estancias de varios días, equipe la piscina con una bomba de filtro de arena de alta capacidad (más de 1500 GPH) y un clorador o bromador flotante automatizado.
   - Programe temporizadores de bomba automáticos para que funcionen durante las horas de menor actividad para los huéspedes (por ejemplo, tarde en la noche o temprano en la mañana) para garantizar una claridad del agua impecable al despertar los huéspedes.
 
-### La facturación de 3–4 hour, paso a paso
+### La facturación de 3–4 horas, paso a paso
 
 Una rutina repetible entre estadías mantiene las pérdidas de balón dentro de un período de limpieza estándar:
 

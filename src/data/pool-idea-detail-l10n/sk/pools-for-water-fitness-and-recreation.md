@@ -29,7 +29,7 @@ Pri cvičení v stoji uprednostňujte hĺbku vody 1,0 – 1.2 m; Práca v sede a
 
 Pot, opaľovací krém a vonkajší prach rýchlo zvyšujú organickú záťaž:
 
-- **Spúšťajte filtráciu denne.** Kazetové alebo pieskové filtračné čerpadlo na štandardných portoch, 2 – 4 hours denne – dlhšie po náročných reláciách.
+- **Spúšťajte filtráciu denne.** Kazetové alebo pieskové filtračné čerpadlo na štandardných portoch, 2 – 4 hodiny denne – dlhšie po náročných reláciách.
 - **Pred každou reláciou prebehnite.** Tridsať sekúnd pomocou siete udrží nečistoty mimo cvičebnej zóny a pumpy.
 - **Udržiavajte dezinfekčný prostriedok konzistentný.** Plávajúci dávkovač s pomaly sa rozpúšťajúcimi tabletami udržuje hladinu; šok po intenzívnom používaní a osviežte malé objemy pri poklese čírosti.
 - **Medzi reláciami prikryte**, aby sa nečistoty a teplo nedostali von.
@@ -46,4 +46,4 @@ Všetky podrobnosti sú v [príručke údržby](/guides/inflatable-pool-maintena
 
 ## 5. Leto pohybu
 
-Keďže nastavenie zaberie jednej osobe 15 – 30 minutes s priloženou 1000W pumpou ([sprievodca nastavením](/guides/inflatable-pool-setup/)), mnohé domácnosti dodržiavajú rutinu jednoducho: nafúkajte na sezónu, spustite ranné tréningy, kým sa deň nezahreje, a vyčerpajte, keď sa sezóna pohybu skončí. Prezrite si [obchod](/products/), kde nájdete rebrík v plnej veľkosti, alebo odpovedzte na tri otázky v [Nájdi svoj bazén](/find-your-pool/).
+Keďže nastavenie zaberie jednej osobe 15 – 30 minút s priloženou 1000W pumpou ([sprievodca nastavením](/guides/inflatable-pool-setup/)), mnohé domácnosti dodržiavajú rutinu jednoducho: nafúkajte na sezónu, spustite ranné tréningy, kým sa deň nezahreje, a vyčerpajte, keď sa sezóna pohybu skončí. Prezrite si [obchod](/products/), kde nájdete rebrík v plnej veľkosti, alebo odpovedzte na tri otázky v [Nájdi svoj bazén](/find-your-pool/).

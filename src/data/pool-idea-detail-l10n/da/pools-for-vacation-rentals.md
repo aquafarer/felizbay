@@ -19,7 +19,7 @@ Ved korttidsudlejning er omsætningsvinduerne mellem udtjekning kl. 11.00 og ind
   - Når du vedligeholder vandet på tværs af flere dages ophold, skal du udstyre poolen med en sandfilterpumpe med høj kapacitet (1.500+ GPH) og en automatisk flydende klorerings- eller brominator.
   - Planlæg automatiske pumpetimere til at køre i gæstetimerne uden for myldretiden (for eksempel sent om aftenen eller tidlig morgen) for at sikre uberørt vandklarhed, når gæsten vågner.
 
-### Omsætningen på 3–4 hour, trin for trin
+### Omsætningen på 3–4 timer, trin for trin
 
 En gentagelig rutine mellem ophold holder omsætningen indenfor et standard husholdningsvindue:
 

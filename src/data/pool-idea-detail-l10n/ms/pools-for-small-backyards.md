@@ -40,7 +40,7 @@ Air sangat berat, dan mengira jumlah berat adalah penting untuk keselamatan, ter
 **Persamaan berat:** 1 liter air = 1 kilogram (1 gelen ≈ 8.34 paun)
 
 - **Contoh pengiraan:**
-  - Kolam padat yang memuatkan 1,500 liters (396 gelen) air seberat **1,500 kg (3,300 lbs)** dalam air sahaja — ditambah dengan berat kolam dan penghuninya.
+  - Kolam padat yang memuatkan 1,500 liter (396 gelen) air seberat **1,500 kg (3,300 lbs)** dalam air sahaja — ditambah dengan berat kolam dan penghuninya.
   - Ini mengagihkan beban kira-kira 400 hingga 700 kg/m² (80 hingga 140 lbs/ft²).
 
 > **Amaran berat & lokasi kritikal:** Jangan sekali-kali menganggap balkoni tinggi, teres tingkat atas atau geladak kayu kediaman standard boleh menampung beban kolam yang dipenuhi. Balkoni kediaman standard biasanya dibina untuk trafik pejalan kaki asas dan perabot luaran yang ringan (beban reka bentuk sekitar 1.5 hingga 2.5 kN/m²). Mengisi kolam di balkoni atau geladak yang tidak dinilai berisiko kegagalan struktur. Sentiasa letakkan kolam anda di atas tanah pepejal, aras tanah atau papak konkrit, atau berunding dengan jurutera struktur bertauliah sebelum meletakkannya di mana-mana permukaan bertingkat.

@@ -15,7 +15,7 @@ Felizbay SPA vane pridávajú dve funkcie, ktoré ponor skutočne potrebuje: **v
 
 Najprv úprimná poznámka: **izolácia spomaľuje zmeny teploty, nevytvára ich.** Ak chcete udržať teploty ponoru (približne 4–{0}} / 39–50 °F) v teplom prostredí, potrebujete jeden z dvoch prístupov:
 
-- **Na báze ľadu:** pridajte ľad vo vrecúškach a vymieňajte, keď sa roztopí. Jednoduché a bez vybavenia, ale vyžaduje disciplinovanú výmenu vody každé 3 – 7 days, pretože nie je spustená žiadna slučka dezinfekcie.
+- **Na báze ľadu:** pridajte ľad vo vrecúškach a vymieňajte, keď sa roztopí. Jednoduché a bez vybavenia, ale vyžaduje disciplinovanú výmenu vody každé 3 – 7 dní, pretože nie je spustená žiadna slučka dezinfekcie.
 - **Aktívne chladenie:** spárujte vaňu s externým chladičom vody cez štandardné cirkulačné porty. Pred nákupom si overte kompatibilitu portu s vaším predajcom chladiča – pozrite si špecifikácie v [obchode](/products/).
 
 O namontovaný, izolovaný kryt sa nedá vyjednávať pre žiadnu cestu: uzamyká teplotu, blokuje nečistoty, znižuje spotrebu energie a bráni deťom a domácim zvieratám dostať sa do nádoby na vodu bez dozoru.
@@ -45,7 +45,7 @@ Denné ponory pre jedného používateľa sú málo kontaminované, ale malé ob
 > **Prečítajte si pred spustením postupu studeného ponorenia.**
 
 - **Najskôr sa poraďte s lekárom**, ak máte vysoký krvný tlak, problémy so srdcom, problémy s krvným obehom, ste tehotná alebo užívate lieky, ktoré ovplyvňujú krvný obeh alebo spôsobujú ospalosť. Ponorenie za studena predstavuje skutočný fyziologický stres na kardiovaskulárny systém.
-- **Nikdy sa neponárajte sami alebo keď ste oslabení.** Majte niekoho na doslúcha, najprv držte sedenia krátke (približne 2 – 5 minutes) a ak sa vám točí hlava alebo sa necítite dobre, okamžite ukončite.
+- **Nikdy sa neponárajte sami alebo keď ste oslabení.** Majte niekoho na doslúcha, najprv držte sedenia krátke (približne 2 – 5 minút) a ak sa vám točí hlava alebo sa necítite dobre, okamžite ukončite.
 - **Nie je to zdravotnícka pomôcka.** Felizbay vane sú vodné nádoby. Nepredávajú sa na diagnostiku, liečbu, liečenie alebo prevenciu akéhokoľvek stavu a nie je zaručený žiadny zdravotný výsledok.
 - **Na nádobu dohliadajte.** Naplnená vaňa akejkoľvek teploty predstavuje pre deti nebezpečenstvo utopenia – uchovávajte ju zakrytú a neprístupnú, keď sa nepoužíva.
 

@@ -19,7 +19,7 @@ steps2_process:
     - title: "3.\_darbība: saņemiet piedāvājumu"
       description: >-
         Jūs saņemat detalizētu piedāvājumu, tostarp vienības cenu, izpildes laiku, maksājuma noteikumus un piegādes
-        iespējas. Parasti 48 hours.
+        iespējas. Parasti 48 stundas.
       icon: tabler:currency-dollar
     - title: "4.\_darbība: pasūtīšana un piegāde"
       description: Pēc piedāvājuma pieņemšanas mēs organizējam ražošanu un piegādi. Regulāri atjauninājumi visa procesa laikā.
@@ -42,7 +42,7 @@ content_form:
       placeholder: piem. 4 m x 2.5 m x 1.2 m vai diametrs 3 m
     - name: Daudzums
       type: text
-      placeholder: piem. 50 units
+      placeholder: piem. 50 vienības
     - name: Mērķa tirgus
       type: text
       placeholder: piem. Eiropa, Ziemeļamerika, Tuvie Austrumi
@@ -67,7 +67,7 @@ content_form:
       placeholder: piem. pielāgotas krāsas, zīmols/logotips, iepakojums, īpaša furnitūra
     - name: Laika skala
       type: text
-      placeholder: 'piem. piegāde šādā laikā: 90 days'
+      placeholder: 'piem. piegāde šādā laikā: 90 dienas'
     - name: Papildu prasības
       type: textarea
       placeholder: Aprakstiet savu pieteikumu, tehniskās specifikācijas vai jebkādas īpašas prasības
@@ -87,16 +87,16 @@ content_rfq_types:
     - title: Ātra aptauja
       description: >-
         5-6 lauki, 30 sekundes. Sākotnējai saziņai, vispārīgiem jautājumiem vai baseina pieejamībai. Mēs atbildam 24
-        hours laikā.
+        stundas laikā.
       icon: tabler:bolt
     - title: Standarta piedāvājums
       description: >-
-        8-10 lauki, 2 mnutes. Konkrētiem baseinu piedāvājumiem ar modeļa izvēli, daudzumu un piegādes prasībām.
-        Detalizēts piedāvājums 48 hours.
+        8-10 lauki, 2 minūtes. Konkrētiem baseinu piedāvājumiem ar modeļa izvēli, daudzumu un piegādes prasībām.
+        Detalizēts piedāvājums: 48 stundas.
       icon: tabler:file-text
     - title: Projekta RFQ
       description: >-
-        10-14 lauki, 5 mnutes. Kūrorta autoparkiem, glamping projektiem, mazumtirdzniecības programmām vai OEM/ODM
+        10-14 lauki, 5 minūtes. Kūrorta autoparkiem, glamping projektiem, mazumtirdzniecības programmām vai OEM/ODM
         ražošanai, kam nepieciešama pielāgota konfigurācija. Norīkots īpašs projektu vadītājs.
       icon: tabler:clipboard-list
 form_quick:
@@ -180,7 +180,7 @@ form_standard:
       label: Paredzamais daudzums
       type: text
       required: true
-      placeholder: piem., 10-20 units
+      placeholder: piem., 10-20 vienības
     - name: targetMarket
       label: Mērķa tirgus/reģions
       type: text
@@ -191,9 +191,9 @@ form_standard:
       type: select
       required: true
       options:
-        - 30 days
-        - 30-60 days
-        - 60-90 days
+        - 30 dienas
+        - 30-60 dienas
+        - 60-90 dienas
         - "Plānošana uz priekšu (90+\_dienas)"
         - Tikai pētot
     - name: message
@@ -251,7 +251,7 @@ form_project:
       label: Daudzuma diapazons
       type: text
       required: true
-      placeholder: piemēram, 20–50 units vairāk nekā 12 mmēn
+      placeholder: "piemēram, 20–50 vienības 12\_mēnešu laikā"
     - name: customRequirements
       label: Nepieciešamas pielāgotas konfigurācijas
       type: textarea
@@ -277,8 +277,8 @@ form_project:
       required: true
       options:
         - Steidzami ({0}} laikā)
-        - Standarta (30-60 days)
-        - Plānots (60-90 days)
+        - Standarta (30-60 dienas)
+        - Plānots (60-90 dienas)
         - "Nākotnes plānošana (90+\_dienas)"
     - name: message
       label: Projekta detaļas un prasības
@@ -287,7 +287,7 @@ form_project:
       placeholder: Aprakstiet savu projektu un visas īpašās prasības...
 cta:
   title: Vai vēlaties apspriesties pa e-pastu?
-  subtitle: Nosūtiet savu pieprasījumu tieši mūsu komandai uz info@felizbay.com, un mēs atbildēsim 24 hours laikā.
+  subtitle: Nosūtiet savu pieprasījumu tieši mūsu komandai uz info@felizbay.com, un mēs atbildēsim 24 stundas laikā.
   actions:
     - variant: primary
       text: Nosūtiet mums tieši e-pastu

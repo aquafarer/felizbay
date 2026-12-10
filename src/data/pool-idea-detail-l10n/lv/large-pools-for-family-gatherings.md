@@ -58,11 +58,11 @@ Lai novadītu tūkstošiem litru ūdens, ir jāplāno sava pagalma un pašvaldī
 **Noteces laiks = kopējais baseina ūdens tilpums (litros) ÷ drenāžas plūsmas ātrums (litri/stundā)**
 
 - **Standarta gravitācijas šļūtenes savienojums (15–20 L/min):**
-  - 5,000 liter baseins ≈ **4 līdz 5.5 hours**
-  - 8,000 liter pūls ≈ **6,5 līdz 9 hours**
+  - 5,000 litri baseins ≈ **4 līdz 5.5 stundas**
+  - 8,000 litri pūls ≈ **6,5 līdz 9 stundas**
 - **Iegremdējamā komunālā sūkņa palīgs (60–100 L/min):**
-  - 5,000 liter pūls ≈ **1 līdz 1.5 hours**
-  - 8,000 liter pūls ≈ **1,5 līdz 2.5 hours**
+  - 5,000 litri pūls ≈ **1 līdz 1.5 stunda**
+  - 8,000 litri pūls ≈ **1,5 līdz 2.5 stundas**
 
 - **Drenāžas drošības padoms:** vienmēr novadiet drenāžas šļūtenes tieši tīrīšanas kanalizācijā, lietus baseinos vai sadalītās zāliena zonās, lai novērstu augsnes eroziju vai pagalma applūšanu.
 
@@ -70,10 +70,10 @@ Lai novadītu tūkstošiem litru ūdens, ir jāplāno sava pagalma un pašvaldī
 
 Lielākiem baseiniem nepieciešama konsekventa apkope, taču, sadalot uzdevumus ātrās rutīnās, darba slodze ir viegla un pārvaldāma:
 
-- **Katru dienu (5 minutes):**
+- **Katru dienu (5 minūtes):**
   - Izmantojiet virsmas skimmeru tīklu, lai notīrītu peldošās lapas, kukaiņus un āra gružus.
   - Pārbaudiet un nostipriniet baseina pārsegu, kad tas netiek lietots.
-- **Pēc ballītes / katru nedēļu (15–20 minutes):**
+- **Pēc ballītes / katru nedēļu (15–20 minūtes):**
   - Notīriet vertikālās sānu sienas, izmantojot mīkstu baseina suku.
   - Izsūciet baseina grīdas nogulsnes, izmantojot rokas zemūdens putekļsūcēju vai sifona tīrītāju.
   - Izskalojiet kasetņu filtrus vai izskalojiet smilšu filtra sūkni, lai uzturētu maksimālo plūsmas ātrumu.

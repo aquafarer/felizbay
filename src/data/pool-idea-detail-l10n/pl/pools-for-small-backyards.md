@@ -37,10 +37,10 @@ Małe nachylenie może powodować duże problemy w napełnionym basenie.
 
 Woda jest niezwykle ciężka i obliczenie masy całkowitej ma kluczowe znaczenie dla bezpieczeństwa, szczególnie w przypadku ustawiania na drewnianych tarasach lub brukowanych tarasach.
 
-**Równanie masy:** 1 liter wody = 1 kilogram (1 galon ≈ 8,34 funta)
+**Równanie masy:** 1 litr wody = 1 kilogram (1 galon ≈ 8,34 funta)
 
 - **Przykładowe obliczenie:**
-  - Kompaktowy basen mieszczący 1,500 liters (396 galonów) wody waży **1,500 kg (3300 funtów)** samej wody – plus masa basenu i osób w nim przebywających.
+  - Kompaktowy basen mieszczący 1,500 litrów (396 galonów) wody waży **1,500 kg (3300 funtów)** samej wody – plus masa basenu i osób w nim przebywających.
   - Rozkłada to obciążenie od około 400 do 700 kg/m² (80 do 140 funtów/ft²).
 
 > **Ostrzeżenie o wadze krytycznej i lokalizacji:** Nigdy nie zakładaj, że podwyższone balkony, tarasy na wyższych piętrach lub standardowe drewniane tarasy w budynkach mieszkalnych mogą utrzymać ciężar napełnionego basenu. Standardowe balkony mieszkalne są zwykle budowane z myślą o podstawowym ruchu pieszym i lekkich meblach ogrodowych (obciążenia projektowe około 1,5 do 2,5 kN/m²). Napełnianie basenu na nielaminowanym balkonie lub tarasie grozi awarią konstrukcji. Zawsze umieszczaj basen na solidnej, równej powierzchni ziemi lub płytach betonowych lub skonsultuj się z wykwalifikowanym inżynierem budowlanym przed umieszczeniem go na wzniesieniu.

@@ -60,7 +60,7 @@ Mirkymo baseinai paprastai yra ekonomiškesni ir mažiau priežiūros reikalauja
 Norint, kad privatus baseinas būtų skaidrus, reikia minimalaus laiko, kai laikotės rutinos:
 
 1. **Panaudojus uždenkite iš karto:** Visada pritvirtinkite šilumą atspindintį dangtelį iškart po mirkymo, kad užfiksuotumėte temperatūrą, sumažintumėte garavimą ir išvengtumėte vėjo plintančių dulkių ar lapų.
-2. **Filtravimas naudojant laikmatį:** Kasetės filtro siurblį nustatykite į laikmatį nuo 2 iki 4 hours kasdien, tokiu laiku, kuris tinka jūsų namų ūkiui, kad išlaikytumėte vandens skaidrumą.
+2. **Filtravimas naudojant laikmatį:** Kasetės filtro siurblį nustatykite į laikmatį nuo 2 iki 4 valandas kasdien, tokiu laiku, kuris tinka jūsų namų ūkiui, kad išlaikytumėte vandens skaidrumą.
 3. **Švelnus dezinfekavimas:** naudokite plaukiojantį tablečių dozatorių su švelniu chloro arba bromo SPA tabletėmis, kad vanduo būtų nesugadintas ir minimalus cheminis kvapas.
 
 Suteikite prabangos, ramybės ir minimalistinės elegancijos į savo kiemo erdvę naudodami Felizbay lauko baseiną – jūsų asmeninį pabėgimą namuose visą vasarą.

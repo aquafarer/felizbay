@@ -44,6 +44,6 @@ Mājdzīvnieku mati ir īstais kopšanas stāsts:
 
 ## 5. Sezonas pagarināšana
 
-Tā kā baseins piepūšas 5–15 minutes, izmantojot komplektā iekļauto elektrisko sūkni, un iztukšošana notiek caur ar dārza šļūtenēm saderīgu vārstu, daudzi mājdzīvnieku īpašnieki izmanto vienkāršu ritmu: uzpūš karstos mēnešos, noslaukiet un papildiniet katru nedēļu, pēc tam iztukšojiet, izžāvējiet un salokiet glabātavā, tiklīdz laika apstākļi mainīsies. [iestatīšanas rokasgrāmata](/guides/inflatable-pool-setup/) un [apkopes rokasgrāmata](/guides/inflatable-pool-maintenance/)] attiecas uz mehāniku.
+Tā kā baseins piepūšas 5–15 minūtes, izmantojot komplektā iekļauto elektrisko sūkni, un iztukšošana notiek caur ar dārza šļūtenēm saderīgu vārstu, daudzi mājdzīvnieku īpašnieki izmanto vienkāršu ritmu: uzpūš karstos mēnešos, noslaukiet un papildiniet katru nedēļu, pēc tam iztukšojiet, izžāvējiet un salokiet glabātavā, tiklīdz laika apstākļi mainīsies. [iestatīšanas rokasgrāmata](/guides/inflatable-pool-setup/) un [apkopes rokasgrāmata](/guides/inflatable-pool-maintenance/)] attiecas uz mehāniku.
 
 Piešķiriet savam sunim vasaras jauninājumu — pārlūkojiet [veikalu](/products/) vai izmantojiet [Find Your Pool](/find-your-pool/), lai sašaurinātu klāstu.

@@ -52,4 +52,4 @@ Tidak diperlukan penyelamatan dalam ember:
 
 ## 6. Jadikan Taman sebagai Tempat Retret
 
-Penyiapannya dilakukan oleh satu orang, 15–30 minute pekerjaan dengan pompa listrik yang disertakan ([panduan penyiapan](/guides/inflatable-pool-setup/)) — mengembang sesuai musim, rendam setiap hari, lalu lipat untuk musim dingin. Telusuri [toko](/products/) untuk mengetahui ukuran di atas, atau biarkan [Temukan Kolam Anda](/find-your-pool/) mempersempit rentangnya dalam tiga pertanyaan.
+Penyiapannya dilakukan oleh satu orang, 15–30 menit pekerjaan dengan pompa listrik yang disertakan ([panduan penyiapan](/guides/inflatable-pool-setup/)) — mengembang sesuai musim, rendam setiap hari, lalu lipat untuk musim dingin. Telusuri [toko](/products/) untuk mengetahui ukuran di atas, atau biarkan [Temukan Kolam Anda](/find-your-pool/) mempersempit rentangnya dalam tiga pertanyaan.

@@ -58,11 +58,11 @@ Tungt bassengbruk under familiesammenkomster introduserer solkremer, kroppsoljer
 **Tømmetid = totalt bassengvannvolum (liter) ÷ dreneringshastighet (liter/time)**
 
 - **Standard gravitasjonsslangetilkobling (15–20 L/min):**
-  - 5,000 liter basseng ≈ **4 til 5.5 hours**
-  - 8,000 liter basseng ≈ **6,5 til 9 hours**
+  - 5,000 liter basseng ≈ **4 til 5.5 timer**
+  - 8,000 liter basseng ≈ **6,5 til 9 timer**
 - **Nedsenkbar pumpehjelp (60–100 L/min):**
-  - 5,000 liter pool ≈ **1 til 1.5 hours**
-  - 8,000 liter basseng ≈ **1,5 til 2.5 hours**
+  - 5,000 liter pool ≈ **1 til 1.5 time**
+  - 8,000 liter basseng ≈ **1,5 til 2.5 timer**
 
 - **Sikkerhetstips for drenering:** Kjør alltid dreneringsslanger direkte inn i rensesluk, stormbassenger eller fordelte plensoner for å forhindre jorderosjon eller hageflom.
 
@@ -70,10 +70,10 @@ Tungt bassengbruk under familiesammenkomster introduserer solkremer, kroppsoljer
 
 Større bassenger krever konsekvent vedlikehold, men å dele opp oppgaver i raske rutiner holder arbeidsbelastningen lett og håndterbar:
 
-- **Daglig (5 minutes):**
+- **Daglig (5 minutter):**
   - Bruk et overflateskimmernett for å fjerne flytende løv, insekter og utendørs rusk.
   - Kontroller og fest bassengdekselet når det ikke er i bruk.
-- **Etterfest / ukentlig (15–20 minutes):**
+- **Etterfest / ukentlig (15–20 minutter):**
   - Børst ned vertikale sidevegger med en myk bassengbørste.
   - Støvsug bassenggulvet med en håndholdt undervannsstøvsuger eller sifonrenser.
   - Skyll patronfiltrene eller skyll sandfilterpumpen tilbake for å opprettholde maksimal strømningshastighet.

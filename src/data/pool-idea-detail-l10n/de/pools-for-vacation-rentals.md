@@ -19,7 +19,7 @@ Bei Kurzzeitmieten sind die Umsatzfenster zwischen Check-out um 11:00 Uhr und Ch
   - Wenn Sie das Wasser über mehrtägige Aufenthalte hinweg aufrechterhalten möchten, statten Sie den Pool mit einer leistungsstarken Sandfilterpumpe (über 1.500 GPH) und einem automatischen schwimmenden Chlorinator oder Brominator aus.
   - Planen Sie automatische Pumpen-Timer so ein, dass sie außerhalb der Gästezeiten (z. B. spät in der Nacht oder am frühen Morgen) laufen, um beim Aufwachen des Gastes makelloses Wasser zu gewährleisten.
 
-### Der 3–4 hour-Umsatz, Schritt für Schritt
+### Der 3–4 Stunden-Umsatz, Schritt für Schritt
 
 Eine wiederholbare Routine zwischen den Aufenthalten hält die Umsätze innerhalb eines Standardfensters für die Haushaltsführung:
 

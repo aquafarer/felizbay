@@ -25,7 +25,7 @@ A megfelelő területrendezés az első lépés a zökkenőmentes és élvezetes
 A családi összejövetelek megrendezésekor a súlykapacitás és a vízmennyiség kulcsfontosságú szempont:
 
 - **Kapacitási irányelvek:**
-  - **Kis és közepes családi medencék (2-3 fő):** Körülbelül 1000-től 2,000 liters-ig, tökéletes a szülő-gyerek hangulatos játékhoz.
+  - **Kis és közepes családi medencék (2-3 fő):** Körülbelül 1000-től 2,000 liter-ig, tökéletes a szülő-gyerek hangulatos játékhoz.
   - **Tágas családi medencék (4-6+ fő vagy parti):** 3000-6000+ liter űrtartalom. A drop-stitch anyag szerkezeti merevségének köszönhetően az oldalfalak nem ereszkednek meg, nem görbülnek vagy domborodnak ki, még akkor sem, ha teljesen feltöltötték.
 
 - **Több személyes élmény:**
@@ -37,7 +37,7 @@ Felejtsd el a költséges udvari ásatást vagy az összetett építkezést. A h
 
 1. **Tisztítsa meg a talajt:** Alaposan söpörje le és vizsgálja meg a területet, távolítsa el a törmeléket és az éles tárgyakat.
 2. **Ferje le a talajszövetet:** Hajtsa ki a védőföldelő kendőt, és fektesse rá a medencetestet.
-3. **Gyors felfújás:** Csatlakoztassa a mellékelt nagynyomású elektromos szivattyút a falak és a padló felfújásához. Mindössze 5-től 10 minutes-ig a medence merev, kemény oldalú szabványra fújódik fel.
+3. **Gyors felfújás:** Csatlakoztassa a mellékelt nagynyomású elektromos szivattyút a falak és a padló felfújásához. Mindössze 5-től 10 perc-ig a medence merev, kemény oldalú szabványra fújódik fel.
 4. **Töltse fel vízzel:** Győződjön meg arról, hogy az összes felfújószelep és a leeresztősapka szorosan zárva van, majd kezdje el a feltöltést. Finoman simítsa ki az alsó redőket, miközben a medence megtelik.
 
 ## 4. Vízelvezetés és napi karbantartás

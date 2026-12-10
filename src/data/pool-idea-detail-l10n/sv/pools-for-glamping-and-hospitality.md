@@ -49,7 +49,7 @@ En av de största fördelarna med drop-stitch pooler för eko-resorter är deras
 Installera pooler på säsongsbetonade trädäck, komprimerade grusplattor eller tillfälliga markplattor utan att skada skyddade landskap eller ändra terrängkonturer.
 
 - **Snabb implementering och lagring under lågsäsong:**
-  - **Inställning:** Blås upp under 10 minutes med kommersiella högtryckspumpar.
+  - **Inställning:** Blås upp under 10 minuter med kommersiella högtryckspumpar.
   - **Vinterisering:** I slutet av driftssäsongen, töm, töm och vik poolen helt och hållet i en kompakt förvaringspåse för att skydda utrustningen under stränga vintermånader.
 
 ## 5. Kommersiell efterlevnad, lokala föreskrifter och säkerhet

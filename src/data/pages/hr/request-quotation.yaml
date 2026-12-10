@@ -19,7 +19,7 @@ steps2_process:
     - title: '3. korak: primite svoju ponudu'
       description: >-
         Primit ćete detaljnu ponudu uključujući jediničnu cijenu, vrijeme isporuke, uvjete plaćanja i opcije dostave.
-        Obično unutar 48 hours.
+        Obično unutar 48 sati.
       icon: tabler:currency-dollar
     - title: 'Korak 4: Narudžba i dostava'
       description: Nakon prihvaćanja ponude, organiziramo proizvodnju i otpremu. Redovita ažuriranja tijekom cijelog procesa.
@@ -42,7 +42,7 @@ content_form:
       placeholder: npr. 4 m x 2.5 m x 1.2 m ili promjer 3 m
     - name: Količina
       type: text
-      placeholder: npr. 50 units
+      placeholder: npr. 50 jedinica
     - name: Ciljano tržište
       type: text
       placeholder: npr. Europa, Sjeverna Amerika, Bliski istok
@@ -67,7 +67,7 @@ content_form:
       placeholder: npr. prilagođene boje, markiranje/logo, pakiranje, posebna oprema
     - name: Vremenska crta
       type: text
-      placeholder: npr. dostava unutar 90 days
+      placeholder: npr. dostava unutar 90 dana
     - name: Dodatni zahtjevi
       type: textarea
       placeholder: Opišite svoju primjenu, tehničke specifikacije ili bilo koje posebne zahtjeve
@@ -83,16 +83,16 @@ content_rfq_types:
   subtitle: Različite narudžbe zahtijevaju različite razine detalja. Odaberite obrazac koji odgovara vašoj fazi kupnje.
   items:
     - title: Brzi upit
-      description: 5-6 polja, 30 sekundi. Za prvi kontakt, opća pitanja ili dostupnost bazena. Odgovaramo unutar 24 hours.
+      description: 5-6 polja, 30 sekundi. Za prvi kontakt, opća pitanja ili dostupnost bazena. Odgovaramo unutar 24 sata.
       icon: tabler:bolt
     - title: Standardni RFQ
       description: >-
-        8-10 polja, 2 m minuta. Za posebne skupne ponude s odabirom modela, količinom i zahtjevima za isporuku. Detaljna
-        ponuda unutar 48 hours.
+        8-10 polja, 2 minute. Za posebne skupne ponude s odabirom modela, količinom i zahtjevima za isporuku. Detaljna
+        ponuda unutar 48 sati.
       icon: tabler:file-text
     - title: Projekt RFQ
       description: >-
-        10-14 polja, 5 m minuta. Za flote odmarališta, glamping projekte, maloprodajne programe ili OEM/ODM proizvodnju
+        10-14 polja, 5 minuta. Za flote odmarališta, glamping projekte, maloprodajne programe ili OEM/ODM proizvodnju
         koja zahtijeva prilagođenu konfiguraciju. Dodijeljen namjenski voditelj projekta.
       icon: tabler:clipboard-list
 form_quick:
@@ -176,7 +176,7 @@ form_standard:
       label: Procijenjena količina
       type: text
       required: true
-      placeholder: npr. 10-20 units
+      placeholder: npr. 10-20 jedinica
     - name: targetMarket
       label: Ciljano tržište/regija
       type: text
@@ -187,9 +187,9 @@ form_standard:
       type: select
       required: true
       options:
-        - Unutar 30 days
-        - 30-60 days
-        - 60-90 days
+        - Unutar 30 dana
+        - 30-60 dana
+        - 60-90 dana
         - Planiranje unaprijed (90+ dana)
         - Samo istražujem
     - name: message
@@ -247,7 +247,7 @@ form_project:
       label: Raspon količine
       type: text
       required: true
-      placeholder: npr. 20-50 units tijekom 12 m mjeseci
+      placeholder: npr. 20-50 jedinica tijekom 12 mjeseci
     - name: customRequirements
       label: Potrebe prilagođene konfiguracije
       type: textarea
@@ -272,9 +272,9 @@ form_project:
       type: select
       required: true
       options:
-        - Hitno (unutar 30 days)
-        - Standardno (30-60 days)
-        - Planirano (60-90 days)
+        - Hitno (unutar 30 dana)
+        - Standardno (30-60 dana)
+        - Planirano (60-90 dana)
         - Planiranje budućnosti (90+ dana)
     - name: message
       label: Pojedinosti i zahtjevi projekta
@@ -283,7 +283,7 @@ form_project:
       placeholder: Opišite svoj projekt i sve posebne zahtjeve...
 cta:
   title: Radije razgovarati putem e-pošte?
-  subtitle: Pošaljite svoj upit izravno našem timu na info@felizbay.com, a mi ćemo odgovoriti u roku od 24 hours.
+  subtitle: Pošaljite svoj upit izravno našem timu na info@felizbay.com, a mi ćemo odgovoriti u roku od 24 sata.
   actions:
     - variant: primary
       text: Pošaljite nam e-poštu izravno

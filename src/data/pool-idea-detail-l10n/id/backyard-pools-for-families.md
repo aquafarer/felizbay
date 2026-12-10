@@ -25,7 +25,7 @@ Perencanaan tata ruang yang tepat adalah langkah pertama menuju pengalaman kolam
 Saat mengadakan pertemuan keluarga, kapasitas berat dan volume air merupakan pertimbangan penting:
 
 - **Pedoman kapasitas:**
-  - **Kolam keluarga kecil hingga menengah (2–3 orang):** Dapat menampung sekitar 1.000 hingga 2,000 liters, cocok untuk permainan orang tua-anak yang nyaman.
+  - **Kolam keluarga kecil hingga menengah (2–3 orang):** Dapat menampung sekitar 1.000 hingga 2,000 liter, cocok untuk permainan orang tua-anak yang nyaman.
   - **Kolam keluarga yang luas (4–6+ orang atau pesta):** Dapat menampung 3.000 hingga 6.000+ liter. Berkat kekakuan struktural material drop-stitch, dinding samping tidak akan melorot, melengkung, atau menggembung meskipun diisi hingga kapasitasnya.
 
 - **Pengalaman multi-orang:**
@@ -37,7 +37,7 @@ Lupakan penggalian halaman yang mahal atau konstruksi yang rumit. Mengubah halam
 
 1. **Membersihkan tanah:** Sapu dan periksa area tersebut secara menyeluruh, bersihkan semua puing atau benda tajam.
 2. **Meletakkan kain dasar:** Buka lipatan kain dasar pelindung dan letakkan badan kolam rata di atasnya.
-3. **Inflasi cepat:** Hubungkan pompa listrik bertekanan tinggi yang disediakan untuk menggembungkan dinding dan lantai. Hanya dalam waktu 5 hingga 10 minutes, kolam akan mengembang hingga mencapai standar yang kaku dan keras.
+3. **Inflasi cepat:** Hubungkan pompa listrik bertekanan tinggi yang disediakan untuk menggembungkan dinding dan lantai. Hanya dalam waktu 5 hingga 10 menit, kolam akan mengembang hingga mencapai standar yang kaku dan keras.
 4. **Isi dengan air:** Pastikan semua katup pemompaan dan tutup pembuangan tertutup rapat, lalu mulailah mengisi. Ratakan perlahan lipatan bawah saat kolam terisi.
 
 ## 4. Drainase & Perawatan Harian

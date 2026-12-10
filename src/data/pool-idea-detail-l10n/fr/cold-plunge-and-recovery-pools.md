@@ -15,7 +15,7 @@ Les baignoires Felizbay SPA ajoutent les deux fonctionnalités dont une plongée
 
 Un point honnête d'abord : **l'isolation ralentit le changement de température, elle ne le crée pas.** Pour maintenir des températures de plongée (environ 4–10 °C/39–50 °F) dans des environnements chauds, vous avez besoin de l'une des deux approches suivantes :
 
-- **À base de glace :** ajoutez de la glace en sac et remplacez-la au fur et à mesure qu'elle fond. Simple et sans équipement, mais nécessite des changements d'eau disciplinés tous les 3 – 7 days puisqu'il n'y a pas de boucle de désinfectant en cours d'exécution.
+- **À base de glace :** ajoutez de la glace en sac et remplacez-la au fur et à mesure qu'elle fond. Simple et sans équipement, mais nécessite des changements d'eau disciplinés tous les 3 – 7 jours puisqu'il n'y a pas de boucle de désinfectant en cours d'exécution.
 - **Refroidissement actif :** associez la baignoire à un refroidisseur d'eau externe via les ports de circulation standard. Confirmez la compatibilité des ports avec votre fournisseur de refroidisseur avant d'acheter : consultez les spécifications dans la [boutique](/products/).
 
 Une couverture ajustée et isolée n'est pas négociable pour les deux itinéraires : elle bloque la température, bloque les débris, réduit la consommation d'énergie et empêche les enfants et les animaux domestiques d'accéder à un bateau à eau non surveillé.
@@ -37,7 +37,7 @@ Les plongées quotidiennes par un seul utilisateur sont peu contaminées, mais l
 
 - **Écumez et couvrez après chaque séance.** La housse est votre principal outil d'hygiène.
 - **Pour les installations réfrigérées et filtrées :** faites fonctionner le système de circulation et de désinfection conformément aux instructions du fournisseur d'équipement et testez l'eau régulièrement.
-- **Pour les installations à base de glace :** vidangez et remplissez selon un cycle de 3 à 7 day en fonction de l'utilisation et de la température ambiante. De petits volumes accélèrent cette opération grâce au robinet de vidange compatible avec les tuyaux.
+- **Pour les installations à base de glace :** vidangez et remplissez selon un cycle de 3 à 7 jours en fonction de l'utilisation et de la température ambiante. De petits volumes accélèrent cette opération grâce au robinet de vidange compatible avec les tuyaux.
 - **Rincez avant d'entrer** lorsque vous revenez directement d'une séance d'entraînement ; la sueur est la principale charge organique.
 
 ## 5. Avis de non-responsabilité en matière de santé et de sécurité

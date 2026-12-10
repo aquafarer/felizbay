@@ -60,7 +60,7 @@ Bazeni za namakanje so na splošno stroškovno učinkovitejši in zahtevajo manj
 Ohranjanje vašega zasebnega bazena za namakanje kristalno čistega zahteva minimalen čas, če sledite rutini:
 
 1. **Pokrijte takoj po uporabi:** Takoj po namakanju vedno namestite nameščeno termoodsevno prevleko, da zadržite temperaturo, zmanjšate izhlapevanje in preprečite prah ali listje, ki ga prenaša veter.
-2. **Filtriranje s časovnikom:** Nastavite črpalko s kartušnim filtrom na časovnik za 2 do 4 hours dnevno ob urah, ki ustrezajo vašemu gospodinjstvu, da ohranite bistro vodo.
+2. **Filtriranje s časovnikom:** Nastavite črpalko s kartušnim filtrom na časovnik za 2 do 4 uri dnevno ob urah, ki ustrezajo vašemu gospodinjstvu, da ohranite bistro vodo.
 3. **Nežno razkuževanje:** Uporabite lebdeči razpršilnik tablet z blagimi zdravilnimi tabletami klora ali broma, da ohranite vodo nedotaknjeno z minimalnim kemičnim vonjem.
 
 Vnesite razkošje, spokojnost in minimalistično eleganco v svoj prostor na dvorišču z Felizbay zunanjim bazenom za namakanje – vaš osebni domači oddih vse poletje.

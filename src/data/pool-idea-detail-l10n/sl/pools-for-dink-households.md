@@ -38,7 +38,7 @@ Naš [vodnik za vzdrževanje](/guides/inflatable-pool-maintenance/) zajema celot
 
 ## 4. Nastavitev, potovanje in shranjevanje
 
-- **Postavitev:** priložena 1000 W električna črpalka napihne togi trup v 5–15 minutes; položaj in nastavitev je običajno 15–30 minutes, polnjenje pa traja dlje, odvisno od velikosti bazena in oskrbe z vodo. Oglejte si [vodnik za namestitev](/guides/inflatable-pool-setup/).
+- **Postavitev:** priložena 1000 W električna črpalka napihne togi trup v 5–15 minut; položaj in nastavitev je običajno 15–30 minut, polnjenje pa traja dlje, odvisno od velikosti bazena in oskrbe z vodo. Oglejte si [vodnik za namestitev](/guides/inflatable-pool-setup/).
 - **Vikend ritem:** napihnite enkrat na sezono in ga pustite pokritega med namakanji ali napihnite na zahtevo za resnično občasen ritual.
 - **Potovanja in izven sezone:** izpraznite, zložite in spakirajte v torbo za shranjevanje — zapakiran odtis se prilega garažni polici ali veliki omari in terasa je spet popolnoma vaša.
 

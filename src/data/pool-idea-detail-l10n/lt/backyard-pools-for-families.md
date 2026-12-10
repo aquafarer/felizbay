@@ -25,7 +25,7 @@ Tinkamas erdvinis planavimas yra pirmas žingsnis sklandžiai ir maloniai išnau
 Rengiant šeimos susibūrimus, svorio talpa ir vandens kiekis yra labai svarbūs:
 
 - **Pajėgumai:**
-  - **Maži ir vidutiniai šeimos baseinai (2–3 žmonės):** telpa maždaug nuo 1000 iki 2,000 liters, puikiai tinka jaukiam tėvų ir vaikų žaidimui.
+  - **Maži ir vidutiniai šeimos baseinai (2–3 žmonės):** telpa maždaug nuo 1000 iki 2,000 litrai, puikiai tinka jaukiam tėvų ir vaikų žaidimui.
   - **Erdvūs šeimyniniai baseinai (4–6+ žmonės arba vakarėliai):** Talpa nuo 3000 iki 6000+ litrų. Dėl drop-stitch medžiagos konstrukcinio tvirtumo šoninės sienelės nenuslinks, nesusvyruos ar neišsipūstų net ir pripildytos iki galo.
 
 - **Kelių asmenų patirtis:**

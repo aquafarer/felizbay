@@ -44,6 +44,6 @@ Sierść zwierząt to prawdziwa historia konserwacji:
 
 ## 5. Przedłużenie sezonu
 
-Ponieważ basen napompowuje się w ciągu 5–15 minutes za pomocą dołączonej pompy elektrycznej i opróżnia przez zawór kompatybilny z wężem ogrodowym, wielu właścicieli zwierząt domowych kieruje się prostym rytmem: napełnianie basenu w gorące miesiące, zbieranie i uzupełnianie co tydzień, następnie opróżnianie, suszenie i składanie do przechowywania, gdy zmieni się pogoda. [Przewodnik konfiguracji](/guides/inflatable-pool-setup/) i [przewodnik konserwacji](/guides/inflatable-pool-maintenance/) omawiają mechanikę.
+Ponieważ basen napompowuje się w ciągu 5–15 minut za pomocą dołączonej pompy elektrycznej i opróżnia przez zawór kompatybilny z wężem ogrodowym, wielu właścicieli zwierząt domowych kieruje się prostym rytmem: napełnianie basenu w gorące miesiące, zbieranie i uzupełnianie co tydzień, następnie opróżnianie, suszenie i składanie do przechowywania, gdy zmieni się pogoda. [Przewodnik konfiguracji](/guides/inflatable-pool-setup/) i [przewodnik konserwacji](/guides/inflatable-pool-maintenance/) omawiają mechanikę.
 
 Zapewnij swojemu psu letnią modernizację — przejrzyj [sklep](/products/) lub skorzystaj z opcji [Znajdź swój basen](/find-your-pool/), aby zawęzić asortyment.

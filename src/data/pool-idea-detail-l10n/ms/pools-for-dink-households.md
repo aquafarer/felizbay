@@ -38,7 +38,7 @@ Kelantangan kecil ialah kemewahan tersembunyi kolam dua orang. Keseluruhan rutin
 
 ## 4. Persediaan, Perjalanan dan Storan
 
-- **Persediaan:** pam elektrik 1000W yang disertakan mengembang badan tegar dalam 5–15 minutes; kedudukan dan persediaan biasanya 15–30 minutes, dan pengisian mengambil masa yang lebih lama bergantung pada saiz kolam dan bekalan air. Lihat [panduan persediaan](/guides/inflatable-pool-setup/).
+- **Persediaan:** pam elektrik 1000W yang disertakan mengembang badan tegar dalam 5–15 minit; kedudukan dan persediaan biasanya 15–30 minit, dan pengisian mengambil masa yang lebih lama bergantung pada saiz kolam dan bekalan air. Lihat [panduan persediaan](/guides/inflatable-pool-setup/).
 - **Irama hujung minggu:** tiup sekali untuk musim ini dan pastikan ia dilindungi antara rendam, atau tiup atas permintaan untuk ritual sekali-sekala.
 - **Perjalanan dan luar musim:** kempiskan, lipat dan masukkan ke dalam beg penyimpanan — tapak kaki yang dibungkus sesuai dengan rak garaj atau almari besar, dan patio menjadi milik anda sepenuhnya.
 

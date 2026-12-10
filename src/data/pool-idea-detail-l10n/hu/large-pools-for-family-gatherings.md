@@ -58,11 +58,11 @@ A több ezer liter víz elvezetéséhez meg kell tervezni az udvar és a telepü
 **Leeresztési idő = a medence teljes vízmennyisége (liter) ÷ vízelvezető áramlási sebesség (liter/óra)**
 
 - **Normál gravitációs tömlőcsatlakozás (15–20 L/perc):**
-  - 5,000 liter pool ≈ **4 - 5.5 hours**
-  - 8,000 liter pool ≈ **6,5 - 9 hours**
+  - 5,000 liter pool ≈ **4 - 5.5 óra**
+  - 8,000 liter pool ≈ **6,5 - 9 óra**
 - **Búvárüzemi szivattyú segéd (60–100 L/perc):**
-  - 5,000 liter pool ≈ **1 - 1.5 hours**
-  - 8,000 liter pool ≈ **1,5 - 2.5 hours**
+  - 5,000 liter pool ≈ **1 - 1.5 óra**
+  - 8,000 liter pool ≈ **1,5 - 2.5 óra**
 
 - **Biztonsági tanács a vízelvezetéshez:** A vízelvezető tömlőket mindig közvetlenül a tisztítócsatornákba, viharmedencékbe vagy elosztott gyepterületekre vezesse, hogy megelőzze a talajeróziót vagy az udvar elárasztását.
 
@@ -70,10 +70,10 @@ A több ezer liter víz elvezetéséhez meg kell tervezni az udvar és a telepü
 
 A nagyobb készletek következetes karbantartást igényelnek, de a feladatok gyors rutinokra bontásával a munkaterhelés könnyű és kezelhető marad:
 
-- **Napi (5 minutes):**
+- **Napi (5 perc):**
   - A lebegő levelek, rovarok és a kültéri törmelék eltávolításához használjon felületi szkimmerhálót.
   - Ellenőrizze és rögzítse a medence fedelét, amikor nem használja.
-- **Party utáni / heti (15–20 minutes):**
+- **Party utáni / heti (15–20 perc):**
   - Finomítsa le a függőleges oldalfalakat puha medencekefével.
   - A medencepadló üledékének felszívása kézi víz alatti porszívóval vagy szifonos tisztítóval.
   - Öblítse le a patronszűrőket vagy öblítse vissza a homokszűrő szivattyút a maximális áramlási sebesség fenntartása érdekében.

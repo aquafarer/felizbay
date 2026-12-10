@@ -38,7 +38,7 @@ La nostra [guida alla manutenzione](/guides/inflatable-pool-maintenance/) copre 
 
 ## 4. Installazione, viaggio e conservazione
 
-- **Configurazione:** la pompa elettrica da 1000 W inclusa gonfia lo scafo rigido in 5–15 minutes; il posizionamento e l'impostazione sono in genere 15–30 minutes e il riempimento richiede più tempo a seconda delle dimensioni della piscina e della fornitura d'acqua. Consulta la [guida alla configurazione](/guides/inflatable-pool-setup/).
+- **Configurazione:** la pompa elettrica da 1000 W inclusa gonfia lo scafo rigido in 5–15 minuti; il posizionamento e l'impostazione sono in genere 15–30 minuti e il riempimento richiede più tempo a seconda delle dimensioni della piscina e della fornitura d'acqua. Consulta la [guida alla configurazione](/guides/inflatable-pool-setup/).
 - **Ritmo del fine settimana:** gonfiare una volta per la stagione e tenerlo coperto tra un bagno e l'altro, oppure gonfiare su richiesta per un rituale davvero occasionale.
 - **Viaggi e fuori stagione:** sgonfia, piega e riponi nella custodia: l'ingombro ridotto si adatta a uno scaffale del garage o a un grande armadio e il patio sarà di nuovo completamente tuo.
 

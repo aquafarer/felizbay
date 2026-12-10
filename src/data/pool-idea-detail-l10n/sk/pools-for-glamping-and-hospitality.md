@@ -49,7 +49,7 @@ Jednou z najväčších výhod drop-stitch bazénov pre ekologické strediská j
 Inštalujte bazény na sezónne drevené paluby, zhutnené štrkové podložky alebo dočasné zemné dlaždice bez toho, aby ste poškodili chránenú krajinu alebo zmenili obrysy terénu.
 
 - **Rýchle nasadenie a skladovanie mimo sezóny:**
-  - **Nastavenie:** Nafúknite pod 10 minutes pomocou vysokotlakových komerčných elektrických púmp.
+  - **Nastavenie:** Nafúknite pod 10 minút pomocou vysokotlakových komerčných elektrických púmp.
   - **Zazimovanie:** Na konci prevádzkovej sezóny bazén úplne vypustite, vyfúknite a zložte do kompaktného úložného vrecka na ochranu vybavenia počas drsných zimných mesiacov.
 
 ## 5. Komerčný súlad, miestne predpisy a bezpečnosť

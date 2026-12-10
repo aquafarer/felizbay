@@ -9,7 +9,7 @@ Půjčovny vybavení pro akce, producenti festivalů a zážitkové marketingov�
 
 [drop-stitchbazén](/guides/what-is-a-drop-stitch-inflatable-pool/) se nafoukne do pevné konstrukce s rovnými stěnami na jmenovitý provozní tlak 4–6 PSI a přesto se složí do obalu vhodného pro nákladní vozy:
 
-- **Rychlé nasazení a úder.** Přiložená 1000W elektrická pumpa nafoukne trup za 5–15 minutes; plné nasazení včetně umístění je obvykle 15–30 minutes (doba plnění závisí na velikosti bazénu a zásobě vody). Teardown to obrátí – vypusťte přes vysokoprůtokový ventil, vyfoukněte, složte, naplňte.
+- **Rychlé nasazení a úder.** Přiložená 1000W elektrická pumpa nafoukne trup za 5–15 minut; plné nasazení včetně umístění je obvykle 15–30 minut (doba plnění závisí na velikosti bazénu a zásobě vody). Teardown to obrátí – vypusťte přes vysokoprůtokový ventil, vyfoukněte, složte, naplňte.
 - **Efektivní při použití kontejnerů.** Vypuštěné bazény se dodávají a skladují v malém zlomku jejich nafouknutého objemu, takže smíšená flotila se vejde do skromných skladovacích a nákladních prostor.
 - **Čisté pohledy.** Rovné stěny, neutrální exteriér a žádná externí rámová fotografie vhodná pro aktivaci značky a festivalové kulisy – a akceptujte grafiku v plném rozlišení v OEM konfiguracích.
 

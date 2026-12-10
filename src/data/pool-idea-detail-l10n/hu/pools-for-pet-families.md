@@ -44,6 +44,6 @@ A kisállatszőr az igazi karbantartási történet:
 
 ## 5. Szezon meghosszabbítása
 
-Mivel a medence 5–15 minutes alatt felfújódik a mellékelt elektromos szivattyúval, és egy kerti tömlővel kompatibilis szelepen keresztül üríti le, sok állattartó egyszerű ritmust követ: a forró hónapokra felfújja, hetente lefölözi és utántölti, majd leereszti, szárítja, és amint az időjárás megváltozik, a tárolóba hajtja. A [beállítási útmutató](/guides/inflatable-pool-setup/) és a [karbantartási útmutató](/guides/inflatable-pool-maintenance/) tartalmazza a mechanikát.
+Mivel a medence 5–15 perc alatt felfújódik a mellékelt elektromos szivattyúval, és egy kerti tömlővel kompatibilis szelepen keresztül üríti le, sok állattartó egyszerű ritmust követ: a forró hónapokra felfújja, hetente lefölözi és utántölti, majd leereszti, szárítja, és amint az időjárás megváltozik, a tárolóba hajtja. A [beállítási útmutató](/guides/inflatable-pool-setup/) és a [karbantartási útmutató](/guides/inflatable-pool-maintenance/) tartalmazza a mechanikát.
 
 Nyáron frissítse kutyáját – böngésszen a [boltban](/products/), vagy használja a [Find Your Pool](/find-your-pool/) funkciót a választék szűkítéséhez.

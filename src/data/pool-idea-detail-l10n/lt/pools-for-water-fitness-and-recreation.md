@@ -29,7 +29,7 @@ Treniruotėms stovint pirmenybė teikiama 1,0–1.2 m vandens gyliui; sėdint ir
 
 Prakaitas, kremas nuo saulės ir lauko dulkės greitai padidina organinę apkrovą:
 
-- **Filtruokite kasdien.** Kasetė arba smėlio filtro siurblys prie standartinių prievadų, 2–4 hours per dieną – ilgiau po sunkių seansų.
+- **Filtruokite kasdien.** Kasetė arba smėlio filtro siurblys prie standartinių prievadų, 2–4 valandas per dieną – ilgiau po sunkių seansų.
 - ** Nugriebkite prieš kiekvieną seansą.** Trisdešimt sekundžių su tinkleliu nepatenka į treniruotės zoną ir pompą.
 - **Palaikykite dezinfekavimo priemonę nuosekliai.** Plaukiojantis dozatorius su lėtai tirpstančiomis tabletėmis palaiko lygį; sutrenkti po intensyvaus naudojimo ir atnaujinti nedidelius kiekius, kai sumažėja skaidrumas.
 - **Tarp seansų uždenkite**, kad neliktų šiukšlių ir šilumos.

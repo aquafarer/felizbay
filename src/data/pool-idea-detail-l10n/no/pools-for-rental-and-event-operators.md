@@ -9,7 +9,7 @@ Utleieselskaper for arrangementsutstyr, festivalprodusenter og erfaringsbaserte 
 
 Et [drop-stitch basseng](/guides/what-is-a-drop-stitch-inflatable-pool/) blåses opp til en hard, rettvegget struktur med det nominelle driftstrykket 4–6 PSI og foldes fortsatt sammen til en boks-truckvennlig pakke:
 
-- **Rask utplassering og slag.** Den inkluderte 1000W elektriske pumpen blåser opp skroget på 5–15 minutes; full utplassering inkludert posisjonering er vanligvis 15–30 minutes (fylletiden avhenger av bassengstørrelsen og vannforsyningen). Nedrivning reverserer det - drener gjennom høystrømsventilen, tømme luften, brett, fyll.
+- **Rask utplassering og slag.** Den inkluderte 1000W elektriske pumpen blåser opp skroget på 5–15 minutter; full utplassering inkludert posisjonering er vanligvis 15–30 minutter (fylletiden avhenger av bassengstørrelsen og vannforsyningen). Nedrivning reverserer det - drener gjennom høystrømsventilen, tømme luften, brett, fyll.
 - **Beholdereffektiv.** Tømte bassenger sendes og lagres med en liten brøkdel av det oppblåste volumet, så en blandet flåte passer inn i beskjeden lager- og lastebilplass.
 - **Rene siktlinjer.** Rette vegger, et nøytralt eksteriør og ingen ekstern innramming av fotografier for merkeaktiveringer og festivalbakgrunner – og godta full-omsluttende grafikk i OEM-konfigurasjoner.
 

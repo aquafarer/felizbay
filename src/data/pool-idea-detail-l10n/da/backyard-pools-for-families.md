@@ -25,7 +25,7 @@ Korrekt fysisk planlægning er det første skridt mod en problemfri og fornøjel
 Når man er vært for familiesammenkomster, er vægtkapacitet og vandmængde afgørende overvejelser:
 
 - **Retningslinjer for kapacitet:**
-  - **Små til mellemstore familiebassiner (2-3 personer):** Plads til ca. 1.000 til 2,000 liters, perfekt til hyggelig leg mellem forældre og børn.
+  - **Små til mellemstore familiebassiner (2-3 personer):** Plads til ca. 1.000 til 2,000 liter, perfekt til hyggelig leg mellem forældre og børn.
   - **Rummelige familiebassiner (4–6+ personer eller fester):** Rumme fra 3.000 til 6.000+ liter. Takket være drop-stitch-materialets strukturelle stivhed vil sidevæggene ikke synke, spænde eller bule, selv når de er fyldt helt op.
 
 - **Multi-person oplevelse:**
@@ -37,7 +37,7 @@ Glem alt om kostbar gårdudgravning eller kompleks konstruktion. At forvandle di
 
 1. **Ryd jorden:** Fej og inspicér området grundigt, og fjern eventuelt snavs eller skarpe genstande.
 2. **Læg jordkluden:** Fold den beskyttende jordklud ud og læg bassinkroppen fladt over den.
-3. **Hurtig oppustning:** Tilslut den medfølgende elektriske højtrykspumpe for at puste vægge og gulv op. På kun 5 til 10 minutes puster poolen op til en stiv standard med hårde sider.
+3. **Hurtig oppustning:** Tilslut den medfølgende elektriske højtrykspumpe for at puste vægge og gulv op. På kun 5 til 10 minutter puster poolen op til en stiv standard med hårde sider.
 4. **Fyld med vand:** Sørg for, at alle oppustningsventiler og drænhætter er forsvarligt lukkede, og begynd derefter påfyldningen. Udglat forsigtigt eventuelle bundfolder, efterhånden som poolen fyldes.
 
 ## 4. Dræning og daglig vedligeholdelse

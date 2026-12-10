@@ -49,7 +49,7 @@ Viena no lielākajām drop-stitch baseinu priekšrocībām eko-kūrortiem ir to 
 Uzstādiet baseinus uz sezonāliem koka klājiem, sablīvētiem grants paliktņiem vai pagaidu zemes flīzēm, nesabojājot aizsargājamās ainavas vai nemainot reljefa kontūras.
 
 - **Ātra izvietošana un uzglabāšana ārpus sezonas:**
-  - **Iestatīšana:** piepūšiet zem 10 minutes, izmantojot augsta spiediena komerciālos elektriskos sūkņus.
+  - **Iestatīšana:** piepūšiet zem 10 minūtes, izmantojot augsta spiediena komerciālos elektriskos sūkņus.
   - **Ziemošana:** ekspluatācijas sezonas beigās pilnībā iztukšojiet, izlaidiet un salokiet baseinu kompaktā uzglabāšanas maisiņā, lai aizsargātu aprīkojumu skarbos ziemas mēnešos.
 
 ## 5. Komerciālā atbilstība, vietējie noteikumi un drošība

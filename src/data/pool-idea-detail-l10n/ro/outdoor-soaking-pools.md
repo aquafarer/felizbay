@@ -60,7 +60,7 @@ Piscinele cu înmuiere sunt în general mai rentabile și necesită întreținer
 Păstrarea piscinei private de înmuiere clară necesită timp minim atunci când urmați o rutină:
 
 1. **Acoperire imediat după utilizare:** Asigurați întotdeauna o husă termoreflectorizantă montată imediat după înmuiere pentru a menține temperatura, a reduce evaporarea și a feri de praf sau frunze transportate de vânt.
-2. **Filtrare pe un cronometru:** Setați pompa de filtru cu cartuş pe un temporizator pentru 2 până la 4 hours zilnic, la orele care se potrivesc gospodăriei dvs. pentru a menține limpezimea apei.
+2. **Filtrare pe un cronometru:** Setați pompa de filtru cu cartuş pe un temporizator pentru 2 până la 4 ore zilnic, la orele care se potrivesc gospodăriei dvs. pentru a menține limpezimea apei.
 3. **Igienizare blândă:** Folosiți un distribuitor de tablete plutitor cu tablete spa ușor de clor sau brom pentru a menține apa curată, cu un miros chimic minim.
 
 Aduceți lux, liniște și eleganță minimalistă spațiului din curtea dvs. cu o piscină în aer liber Felizbay - evadarea dvs. personală acasă toată vara.

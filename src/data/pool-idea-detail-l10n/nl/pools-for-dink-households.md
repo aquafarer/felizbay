@@ -38,7 +38,7 @@ Onze [onderhoudsgids](/guides/inflatable-pool-maintenance/) behandelt de volledi
 
 ## 4. Installatie, reizen en opslag
 
-- **Opstelling:** de meegeleverde elektrische pomp van 1000 W blaast de stijve romp op in 5–15 minutes; positionering en opstelling zijn doorgaans 15–30 minutes, en het vullen duurt langer, afhankelijk van de grootte van het zwembad en de watertoevoer. Zie de [installatiehandleiding](/guides/inflatable-pool-setup/).
+- **Opstelling:** de meegeleverde elektrische pomp van 1000 W blaast de stijve romp op in 5–15 minuten; positionering en opstelling zijn doorgaans 15–30 minuten, en het vullen duurt langer, afhankelijk van de grootte van het zwembad en de watertoevoer. Zie de [installatiehandleiding](/guides/inflatable-pool-setup/).
 - **Weekendritme:** één keer per seizoen oppompen en tussen het weken door afgedekt houden, of op verzoek oppompen voor een af ​​en toe ritueel.
 - **Reizen en buiten het seizoen:** leeg laten lopen, opvouwen en in de opbergtas stoppen - de ingepakte voetafdruk past op een garageplank of een grote kast, en het terras is weer helemaal van jou.
 

@@ -60,7 +60,7 @@ Ang mga soaking pool sa pangkalahatan ay mas matipid at mas mababa ang maintenan
 Ang pagpapanatiling malinaw ng kristal ng iyong pribadong soaking pool ay nangangailangan ng kaunting oras kapag sumusunod sa isang gawain:
 
 1. **Takpan kaagad pagkatapos gamitin:** Palaging i-secure ang isang karapat-dapat na thermo-reflective na takip pagkatapos magbabad upang mai-lock ang temperatura, maputol ang pagsingaw, at maiwasan ang hanging alikabok o mga dahon.
-2. **Pag-filter sa isang timer:** Itakda ang iyong cartridge filter pump sa isang timer para sa 2 hanggang 4 hours araw-araw sa mga oras na angkop sa iyong sambahayan upang mapanatili ang kalinawan ng tubig.
+2. **Pag-filter sa isang timer:** Itakda ang iyong cartridge filter pump sa isang timer para sa 2 hanggang 4 oras araw-araw sa mga oras na angkop sa iyong sambahayan upang mapanatili ang kalinawan ng tubig.
 3. **Magiliw na sanitization:** Gumamit ng floating tablet dispenser na may banayad na chlorine o bromine spa tablets upang panatilihing malinis ang tubig na may kaunting kemikal na amoy.
 
 Magdala ng karangyaan, katahimikan, at minimalist na kagandahan sa iyong backyard space na may Felizbay outdoor soaking pool — ang iyong personal na home getaway sa buong tag-araw.

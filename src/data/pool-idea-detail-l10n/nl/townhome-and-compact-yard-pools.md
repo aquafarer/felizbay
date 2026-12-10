@@ -34,7 +34,7 @@ Door honderden liters naar een gedeeld hek te dumpen, worden buren vijanden:
 
 - **Gebruik de afvoerklep, niet omvallen.** De slangcompatibele klep laat water ontsnappen in een gecontroleerde stroom die u kunt leiden.
 - **Direct water naar goedgekeurde punten** — een regenafvoer, een schoonmaakbeurt of verdeeld over uw eigen tuinbedden.
-- **Stop de chemische behandeling 48–72 hours vóór een afvoer** als het water naar beplantingsgebieden gaat.
+- **Stop de chemische behandeling 48–72 uur vóór een afvoer** als het water naar beplantingsgebieden gaat.
 - **Laat geleidelijk leeglopen** als uw tuin langzaam leegloopt; plassen tegen gedeelde muren veroorzaakt schade en geschillen.
 
 ## 5. Privacy-, geluids- en VvE-regels
@@ -46,6 +46,6 @@ Door honderden liters naar een gedeeld hek te dumpen, worden buren vijanden:
 
 ## 6. De compacte tuinroutine
 
-Kleine volumes zijn een voordeel: sneller vullen, goedkopere chemicaliën, sneller afvoeren. Een wekelijks ritme van skimmen, een tabletcontrole en een filterpomploop houden het water binnen enkele minuten per dag vers. De [onderhoudsgids](/guides/inflatable-pool-maintenance/) heeft de volledige routine, en de [installatiegids](/guides/inflatable-pool-setup/) loopt door de 15–30 minute installatie met de meegeleverde elektrische pomp.
+Kleine volumes zijn een voordeel: sneller vullen, goedkopere chemicaliën, sneller afvoeren. Een wekelijks ritme van skimmen, een tabletcontrole en een filterpomploop houden het water binnen enkele minuten per dag vers. De [onderhoudsgids](/guides/inflatable-pool-maintenance/) heeft de volledige routine, en de [installatiegids](/guides/inflatable-pool-setup/) loopt door de 15–30 minuten installatie met de meegeleverde elektrische pomp.
 
 Ontdek hoe weinig ruimte een echt zwembad nodig heeft: blader door de [winkel](/products/) of beantwoord drie vragen in [Vind uw zwembad](/find-your-pool/).

@@ -52,4 +52,4 @@ Nunca es necesario rescatar el balde:
 
 ## 6. Haga del jardín un retiro
 
-La instalación es un trabajo de una sola persona, de 15 a 30 minute con la bomba eléctrica incluida ([guía de configuración](/guides/inflatable-pool-setup/)): infle para la temporada, remoje diariamente y luego pliegue para el invierno. Busque en [tienda](/products/) los tamaños anteriores o deje que [Encuentre su piscina](/find-your-pool/) reduzca el rango en tres preguntas.
+La instalación es un trabajo de una sola persona, de 15 a 30 minutos con la bomba eléctrica incluida ([guía de configuración](/guides/inflatable-pool-setup/)): infle para la temporada, remoje diariamente y luego pliegue para el invierno. Busque en [tienda](/products/) los tamaños anteriores o deje que [Encuentre su piscina](/find-your-pool/) reduzca el rango en tres preguntas.

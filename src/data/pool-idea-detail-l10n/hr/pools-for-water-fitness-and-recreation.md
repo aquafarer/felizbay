@@ -29,7 +29,7 @@ Za vježbe u stojećem položaju preferirajte 1,0–1.2 m dubine vode; rad u sje
 
 Znoj, krema za sunčanje i vanjska prašina brzo povećavaju organsko opterećenje:
 
-- **Pokrenite filtraciju svakodnevno.** Pumpa s uloškom ili pješčanim filtrom na standardnim priključcima, 2–4 hours dnevno — dulje nakon teških sesija.
+- **Pokrenite filtraciju svakodnevno.** Pumpa s uloškom ili pješčanim filtrom na standardnim priključcima, 2–4 sata dnevno — dulje nakon teških sesija.
 - **Očistite prije svake sesije.** Trideset sekundi s mrežicom sprječava nečistoće u zoni vježbanja i pumpi.
 - **Održavajte sredstvo za dezinfekciju dosljednim.** Plutajući dozator sa sporo otapajućim tabletama održava razine; šok nakon teške upotrebe i osvježavanje malih volumena kada jasnoća padne.
 - **Pokrijte između sesija** kako biste spriječili ostatke i toplinu.
@@ -46,4 +46,4 @@ Sve pojedinosti nalaze se u [vodiču za održavanje](/guides/inflatable-pool-mai
 
 ## 5. Ljeto pokreta
 
-Budući da je za postavljanje potrebna jedna osoba 15–30 minutes s uključenom pumpom od 1000 W ([vodič za postavljanje](/guides/inflatable-pool-setup/)), mnoga kućanstva održavaju jednostavnu rutinu: napuhavanje za sezonu, pokretanje jutarnjih sesija prije nego što se dan zagrije i ispuštanje vode kada završi sezona kretanja. Pregledajte [trgovinu](/products/) za ljestve u punoj veličini ili odgovorite na tri pitanja u [Pronađite svoj bazen](/find-your-pool/).
+Budući da je za postavljanje potrebna jedna osoba 15–30 minuta s uključenom pumpom od 1000 W ([vodič za postavljanje](/guides/inflatable-pool-setup/)), mnoga kućanstva održavaju jednostavnu rutinu: napuhavanje za sezonu, pokretanje jutarnjih sesija prije nego što se dan zagrije i ispuštanje vode kada završi sezona kretanja. Pregledajte [trgovinu](/products/) za ljestve u punoj veličini ili odgovorite na tri pitanja u [Pronađite svoj bazen](/find-your-pool/).

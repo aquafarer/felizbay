@@ -29,7 +29,7 @@ Pour les exercices debout, privilégiez une profondeur d'eau de 1,0 à 1.2 m ;
 
 La sueur, la crème solaire et la poussière extérieure augmentent rapidement la charge organique :
 
-- **Exécutez la filtration quotidiennement.** Une pompe à cartouche ou à filtre à sable sur les ports standard, 2 à 4 hours par jour – plus longtemps après des séances intensives.
+- **Exécutez la filtration quotidiennement.** Une pompe à cartouche ou à filtre à sable sur les ports standard, 2 à 4 heures par jour – plus longtemps après des séances intensives.
 - **Écumez avant chaque séance.** Trente secondes avec un filet empêchent les débris de pénétrer dans la zone d'entraînement et dans la pompe.
 - **Gardez le désinfectant constant.** Un distributeur flottant avec des comprimés à dissolution lente maintient les niveaux ; choc après une utilisation intensive et rafraîchir les petits volumes lorsque la clarté diminue.
 - **Couvrir entre les séances** pour empêcher les débris et la chaleur d'entrer.

@@ -49,7 +49,7 @@ Una de las mayores ventajas de las piscinas drop-stitch para los eco-resorts es 
 Instale piscinas sobre plataformas de madera de temporada, plataformas de grava compactada o losas de suelo temporales sin dañar los paisajes protegidos ni alterar los contornos del terreno.
 
 - **Implementación rápida y almacenamiento fuera de temporada:**
-  - **Configuración:** Infle por debajo de 10 minutes usando bombas eléctricas comerciales de alta presión.
+  - **Configuración:** Infle por debajo de 10 minutos usando bombas eléctricas comerciales de alta presión.
   - **Preparación para el invierno:** Al final de la temporada operativa, drene completamente, desinfle y doble la piscina en una bolsa de almacenamiento compacta para proteger el equipo durante los duros meses de invierno.
 
 ## 5. Cumplimiento comercial, regulaciones locales y seguridad

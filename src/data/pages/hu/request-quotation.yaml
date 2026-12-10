@@ -19,7 +19,7 @@ steps2_process:
     - title: '3. lépés: Kérje árajánlatát'
       description: >-
         Részletes árajánlatot kap, amely tartalmazza az egységárat, az átfutási időt, a fizetési feltételeket és a
-        szállítási lehetőségeket. Általában 48 hours belül.
+        szállítási lehetőségeket. Általában 48 óra belül.
       icon: tabler:currency-dollar
     - title: '4. lépés: Rendelés és szállítás'
       description: >-
@@ -44,7 +44,7 @@ content_form:
       placeholder: például 4 m x 2.5 m x 1.2 m vagy átmérő 3 m
     - name: Mennyiség
       type: text
-      placeholder: például 50 units
+      placeholder: például 50 egység
     - name: Célpiac
       type: text
       placeholder: például Európa, Észak-Amerika, Közel-Kelet
@@ -69,7 +69,7 @@ content_form:
       placeholder: például egyedi színek, márkajelzés/logó, csomagolás, speciális szerelvények
     - name: Idővonal
       type: text
-      placeholder: például szállítás 90 days belül
+      placeholder: például szállítás 90 nap belül
     - name: További követelmények
       type: textarea
       placeholder: Ismertesse alkalmazását, műszaki specifikációit vagy bármilyen speciális követelményt
@@ -88,17 +88,17 @@ content_rfq_types:
   items:
     - title: Gyors Érdeklődés
       description: >-
-        5-6 mező, 30 másodperc. Első kapcsolatfelvételhez, általános kérdésekhez vagy a medence elérhetőségéhez. 24
-        hours napon belül válaszolunk.
+        5-6 mező, 30 másodperc. Első kapcsolatfelvételhez, általános kérdésekhez vagy a medence elérhetőségéhez. 24 óra
+        napon belül válaszolunk.
       icon: tabler:bolt
     - title: Standard RFQ
       description: >-
-        8-10 mező, 2 munutes. Konkrét medenceajánlatokhoz, modellválasztással, mennyiséggel és szállítási
-        követelményekkel. Részletes árajánlat a következőn belül: 48 hours.
+        8-10 mező, 2 perc. Konkrét medenceajánlatokhoz, modellválasztással, mennyiséggel és szállítási követelményekkel.
+        Részletes árajánlat: 48 óra.
       icon: tabler:file-text
     - title: Projekt RFQ
       description: >-
-        10-14 mező, 5 munutes. Üdülőflottákhoz, glamping projektekhez, kiskereskedelmi programokhoz vagy OEM/ODM
+        10-14 mező, 5 perc. Üdülőflottákhoz, glamping projektekhez, kiskereskedelmi programokhoz vagy OEM/ODM
         gyártáshoz, amely egyéni konfigurációt igényel. Kijelölt projektmenedzser.
       icon: tabler:clipboard-list
 form_quick:
@@ -182,7 +182,7 @@ form_standard:
       label: Becsült mennyiség
       type: text
       required: true
-      placeholder: pl. 10-20 units
+      placeholder: pl. 10-20 egység
     - name: targetMarket
       label: Célpiac/régió
       type: text
@@ -193,9 +193,9 @@ form_standard:
       type: select
       required: true
       options:
-        - 30 days belül
-        - 30-60 days
-        - 60-90 days
+        - 30 nap belül
+        - 30-60 nap
+        - 60-90 nap
         - Előre tervezés (90+ nap)
         - Csak kutat
     - name: message
@@ -253,7 +253,7 @@ form_project:
       label: Mennyiségi tartomány
       type: text
       required: true
-      placeholder: pl. 20-50 units több mint 12 mhónap
+      placeholder: pl. 20-50 egység 12 hónapon keresztül
     - name: customRequirements
       label: Egyéni konfigurációs igények
       type: textarea
@@ -279,8 +279,8 @@ form_project:
       required: true
       options:
         - Sürgős ({0}} belül)
-        - Normál (30-60 days)
-        - Tervezett (60-90 days)
+        - Normál (30-60 nap)
+        - Tervezett (60-90 nap)
         - Jövőbeli tervezés (90+ nap)
     - name: message
       label: Projekt részletei és követelményei
@@ -289,7 +289,7 @@ form_project:
       placeholder: Ismertesse a projektjét és az esetleges konkrét követelményeket...
 cta:
   title: Szívesebben e-mailben beszélne?
-  subtitle: Küldje el kérdését közvetlenül csapatunknak a(z) info@felizbay.com címre, és mi 24 hours napon belül válaszolunk.
+  subtitle: Küldje el kérdését közvetlenül csapatunknak a(z) info@felizbay.com címre, és mi 24 óra napon belül válaszolunk.
   actions:
     - variant: primary
       text: Közvetlenül írjon nekünk e-mailt

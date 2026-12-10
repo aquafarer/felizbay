@@ -34,7 +34,7 @@ Vairāku simtu litru izmešana pret kopīgu žogu kaimiņiem kļūst par ienaidn
 
 - **Izmantojiet iztukšošanas vārstu, nevis apgāšanos.** Ar šļūteni saderīgs vārsts atbrīvo ūdeni kontrolētā plūsmā, kuru varat novirzīt.
 - **Tiešs ūdens uz apstiprinātajiem punktiem** — lietus notekcaurule, tīrīšanas sistēma vai sadalīta pa jūsu dārza gultām.
-- **Pārtrauciet ķīmisko apstrādi 48–72 hours pirms kanalizācijas**, ja ūdens tiek virzīts uz stādīšanas vietām.
+- **Pārtrauciet ķīmisko apstrādi 48–72 stundas pirms kanalizācijas**, ja ūdens tiek virzīts uz stādīšanas vietām.
 - **Nosusiniet pakāpeniski**, ja jūsu pagalms notecina lēni; mīnēšana pret kopīgām sienām rada bojājumus un strīdus.
 
 ## 5. Privātuma, trokšņa un HOA noteikumi
@@ -46,6 +46,6 @@ Vairāku simtu litru izmešana pret kopīgu žogu kaimiņiem kļūst par ienaidn
 
 ## 6. Kompaktā pagalma rutīna
 
-Nelieli tilpumi ir priekšrocība: ātrāka uzpilde, lētākas ķīmiskās vielas, ātrāka notecināšana. Iknedēļas pārsūknēšanas ritms, planšetdatora pārbaude un filtra sūkņa darbināšana nodrošina, ka ūdens paliek svaigs dažu minūšu laikā dienā — [apkopes rokasgrāmatā](/guides/inflatable-pool-maintenance/) ir visas darbības, un [iestatīšanas rokasgrāmatā](/guides/inflatable-pool-setup/) ir aprakstīta 15–30 minute instalācija ar iekļauto elektrisko sūkni.
+Nelieli tilpumi ir priekšrocība: ātrāka uzpilde, lētākas ķīmiskās vielas, ātrāka notecināšana. Iknedēļas pārsūknēšanas ritms, planšetdatora pārbaude un filtra sūkņa darbināšana nodrošina, ka ūdens paliek svaigs dažu minūšu laikā dienā — [apkopes rokasgrāmatā](/guides/inflatable-pool-maintenance/) ir visas darbības, un [iestatīšanas rokasgrāmatā](/guides/inflatable-pool-setup/) ir aprakstīta 15–30 minūtes instalācija ar iekļauto elektrisko sūkni.
 
 Uzziniet, cik maz vietas ir nepieciešams īstam baseinam — pārlūkojiet [veikalu](/products/) vai atbildiet uz trim jautājumiem sadaļā [Atrast savu baseinu](/find-your-pool/).

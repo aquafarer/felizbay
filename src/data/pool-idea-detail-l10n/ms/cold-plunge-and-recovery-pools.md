@@ -15,7 +15,7 @@ Felizbay SPA tab menambah dua ciri yang sebenarnya diperlukan oleh terjun: **tem
 
 Satu perkara yang jujur ​​dahulu: **penebat melambatkan perubahan suhu, ia tidak mewujudkannya.** Untuk menahan suhu terjun (kira-kira 4–10 °C / 39–50 °F) dalam persekitaran yang hangat, anda memerlukan salah satu daripada dua pendekatan:
 
-- **Berasaskan ais:** tambah ais beg dan gantikan apabila ia cair. Mudah dan bebas peralatan, tetapi memerlukan perubahan air yang berdisiplin setiap 3–7 days kerana tiada gelung sanitizer berjalan.
+- **Berasaskan ais:** tambah ais beg dan gantikan apabila ia cair. Mudah dan bebas peralatan, tetapi memerlukan perubahan air yang berdisiplin setiap 3–7 hari kerana tiada gelung sanitizer berjalan.
 - **Penyejukan aktif:** pasangkan tab dengan penyejuk air luaran melalui port peredaran standard. Sahkan keserasian port dengan vendor penyejuk anda sebelum membeli — lihat spesifikasi dalam [kedai](/products/).
 
 Penutup bertebat yang dipasang tidak boleh dirundingkan untuk mana-mana laluan: ia mengunci suhu, menyekat serpihan, mengurangkan penggunaan tenaga, dan menjauhkan kanak-kanak dan haiwan peliharaan daripada bekas air tanpa pengawasan.
@@ -37,7 +37,7 @@ Kejatuhan harian pengguna tunggal adalah pencemaran rendah, tetapi volum kecil m
 
 - **Skim dan tutup selepas setiap sesi.** Sarung ialah alat kebersihan utama anda.
 - **Untuk persediaan sejuk dan ditapis:** jalankan sistem peredaran dan sanitizer mengikut panduan vendor peralatan, dan uji air dengan kerap.
-- **Untuk persediaan berasaskan ais:** toskan dan isi semula pada kitaran 3–7 day bergantung pada penggunaan dan suhu ambien — volum yang kecil menjadikannya pantas dengan injap longkang yang serasi dengan hos.
+- **Untuk persediaan berasaskan ais:** toskan dan isi semula pada kitaran 3–7 hari bergantung pada penggunaan dan suhu ambien — volum yang kecil menjadikannya pantas dengan injap longkang yang serasi dengan hos.
 - **Bilas sebelum masuk** apabila anda datang terus dari senaman; peluh adalah beban organik utama.
 
 ## 5. Penafian Kesihatan & Keselamatan
@@ -45,7 +45,7 @@ Kejatuhan harian pengguna tunggal adalah pencemaran rendah, tetapi volum kecil m
 > **Baca sebelum memulakan rutin rendaman sejuk.**
 
 - **Rujuk doktor terlebih dahulu** jika anda mempunyai tekanan darah tinggi, penyakit jantung, masalah peredaran darah, mengandung, atau mengambil ubat yang menjejaskan peredaran atau menyebabkan rasa mengantuk. Rendaman sejuk memberi tekanan fisiologi sebenar pada sistem kardiovaskular.
-- **Jangan sekali-kali terjun sendirian atau semasa kurang upaya.** Minta seseorang berada dalam pendengaran, pastikan sesi pendek pada mulanya (sekitar 2–5 minutes), dan keluar serta-merta jika anda berasa pening atau tidak sihat.
+- **Jangan sekali-kali terjun sendirian atau semasa kurang upaya.** Minta seseorang berada dalam pendengaran, pastikan sesi pendek pada mulanya (sekitar 2–5 minit), dan keluar serta-merta jika anda berasa pening atau tidak sihat.
 - **Bukan peranti perubatan.** Felizbay tab ialah saluran air. Ia tidak dijual untuk mendiagnosis, merawat, mengubati atau mencegah sebarang keadaan, dan tiada hasil kesihatan yang dijamin.
 - **Selia kapal.** Tab yang diisi pada sebarang suhu adalah bahaya lemas untuk kanak-kanak — pastikan ia tertutup dan tidak boleh diakses apabila tidak digunakan.
 

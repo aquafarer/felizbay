@@ -19,7 +19,7 @@ steps2_process:
     - title: 'Stap 3: Ontvang uw offerte'
       description: >-
         U ontvangt een gedetailleerde offerte inclusief eenheidsprijs, doorlooptijd, betalingsvoorwaarden en
-        verzendopties. Meestal binnen 48 hours.
+        verzendopties. Meestal binnen 48 uur.
       icon: tabler:currency-dollar
     - title: 'Stap 4: Bestelling & Levering'
       description: >-
@@ -44,7 +44,7 @@ content_form:
       placeholder: bijv. 4 m x 2.5 m x 1.2 m, of diameter 3 m
     - name: Hoeveelheid
       type: text
-      placeholder: bijv. 50 units
+      placeholder: bijv. 50 eenheden
     - name: Doelmarkt
       type: text
       placeholder: bijv. Europa, Noord-Amerika, Midden-Oosten
@@ -69,7 +69,7 @@ content_form:
       placeholder: bijv. aangepaste kleuren, branding/logo, verpakking, speciale fittingen
     - name: Tijdlijn
       type: text
-      placeholder: bijv. levering binnen 90 days
+      placeholder: bijv. levering binnen 90 dagen
     - name: Aanvullende vereisten
       type: textarea
       placeholder: Beschrijf uw toepassing, technische specificaties of eventuele speciale vereisten
@@ -89,16 +89,16 @@ content_rfq_types:
     - title: Snel onderzoek
       description: >-
         5-6 velden, 30 seconden. Voor het eerste contact, algemene vragen of beschikbaarheid van het zwembad. We
-        reageren binnen 24 hours.
+        reageren binnen 24 uur.
       icon: tabler:bolt
     - title: Standaard offerteaanvraag
       description: >-
-        8-10 velden, 2 mminuten. Voor specifieke zwembadoffertes met modelselectie, hoeveelheid en leveringsvereisten.
-        Gedetailleerde prijsopgave binnen 48 hours.
+        8-10 velden, 2 minuten. Voor specifieke zwembadoffertes met modelselectie, hoeveelheid en leveringsvereisten.
+        Gedetailleerde offerte binnen 48 uur.
       icon: tabler:file-text
     - title: Project-offerteaanvraag
       description: >-
-        10-14 velden, 5 mminuten. Voor resortparken, glampingprojecten, winkelprogramma's of OEM/ODM-productie waarvoor
+        10-14 velden, 5 minuten. Voor resortparken, glampingprojecten, winkelprogramma's of OEM/ODM-productie waarvoor
         een aangepaste configuratie vereist is. Vaste projectmanager toegewezen.
       icon: tabler:clipboard-list
 form_quick:
@@ -182,7 +182,7 @@ form_standard:
       label: Geschatte hoeveelheid
       type: text
       required: true
-      placeholder: bijvoorbeeld 10-20 units
+      placeholder: bijvoorbeeld 10-20 eenheden
     - name: targetMarket
       label: Doelmarkt/regio
       type: text
@@ -193,9 +193,9 @@ form_standard:
       type: select
       required: true
       options:
-        - Binnen 30 days
-        - 30-60 days
-        - 60-90 days
+        - Binnen 30 dagen
+        - 30-60 dagen
+        - 60-90 dagen
         - Vooruit plannen (90+ dagen)
         - Gewoon aan het onderzoeken
     - name: message
@@ -253,7 +253,7 @@ form_project:
       label: Hoeveelheidsbereik
       type: text
       required: true
-      placeholder: bijv. 20-50 units over 12 mmaanden
+      placeholder: bijvoorbeeld 20-50 eenheden gedurende 12 maanden
     - name: customRequirements
       label: Aangepaste configuratiebehoeften
       type: textarea
@@ -278,9 +278,9 @@ form_project:
       type: select
       required: true
       options:
-        - Dringend (binnen 30 days)
-        - Standaard (30-60 days)
-        - Gepland (60-90 days)
+        - Dringend (binnen 30 dagen)
+        - Standaard (30-60 dagen)
+        - Gepland (60-90 dagen)
         - Toekomstplanning (90+ dagen)
     - name: message
       label: Projectdetails en vereisten
@@ -289,7 +289,7 @@ form_project:
       placeholder: Beschrijf uw project en eventuele specifieke vereisten...
 cta:
   title: Liever per e-mail bespreken?
-  subtitle: Stuur uw vraag rechtstreeks naar ons team op info@felizbay.com en wij zullen binnen 24 hours reageren.
+  subtitle: Stuur uw vraag rechtstreeks naar ons team op info@felizbay.com en wij zullen binnen 24 uur reageren.
   actions:
     - variant: primary
       text: E-mail ons direct

@@ -15,7 +15,7 @@ Felizbay SPA badkar lägger till de två funktioner som ett dyk faktiskt behöve
 
 En ärlig punkt först: **isolering saktar ner temperaturförändringar, den skapar det inte.** För att hålla dyktemperaturer (ungefär 4–10 °C / 39–50 °F) i varma miljöer behöver du en av två metoder:
 
-- **Isbaserad:** tillsätt ispåsar och byt ut allt eftersom det smälter. Enkel och utrustningsfri, men kräver disciplinerade vattenbyten var tredje–7 days eftersom det inte finns någon desinficeringsslinga igång.
+- **Isbaserad:** tillsätt ispåsar och byt ut allt eftersom det smälter. Enkel och utrustningsfri, men kräver disciplinerade vattenbyten var tredje–7 dagar eftersom det inte finns någon desinficeringsslinga igång.
 - **Aktiv kylning:** koppla ihop badkaret med en extern vattenkylare genom standardcirkulationsportarna. Bekräfta portkompatibilitet med din kylaggregatsleverantör innan du köper – se specifikationerna i [butiken](/products/).
 
 Ett monterat, isolerat lock är inte förhandlingsbart för någon av vägarna: det låser temperaturen, blockerar skräp, håller nere energianvändningen och håller barn och husdjur borta från ett vattenfartyg utan tillsyn.
@@ -37,7 +37,7 @@ Dagliga störningar för en användare är låg kontaminering, men små volymer 
 
 - **Skamma och täck efter varje session.** Överdraget är ditt primära hygienverktyg.
 - **För kylda, filtrerade inställningar:** kör cirkulations- och desinficeringssystemet enligt utrustningsleverantörens anvisningar och testa vattnet regelbundet.
-- **För isbaserade inställningar:** töm och fyll på med en 3–7 day cykel beroende på användning och omgivningstemperatur – små volymer gör detta snabbt med den slangkompatibla avtappningsventilen.
+- **För isbaserade inställningar:** töm och fyll på med en 3–7 dagar cykel beroende på användning och omgivningstemperatur – små volymer gör detta snabbt med den slangkompatibla avtappningsventilen.
 - **Skölj innan du går in** när du kommer direkt från ett träningspass; svett är den huvudsakliga organiska belastningen.
 
 ## 5. Friskrivningar för hälsa och säkerhet
@@ -45,7 +45,7 @@ Dagliga störningar för en användare är låg kontaminering, men små volymer 
 > **Läs innan du startar en kall nedsänkningsrutin.**
 
 - **Konsultera en läkare först** om du har högt blodtryck, hjärtproblem, cirkulationsproblem, är gravid eller tar medicin som påverkar cirkulationen eller orsakar dåsighet. Kall nedsänkning lägger verklig fysiologisk stress på det kardiovaskulära systemet.
-- **Styr aldrig ensam eller när du är nedsatt.** Ha någon inom hörhåll, håll sessionerna korta först (cirka 2–5 minutes) och lämna omedelbart om du känner dig yr eller mår dåligt.
+- **Styr aldrig ensam eller när du är nedsatt.** Ha någon inom hörhåll, håll sessionerna korta först (cirka 2–5 minuter) och lämna omedelbart om du känner dig yr eller mår dåligt.
 - **Inte en medicinsk utrustning.** Felizbay badkar är vattenkärl. De säljs inte för att diagnostisera, behandla, bota eller förebygga något tillstånd, och inget hälsoresultat garanteras.
 - **Övervaka kärlet.** Ett fyllt badkar oavsett temperatur är en drunkningsrisk för barn - håll det täckt och oåtkomligt när det inte används.
 

@@ -34,7 +34,7 @@ Scaricare diverse centinaia di litri verso una recinzione condivisa è il modo i
 
 - **Utilizzare la valvola di scarico, non un ribaltamento.** La valvola compatibile con il tubo rilascia l'acqua in un flusso controllato che è possibile convogliare.
 - **Dirigere l'acqua verso punti approvati**: un canale di scolo, una pulizia o distribuirla sulle aiuole del proprio giardino.
-- **Interrompere il trattamento chimico 48–72 hours prima dello scarico** se l'acqua è diretta verso aree di semina.
+- **Interrompere il trattamento chimico 48–72 ore prima dello scarico** se l'acqua è diretta verso aree di semina.
 - **Drenare gradualmente** se il tuo giardino drena lentamente; ristagnare contro muri condivisi provoca danni e contenziosi.
 
 ## 5. Privacy, rumore e regole HOA
@@ -46,6 +46,6 @@ Scaricare diverse centinaia di litri verso una recinzione condivisa è il modo i
 
 ## 6. La routine del cantiere compatto
 
-I piccoli volumi sono un vantaggio: riempimenti più rapidi, prodotti chimici più economici, scarichi più rapidi. Un ritmo settimanale di schiumazione, un controllo delle compresse e un funzionamento della pompa di filtraggio mantengono l'acqua fresca in pochi minuti al giorno: la [guida alla manutenzione](/guides/inflatable-pool-maintenance/) contiene la routine completa e la [guida all'installazione](/guides/inflatable-pool-setup/) illustra le 15-30 minute installazioni con la pompa elettrica inclusa.
+I piccoli volumi sono un vantaggio: riempimenti più rapidi, prodotti chimici più economici, scarichi più rapidi. Un ritmo settimanale di schiumazione, un controllo delle compresse e un funzionamento della pompa di filtraggio mantengono l'acqua fresca in pochi minuti al giorno: la [guida alla manutenzione](/guides/inflatable-pool-maintenance/) contiene la routine completa e la [guida all'installazione](/guides/inflatable-pool-setup/) illustra le 15-30 minuti installazioni con la pompa elettrica inclusa.
 
 Scopri quanto poco spazio ha bisogno una vera piscina: esplora il [negozio](/products/) o rispondi a tre domande in [Trova la tua piscina](/find-your-pool/).

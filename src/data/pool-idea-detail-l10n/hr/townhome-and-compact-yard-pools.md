@@ -34,7 +34,7 @@ Ispuštanjem nekoliko stotina litara prema zajedničkoj ogradi susjedi postaju n
 
 - **Koristite odvodni ventil, a ne ventil za prevrtanje.** Ventil kompatibilan s crijevom ispušta vodu u kontroliranom protoku koji možete usmjeriti.
 - **Usmjerite vodu na odobrene točke** — oborinski odvod, čistač ili raspodijelite po vlastitim vrtnim gredicama.
-- **Zaustavite kemijski tretman 48–72 hours prije odvoda** ako voda ide prema područjima sadnje.
+- **Zaustavite kemijski tretman 48–72 sati prije odvoda** ako voda ide prema područjima sadnje.
 - **Isušite postupno** ako vaše dvorište sporo odvodi vodu; nabijanje na zajedničke zidove uzrokuje štetu i sporove.
 
 ## 5. Pravila o privatnosti, buci i HOA
@@ -46,6 +46,6 @@ Ispuštanjem nekoliko stotina litara prema zajedničkoj ogradi susjedi postaju n
 
 ## 6. Rutina kompaktnog dvorišta
 
-Male količine su prednost: brže punjenje, jeftinije kemikalije, brže pražnjenje. Tjedni ritam obrade vode, provjera tableta i rad filtarske pumpe održavaju vodu svježom za nekoliko minuta dnevno — [vodič za održavanje](/guides/inflatable-pool-maintenance/) ima potpunu rutinu, a [vodič za postavljanje](/guides/inflatable-pool-setup/) prolazi kroz 15–30 minute instalaciju s uključenom električnom pumpom.
+Male količine su prednost: brže punjenje, jeftinije kemikalije, brže pražnjenje. Tjedni ritam obrade vode, provjera tableta i rad filtarske pumpe održavaju vodu svježom za nekoliko minuta dnevno — [vodič za održavanje](/guides/inflatable-pool-maintenance/) ima potpunu rutinu, a [vodič za postavljanje](/guides/inflatable-pool-setup/) prolazi kroz 15–30 minuta instalaciju s uključenom električnom pumpom.
 
 Pogledajte koliko malo prostora treba pravom bazenu — pregledajte [trgovinu](/products/) ili odgovorite na tri pitanja u [Pronađite svoj bazen](/find-your-pool/).

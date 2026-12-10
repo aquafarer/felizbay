@@ -25,7 +25,7 @@ Pareiza telpiskā plānošana ir pirmais solis ceļā uz netraucētu un patīkam
 Rīkojot ģimenes sanāksmes, svara ietilpība un ūdens daudzums ir būtiski apsvērumi:
 
 - **Kapacitātes vadlīnijas:**
-  - **Mazi un vidēji ģimeņu baseini (2–3 cilvēki):** — apmēram 1000 līdz 2,000 liters, lieliski piemēroti omulīgām vecāku un bērnu rotaļām.
+  - **Mazi un vidēji ģimeņu baseini (2–3 cilvēki):** — apmēram 1000 līdz 2,000 litri, lieliski piemēroti omulīgām vecāku un bērnu rotaļām.
   - **Plaši ģimenes baseini (4–6+ personas vai ballītes):** Ietilpība no 3000 līdz 6000+ litru. Pateicoties materiāla drop-stitch strukturālajai stingrībai, sānu sienas nesaslīd, nesasprādzīsies vai neizspiedīsies pat tad, ja tās ir pilnībā piepildītas.
 
 - **Pieredze vairākām personām:**
@@ -37,7 +37,7 @@ Aizmirstiet par dārgiem pagalma rakšanas darbiem vai sarežģītu būvniecību
 
 1. **Notīriet zemi:** rūpīgi noslaukiet un pārbaudiet zonu, notīrot visus gružus vai asus priekšmetus.
 2. **Izklājiet zemējuma drānu:** atlociet aizsargājošo zemējuma drānu un uzlieciet baseina korpusu uz tā.
-3. **Ātra piepūšana:** Pievienojiet komplektā iekļauto augstspiediena elektrisko sūkni, lai piepūstu sienas un grīdu. Tikai 5 līdz 10 minutes baseins piepūšas līdz stingram, cietas malas standartam.
+3. **Ātra piepūšana:** Pievienojiet komplektā iekļauto augstspiediena elektrisko sūkni, lai piepūstu sienas un grīdu. Tikai 5 līdz 10 minūtes baseins piepūšas līdz stingram, cietas malas standartam.
 4. **Piepildiet ar ūdeni:** pārliecinieties, vai visi piepūšanas vārsti un iztukšošanas vāciņi ir droši aizvērti, un pēc tam sāciet uzpildīšanu. Uzmanīgi izlīdziniet visas apakšējās krokas, baseinam piepildoties.
 
 ## 4. Drenāža un ikdienas apkope

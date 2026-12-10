@@ -19,7 +19,7 @@ steps2_process:
     - title: '3 veiksmas: gaukite savo pasiūlymą'
       description: >-
         Gaunate išsamią citatą, įskaitant vieneto kainą, pristatymo laiką, mokėjimo sąlygas ir pristatymo parinktis.
-        Paprastai per 48 hours.
+        Paprastai per 48 valandos.
       icon: tabler:currency-dollar
     - title: '4 veiksmas: užsakymas ir pristatymas'
       description: Priėmę pasiūlymą, organizuojame gamybą ir pristatymą. Reguliarūs atnaujinimai viso proceso metu.
@@ -42,7 +42,7 @@ content_form:
       placeholder: pvz. 4 m x 2.5 m x 1.2 m arba skersmuo 3 m
     - name: Kiekis
       type: text
-      placeholder: pvz. 50 units
+      placeholder: pvz. 50 vienetai
     - name: Tikslinė rinka
       type: text
       placeholder: pvz. Europa, Šiaurės Amerika, Artimieji Rytai
@@ -67,7 +67,7 @@ content_form:
       placeholder: pvz. nestandartinės spalvos, prekės ženklas/logotipas, pakuotė, speciali furnitūra
     - name: Laiko juosta
       type: text
-      placeholder: pvz. pristatymas per 90 days
+      placeholder: pvz. pristatymas per 90 dienos
     - name: Papildomi reikalavimai
       type: textarea
       placeholder: Aprašykite savo programą, technines specifikacijas arba bet kokius specialius reikalavimus
@@ -85,17 +85,17 @@ content_rfq_types:
     - title: Greitas paklausimas
       description: >-
         5-6 laukai, 30 sekundžių. Dėl pradinio susisiekimo, bendrų klausimų ar baseino prieinamumo. Atsakome per 24
-        hours.
+        valandas.
       icon: tabler:bolt
     - title: Standartinis RFQ
       description: >-
-        8-10 laukų, 2 mnutes. Dėl konkrečių baseinų pasiūlymų su modelio pasirinkimu, kiekiu ir pristatymo
-        reikalavimais. Išsami citata 48 hours.
+        8-10 laukų, 2 min. Dėl konkrečių baseinų pasiūlymų su modelio pasirinkimu, kiekiu ir pristatymo reikalavimais.
+        Išsami citata per 48 valandos.
       icon: tabler:file-text
     - title: Projekto RFQ
       description: >-
-        10–14 laukų, 5 mnutes. Kurorto automobilių parkui, glamping projektams, mažmeninės prekybos programoms arba
-        OEM/ODM gamybai, kuriai reikalinga tinkinta konfigūracija. Paskirtas projektų vadovas.
+        10-14 laukų, 5 min. Kurorto automobilių parkui, glamping projektams, mažmeninės prekybos programoms arba OEM/ODM
+        gamybai, kuriai reikalinga tinkinta konfigūracija. Paskirtas projektų vadovas.
       icon: tabler:clipboard-list
 form_quick:
   title: Greitas paklausimas
@@ -178,7 +178,7 @@ form_standard:
       label: Numatomas kiekis
       type: text
       required: true
-      placeholder: pvz., 10-20 units
+      placeholder: pvz., 10-20 vienetai
     - name: targetMarket
       label: Tikslinė rinka / regionas
       type: text
@@ -189,9 +189,9 @@ form_standard:
       type: select
       required: true
       options:
-        - Per 30 days
+        - Per 30 dienos
         - 30-{0}}
-        - 60-90 days
+        - 60-90 dienos
         - Planavimas į priekį (90 ir daugiau dienų)
         - Tik tyrinėja
     - name: message
@@ -249,7 +249,7 @@ form_project:
       label: Kiekių diapazonas
       type: text
       required: true
-      placeholder: pvz., 20–50 units daugiau nei 12 mmėn
+      placeholder: pvz., 20–50 vienetai per 12 mėnesių
     - name: customRequirements
       label: Pasirinktinės konfigūracijos poreikiai
       type: textarea
@@ -274,9 +274,9 @@ form_project:
       type: select
       required: true
       options:
-        - Skubu (per 30 days)
-        - Standartinis (30–60 days)
-        - Planuojama (60–90 days)
+        - Skubu (per 30 dienos)
+        - Standartinis (30–60 dienos)
+        - Planuojama (60–90 dienos)
         - Ateities planavimas (90 ir daugiau dienų)
     - name: message
       label: Išsami projekto informacija ir reikalavimai
@@ -285,7 +285,7 @@ form_project:
       placeholder: Aprašykite savo projektą ir konkrečius reikalavimus...
 cta:
   title: Norite diskutuoti el. paštu?
-  subtitle: Siųskite užklausą tiesiogiai mūsų komandai adresu info@felizbay.com ir mes atsakysime per 24 hours.
+  subtitle: Siųskite užklausą tiesiogiai mūsų komandai adresu info@felizbay.com ir mes atsakysime per 24 valandas.
   actions:
     - variant: primary
       text: Rašykite mums tiesiogiai el

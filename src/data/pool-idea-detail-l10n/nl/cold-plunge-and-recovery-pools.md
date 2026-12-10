@@ -15,7 +15,7 @@ Felizbay SPA kuipen voegen de twee kenmerken toe die een duik eigenlijk nodig he
 
 Eerst een eerlijk punt: **isolatie vertraagt ​​de temperatuurverandering, maar veroorzaakt deze niet.** Om de duiktemperaturen (ongeveer 4–10 °C / 39–50 °F) in warme omgevingen vast te houden, heeft u een van de volgende twee benaderingen nodig:
 
-- **Op basis van ijs:** voeg ijs in zakken toe en vervang het zodra het smelt. Eenvoudig en zonder apparatuur, maar vereist een gedisciplineerde waterverversing elke 3–7 days omdat er geen ontsmettingscircuit actief is.
+- **Op basis van ijs:** voeg ijs in zakken toe en vervang het zodra het smelt. Eenvoudig en zonder apparatuur, maar vereist een gedisciplineerde waterverversing elke 3–7 dagen omdat er geen ontsmettingscircuit actief is.
 - **Actief koelen:** koppel het bad met een externe waterkoeler via de standaard circulatiepoorten. Controleer de poortcompatibiliteit met de leverancier van uw koelmachine voordat u deze aanschaft. Bekijk de specificaties in de [winkel](/products/).
 
 Voor beide routes is een passende, geïsoleerde afdekking niet mogelijk: deze houdt de temperatuur vast, blokkeert vuil, houdt het energieverbruik laag en houdt kinderen en huisdieren uit een watervat zonder toezicht.
@@ -37,7 +37,7 @@ Dagelijkse plonsen voor één gebruiker zijn weinig vervuild, maar kleine volume
 
 - **Skim en bedek na elke sessie.** De hoes is uw belangrijkste hygiënehulpmiddel.
 - **Voor gekoelde, gefilterde opstellingen:** voer het circulatie- en ontsmettingssysteem uit volgens de richtlijnen van de leverancier van de apparatuur en test het water regelmatig.
-- **Voor op ijs gebaseerde opstellingen:** aftappen en opnieuw vullen in een cyclus van 3–7 day, afhankelijk van gebruik en omgevingstemperatuur. Kleine volumes maken dit snel met de slang-compatibele afvoerklep.
+- **Voor op ijs gebaseerde opstellingen:** aftappen en opnieuw vullen in een cyclus van 3–7 dagen, afhankelijk van gebruik en omgevingstemperatuur. Kleine volumes maken dit snel met de slang-compatibele afvoerklep.
 - **Spoelen voordat je naar binnen gaat** als je direct van een training komt; zweet is de belangrijkste organische belasting.
 
 ## 5. Disclaimers op het gebied van gezondheid en veiligheid
@@ -45,7 +45,7 @@ Dagelijkse plonsen voor één gebruiker zijn weinig vervuild, maar kleine volume
 > **Lees dit voordat u begint met een routine voor koude onderdompeling.**
 
 - **Raadpleeg eerst een arts** als u een hoge bloeddruk, een hartaandoening of problemen met de bloedsomloop heeft, zwanger bent of medicijnen gebruikt die de bloedsomloop beïnvloeden of slaperigheid veroorzaken. Koude onderdompeling veroorzaakt echte fysiologische stress op het cardiovasculaire systeem.
-- **Duik nooit alleen of met een beperking.** Zorg ervoor dat iemand binnen gehoorsafstand is, houd de sessies eerst kort (ongeveer 2–5 minutes) en stop onmiddellijk als u zich duizelig of onwel voelt.
+- **Duik nooit alleen of met een beperking.** Zorg ervoor dat iemand binnen gehoorsafstand is, houd de sessies eerst kort (ongeveer 2–5 minuten) en stop onmiddellijk als u zich duizelig of onwel voelt.
 - **Geen medisch apparaat.** Felizbay badkuipen zijn watervaten. Ze worden niet verkocht om een ​​aandoening te diagnosticeren, behandelen, genezen of voorkomen, en er wordt geen gezondheidsresultaat gegarandeerd.
 - **Houd toezicht op het vat.** Een gevuld bad, ongeacht de temperatuur, brengt verdrinkingsgevaar voor kinderen met zich mee. Houd het afgedekt en ontoegankelijk wanneer het niet in gebruik is.
 

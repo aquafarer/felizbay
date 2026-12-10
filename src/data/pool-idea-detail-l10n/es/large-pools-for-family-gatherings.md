@@ -58,11 +58,11 @@ Drenar miles de litros de agua requiere planificación para proteger su jardín 
 **Tiempo de drenaje = volumen total de agua de la piscina (litros) ÷ caudal de drenaje (litros/hora)**
 
 - **Conexión de manguera de gravedad estándar (15–20 L/min):**
-  - 5,000 liter grupo ≈ **4 a 5.5 hours**
-  - 8,000 liter grupo ≈ **6,5 a 9 hours**
+  - 5,000 litros grupo ≈ **4 a 5.5 horas**
+  - 8,000 litros grupo ≈ **6,5 a 9 horas**
 - **Ayudante de bomba sumergible para servicios públicos (60–100 L/min):**
-  - 5,000 liter grupo ≈ **1 a 1.5 hours**
-  - 8,000 liter grupo ≈ **1,5 a 2.5 hours**
+  - 5,000 litros grupo ≈ **1 a 1.5 hora**
+  - 8,000 litros grupo ≈ **1,5 a 2.5 horas**
 
 - **Consejo de seguridad para el drenaje:** Siempre coloque mangueras de drenaje directamente en los desagües de limpieza, cuencas pluviales o zonas de césped distribuidas para evitar la erosión del suelo o inundaciones del jardín.
 
@@ -70,10 +70,10 @@ Drenar miles de litros de agua requiere planificación para proteger su jardín 
 
 Los grupos más grandes requieren un mantenimiento constante, pero dividir las tareas en rutinas rápidas mantiene la carga de trabajo liviana y manejable:
 
-- **Diariamente (5 minutes):**
+- **Diariamente (5 minutos):**
   - Utilice una red desnatadora de superficie para limpiar hojas flotantes, insectos y escombros del exterior.
   - Compruebe y asegure la cubierta de la piscina cuando no esté en uso.
-- **Después de la fiesta/semanal (15–20 minutes):**
+- **Después de la fiesta/semanal (15–20 minutos):**
   - Cepille las paredes laterales verticales con un cepillo suave para piscinas.
   - Aspire los sedimentos del piso de la piscina con una aspiradora subacuática de mano o un limpiador de sifón.
   - Enjuague los filtros de cartucho o lave a contracorriente la bomba del filtro de arena para mantener el caudal máximo.

@@ -44,6 +44,6 @@ Rambut hewan peliharaan adalah kisah perawatan sebenarnya:
 
 ## 5. Memperpanjang Musim
 
-Karena kolam mengembang dalam waktu 5–15 minutes dengan pompa listrik yang disertakan dan mengalirkan air melalui katup yang kompatibel dengan selang taman, banyak pemilik hewan peliharaan menjalankan ritme sederhana: mengembang untuk bulan-bulan panas, menyaring dan mengisi ulang setiap minggu, lalu mengeringkan, mengeringkan, dan menyimpannya setelah cuaca berubah. [Panduan penyiapan](/guides/inflatable-pool-setup/) dan [panduan pemeliharaan](/guides/inflatable-pool-maintenance/) membahas mekanismenya.
+Karena kolam mengembang dalam waktu 5–15 menit dengan pompa listrik yang disertakan dan mengalirkan air melalui katup yang kompatibel dengan selang taman, banyak pemilik hewan peliharaan menjalankan ritme sederhana: mengembang untuk bulan-bulan panas, menyaring dan mengisi ulang setiap minggu, lalu mengeringkan, mengeringkan, dan menyimpannya setelah cuaca berubah. [Panduan penyiapan](/guides/inflatable-pool-setup/) dan [panduan pemeliharaan](/guides/inflatable-pool-maintenance/) membahas mekanismenya.
 
 Berikan anjing Anda peningkatan musim panas — jelajahi [toko](/products/) atau gunakan [Temukan Kolam Anda](/find-your-pool/) untuk mempersempit jangkauannya.

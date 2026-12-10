@@ -34,7 +34,7 @@ Bir necha yuz litrni umumiy panjara tomon to'kib tashlash, qo'shnilar qanday qil
 
 - **Chiqish klapanidan foydalaning, ag‘daruvchi valfdan foydalaning.** Shlangga mos keladigan valf siz yo‘naltirishingiz mumkin bo‘lgan boshqariladigan oqimda suv chiqaradi.
 - **Tasdiqlangan nuqtalarga to'g'ridan-to'g'ri suv ** - bo'ronli drenaj, tozalash yoki o'zingizning bog'ingizdagi ko'rpa-to'shaklar bo'ylab taqsimlanadi.
-- **Agar suv ekin maydonlariga ketayotgan bo'lsa, drenajdan 48–72 hours oldin kimyoviy tozalashni to'xtating.
+- **Agar suv ekin maydonlariga ketayotgan bo'lsa, drenajdan 48–72 soat oldin kimyoviy tozalashni to'xtating.
 - **Asta-sekin suvni to'kib tashlang**, agar sizning hovlingiz asta-sekin oqib chiqsa; umumiy devorlarga qarshi ko'lmak zarar va nizolarni keltirib chiqaradi.
 
 ## 5. Maxfiylik, shovqin va HOA qoidalari
@@ -46,6 +46,6 @@ Bir necha yuz litrni umumiy panjara tomon to'kib tashlash, qo'shnilar qanday qil
 
 ## 6. Yilni hovli tartibi
 
-Kichik hajmlar afzallik: tezroq to'ldirish, arzonroq kimyoviy moddalar, tezroq drenaj. Haftalik sayr qilish ritmi, planshetni tekshirish va filtr nasosini ishga tushirish suvni kuniga bir necha daqiqada toza saqlaydi — [xizmat koʻrsatish boʻyicha qoʻllanma](/guides/inflatable-pool-maintenance/) toʻliq tartibni oʻz ichiga oladi va [sozlash qoʻllanmasi](/guides/inflatable-pool-setup/) oʻrnatilgan elektr nasos bilan 15–30 minute oʻrnatish boʻyicha oʻtadi.
+Kichik hajmlar afzallik: tezroq to'ldirish, arzonroq kimyoviy moddalar, tezroq drenaj. Haftalik sayr qilish ritmi, planshetni tekshirish va filtr nasosini ishga tushirish suvni kuniga bir necha daqiqada toza saqlaydi — [xizmat koʻrsatish boʻyicha qoʻllanma](/guides/inflatable-pool-maintenance/) toʻliq tartibni oʻz ichiga oladi va [sozlash qoʻllanmasi](/guides/inflatable-pool-setup/) oʻrnatilgan elektr nasos bilan 15–30 daqiqa oʻrnatish boʻyicha oʻtadi.
 
 Haqiqiy basseynga qancha joy kerakligini koʻring — [doʻkonni](/products/) koʻring yoki [Hovuzingizni toping](/find-your-pool/) boʻlimida uchta savolga javob bering.

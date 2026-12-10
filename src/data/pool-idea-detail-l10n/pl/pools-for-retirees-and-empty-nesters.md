@@ -52,4 +52,4 @@ Nie ma potrzeby wyciągania wiadra:
 
 ## 6. Uczyń ogród miejscem zacisza
 
-Konfiguracja to jednoosobowa praca dla 15–30 minute osób z dołączoną pompą elektryczną ([przewodnik konfiguracji](/guides/inflatable-pool-setup/)) — napompuj w sezonie, mocz codziennie, a następnie składaj na zimę. Przeglądaj [sklep](/products/) pod kątem powyższych rozmiarów lub pozwól funkcji [Find Your Pool](/find-your-pool/) zawęzić zakres w trzech pytaniach.
+Konfiguracja to jednoosobowa praca dla 15–30 minut osób z dołączoną pompą elektryczną ([przewodnik konfiguracji](/guides/inflatable-pool-setup/)) — napompuj w sezonie, mocz codziennie, a następnie składaj na zimę. Przeglądaj [sklep](/products/) pod kątem powyższych rozmiarów lub pozwól funkcji [Find Your Pool](/find-your-pool/) zawęzić zakres w trzech pytaniach.

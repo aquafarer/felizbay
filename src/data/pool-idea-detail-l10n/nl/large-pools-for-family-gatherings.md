@@ -58,11 +58,11 @@ Het afvoeren van duizenden liters water vereist planning om uw tuin en gemeentel
 **Afvoertijd = totaal zwembadwatervolume (liter) ÷ afvoerdebiet (liter/uur)**
 
 - **Standaard zwaartekrachtslangaansluiting (15–20 L/min):**
-  - 5,000 liter poule ≈ **4 tot 5.5 hours**
-  - 8,000 liter pool ≈ **6,5 tot 9 hours**
+  - 5,000 liter poule ≈ **4 tot 5.5 uur**
+  - 8,000 liter pool ≈ **6,5 tot 9 uur**
 - **Dompelpomphulpmiddel (60–100 L/min):**
-  - 5,000 liter poule ≈ **1 tot 1.5 hours**
-  - 8,000 liter poule ≈ **1,5 tot 2.5 hours**
+  - 5,000 liter poule ≈ **1 tot 1.5 uur**
+  - 8,000 liter poule ≈ **1,5 tot 2.5 uur**
 
 - **Veiligheidstip voor afvoer:** Laat afvoerslangen altijd rechtstreeks in afvoerputten, stormbekkens of verdeelde gazonzones lopen om bodemerosie of overstroming van de tuin te voorkomen.
 
@@ -70,10 +70,10 @@ Het afvoeren van duizenden liters water vereist planning om uw tuin en gemeentel
 
 Grotere zwembaden vereisen consistent onderhoud, maar het opsplitsen van taken in snelle routines houdt de werklast licht en beheersbaar:
 
-- **Dagelijks (5 minutes):**
+- **Dagelijks (5 minuten):**
   - Gebruik een skimmernet aan het oppervlak om drijvende bladeren, insecten en vuil buiten te verwijderen.
   - Controleer en zet de zwembadafdekking vast wanneer deze niet in gebruik is.
-- **Na het feest / wekelijks (15–20 minutes):**
+- **Na het feest / wekelijks (15–20 minuten):**
   - Borstel de verticale zijwanden af ​​met een zachte zwembadborstel.
   - Zuig het sediment op de zwembadbodem op met behulp van een draagbare onderwaterstofzuiger of sifonreiniger.
   - Spoel patroonfilters af of spoel de zandfilterpomp terug om het maximale debiet te behouden.

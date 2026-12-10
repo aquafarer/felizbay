@@ -29,7 +29,7 @@ Para hacer ejercicio de pie, prefiera entre 1,0 y 1.2 m de profundidad en el agu
 
 El sudor, el protector solar y el polvo del exterior aumentan rápidamente la carga orgánica:
 
-- **Ejecute la filtración diariamente.** Una bomba de filtro de arena o de cartucho en los puertos estándar, de 2 a 4 hours al día, más tiempo después de sesiones intensas.
+- **Ejecute la filtración diariamente.** Una bomba de filtro de arena o de cartucho en los puertos estándar, de 2 a 4 horas al día, más tiempo después de sesiones intensas.
 - **Desnatar antes de cada sesión.** Treinta segundos con una red mantiene los residuos fuera de la zona de entrenamiento y de la bomba.
 - **Mantenga el desinfectante constante.** Un dispensador flotante con tabletas de disolución lenta mantiene los niveles; choque después de un uso intensivo y refresque pequeños volúmenes cuando la claridad disminuye.
 - **Cúbralo entre sesiones** para mantener alejados los residuos y el calor.
@@ -46,4 +46,4 @@ Los detalles completos se encuentran en la [guía de mantenimiento](/guides/infl
 
 ## 5. Un verano de movimiento
 
-Debido a que una persona necesita de 15 a 30 minutes instalación con la bomba de 1000 W incluida ([guía de configuración](/guides/inflatable-pool-setup/)), muchos hogares mantienen una rutina simple: inflar para la temporada, realizar sesiones matutinas antes de que el día se caliente y drenar cuando termina la temporada de movimiento. Explore la [tienda](/products/) para obtener la escalera de tamaño completo o responda tres preguntas en [Encuentre su piscina](/find-your-pool/).
+Debido a que una persona necesita de 15 a 30 minutos instalación con la bomba de 1000 W incluida ([guía de configuración](/guides/inflatable-pool-setup/)), muchos hogares mantienen una rutina simple: inflar para la temporada, realizar sesiones matutinas antes de que el día se caliente y drenar cuando termina la temporada de movimiento. Explore la [tienda](/products/) para obtener la escalera de tamaño completo o responda tres preguntas en [Encuentre su piscina](/find-your-pool/).

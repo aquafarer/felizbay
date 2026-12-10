@@ -19,7 +19,7 @@ Dalam persewaan jangka pendek, jendela turnover antara check-out pada pukul 11.0
   - Saat menjaga air selama beberapa hari menginap, lengkapi kolam dengan pompa penyaring pasir berkapasitas tinggi (1.500+ GPH) dan klorinator atau brominator terapung otomatis.
   - Jadwalkan pengatur waktu pompa otomatis untuk menyala selama jam tamu di luar jam sibuk (misalnya, larut malam atau dini hari) untuk memastikan kejernihan air saat tamu bangun.
 
-### Omset 3–4 hour, langkah demi langkah
+### Omset 3–4 jam, langkah demi langkah
 
 Rutinitas yang berulang di antara masa inap membuat pergantian karyawan tetap berada dalam rentang waktu tata graha standar:
 

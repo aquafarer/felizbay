@@ -25,7 +25,7 @@ Een goede ruimtelijke planning is de eerste stap naar een naadloze en plezierige
 Bij het organiseren van familiebijeenkomsten zijn het draagvermogen en het watervolume cruciale overwegingen:
 
 - **Capaciteitsrichtlijnen:**
-  - **Kleine tot middelgrote familiezwembaden (2-3 personen):** Biedt plaats aan ongeveer 1.000 tot 2,000 liters, perfect voor gezellig ouder-kind spel.
+  - **Kleine tot middelgrote familiezwembaden (2-3 personen):** Biedt plaats aan ongeveer 1.000 tot 2,000 liter, perfect voor gezellig ouder-kind spel.
   - **Ruime familiezwembaden (4–6+ personen of gezelschappen):** Inhoud 3.000 tot 6.000+ liter. Dankzij de structurele stijfheid van het drop-stitch-materiaal zullen de zijwanden niet doorbuigen, knikken of uitpuilen, zelfs niet wanneer ze volledig gevuld zijn.
 
 - **Multi-persoonservaring:**
@@ -37,7 +37,7 @@ Vergeet kostbare graafwerkzaamheden in de tuin of complexe constructies. Je acht
 
 1. **Maak de grond vrij:** Veeg en inspecteer het gebied grondig, en verwijder eventueel vuil of scherpe voorwerpen.
 2. **Leg het grondzeil:** Vouw het beschermende grondzeil open en leg het zwembadlichaam er plat overheen.
-3. **Snel opblazen:** Sluit de meegeleverde elektrische hogedrukpomp aan om de muren en de vloer op te blazen. In slechts 5 tot 10 minutes wordt het zwembad opgeblazen tot een stijve standaard met harde zijkanten.
+3. **Snel opblazen:** Sluit de meegeleverde elektrische hogedrukpomp aan om de muren en de vloer op te blazen. In slechts 5 tot 10 minuten wordt het zwembad opgeblazen tot een stijve standaard met harde zijkanten.
 4. **Vullen met water:** Zorg ervoor dat alle opblaasventielen en aftapdoppen goed gesloten zijn en begin dan met vullen. Strijk eventuele bodemplooien voorzichtig glad terwijl het zwembad zich vult.
 
 ## 4. Drainage en dagelijks onderhoud

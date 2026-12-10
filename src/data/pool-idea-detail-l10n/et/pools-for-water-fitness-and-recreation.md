@@ -29,7 +29,7 @@ Seisvates harjutustes eelistage vee sügavust 1,0–1.2 m; istudes ja pritsides 
 
 Higi, päikesekaitsekreem ja välistolm suurendavad kiiresti orgaanilist koormust:
 
-- **Käitage filtreerimist iga päev.** Kassett- või liivafiltripump standardportides, 2–4 hours päevas – kauem pärast raskeid seansse.
+- **Käitage filtreerimist iga päev.** Kassett- või liivafiltripump standardportides, 2–4 tundi päevas – kauem pärast raskeid seansse.
 - **Sirmige enne iga seanssi.** Kolmkümmend sekundit võrguga hoiab prahi treeningtsoonist ja pumbast eemal.
 - **Hoia desinfitseerimisvahend ühtlane.** Aeglaselt lahustuvate tablettidega ujuv dosaator hoiab taset; põrutage pärast tugevat kasutamist ja värskendage väikeseid koguseid, kui selgus väheneb.
 - **Katta seansside vahel**, et praht ja kuumus eemale ei pääseks.
@@ -46,4 +46,4 @@ Täielikud üksikasjad leiate [hooldusjuhendist](/guides/inflatable-pool-mainten
 
 ## 5. Liikumise suvi
 
-Kuna komplekti kuuluva 1000 W pumbaga ([seadistusjuhend](/guides/inflatable-pool-setup/)) kulub ühele inimesele seadistamiseks aega 15–30 minutes, järgivad paljud majapidamised lihtsat rutiini: pumbake hooajal täis, tehke hommikused seansid enne päeva kuumenemist ja tühjendage liikumishooaja lõppedes. Sirvige [poodi](/products/) täissuuruses redelit või vastake kolmele küsimusele jaotises [Find Your Pool](/find-your-pool/).
+Kuna komplekti kuuluva 1000 W pumbaga ([seadistusjuhend](/guides/inflatable-pool-setup/)) kulub ühele inimesele seadistamiseks aega 15–30 minutit, järgivad paljud majapidamised lihtsat rutiini: pumbake hooajal täis, tehke hommikused seansid enne päeva kuumenemist ja tühjendage liikumishooaja lõppedes. Sirvige [poodi](/products/) täissuuruses redelit või vastake kolmele küsimusele jaotises [Find Your Pool](/find-your-pool/).

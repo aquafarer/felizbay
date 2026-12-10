@@ -19,7 +19,7 @@ Negli affitti a breve termine, le finestre di turnover tra il check-out alle 11:
   - Quando si mantiene l'acqua per soggiorni di più giorni, dotare la piscina di una pompa con filtro a sabbia ad alta capacità (oltre 1.500 GPH) e di un cloratore o brominatore galleggiante automatizzato.
   - Pianifica i timer automatici della pompa in modo che funzionino durante le ore non di punta degli ospiti (ad esempio, a tarda notte o al mattino presto) per garantire una limpidezza dell'acqua incontaminata al risveglio dell'ospite.
 
-### Il fatturato 3–4 hour, passo dopo passo
+### Il fatturato 3–4 ore, passo dopo passo
 
 Una routine ripetibile tra un soggiorno e l'altro mantiene i fatturati all'interno di una finestra di pulizia standard:
 

@@ -58,11 +58,11 @@ Tuhandete liitrite vee ärajuhtimine nõuab planeerimist, et kaitsta oma õue ja
 **Tühjendusaeg = basseini vee kogumaht (liitrites) ÷ äravoolu voolukiirus (liitrit/tunnis)**
 
 - **Standardne gravitatsioonivooliku ühendus (15–20 L/min):**
-  - 5,000 liter bassein ≈ **4 kuni 5.5 hours**
-  - 8,000 liter bassein ≈ **6,5 kuni 9 hours**
+  - 5,000 liitrit bassein ≈ **4 kuni 5.5 tundi**
+  - 8,000 liitrit bassein ≈ **6,5 kuni 9 tundi**
 - **Sukelpumba abimees (60–100 L/min):**
-  - 5,000 liter bassein ≈ **1 kuni 1.5 hours**
-  - 8,000 liter bassein ≈ **1,5 kuni 2.5 hours**
+  - 5,000 liitrit bassein ≈ **1 kuni 1.5 tund**
+  - 8,000 liitrit bassein ≈ **1,5 kuni 2.5 tundi**
 
 - **Drenaažiohutusnõuanne:** Mulla erosiooni või õue üleujutuse vältimiseks laske drenaaživoolikud alati otse puhastuskanalisatsiooni, vihmaveekogudesse või murualadesse.
 
@@ -70,10 +70,10 @@ Tuhandete liitrite vee ärajuhtimine nõuab planeerimist, et kaitsta oma õue ja
 
 Suuremad basseinid nõuavad järjepidevat hooldust, kuid ülesannete jagamine kiireteks rutiiniteks hoiab töökoormuse kerge ja juhitava.
 
-- **Igapäevane (5 minutes):**
+- **Igapäevane (5 minutit):**
   - Kasutage hõljuvate lehtede, putukate ja välisprahi puhastamiseks pinnakoorimisvõrku.
   - Kontrollige ja kinnitage basseini kate, kui seda ei kasutata.
-- **Peojärgne / kord nädalas (15–20 minutes):**
+- **Peojärgne / kord nädalas (15–20 minutit):**
   - Puhastage vertikaalsed külgseinad pehme basseiniharjaga.
   - Puhastage basseini põranda setteid, kasutades käeshoitavat veealust tolmuimejat või sifoonipuhastit.
   - Maksimaalse voolukiiruse säilitamiseks loputage kassettfiltreid või peske liivafiltripumpa tagasi.

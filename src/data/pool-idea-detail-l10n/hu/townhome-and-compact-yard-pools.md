@@ -34,7 +34,7 @@ Ha több száz litert dobunk egy közös kerítés felé, a szomszédok ellensé
 
 - **Használja a leeresztő szelepet, ne borulást.** A tömlővel kompatibilis szelep szabályozott áramlásban engedi ki a vizet.
 - **Közvetlen víz a jóváhagyott helyekre** – csapadéklefolyó, tisztító, vagy elosztva a saját kerti ágyakon.
-- **A lefolyó előtt 48–72 hours-ig állítsa le a vegyszeres kezelést**, ha a víz az ültetési területek felé halad.
+- **A lefolyó előtt 48–72 óra-ig állítsa le a vegyszeres kezelést**, ha a víz az ültetési területek felé halad.
 - **Fokozatosan ürítse le**, ha az udvar lassan ürül; a közös falaknak való töprengés károkat és vitákat okoz.
 
 ## 5. Adatvédelmi, zaj és HOA szabályok
@@ -46,6 +46,6 @@ Ha több száz litert dobunk egy közös kerítés felé, a szomszédok ellensé
 
 ## 6. A kompakt udvari rutin
 
-Kis mennyiségek előnyt jelentenek: gyorsabb töltés, olcsóbb vegyszerek, gyorsabb leeresztés. A heti rendszerességű lefölözés, a táblagép-ellenőrzés és a szűrőszivattyú futtatása napi percek alatt frissen tartja a vizet – a [karbantartási útmutató](/guides/inflatable-pool-maintenance/) tartalmazza a teljes rutint, a [beállítási útmutató](/guides/inflatable-pool-setup/) pedig végigjárja a 15–30 minute telepítést a mellékelt elektromos szivattyúval.
+Kis mennyiségek előnyt jelentenek: gyorsabb töltés, olcsóbb vegyszerek, gyorsabb leeresztés. A heti rendszerességű lefölözés, a táblagép-ellenőrzés és a szűrőszivattyú futtatása napi percek alatt frissen tartja a vizet – a [karbantartási útmutató](/guides/inflatable-pool-maintenance/) tartalmazza a teljes rutint, a [beállítási útmutató](/guides/inflatable-pool-setup/) pedig végigjárja a 15–30 perc telepítést a mellékelt elektromos szivattyúval.
 
 Tekintse meg, milyen kevés hely kell egy igazi medencének – böngésszen a [boltban](/products/), vagy válaszoljon három kérdésre a [Find Your Pool](/find-your-pool/) oldalon.

@@ -29,7 +29,7 @@ För stående träning, välj 1,0–1.2 m vattendjup; sittande och plaskarbete �
 
 Svett, solskyddsmedel och utomhusdamm ökar den organiska belastningen snabbt:
 
-- **Kör filtrering dagligen.** En patron- eller sandfilterpump på standardportarna, 2–4 hours om dagen – längre efter tunga pass.
+- **Kör filtrering dagligen.** En patron- eller sandfilterpump på standardportarna, 2–4 timmar om dagen – längre efter tunga pass.
 - **Skimma före varje pass.** Trettio sekunder med ett nät håller skräp borta från träningszonen och pumpen.
 - **Håll desinfektionsmedel konsekvent.** En flytande dispenser med långsamt upplösande tabletter håller nivåerna; stöta efter tung användning och fräscha upp små volymer när klarheten sjunker.
 - **Täck över mellan sessionerna** för att hålla skräp och värme borta.
@@ -46,4 +46,4 @@ Fullständig information finns i [underhållsguiden](/guides/inflatable-pool-mai
 
 ## 5. En sommar av rörelse
 
-Eftersom installationen tar en person 15–30 minutes med den medföljande 1000W-pumpen ([installationsguide](/guides/inflatable-pool-setup/)), håller många hushåll en rutin enkel: blåsa upp för säsongen, kör morgonpass innan dagen blir varm och töm när rörelsesäsongen är slut. Bläddra i [butiken](/products/) för att se stegen i full storlek, eller svara på tre frågor i [Hitta din pool](/find-your-pool/).
+Eftersom installationen tar en person 15–30 minuter med den medföljande 1000W-pumpen ([installationsguide](/guides/inflatable-pool-setup/)), håller många hushåll en rutin enkel: blåsa upp för säsongen, kör morgonpass innan dagen blir varm och töm när rörelsesäsongen är slut. Bläddra i [butiken](/products/) för att se stegen i full storlek, eller svara på tre frågor i [Hitta din pool](/find-your-pool/).

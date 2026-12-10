@@ -19,7 +19,7 @@ Bij kortetermijnverhuur zijn de omzetvensters tussen het uitchecken om 11:00 uur
   - Als u het water tijdens een meerdaags verblijf op peil wilt houden, kunt u het zwembad uitrusten met een zandfilterpomp met hoge capaciteit (meer dan 1.500 GPH) en een geautomatiseerde drijvende chlorinator of brominator.
   - Plan automatische pomptimers zodat deze tijdens de daluren van gasten (bijvoorbeeld laat in de avond of vroeg in de ochtend) worden uitgevoerd om te zorgen voor zuiver waterhelderheid als de gast wakker wordt.
 
-### De omzet van 3–4 hour, stap voor stap
+### De omzet van 3–4 uur, stap voor stap
 
 Een herhaalbare routine tussen verblijven zorgt ervoor dat de omzet binnen een standaard schoonmaakvenster blijft:
 

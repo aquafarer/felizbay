@@ -37,10 +37,10 @@ O panta mica poate cauza mari probleme intr-o piscina plina.
 
 Apa este extrem de grea, iar calcularea greutății totale este vitală pentru siguranță, în special atunci când este instalată pe punți de lemn sau terase pavate.
 
-**Ecuația greutății:** 1 liter de apă = 1 kilogram (1 galon ≈ 8,34 lire)
+**Ecuația greutății:** 1 litru de apă = 1 kilogram (1 galon ≈ 8,34 lire)
 
 - **Exemplu de calcul:**
-  - O piscină compactă care conține 1,500 liters (396 galoane) de apă cântărește **1,500 kg (3.300 lbs)** numai în apă — plus greutatea piscinei și a ocupanților.
+  - O piscină compactă care conține 1,500 litri (396 galoane) de apă cântărește **1,500 kg (3.300 lbs)** numai în apă — plus greutatea piscinei și a ocupanților.
   - Aceasta distribuie o sarcină de aproximativ 400 până la 700 kg/m² (80 până la 140 lbs/ft²).
 
 > **Avertisment privind greutatea critică și locația:** Nu presupuneți niciodată că balcoane înalte, terase de la etaj superioare sau punți rezidențiale standard din lemn pot suporta încărcătura unei piscine pline. Balcoanele rezidențiale standard sunt construite în mod obișnuit pentru traficul pietonal de bază și mobilier de exterior ușor (sarcini de proiectare în jur de 1,5 până la 2,5 kN/m²). Umplerea unei piscine pe un balcon sau o punte neevaluată riscă defecțiuni structurale. Așezați întotdeauna piscina pe pământ solid, la nivelul solului sau plăci de beton, sau consultați un inginer structural calificat înainte de a o așeza pe orice suprafață ridicată.

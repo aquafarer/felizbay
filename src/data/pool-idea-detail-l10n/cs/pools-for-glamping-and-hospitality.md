@@ -49,7 +49,7 @@ Jednou z největších výhod drop-stitch bazénů pro eko-resorty je jejich nes
 Instalujte bazény na sezónní dřevěné paluby, zhutněné štěrkové polštáře nebo dočasné dlaždice, aniž by došlo k poškození chráněné krajiny nebo ke změně obrysů terénu.
 
 - **Rychlé nasazení a mimosezónní úložiště:**
-  - **Nastavení:** Nafoukněte pod 10 minutes pomocí vysokotlakých komerčních elektrických pump.
+  - **Nastavení:** Nafoukněte pod 10 minut pomocí vysokotlakých komerčních elektrických pump.
   - **Zazimování:** Na konci provozní sezóny bazén zcela vypusťte, vyfoukněte a složte do kompaktního úložného vaku pro ochranu vybavení během drsných zimních měsíců.
 
 ## 5. Komerční dodržování, místní předpisy a bezpečnost

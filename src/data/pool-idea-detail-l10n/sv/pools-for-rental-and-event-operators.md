@@ -9,7 +9,7 @@ Uthyrningsföretag för evenemangsutrustning, festivalproducenter och upplevelse
 
 En [drop-stitch pool](/guides/what-is-a-drop-stitch-inflatable-pool/) blåser upp till en hård, rakväggig struktur med sitt nominella arbetstryck på 4–6 PSI och fälls fortfarande ihop till ett paket som är vänligt för lastbilar:
 
-- **Snabb utlösning och slag.** Den medföljande 1000W elektriska pumpen blåser upp skrovet på 5–15 minutes; Full utbyggnad inklusive positionering är vanligtvis 15–30 minutes (påfyllningstiden beror på poolstorlek och vattentillförsel). Teardown vänder på det — dränera genom högflödesventilen, tömma luften, fäll ihop, ladda.
+- **Snabb utlösning och slag.** Den medföljande 1000W elektriska pumpen blåser upp skrovet på 5–15 minuter; Full utbyggnad inklusive positionering är vanligtvis 15–30 minuter (påfyllningstiden beror på poolstorlek och vattentillförsel). Teardown vänder på det — dränera genom högflödesventilen, tömma luften, fäll ihop, ladda.
 - **Behållareffektiv.** Tömda pooler skickas och lagras med en liten bråkdel av den uppblåsta volymen, så en blandad flotta passar i blygsamma lager- och lastbilsutrymmen.
 - **Rena siktlinjer.** Raka väggar, en neutral exteriör och ingen extern inramning av fotografier för varumärkesaktiveringar och festivalbakgrunder – och acceptera full-wrap grafik i OEM-konfigurationer.
 

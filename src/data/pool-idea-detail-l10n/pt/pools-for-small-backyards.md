@@ -37,10 +37,10 @@ Uma pequena inclinação pode causar grandes problemas numa piscina cheia.
 
 A água é extremamente pesada e o cálculo do peso total é vital para a segurança, principalmente na instalação em decks de madeira ou pátios pavimentados.
 
-**A equação do peso:** 1 liter de água = 1 quilograma (1 galão ≈ 8,34 libras)
+**A equação do peso:** 1 litro de água = 1 quilograma (1 galão ≈ 8,34 libras)
 
 - **Exemplo de cálculo:**
-  - Uma piscina compacta contendo 1,500 liters (396 galões) de água pesa **1,500 kg (3.300 libras)** apenas em água – mais o peso da piscina e dos ocupantes.
+  - Uma piscina compacta contendo 1,500 litros (396 galões) de água pesa **1,500 kg (3.300 libras)** apenas em água – mais o peso da piscina e dos ocupantes.
   - Isso distribui uma carga de aproximadamente 400 a 700 kg/m² (80 a 140 lbs/ft²).
 
 > **Aviso de peso crítico e localização:** Nunca presuma que varandas elevadas, terraços nos andares superiores ou decks de madeira residenciais padrão possam suportar a carga de uma piscina cheia. Varandas residenciais padrão são normalmente construídas para tráfego de pedestres básico e móveis leves para exteriores (cargas de projeto em torno de 1,5 a 2,5 kN/m²). Encher uma piscina em uma varanda ou deck sem classificação corre o risco de falha estrutural. Sempre coloque sua piscina em solo sólido ao nível do solo ou lajes de concreto, ou consulte um engenheiro estrutural qualificado antes de colocá-la em qualquer superfície elevada.

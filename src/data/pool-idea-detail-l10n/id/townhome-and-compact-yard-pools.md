@@ -34,7 +34,7 @@ Membuang beberapa ratus liter air ke pagar bersama menyebabkan tetangga menjadi 
 
 - **Gunakan katup pembuangan, bukan katup pembuangan.** Katup yang kompatibel dengan selang melepaskan air dalam aliran terkendali yang dapat Anda arahkan.
 - **Arahkan air ke titik-titik yang disetujui** — saluran pembuangan air hujan, pembersihan, atau distribusikan ke seluruh hamparan taman Anda sendiri.
-- **Hentikan pengolahan kimia 48–72 hours sebelum saluran pembuangan** jika air menuju ke area penanaman.
+- **Hentikan pengolahan kimia 48–72 jam sebelum saluran pembuangan** jika air menuju ke area penanaman.
 - **Tiriskan secara bertahap** jika halaman Anda terkuras secara perlahan; menggenang di tembok bersama menyebabkan kerusakan dan perselisihan.
 
 ## 5. Aturan Privasi, Kebisingan, dan HOA
@@ -46,6 +46,6 @@ Membuang beberapa ratus liter air ke pagar bersama menyebabkan tetangga menjadi 
 
 ## 6. Rutinitas Halaman Kompak
 
-Keuntungannya adalah volume kecil: pengisian lebih cepat, bahan kimia lebih murah, pengurasan lebih cepat. Ritme mingguan yaitu skimming, pemeriksaan tablet, dan pengoperasian pompa filter menjaga air tetap segar dalam hitungan menit sehari — [panduan pemeliharaan](/guides/inflatable-pool-maintenance/) memiliki rutinitas lengkap, dan [panduan penyiapan](/guides/inflatable-pool-setup/) menjelaskan 15–30 minute instalasi dengan pompa listrik yang disertakan.
+Keuntungannya adalah volume kecil: pengisian lebih cepat, bahan kimia lebih murah, pengurasan lebih cepat. Ritme mingguan yaitu skimming, pemeriksaan tablet, dan pengoperasian pompa filter menjaga air tetap segar dalam hitungan menit sehari — [panduan pemeliharaan](/guides/inflatable-pool-maintenance/) memiliki rutinitas lengkap, dan [panduan penyiapan](/guides/inflatable-pool-setup/) menjelaskan 15–30 menit instalasi dengan pompa listrik yang disertakan.
 
 Lihat betapa sedikitnya ruang yang dibutuhkan kolam sebenarnya — jelajahi [toko](/products/) atau jawab tiga pertanyaan di [Temukan Kolam Anda](/find-your-pool/).

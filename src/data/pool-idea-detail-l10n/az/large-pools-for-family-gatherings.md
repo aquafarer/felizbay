@@ -58,11 +58,11 @@ Minlərlə litr suyun boşaldılması həyətinizi və bələdiyyə drenaj siste
 **Drenaj vaxtı = hovuz suyunun ümumi həcmi (litr) ÷ drenaj axını sürəti (litr/saat)**
 
 - **Standart çəkisi şlanq bağlantısı (15–20 L/dəq):**
-  - 5,000 liter hovuz ≈ **4 - 5.5 hours**
-  - 8,000 liter hovuz ≈ **6,5 - 9 hours**
+  - 5,000 litr hovuz ≈ **4 - 5.5 saat**
+  - 8,000 litr hovuz ≈ **6,5 - 9 saat**
 - **Sualtı sualtı nasos köməkçisi (60–100 L/dəq):**
-  - 5,000 liter hovuz ≈ **1 - 1.5 hours**
-  - 8,000 liter hovuz ≈ **1,5 - 2.5 hours**
+  - 5,000 litr hovuz ≈ **1 - 1.5 saat**
+  - 8,000 litr hovuz ≈ **1,5 - 2.5 saat**
 
 - **Drenaj üçün təhlükəsizlik tövsiyəsi:** Torpaq eroziyasının və ya həyətin su basmasının qarşısını almaq üçün həmişə drenaj şlanqlarını birbaşa təmizləyici drenajlara, tufan hövzələrinə və ya paylanmış qazon zonalarına keçirin.
 
@@ -70,10 +70,10 @@ Minlərlə litr suyun boşaldılması həyətinizi və bələdiyyə drenaj siste
 
 Daha böyük hovuzlar ardıcıl texniki xidmət tələb edir, lakin tapşırıqların sürətli rejimlərə bölünməsi iş yükünü yüngül və idarəolunan saxlayır:
 
-- **Gündəlik (5 minutes):**
+- **Gündəlik (5 dəqiqə):**
   - Üzən yarpaqları, həşəratları və çöldəki zibilləri təmizləmək üçün səth skimmer şəbəkəsindən istifadə edin.
   - İstifadə edilmədikdə hovuzun qapağını yoxlayın və bərkidin.
-- **Post-party / həftəlik (15–20 minutes):**
+- **Post-party / həftəlik (15–20 dəqiqə):**
   - Yumşaq hovuz fırçası ilə şaquli yan divarları fırçalayın.
   - Əl sualtı tozsoran və ya sifon təmizləyicisi ilə hovuz döşəməsinin çöküntülərini vakuumlayın.
   - Maksimum axın sürətini saxlamaq üçün kartric filtrlərini yuyun və ya qum filtri nasosunu geri yuyun.

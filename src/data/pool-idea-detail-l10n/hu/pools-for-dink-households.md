@@ -38,7 +38,7 @@ A [karbantartási útmutatónk](/guides/inflatable-pool-maintenance/) a teljes r
 
 ## 4. Beállítás, utazás és tárolás
 
-- **Beállítás:** a mellékelt 1000 W-os elektromos szivattyú 5–15 minutes alatt fújja fel a merev hajótestet; a pozicionálás és a beállítás általában 15–30 minutes, és a töltés a medence méretétől és a vízellátástól függően tovább tart. Lásd a [beállítási útmutatót](/guides/inflatable-pool-setup/).
+- **Beállítás:** a mellékelt 1000 W-os elektromos szivattyú 5–15 perc alatt fújja fel a merev hajótestet; a pozicionálás és a beállítás általában 15–30 perc, és a töltés a medence méretétől és a vízellátástól függően tovább tart. Lásd a [beállítási útmutatót](/guides/inflatable-pool-setup/).
 - **Hétvégi ritmus:** fújja fel egyszer a szezonban, és tartsa letakarva az áztatások között, vagy igény szerint fújja fel egy igazán alkalmi rituáléhoz.
 - **Utazás és szezonon kívül:** eressze le, hajtsa össze és csomagolja be a tárolótáskába – a becsomagolt lábnyom elfér egy garázspolcban vagy egy nagy szekrényben, és a terasz ismét teljesen az Öné.
 

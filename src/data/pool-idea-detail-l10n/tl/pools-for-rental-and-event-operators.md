@@ -9,7 +9,7 @@ Ang mga kumpanyang nagpaparenta ng equipment ng event, producer ng festival, at 
 
 Ang isang [drop-stitch pool](/guides/what-is-a-drop-stitch-inflatable-pool/) ay pumuputok sa isang matigas, tuwid na pader na istraktura sa rate na 4–6 PSI operating pressure nito at natitiklop pa rin sa isang box-truck-friendly na pakete:
 
-- **Mabilis na pag-deploy at strike.** Ang kasamang 1000W electric pump ay nagpapalaki ng katawan sa 5–15 minutes; ang buong deployment kasama ang pagpoposisyon ay karaniwang 15–30 minutes (nakadepende ang oras ng pagpuno sa laki ng pool at supply ng tubig). Binabaliktad ito ng Teardown — alisan ng tubig sa high-flow valve, deflate, fold, load.
+- **Mabilis na pag-deploy at pag-strike.** Nilalambot ng kasamang 1000W na electric pump ang katawan sa loob ng 5–15 minuto; karaniwang tumatagal nang 15–30 minuto ang buong pag-deploy kabilang ang pagpoposisyon (nakadepende ang tagal ng pagpuno sa laki ng pool at supply ng tubig). Kababaliktaran nito ang pag-aalis—magpa-drain gamit ang high-flow valve, mag-deflate, magtiklop, mag-load.
 - **Container-efficient.** Ang mga deflated pool ay nagpapadala at nag-iimbak sa maliit na bahagi ng kanilang napalaki na volume, kaya ang magkahalong fleet ay umaangkop sa katamtamang espasyo ng bodega at trak.
 - **Linisin ang mga sightline.** Mga tuwid na pader, neutral na panlabas, at walang panlabas na pag-frame na larawan na mahusay para sa mga pag-activate ng brand at mga backdrop ng festival — at tumatanggap ng mga full-wrap na graphics sa OEM na mga configuration.
 

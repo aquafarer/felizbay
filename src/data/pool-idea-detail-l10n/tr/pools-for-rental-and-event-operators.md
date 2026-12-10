@@ -9,7 +9,7 @@ Etkinlik ekipmanı kiralama şirketleri, festival üreticileri ve deneyimsel paz
 
 Bir [drop-stitch havuz](/guides/what-is-a-drop-stitch-inflatable-pool/), 4–6 PSI nominal çalışma basıncında sert, düz duvarlı bir yapıya şişer ve hala kamyonet dostu bir paket halinde katlanır:
 
-- **Hızlı konuşlandırın ve vurun.** Birlikte verilen 1000 W'lık elektrikli pompa, gövdeyi 5–15 minutes sürede şişirir; konumlandırma dahil tam dağıtım genellikle 15–30 minutes'dir (doldurma süresi havuz boyutuna ve su kaynağına bağlıdır). Sökme işlemi bunu tersine çevirir; yüksek akış valfinden boşaltın, söndürün, katlayın, yükleyin.
+- **Hızlı konuşlandırın ve vurun.** Birlikte verilen 1000 W'lık elektrikli pompa, gövdeyi 5–15 dakika sürede şişirir; konumlandırma dahil tam dağıtım genellikle 15–30 dakika'dir (doldurma süresi havuz boyutuna ve su kaynağına bağlıdır). Sökme işlemi bunu tersine çevirir; yüksek akış valfinden boşaltın, söndürün, katlayın, yükleyin.
 - **Konteyner açısından verimli.** Söndürülmüş havuzlar, şişirilmiş hacimlerinin küçük bir kısmı kadar nakliye ve depolama yapar; böylece karma bir filo, mütevazı bir depo ve kamyon alanına sığar.
 - **Temiz görüş hatları.** Düz duvarlar, nötr bir dış cephe ve marka aktivasyonları ve festival arka planları için harici çerçeveleme içermeyen fotoğraf iyi — ve OEM konfigürasyonlarında tam sarma grafikleri kabul edin.
 

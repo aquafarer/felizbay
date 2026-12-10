@@ -37,10 +37,10 @@ Dolu bir havuzda küçük bir eğim büyük sorunlara neden olabilir.
 
 Su son derece ağırdır ve toplam ağırlığın hesaplanması, özellikle ahşap teraslara veya asfalt teraslara kurulum yapılırken güvenlik açısından hayati öneme sahiptir.
 
-**Ağırlık denklemi:** 1 liter su = 1 kilogram (1 galon ≈ 8,34 pound)
+**Ağırlık denklemi:** 1 litre su = 1 kilogram (1 galon ≈ 8,34 pound)
 
 - **Örnek hesaplama:**
-  - 1,500 liters (396 galon) su tutan kompakt bir havuzun ağırlığı, yalnızca su olarak **1,500 kg (3.300 lbs)** artı havuzun ve içindekilerin ağırlığıdır.
+  - 1,500 litre (396 galon) su tutan kompakt bir havuzun ağırlığı, yalnızca su olarak **1,500 kg (3.300 lbs)** artı havuzun ve içindekilerin ağırlığıdır.
   - Bu, yaklaşık 400 ila 700 kg/m² (80 ila 140 lbs/ft²) kadar bir yük dağıtır.
 
 > **Kritik ağırlık ve konum uyarısı:** Asla yükseltilmiş balkonların, üst kattaki terasların veya standart konut ahşap döşemelerinin dolu bir havuzun yükünü taşıyabileceğini varsaymayın. Standart konut balkonları genellikle temel yaya trafiğine ve hafif dış mekan mobilyalarına (tasarım yükleri yaklaşık 1,5 ila 2,5 kN/m²) göre inşa edilir. Derecelendirilmemiş bir balkon veya güvertedeki havuzun doldurulması yapısal arıza riskini taşır. Havuzunuzu daima sağlam, zemin seviyesinde toprak veya beton levhalar üzerine yerleştirin veya yüksek bir yüzeye yerleştirmeden önce kalifiye bir yapı mühendisine danışın.

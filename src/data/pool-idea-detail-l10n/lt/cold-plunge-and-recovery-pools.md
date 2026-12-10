@@ -15,7 +15,7 @@ Felizbay SPA kubilai prideda dvi funkcijas, kurių iš tikrųjų reikia pasinert
 
 Pirmiausia nuoširdžiai: **izoliacija sulėtina temperatūros pokytį, o jo nesukuria.** Norint palaikyti žemesnę temperatūrą (maždaug 4–10 °C / 39–50 °F) šiltoje aplinkoje, reikia vieno iš dviejų būdų:
 
-- **Ledo pagrindu:** pridėkite ledo maišuose ir pakeiskite, kai jis ištirps. Paprasta ir be įrangos, tačiau vandenį reikia keisti kas 3–7 days, nes neveikia dezinfekavimo kilpa.
+- **Ledo pagrindu:** pridėkite ledo maišuose ir pakeiskite, kai jis ištirps. Paprasta ir be įrangos, tačiau vandenį reikia keisti kas 3–7 dienos, nes neveikia dezinfekavimo kilpa.
 - **Aktyvus vėsinimas:** sujunkite vonią su išoriniu vandens aušintuvu per standartines cirkuliacijos prievadas. Prieš pirkdami patvirtinkite prievado suderinamumą su aušintuvo pardavėju – specifikacijas žr. [parduotuvėje](/products/).
 
 Įrengtas izoliuotas dangtis yra nederamas nei vienam maršrutui: jis užfiksuoja temperatūrą, blokuoja šiukšles, sumažina energijos suvartojimą ir neleidžia vaikams bei gyvūnams patekti į neprižiūrimą vandens indą.

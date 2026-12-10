@@ -15,7 +15,7 @@ Felizbay SPA kylpyammeet lisäävät kaksi ominaisuutta, joita syöksy todellisu
 
 Ensinnäkin rehellinen huomio: **eristys hidastaa lämpötilan muutosta, se ei aiheuta sitä.** Jos haluat säilyttää syöksylämpötilojen (noin 4–10 °C / 39–50 °F) lämpimissä ympäristöissä, tarvitset jommankumman kahdesta lähestymistavasta:
 
-- **Jääpohjainen:** lisää pussijäätä ja vaihda, kun se sulaa. Yksinkertainen ja varusteeton, mutta vaatii kurinalaisen vedenvaihdon 3–7 days välein, koska desinfiointisilmukkaa ei ole käynnissä.
+- **Jääpohjainen:** lisää pussijäätä ja vaihda, kun se sulaa. Yksinkertainen ja varusteeton, mutta vaatii kurinalaisen vedenvaihdon 3–7 päivää välein, koska desinfiointisilmukkaa ei ole käynnissä.
 - **Aktiivinen jäähdytys:** yhdistä amme ulkoiseen vesijäähdyttimeen tavallisten kiertoporttien kautta. Varmista portin yhteensopivuus jäähdyttimen toimittajalta ennen ostamista – katso tiedot [shop{0}}.
 
 Asennettu, eristetty kansi ei ole neuvoteltavissa kummallakaan reitillä: se lukitsee lämpötilan, estää roskat, pitää energiankulutuksen alhaisena ja pitää lapset ja lemmikkieläimet poissa valvomattomasta vesiastiasta.
@@ -45,7 +45,7 @@ Päivittäiset yhden käyttäjän syöpymiset ovat vähän kontaminaatioita, mut
 > **Lue ennen kylmäupotusrutiinin aloittamista.**
 
 - **Hakeudu ensin lääkäriin**, jos sinulla on korkea verenpaine, sydänsairaus, verenkiertoongelmia, olet raskaana tai käytät verenkiertoon vaikuttavia tai uneliaisuutta aiheuttavia lääkkeitä. Kylmä upotus aiheuttaa todellista fysiologista stressiä sydän- ja verisuonijärjestelmälle.
-- **Älä koskaan syöksy yksin tai vammaisena.** Pidä joku kuuloetäisyydellä, pidä istunnot aluksi lyhyinä (noin 2–5 minutes) ja poistu heti, jos tunnet huimausta tai huonovointisuutta.
+- **Älä koskaan syöksy yksin tai vammaisena.** Pidä joku kuuloetäisyydellä, pidä istunnot aluksi lyhyinä (noin 2–5 minuuttia) ja poistu heti, jos tunnet huimausta tai huonovointisuutta.
 - **Ei lääketieteellinen laite.** Felizbay kylpyammeet ovat vesiastioita. Niitä ei myydä minkään tilan diagnosointiin, hoitoon, parantamiseen tai ehkäisyyn, eikä terveydellistä lopputulosta voida taata.
 - **Valvo astiaa.** Täytetty amme missä tahansa lämpötilassa on lasten hukkumisvaara – pidä se peitettynä ja poissa, kun sitä ei käytetä.
 

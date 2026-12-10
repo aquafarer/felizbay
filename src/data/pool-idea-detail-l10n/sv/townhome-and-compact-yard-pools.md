@@ -34,7 +34,7 @@ Att dumpa flera hundra liter mot ett delat staket är hur grannar blir fiender:
 
 - **Använd avtappningsventilen, inte en tippning.** Den slangkompatibla ventilen släpper ut vatten i ett kontrollerat flöde som du kan leda.
 - **Rikta vattnet till godkända punkter** — ett stormavlopp, en rensning eller fördelat över dina egna trädgårdsbäddar.
-- **Stoppa kemisk behandling 48–72 hours före ett avlopp** om vattnet är på väg mot planteringsområden.
+- **Stoppa kemisk behandling 48–72 timmar före ett avlopp** om vattnet är på väg mot planteringsområden.
 - **Töm gradvis** om din trädgård dränerar långsamt; grubblande mot gemensamma väggar orsakar skador och tvister.
 
 ## 5. Regler för sekretess, buller och HOA
@@ -46,6 +46,6 @@ Att dumpa flera hundra liter mot ett delat staket är hur grannar blir fiender:
 
 ## 6. Rutinen Compact-Yard
 
-Små volymer är en fördel: snabbare fyllningar, billigare kemikalier, snabbare avlopp. En veckorytm av skumning, en surfplattakontroll och en filterpumpkörning håller vattnet fräscht på några minuter om dagen – [underhållsguiden](/guides/inflatable-pool-maintenance/) har hela rutinen, och [installationsguiden](/guides/inflatable-pool-setup/) går igenom 15–30 minute installationen med den medföljande elektriska pumpen.
+Små volymer är en fördel: snabbare fyllningar, billigare kemikalier, snabbare avlopp. En veckorytm av skumning, en surfplattakontroll och en filterpumpkörning håller vattnet fräscht på några minuter om dagen – [underhållsguiden](/guides/inflatable-pool-maintenance/) har hela rutinen, och [installationsguiden](/guides/inflatable-pool-setup/) går igenom 15–30 minuter installationen med den medföljande elektriska pumpen.
 
 Se hur lite utrymme en riktig pool behöver – bläddra i [butiken](/products/) eller svara på tre frågor i [Hitta din pool](/find-your-pool/).

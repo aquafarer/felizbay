@@ -58,11 +58,11 @@ Binlerce litre suyu boşaltmak, bahçenizi ve belediye drenaj sistemlerini koruy
 **Boşaltma süresi = toplam havuz suyu hacmi (litre) ÷ drenaj akış hızı (litre/saat)**
 
 - **Standart yerçekimi hortumu bağlantısı (15–20 L/dak):**
-  - 5,000 liter havuz ≈ **4 ila 5.5 hours**
-  - 8,000 liter havuz ≈ **6,5 ila 9 hours**
+  - 5,000 litre havuz ≈ **4 ila 5.5 saat**
+  - 8,000 litre havuz ≈ **6,5 ila 9 saat**
 - **Dalgıç yardımcı pompa yardımcısı (60–100 L/dak):**
-  - 5,000 liter havuz ≈ **1 ila 1.5 hours**
-  - 8,000 liter havuz ≈ **1,5 ila 2.5 hours**
+  - 5,000 litre havuz ≈ **1 ila 1.5 saat**
+  - 8,000 litre havuz ≈ **1,5 ila 2.5 saat**
 
 - **Drenaj güvenliği ipucu:** Toprak erozyonunu veya avlunun su basmasını önlemek için drenaj hortumlarını her zaman doğrudan temizleme kanalizasyonlarına, fırtına havzalarına veya dağıtılmış çimenlik bölgelere çalıştırın.
 
@@ -70,10 +70,10 @@ Binlerce litre suyu boşaltmak, bahçenizi ve belediye drenaj sistemlerini koruy
 
 Daha büyük havuzlar tutarlı bakım gerektirir ancak görevleri hızlı rutinlere bölmek iş yükünü hafif ve yönetilebilir tutar:
 
-- **Günlük (5 minutes):**
+- **Günlük (5 dakika):**
   - Yüzen yaprakları, böcekleri ve dış mekan kalıntılarını temizlemek için yüzey süpürücü ağ kullanın.
   - Kullanılmadığı zaman havuz kapağını kontrol edin ve sabitleyin.
-- **Parti sonrası / haftalık (15–20 minutes):**
+- **Parti sonrası / haftalık (15–20 dakika):**
   - Yumuşak bir havuz fırçası kullanarak dikey yan duvarları fırçalayın.
   - Havuz zeminindeki çökeltileri, el tipi bir su altı elektrikli süpürgesi veya sifon temizleyici kullanarak vakumlayın.
   - Maksimum akış hızını korumak için kartuş filtrelerini durulayın veya kum filtresi pompasını geri yıkayın.

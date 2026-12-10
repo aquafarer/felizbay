@@ -9,7 +9,7 @@ Podjetja za izposojo opreme za dogodke, producenti festivalov in agencije za izk
 
 [drop-stitch bazen](/guides/what-is-a-drop-stitch-inflatable-pool/) se napihne v trdo strukturo z ravnimi stenami pri nazivnem delovnem tlaku 4–6 PSI in se še vedno zloži v paket, ki je primeren za tovornjak:
 
-- **Hitro razporejanje in udarjanje.** Priložena električna črpalka z močjo 1000 W napihne trup v 5–15 minutes; popolna razporeditev, vključno s pozicioniranjem, je običajno 15–30 minutes (čas polnjenja je odvisen od velikosti bazena in oskrbe z vodo). Teardown obrne — izpustite skozi ventil z visokim pretokom, izpraznite, zložite, naložite.
+- **Hitro razporejanje in udarjanje.** Priložena električna črpalka z močjo 1000 W napihne trup v 5–15 minut; popolna razporeditev, vključno s pozicioniranjem, je običajno 15–30 minut (čas polnjenja je odvisen od velikosti bazena in oskrbe z vodo). Teardown obrne — izpustite skozi ventil z visokim pretokom, izpraznite, zložite, naložite.
 - **Učinkovito pri posodah.** Izpraznjeni bazeni se pošiljajo in skladiščijo z majhnim deležem njihove napihnjene prostornine, tako da mešani vozni park ustreza skromnemu skladišču in prostoru za tovornjake.
 - **Čist pogled.** Ravne stene, nevtralna zunanjost in brez zunanjega okvirjanja dobro fotografirajo za aktivacije blagovnih znamk in festivalska ozadja – in sprejemajo polne grafike v konfiguracijah OEM.
 

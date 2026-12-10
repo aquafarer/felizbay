@@ -19,7 +19,7 @@ Kod kratkoročnog najma, vremenski okviri između odjave u 11:00 i prijave u 15:
   - Kada održavate vodu tijekom višednevnih boravaka, opremite bazen pumpom s pješčanim filterom velikog kapaciteta (1500+ GPH) i automatskim plutajućim klorinatorom ili brominatorom.
   - Namjestite automatske mjerače vremena pumpe za vrijeme izvan špice za goste (na primjer, kasno navečer ili rano ujutro) kako biste osigurali netaknutu bistrinu vode nakon buđenja gostiju.
 
-### Promet 3–4 hour, korak po korak
+### Promet 3–4 sata, korak po korak
 
 Ponovljiva rutina između boravaka zadržava promet unutar standardnog prozora za održavanje:
 

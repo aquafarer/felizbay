@@ -29,7 +29,7 @@ Untuk senaman berdiri, pilih 1.0–1.2 m kedalaman air; kerja duduk dan percikan
 
 Peluh, pelindung matahari dan habuk luar meningkatkan beban organik dengan cepat:
 
-- **Jalankan penapisan setiap hari.** Kartrij atau pam penapis pasir pada port standard, 2–4 hours sehari — lebih lama selepas sesi berat.
+- **Jalankan penapisan setiap hari.** Kartrij atau pam penapis pasir pada port standard, 2–4 jam sehari — lebih lama selepas sesi berat.
 - **Skim sebelum setiap sesi.** Tiga puluh saat dengan jaring menghalang serpihan keluar dari zon senaman dan pam.
 - **Pastikan sanitizer konsisten.** Dispenser terapung dengan tablet larut perlahan mengekalkan tahap; kejutan selepas penggunaan berat dan segarkan isipadu kecil apabila kejelasan menurun.
 - **Tutup antara sesi** untuk mengelakkan serpihan dan panas.
@@ -46,4 +46,4 @@ Butiran penuh terdapat dalam [panduan penyelenggaraan](/guides/inflatable-pool-m
 
 ## 5. Pergerakan Musim Panas
 
-Oleh kerana persediaan mengambil masa seorang 15–30 minutes dengan pam 1000W yang disertakan ([panduan persediaan](/guides/inflatable-pool-setup/)), banyak isi rumah mengekalkan rutin yang mudah: melambung untuk musim, menjalankan sesi pagi sebelum hari semakin panas dan mengalir apabila musim pergerakan berakhir. Semak imbas [kedai](/products/) untuk tangga saiz penuh atau jawab tiga soalan dalam [Cari Kolam Anda](/find-your-pool/).
+Oleh kerana persediaan mengambil masa seorang 15–30 minit dengan pam 1000W yang disertakan ([panduan persediaan](/guides/inflatable-pool-setup/)), banyak isi rumah mengekalkan rutin yang mudah: melambung untuk musim, menjalankan sesi pagi sebelum hari semakin panas dan mengalir apabila musim pergerakan berakhir. Semak imbas [kedai](/products/) untuk tangga saiz penuh atau jawab tiga soalan dalam [Cari Kolam Anda](/find-your-pool/).

@@ -25,7 +25,7 @@ Pravilno prostorsko načrtovanje je prvi korak k brezhibni in prijetni izkušnji
 Ko gostite družinska srečanja, sta teža in količina vode bistvenega pomena:
 
 - **Smernice glede zmogljivosti:**
-  - **Majhni do srednje veliki družinski bazeni (2–3 osebe):** Imajo približno 1000 do 2,000 liters, kot nalašč za udobno igro staršev in otrok.
+  - **Majhni do srednje veliki družinski bazeni (2–3 osebe):** Imajo približno 1000 do 2,000 litrov, kot nalašč za udobno igro staršev in otrok.
   - **Prostorni družinski bazeni (4–6+ oseb ali zabave):** Imajo od 3000 do 6000+ litrov. Zahvaljujoč strukturni togosti materiala drop-stitch stranske stene ne bodo povešene, upognjene ali izbočene, tudi ko bodo napolnjene do prostornine.
 
 - **Izkušnja za več oseb:**
@@ -37,7 +37,7 @@ Pozabite na draga izkopavanja dvorišča ali zapleteno gradnjo. Preoblikovanje v
 
 1. **Počistite tla:** Temeljito pometite in preglejte območje ter odstranite morebitne ostanke ali ostre predmete.
 2. **Položite talno krpo:** Razgrnite zaščitno talno krpo in telo bazena položite nanjo.
-3. **Hitro napihovanje:** Priključite priloženo visokotlačno električno črpalko za napihovanje sten in tal. V samo 5 do 10 minutes se bazen napihne do togega, trdnega standarda.
+3. **Hitro napihovanje:** Priključite priloženo visokotlačno električno črpalko za napihovanje sten in tal. V samo 5 do 10 minut se bazen napihne do togega, trdnega standarda.
 4. **Napolnite z vodo:** Prepričajte se, da so vsi ventili za napihovanje in odtočni pokrovi dobro zaprti, nato pa začnite polniti. Nežno zgladite morebitne spodnje gube, ko se bazen polni.
 
 ## 4. Drenaža in dnevno vzdrževanje

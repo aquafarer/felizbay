@@ -34,7 +34,7 @@ Despejar centenas de litros em uma cerca compartilhada é como os vizinhos se to
 
 - **Use a válvula de drenagem, não tombe.** A válvula compatível com mangueira libera água em um fluxo controlado que você pode direcionar.
 - **Direcione a água para pontos aprovados** - um dreno pluvial, uma limpeza ou distribuída em seus próprios canteiros de jardim.
-- **Interrompa o tratamento químico 48–72 hours antes de drenar** se a água for direcionada para áreas de plantio.
+- **Interrompa o tratamento químico 48–72 horas antes de drenar** se a água for direcionada para áreas de plantio.
 - **Drene gradualmente** se o seu quintal drenar lentamente; bater contra paredes compartilhadas causa danos e disputas.
 
 ## 5. Regras de privacidade, ruído e HOA
@@ -46,6 +46,6 @@ Despejar centenas de litros em uma cerca compartilhada é como os vizinhos se to
 
 ## 6. A rotina do pátio compacto
 
-Pequenos volumes são uma vantagem: enchimentos mais rápidos, produtos químicos mais baratos, drenos mais rápidos. Um ritmo semanal de escumação, uma verificação do comprimido e um funcionamento da bomba do filtro mantêm a água fresca em minutos por dia — o [guia de manutenção](/guides/inflatable-pool-maintenance/) tem a rotina completa, e o [guia de configuração](/guides/inflatable-pool-setup/) percorre a instalação 15–30 minute com a bomba elétrica incluída.
+Pequenos volumes são uma vantagem: enchimentos mais rápidos, produtos químicos mais baratos, drenos mais rápidos. Um ritmo semanal de escumação, uma verificação do comprimido e um funcionamento da bomba do filtro mantêm a água fresca em minutos por dia — o [guia de manutenção](/guides/inflatable-pool-maintenance/) tem a rotina completa, e o [guia de configuração](/guides/inflatable-pool-setup/) percorre a instalação 15–30 minutos com a bomba elétrica incluída.
 
 Veja quão pouco espaço uma piscina real precisa: navegue na [loja](/products/) ou responda três perguntas em [Encontre sua piscina](/find-your-pool/).

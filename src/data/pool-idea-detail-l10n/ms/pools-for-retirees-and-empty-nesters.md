@@ -52,4 +52,4 @@ Tiada jaminan baldi diperlukan:
 
 ## 6. Jadikan Taman sebagai Retret
 
-Persediaan ialah kerja seorang, 15–30 minute dengan pam elektrik yang disertakan ([panduan persediaan](/guides/inflatable-pool-setup/)) — tiup untuk musim ini, rendam setiap hari, kemudian lipat untuk musim sejuk. Semak imbas [kedai](/products/) untuk saiz di atas atau biarkan [Cari Kolam Anda](/find-your-pool/) menyempitkan julat dalam tiga soalan.
+Persediaan ialah kerja seorang, 15–30 minit dengan pam elektrik yang disertakan ([panduan persediaan](/guides/inflatable-pool-setup/)) — tiup untuk musim ini, rendam setiap hari, kemudian lipat untuk musim sejuk. Semak imbas [kedai](/products/) untuk saiz di atas atau biarkan [Cari Kolam Anda](/find-your-pool/) menyempitkan julat dalam tiga soalan.

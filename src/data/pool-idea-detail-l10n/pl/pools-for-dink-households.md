@@ -38,7 +38,7 @@ Nasz [przewodnik konserwacji](/guides/inflatable-pool-maintenance/) opisuje peł
 
 ## 4. Konfiguracja, podróżowanie i przechowywanie
 
-- **Konfiguracja:** dołączona pompa elektryczna o mocy 1000 W nadmuchuje sztywny kadłub w ciągu 5–15 minutes; ustawienie i konfiguracja wynosi zazwyczaj 15–30 minutes, a napełnianie trwa dłużej w zależności od wielkości basenu i zaopatrzenia w wodę. Zobacz [przewodnik konfiguracji](/guides/inflatable-pool-setup/).
+- **Konfiguracja:** dołączona pompa elektryczna o mocy 1000 W nadmuchuje sztywny kadłub w ciągu 5–15 minut; ustawienie i konfiguracja wynosi zazwyczaj 15–30 minut, a napełnianie trwa dłużej w zależności od wielkości basenu i zaopatrzenia w wodę. Zobacz [przewodnik konfiguracji](/guides/inflatable-pool-setup/).
 - **Rytmat weekendowy:** nadmuchaj raz na sezon i zakrywaj między namoczeniami, lub nadmuchaj w razie potrzeby w przypadku naprawdę okazjonalnych rytuałów.
 - **Podróż i poza sezonem:** opróżnij, złóż i zapakuj do torby do przechowywania — po spakowaniu mieści się na półce w garażu lub dużej szafie, a patio znów będzie w pełni Twoje.
 

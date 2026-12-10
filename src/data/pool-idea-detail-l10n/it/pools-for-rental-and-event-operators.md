@@ -9,7 +9,7 @@ Le società di noleggio di attrezzature per eventi, i produttori di festival e l
 
 Una [drop-stitch piscina](/guides/what-is-a-drop-stitch-inflatable-pool/) si gonfia fino a formare una struttura dura e dalle pareti diritte alla sua pressione operativa nominale di 4–6 PSI e si piega comunque in un pacchetto adatto ai camion:
 
-- **Dispiegamento e attacco rapidi.** La pompa elettrica da 1000 W inclusa gonfia lo scafo in 5-15 minutes; l'implementazione completa, compreso il posizionamento, è in genere di 15–30 minutes (il tempo di riempimento dipende dalle dimensioni della piscina e dalla fornitura d'acqua). Lo smontaggio lo inverte: scarica attraverso la valvola ad alto flusso, sgonfia, piega, carica.
+- **Dispiegamento e attacco rapidi.** La pompa elettrica da 1000 W inclusa gonfia lo scafo in 5-15 minuti; l'implementazione completa, compreso il posizionamento, è in genere di 15–30 minuti (il tempo di riempimento dipende dalle dimensioni della piscina e dalla fornitura d'acqua). Lo smontaggio lo inverte: scarica attraverso la valvola ad alto flusso, sgonfia, piega, carica.
 - **Efficienza in termini di contenitori.** Le piscine sgonfie vengono spedite e immagazzinate in una piccola frazione del volume gonfiato, quindi una flotta mista si adatta a magazzini e camion con spazio modesto.
 - **Visione pulita.** Pareti diritte, esterni neutri e fotografie senza cornici esterne, ideali per attivazioni di brand e fondali di festival, accettano grafica a tutto tondo in OEM configurazioni.
 

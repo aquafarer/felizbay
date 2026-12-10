@@ -40,7 +40,7 @@ Air sangatlah deras, dan menghitung berat total sangat penting untuk keselamatan
 **Persamaan berat:** 1 liter air = 1 kilogram (1 galon ≈ 8,34 pon)
 
 - **Contoh perhitungan:**
-  - Kolam kompak yang menampung 1,500 liters (396 galon) air memiliki berat **1,500 kg (3.300 pon)** di dalam air saja — ditambah berat kolam dan penghuninya.
+  - Kolam kompak yang menampung 1,500 liter (396 galon) air memiliki berat **1,500 kg (3.300 pon)** di dalam air saja — ditambah berat kolam dan penghuninya.
   - Ini mendistribusikan beban sekitar 400 hingga 700 kg/m² (80 hingga 140 lbs/ft²).
 
 > **Peringatan berat & lokasi yang kritis:** Jangan pernah berasumsi bahwa balkon yang ditinggikan, teras di lantai atas, atau dek kayu perumahan standar dapat menopang beban kolam yang terisi. Balkon hunian standar biasanya dibangun untuk lalu lintas pejalan kaki dasar dan furnitur luar ruangan ringan (beban desain sekitar 1,5 hingga 2,5 kN/m²). Mengisi kolam di balkon atau dek yang tidak diberi peringkat berisiko mengalami kegagalan struktural. Selalu letakkan kolam Anda di atas tanah padat atau pelat beton, atau konsultasikan dengan insinyur struktur yang berkualifikasi sebelum meletakkannya di permukaan yang tinggi.

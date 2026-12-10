@@ -52,4 +52,4 @@ Nenhum resgate de balde é necessário:
 
 ## 6. Faça do jardim um retiro
 
-A configuração é um trabalho individual, de 15 a 30 minute com a bomba elétrica incluída ([guia de configuração](/guides/inflatable-pool-setup/)) - inflar para a estação, mergulhar diariamente e depois dobrar para o inverno. Procure na [loja](/products/) os tamanhos acima ou deixe que [Find Your Pool](/find-your-pool/) restrinja a variedade em três perguntas.
+A configuração é um trabalho individual, de 15 a 30 minutos com a bomba elétrica incluída ([guia de configuração](/guides/inflatable-pool-setup/)) - inflar para a estação, mergulhar diariamente e depois dobrar para o inverno. Procure na [loja](/products/) os tamanhos acima ou deixe que [Find Your Pool](/find-your-pool/) restrinja a variedade em três perguntas.

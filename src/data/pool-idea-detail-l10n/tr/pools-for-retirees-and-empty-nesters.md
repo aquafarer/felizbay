@@ -52,4 +52,4 @@ Hiçbir zaman kova boşaltmaya gerek yoktur:
 
 ## 6. Bahçeyi İnzivaya Dönüştürün
 
-Kurulum, birlikte verilen elektrikli pompayla ([kurulum kılavuzu](/guides/inflatable-pool-setup/)) 15–30 minute kişilik, tek kişilik bir iştir; sezon için şişirin, her gün ıslatın ve ardından kış için katlayın. Yukarıdaki boyutlar için [mağazaya](/products/) göz atın veya [Havuzunuzu Bulun](/find-your-pool/)'un üç soruyla aralığı daraltmasına izin verin.
+Kurulum, birlikte verilen elektrikli pompayla ([kurulum kılavuzu](/guides/inflatable-pool-setup/)) 15–30 dakika kişilik, tek kişilik bir iştir; sezon için şişirin, her gün ıslatın ve ardından kış için katlayın. Yukarıdaki boyutlar için [mağazaya](/products/) göz atın veya [Havuzunuzu Bulun](/find-your-pool/)'un üç soruyla aralığı daraltmasına izin verin.

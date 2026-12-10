@@ -29,7 +29,7 @@ Seisomaharjoittelussa suosi 1,0–1.2 m veden syvyyttä; istuma- ja roisketyö o
 
 Hiki, aurinkovoide ja ulkopöly lisäävät orgaanista kuormitusta nopeasti:
 
-- **Suodata päivittäin.** Patruuna- tai hiekkasuodatinpumppu vakioporteissa, 2–4 hours päivässä – pidempään raskaan käytön jälkeen.
+- **Suodata päivittäin.** Patruuna- tai hiekkasuodatinpumppu vakioporteissa, 2–4 tuntia päivässä – pidempään raskaan käytön jälkeen.
 - **Kuvaa ennen jokaista harjoitusta.** Kolmekymmentä sekuntia verkon kanssa pitää roskat poissa harjoitusalueelta ja pumpusta.
 - **Pidä desinfiointiaine johdonmukaisena.** Kelluva annostelija, jossa on hitaasti liukenevia tabletteja, ylläpitää tasoa; iskee raskaan käytön jälkeen ja päivitä pieniä määriä, kun kirkkaus laskee.
 - **Peitä käyttökertojen välillä** pitääksesi roskat ja lämmön poissa.
@@ -46,4 +46,4 @@ Täydelliset tiedot ovat [huoltooppaassa](/guides/inflatable-pool-maintenance/).
 
 ## 5. Liikkeen kesä
 
-Koska asennukseen kuluu yksi henkilö 15–30 minutes mukana tulevalla 1000 W pumpulla ([asennusopas](/guides/inflatable-pool-setup/)), monet kotitaloudet noudattavat yksinkertaista rutiinia: täytä se kauden mukaan, suorita aamuharjoituksia ennen kuin päivä lämpenee ja tyhjennä, kun liikekausi päättyy. Selaa [kaupasta](/products/) täysikokoiset tikkaat tai vastaa kolmeen kysymykseen kohdassa [Find Your Pool](/find-your-pool/).
+Koska asennukseen kuluu yksi henkilö 15–30 minuuttia mukana tulevalla 1000 W pumpulla ([asennusopas](/guides/inflatable-pool-setup/)), monet kotitaloudet noudattavat yksinkertaista rutiinia: täytä se kauden mukaan, suorita aamuharjoituksia ennen kuin päivä lämpenee ja tyhjennä, kun liikekausi päättyy. Selaa [kaupasta](/products/) täysikokoiset tikkaat tai vastaa kolmeen kysymykseen kohdassa [Find Your Pool](/find-your-pool/).

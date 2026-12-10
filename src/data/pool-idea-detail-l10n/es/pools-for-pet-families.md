@@ -44,6 +44,6 @@ El pelo de las mascotas es la verdadera historia del mantenimiento:
 
 ## 5. Extendiendo la temporada
 
-Debido a que la piscina se infla en 5–15 minutes con la bomba eléctrica incluida y se drena a través de una válvula compatible con manguera de jardín, muchos dueños de mascotas siguen un ritmo simple: inflan durante los meses calurosos, desnatan y rellenan semanalmente, luego escurren, secan y guardan una vez que cambia el clima. La [guía de configuración](/guides/inflatable-pool-setup/) y la [guía de mantenimiento](/guides/inflatable-pool-maintenance/) cubren la mecánica.
+Debido a que la piscina se infla en 5–15 minutos con la bomba eléctrica incluida y se drena a través de una válvula compatible con manguera de jardín, muchos dueños de mascotas siguen un ritmo simple: inflan durante los meses calurosos, desnatan y rellenan semanalmente, luego escurren, secan y guardan una vez que cambia el clima. La [guía de configuración](/guides/inflatable-pool-setup/) y la [guía de mantenimiento](/guides/inflatable-pool-maintenance/) cubren la mecánica.
 
 Ofrezca a su perro una actualización de verano: explore la [tienda](/products/) o use [Encuentre su piscina](/find-your-pool/) para limitar el rango.

@@ -60,7 +60,7 @@ Az áztató medencék általában költséghatékonyabbak és kevesebb karbantar
 A saját medencéjének kristálytisztán tartása minimális időt vesz igénybe, ha követi a rutint:
 
 1. **Használat után azonnal takarja le:** Mindig rögzítse a felszerelt hővisszaverő fedelet közvetlenül az áztatás után, hogy rögzítse a hőmérsékletet, csökkentse a párolgást, és távol tartsa a szél által szállított port vagy leveleket.
-2. **Szűrés időzítőn:** A víz tisztaságának megőrzése érdekében állítsa be a patronos szűrőszivattyút napi 2–4 hours időzítőre, háztartásának megfelelő időpontokban.
+2. **Szűrés időzítőn:** A víz tisztaságának megőrzése érdekében állítsa be a patronos szűrőszivattyút napi 2–4 óra időzítőre, háztartásának megfelelő időpontokban.
 3. **Kíméletes fertőtlenítés:** Használjon lebegő tabletta-adagolót enyhe klór- vagy bróm-fürdőtablettákkal, hogy a víz tiszta maradjon minimális vegyi szaggal.
 
 Vigyen luxust, nyugalmat és minimalista eleganciát kertjében egy Felizbay kültéri úszómedencével – a személyes otthoni pihenéssel egész nyáron.

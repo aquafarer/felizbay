@@ -44,6 +44,6 @@ Pêlos de animais de estimação são a verdadeira história de manutenção:
 
 ## 5. Estendendo a temporada
 
-Como a piscina infla em 5–15 minutes com a bomba elétrica incluída e drena através de uma válvula compatível com mangueira de jardim, muitos donos de animais seguem um ritmo simples: inflar para os meses quentes, desnatar e reabastecer semanalmente, depois drenar, secar e guardar quando o tempo mudar. O [guia de configuração](/guides/inflatable-pool-setup/) e o [guia de manutenção](/guides/inflatable-pool-maintenance/) abordam a mecânica.
+Como a piscina infla em 5–15 minutos com a bomba elétrica incluída e drena através de uma válvula compatível com mangueira de jardim, muitos donos de animais seguem um ritmo simples: inflar para os meses quentes, desnatar e reabastecer semanalmente, depois drenar, secar e guardar quando o tempo mudar. O [guia de configuração](/guides/inflatable-pool-setup/) e o [guia de manutenção](/guides/inflatable-pool-maintenance/) abordam a mecânica.
 
 Dê ao seu cachorro um upgrade de verão: procure na [loja](/products/) ou use [Encontre sua piscina](/find-your-pool/) para restringir a variedade.

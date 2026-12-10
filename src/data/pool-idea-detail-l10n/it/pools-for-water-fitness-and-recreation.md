@@ -29,7 +29,7 @@ Per gli esercizi in piedi, preferisci 1,0–1.2 m profondità dell'acqua; il lav
 
 Sudore, creme solari e polvere esterna aumentano rapidamente il carico organico:
 
-- **Esegui la filtrazione ogni giorno.** Una pompa con filtro a cartuccia o a sabbia sulle porte standard, 2-4 hours al giorno, più a lungo dopo sessioni intense.
+- **Esegui la filtrazione ogni giorno.** Una pompa con filtro a cartuccia o a sabbia sulle porte standard, 2-4 ore al giorno, più a lungo dopo sessioni intense.
 - **Scremare prima di ogni sessione.** Trenta secondi con una rete tengono i detriti lontani dalla zona di allenamento e dalla pompa.
 - **Mantieni la consistenza del disinfettante.** Un dispenser galleggiante con compresse a dissoluzione lenta mantiene i livelli; shock dopo un uso intenso e rinfresca piccoli volumi quando la chiarezza diminuisce.
 - **Coprire tra una sessione e l'altra** per tenere lontani detriti e calore.
@@ -46,4 +46,4 @@ I dettagli completi sono nella [guida alla manutenzione](/guides/inflatable-pool
 
 ## 5. Un'estate di movimento
 
-Poiché la configurazione richiede una persona 15-30 minutes con la pompa da 1000 W inclusa ([guida alla configurazione](/guides/inflatable-pool-setup/)), molte famiglie mantengono una routine semplice: gonfiare per la stagione, eseguire sessioni mattutine prima che la giornata si scaldi e scaricare quando finisce la stagione di movimento. Sfoglia il [negozio](/products/) per la scala a grandezza naturale o rispondi a tre domande in [Trova la tua piscina](/find-your-pool/).
+Poiché la configurazione richiede una persona 15-30 minuti con la pompa da 1000 W inclusa ([guida alla configurazione](/guides/inflatable-pool-setup/)), molte famiglie mantengono una routine semplice: gonfiare per la stagione, eseguire sessioni mattutine prima che la giornata si scaldi e scaricare quando finisce la stagione di movimento. Sfoglia il [negozio](/products/) per la scala a grandezza naturale o rispondi a tre domande in [Trova la tua piscina](/find-your-pool/).

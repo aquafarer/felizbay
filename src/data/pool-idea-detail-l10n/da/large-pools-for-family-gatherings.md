@@ -58,11 +58,11 @@ At dræne tusindvis af liter vand kræver planlægning for at beskytte din have 
 **Dræningstid = samlet poolvandvolumen (liter) ÷ dræningsflowhastighed (liter/time)**
 
 - **Standard gravitationsslangetilslutning (15–20 L/min):**
-  - 5,000 liter pulje ≈ **4 til 5.5 hours**
-  - 8,000 liter pulje ≈ **6,5 til 9 hours**
+  - 5,000 liter pulje ≈ **4 til 5.5 timer**
+  - 8,000 liter pulje ≈ **6,5 til 9 timer**
 - **Dykbar pumpehjælper (60–100 L/min):**
-  - 5,000 liter pulje ≈ **1 til 1.5 hours**
-  - 8,000 liter pulje ≈ **1,5 til 2.5 hours**
+  - 5,000 liter pulje ≈ **1 til 1.5 time**
+  - 8,000 liter pulje ≈ **1,5 til 2.5 timer**
 
 - **Sikkerhedstip til dræning:** Kør altid afløbsslanger direkte ind i renseafløb, stormbassiner eller fordelte plænezoner for at forhindre jorderosion eller oversvømmelser i haven.
 
@@ -70,10 +70,10 @@ At dræne tusindvis af liter vand kræver planlægning for at beskytte din have 
 
 Større pools kræver ensartet vedligeholdelse, men opdeling af opgaver i hurtige rutiner holder arbejdsbyrden let og overskuelig:
 
-- **Dagligt (5 minutes):**
+- **Dagligt (5 minutter):**
   - Brug et overfladeskummernet til at fjerne flydende blade, insekter og udendørs affald.
   - Kontroller og fastgør poolafdækningen, når den ikke er i brug.
-- **Efterfest/ugentlig (15–20 minutes):**
+- **Efterfest/ugentlig (15–20 minutter):**
   - Børst lodrette sidevægge ned med en blød poolbørste.
   - Støvsug poolgulvet med en håndholdt undervandsstøvsuger eller sifonrenser.
   - Skyl patronfiltre eller tilbageskyl sandfilterpumpen for at opretholde maksimal strømningshastighed.

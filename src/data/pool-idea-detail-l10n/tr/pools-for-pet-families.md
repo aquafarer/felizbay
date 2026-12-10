@@ -44,6 +44,6 @@ Evcil hayvan kılı gerçek bakım hikayesidir:
 
 ## 5. Sezonu Uzatmak
 
-Havuz, birlikte verilen elektrikli pompayla 5–15 minutes oranında şiştiğinden ve bahçe hortumu uyumlu bir valf aracılığıyla tahliye edildiğinden, birçok evcil hayvan sahibi basit bir ritim uygular: sıcak aylar için şişirin, haftada bir yağını alın ve tamamlayın, ardından havalar döndüğünde boşaltın, kurutun ve depoya kaldırın. [Kurulum kılavuzu](/guides/inflatable-pool-setup/) ve [bakım kılavuzu](/guides/inflatable-pool-maintenance/) mekaniği kapsar.
+Havuz, birlikte verilen elektrikli pompayla 5–15 dakika oranında şiştiğinden ve bahçe hortumu uyumlu bir valf aracılığıyla tahliye edildiğinden, birçok evcil hayvan sahibi basit bir ritim uygular: sıcak aylar için şişirin, haftada bir yağını alın ve tamamlayın, ardından havalar döndüğünde boşaltın, kurutun ve depoya kaldırın. [Kurulum kılavuzu](/guides/inflatable-pool-setup/) ve [bakım kılavuzu](/guides/inflatable-pool-maintenance/) mekaniği kapsar.
 
 Köpeğinize bir yaz yükseltmesi verin; [mağazaya](/products/) göz atın veya ürün yelpazesini daraltmak için [Havuzunuzu Bulun](/find-your-pool/)'u kullanın.

@@ -58,11 +58,11 @@ Norint nusausinti tūkstančius litrų vandens, reikia planuoti apsaugoti savo k
 **Nutekėjimo laikas = bendras baseino vandens tūris (litrais) ÷ drenažo debitas (litrais/val.)**
 
 - **Standartinė gravitacinės žarnos jungtis (15–20 L/min):**
-  - 5,000 liter baseinas ≈ **4 iki 5.5 hours**
-  - 8,000 liter baseinas ≈ **6,5–9 hours**
+  - 5,000 litrai baseinas ≈ **4 iki 5.5 valandos**
+  - 8,000 litrai baseinas ≈ **6,5–9 valandos**
 - ** Povandeninio komunalinio siurblio pagalbinis įrankis (60–100 L/min):**
-  - 5,000 liter baseinas ≈ **1 iki 1.5 hours**
-  - 8,000 liter baseinas ≈ **1,5–2.5 hours**
+  - 5,000 litrai baseinas ≈ **1 iki 1.5 valanda**
+  - 8,000 litrai baseinas ≈ **1,5–2.5 valanda**
 
 - **Saugos patarimas dėl drenažo:** Visada nuleiskite drenažo žarnas tiesiai į valymo kanalizaciją, lietaus baseinus arba paskirstytas vejos zonas, kad išvengtumėte dirvožemio erozijos ar kiemo potvynių.
 

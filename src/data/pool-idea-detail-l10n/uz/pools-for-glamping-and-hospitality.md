@@ -49,7 +49,7 @@ Ekokurortlar uchun drop-stitch basseynlarining eng katta afzalliklaridan biri ul
 Hovuzlarni mavsumiy yog'och maydonchalarga, siqilgan shag'al yostiqlarga yoki vaqtinchalik zamin plitalariga himoyalangan landshaftlarga zarar yetkazmasdan yoki er konturlarini o'zgartirmasdan o'rnating.
 
 - **Tezkor joylashtirish va mavsumdan tashqari saqlash:**
-  - **Sozlash:** Yuqori bosimli tijorat elektr nasoslari yordamida 10 minutes dan pastroqda puflang.
+  - **Sozlash:** Yuqori bosimli tijorat elektr nasoslari yordamida 10 daqiqa dan pastroqda puflang.
   - **Qishlash:** Ishlash mavsumining oxirida, qattiq qish oylarida uskunani himoya qilish uchun hovuzni to'liq to'kib tashlang, havosini o'chiring va ixcham saqlash sumkasiga soling.
 
 ## 5. Tijorat muvofiqligi, mahalliy qoidalar va xavfsizlik

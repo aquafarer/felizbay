@@ -58,11 +58,11 @@ Odvajanje na tisoče litrov vode zahteva načrtovanje za zaščito vašega dvori
 **Čas izpusta = skupna prostornina vode v bazenu (litri) ÷ pretok izpusta (litri/uro)**
 
 - **Standardni priključek gravitacijske cevi (15–20 L/min):**
-  - 5,000 liter bazen ≈ **4 do 5.5 hours**
-  - 8,000 liter bazen ≈ **6,5 do 9 hours**
+  - 5,000 litrov bazen ≈ **4 do 5.5 ur**
+  - 8,000 litrov bazen ≈ **6,5 do 9 ur**
 - **Pomočnik s potopno črpalko (60–100 L/min):**
-  - 5,000 liter bazen ≈ **1 do 1.5 hours**
-  - 8,000 liter bazen ≈ **1,5 do 2.5 hours**
+  - 5,000 litrov bazen ≈ **1 do 1.5 ura**
+  - 8,000 litrov bazen ≈ **1,5 do 2.5 uri**
 
 - **Varnostni nasvet za drenažo:** Drenažne cevi vedno napeljite neposredno v čistilne odtoke, nevihtne bazene ali razdeljena območja trate, da preprečite erozijo tal ali poplavljanje dvorišča.
 
@@ -70,10 +70,10 @@ Odvajanje na tisoče litrov vode zahteva načrtovanje za zaščito vašega dvori
 
 Večja združenja zahtevajo dosledno vzdrževanje, vendar delitev nalog v hitre rutine ohranja delovno obremenitev majhno in obvladljivo:
 
-- **Dnevno (5 minutes):**
+- **Dnevno (5 minut):**
   - Za odstranjevanje plavajočega listja, žuželk in zunanjih odpadkov uporabite površinsko mrežo.
   - Preverite in zavarujte pokrov bazena, ko ni v uporabi.
-- **Po zabavi/tedensko (15–20 minutes):**
+- **Po zabavi/tedensko (15–20 minut):**
   - Počistite navpične stranske stene z mehko krtačo za bazen.
   - Z ročnim podvodnim sesalnikom ali sifonskim čistilnikom posesajte usedlino na dnu bazena.
   - Izperite kartušne filtre ali povratno sperite črpalko s peščenim filtrom, da ohranite največji pretok.

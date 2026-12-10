@@ -44,6 +44,6 @@ Lemmikkien karvat ovat todellinen huoltotarina:
 
 ## 5. Kauden pidentäminen
 
-Koska allas täyttyy 5–15 minutes mukana toimitetulla sähköpumpulla ja tyhjentää puutarhaletkua tukevan venttiilin kautta, monet lemmikkieläinten omistajat noudattavat yksinkertaista rytmiä: täytä kuumina kuukausina, kuorii ja lisää viikoittain, sitten tyhjennä, kuivaa ja taita varastoon sään muuttuessa. [Asennusopas](/guides/inflatable-pool-setup/) ja [huoltoopas](/guides/inflatable-pool-maintenance/) kattavat mekaniikka.
+Koska allas täyttyy 5–15 minuuttia mukana toimitetulla sähköpumpulla ja tyhjentää puutarhaletkua tukevan venttiilin kautta, monet lemmikkieläinten omistajat noudattavat yksinkertaista rytmiä: täytä kuumina kuukausina, kuorii ja lisää viikoittain, sitten tyhjennä, kuivaa ja taita varastoon sään muuttuessa. [Asennusopas](/guides/inflatable-pool-setup/) ja [huoltoopas](/guides/inflatable-pool-maintenance/) kattavat mekaniikka.
 
 Anna koirallesi kesäpäivitys – selaa [kauppaa](/products/) tai kavenna valikoimaa käyttämällä [Find Your Pool](/find-your-pool/) -toimintoa.

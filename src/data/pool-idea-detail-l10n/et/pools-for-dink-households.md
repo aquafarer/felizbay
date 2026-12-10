@@ -38,7 +38,7 @@ Meie [hooldusjuhend](/guides/inflatable-pool-maintenance/) hõlmab kogu rutiini.
 
 ## 4. Seadistamine, reisimine ja salvestusruum
 
-- **Seadistus:** kaasasolev 1000 W elektripump pumpab jäiga kere täis 5–15 minutes; positsioneerimine ja seadistamine on tavaliselt 15–30 minutes ning täitmine võtab sõltuvalt basseini suurusest ja veevarustusest kauem aega. Vaadake [häälestusjuhendit](/guides/inflatable-pool-setup/).
+- **Seadistus:** kaasasolev 1000 W elektripump pumpab jäiga kere täis 5–15 minutit; positsioneerimine ja seadistamine on tavaliselt 15–30 minutit ning täitmine võtab sõltuvalt basseini suurusest ja veevarustusest kauem aega. Vaadake [häälestusjuhendit](/guides/inflatable-pool-setup/).
 - **Nädalavahetuse rütm:** täitke üks kord hooaja jooksul ja hoidke leotamise vahel kaetult või täitke vajaduse korral tõeliselt juhusliku rituaali jaoks.
 - **Reisimine ja väljaspool hooaega:** tühjendage, voltige kokku ja pakkige hoiukotti – pakitud jalajälg mahub garaažiriiulile või suurde kappi ja terrass on taas täielikult teie päralt.
 

@@ -19,7 +19,7 @@ Vid korttidsuthyrning är omsättningsperioderna mellan utcheckning kl. 11.00 oc
   - När du underhåller vatten under flerdagars vistelser, utrusta poolen med en sandfilterpump med hög kapacitet (1 500+ GPH) och en automatisk flytande kloreringsapparat eller brominator.
   - Schemalägg automatiska pumptimer för att köras under lågtrafik (till exempel sent på natten eller tidigt på morgonen) för att säkerställa orörd vattenklarhet när gästen vaknar.
 
-### Omsättningen på 3–4 hour steg för steg
+### Omsättningen på 3–4 timmar steg för steg
 
 En repeterbar rutin mellan vistelser håller omsättningen inom ett standardhushållsfönster:
 

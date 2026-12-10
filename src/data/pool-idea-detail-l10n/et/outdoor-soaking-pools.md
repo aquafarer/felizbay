@@ -60,7 +60,7 @@ Leotusbasseinid on üldiselt kulutõhusamad ja vähem hooldust vajavad kui tradi
 Privaatse basseini kristallselge hoidmine nõuab rutiini järgimisel minimaalset aega:
 
 1. **Katke kohe pärast kasutamist:** Kinnitage alati paigaldatud termopeegeldav kate kohe pärast leotamist, et temperatuur fikseerida, aurustumist vähendada ja tuuletolmu või lehti eemal hoida.
-2. **Filtreerimine taimeriga:** Seadistage vee läbipaistvuse säilitamiseks oma kassettfiltripump taimeriga 2 kuni 4 hours päevas teie leibkonnale sobival ajal.
+2. **Filtreerimine taimeriga:** Seadistage vee läbipaistvuse säilitamiseks oma kassettfiltripump taimeriga 2 kuni 4 tundi päevas teie leibkonnale sobival ajal.
 3. **Õrn desinfitseerimine:** kasutage vedela kloori või broomi spaatablettidega ujuvat tableti dosaatorit, et hoida vesi puhtana ja minimaalse keemilise lõhnaga.
 
 Tooge oma tagahoovi luksust, rahulikkust ja minimalistlikku elegantsi Felizbay välibasseiniga – teie isiklikuks puhkuseks kogu suve jooksul.

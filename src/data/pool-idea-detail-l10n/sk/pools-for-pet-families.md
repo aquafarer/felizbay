@@ -44,6 +44,6 @@ Chlpy domácich zvierat sú skutočným príbehom údržby:
 
 ## 5. Predĺženie sezóny
 
-Pretože sa bazén nafúkne za 5 – 15 minutes pomocou priloženej elektrickej pumpy a vypustí sa cez ventil kompatibilný so záhradnou hadicou, mnohí majitelia domácich zvierat používajú jednoduchý rytmus: nafúknite sa v horúcich mesiacoch, odčerpajte a doplňte týždenne, potom vypustite, vysušte a zložte do skladu, keď sa počasie zmení. Mechaniku pokrývajú [sprievodca nastavením](/guides/inflatable-pool-setup/) a [sprievodca údržbou](/guides/inflatable-pool-maintenance/).
+Pretože sa bazén nafúkne za 5 – 15 minút pomocou priloženej elektrickej pumpy a vypustí sa cez ventil kompatibilný so záhradnou hadicou, mnohí majitelia domácich zvierat používajú jednoduchý rytmus: nafúknite sa v horúcich mesiacoch, odčerpajte a doplňte týždenne, potom vypustite, vysušte a zložte do skladu, keď sa počasie zmení. Mechaniku pokrývajú [sprievodca nastavením](/guides/inflatable-pool-setup/) a [sprievodca údržbou](/guides/inflatable-pool-maintenance/).
 
 Doprajte svojmu psovi letnú inováciu – prezrite si [obchod](/products/) alebo použite [Find Your Pool](/find-your-pool/) na zúženie sortimentu.

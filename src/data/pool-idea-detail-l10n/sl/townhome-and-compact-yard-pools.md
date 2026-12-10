@@ -9,10 +9,10 @@ Lastnikom mestnih hiš in mestnim prebivalcem je rečeno, da želijo "kompaktne 
 
 Dve meritvi odločata o vsem:
 
-- **Outer footprint plus buffer.** Plan the pool's outer dimensions plus a 0.5–0.8 m access buffer on all sides for walking, valve access, pump operation, and skimming. Bazen Ø 3 m želi približno območje 4 × 4 m; bazen Ø 2 m ustreza kotu 3 × 3 m.
+- **Zunanji odtis plus blažilnik.** Načrtujte zunanje mere bazena in 0,5–0.8 m blažilnik dostopa na vseh straneh za hojo, dostop do ventila, delovanje črpalke in posnemanje. Bazen Ø 3 m želi približno območje 4 × 4 m; bazen Ø 2 m ustreza kotu 3 × 3 m.
 - **Ravna površina.** Podlaga mora biti ravna – tlakovana, betonska ali ravna, pokošena trata. Neravni tlakovci in pobočja obremenjujejo stene in ustvarjajo nevarnost spotika ob robu.
 
-If the measured space is tighter than the buffer allows, step down a size: the [space planning guide](/guides/how-much-space-do-you-need-for-an-inflatable-pool/) covers the arithmetic, and [patio placement](/guides/placing-an-inflatable-pool-on-a-patio/) covers hard-surface setup in detail.
+Če je izmerjeni prostor manjši, kot dovoljuje medpomnilnik, zmanjšajte velikost: [vodnik za načrtovanje prostora](/guides/how-much-space-do-you-need-for-an-inflatable-pool/) pokriva aritmetiko, [postavitev terase](/guides/placing-an-inflatable-pool-on-a-patio/) pa podrobno pokriva postavitev trde površine.
 
 ## 2. Velikosti, ki se dejansko prilegajo
 
@@ -26,7 +26,7 @@ If the measured space is tighter than the buffer allows, step down a size: the [
 
 > **Kritično:** voda tehta približno 1 tono na kubični meter. Kompakten bazen lahko zlahka doda 1,5–4 t obremenitve.
 
-Standardni stanovanjski balkoni, strešne terase in viseči krovi so zasnovani za ljudi in pohištvo – ne za koncentrirane vodne obremenitve. **Never place a filled pool on an elevated structure without written sign-off from a licensed structural engineer** who has reviewed the actual load rating. Pritlične terase in dvorišča so varna privzeta vrednost; pri njih zaščitna talna tkanina pod trupom varuje dno pred peskom s terase.
+Standardni stanovanjski balkoni, strešne terase in viseči krovi so zasnovani za ljudi in pohištvo – ne za koncentrirane vodne obremenitve. **Nikoli ne postavljajte napolnjenega bazena na dvignjeno konstrukcijo brez pisne potrditve pooblaščenega gradbenega inženirja**, ki je pregledal dejansko stopnjo obremenitve. Pritlične terase in dvorišča so varna privzeta vrednost; pri njih zaščitna talna tkanina pod trupom varuje dno pred peskom s terase.
 
 ## 4. Nadzorovana drenaža v bližnjih prostorih
 
@@ -34,7 +34,7 @@ Odlaganje več sto litrov proti skupni ograji je način, kako sosedje postanejo 
 
 - **Uporabite odtočni ventil, ne prevrnitveni ventil.** Ventil, združljiv s cevjo, izpušča vodo v kontroliranem toku, ki ga lahko usmerite.
 - **Usmerite vodo na odobrene točke** — meteorni odtok, čistilno napravo ali porazdelite po svojih gredicah.
-- **Prenehajte s kemično obdelavo 48–72 hours pred odtokom**, če je voda usmerjena v območja sajenja.
+- **Prenehajte s kemično obdelavo 48–72 ur pred odtokom**, če je voda usmerjena v območja sajenja.
 - **Odvajajte postopoma**, če vaše dvorišče odteka počasi; kopanje ob skupne stene povzroča škodo in spore.
 
 ## 5. Pravila o zasebnosti, hrupu in HOA
@@ -46,6 +46,6 @@ Odlaganje več sto litrov proti skupni ograji je način, kako sosedje postanejo 
 
 ## 6. Rutina kompaktnega dvorišča
 
-Majhne količine so prednost: hitrejše polnjenje, cenejše kemikalije, hitrejše praznjenje. Tedenski ritem posnemanja, preverjanje tablice in delovanje filtrirne črpalke ohranja vodo svežo v nekaj minutah na dan – [vodnik za vzdrževanje](/guides/inflatable-pool-maintenance/) vsebuje celotno rutino, [vodnik za nastavitev](/guides/inflatable-pool-setup/) pa vodi skozi 15–30 minute namestitev s priloženo električno črpalko.
+Majhne količine so prednost: hitrejše polnjenje, cenejše kemikalije, hitrejše praznjenje. Tedenski ritem posnemanja, preverjanje tablice in delovanje filtrirne črpalke ohranja vodo svežo v nekaj minutah na dan – [vodnik za vzdrževanje](/guides/inflatable-pool-maintenance/) vsebuje celotno rutino, [vodnik za nastavitev](/guides/inflatable-pool-setup/) pa vodi skozi 15–30 minut namestitev s priloženo električno črpalko.
 
 Poglejte, kako malo prostora potrebuje pravi bazen — pobrskajte po [trgovini](/products/) ali odgovorite na tri vprašanja v [Poišči svoj bazen](/find-your-pool/).

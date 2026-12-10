@@ -49,7 +49,7 @@ En av de største fordelene med drop-stitch bassenger for øko-feriesteder er de
 Installer bassenger på sesongbaserte tredekk, komprimerte grusputer eller midlertidige bakkefliser uten å skade beskyttet landskap eller endre terrengkonturene.
 
 - **Rask distribusjon og lagring utenfor sesongen:**
-  - **Oppsett:** Blås opp under 10 minutes ved hjelp av kommersielle høytrykkspumper.
+  - **Oppsett:** Blås opp under 10 minutter ved hjelp av kommersielle høytrykkspumper.
   - **Vinterisering:** På slutten av driftssesongen må du tømme bassenget fullstendig, tømme det og brette bassenget sammen i en kompakt oppbevaringspose for å beskytte utstyret i tøffe vintermåneder.
 
 ## 5. Kommersiell overholdelse, lokale forskrifter og sikkerhet

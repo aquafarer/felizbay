@@ -21,7 +21,7 @@ steps2_process:
     - title: 'Pasul 3: Primiți cotația dvs'
       description: >-
         Primiți o ofertă detaliată, inclusiv prețul unitar, timpul de livrare, termenii de plată și opțiunile de
-        expediere. De obicei, în 48 hours.
+        expediere. De obicei, în 48 ore.
       icon: tabler:currency-dollar
     - title: 'Pasul 4: Comandă și livrare'
       description: După acceptarea ofertei, aranjam producția și livrarea. Actualizări regulate pe tot parcursul procesului.
@@ -44,7 +44,7 @@ content_form:
       placeholder: de ex. 4 m x 2.5 m x 1.2 m sau diametrul 3 m
     - name: Cantitate
       type: text
-      placeholder: de ex. 50 units
+      placeholder: de ex. 50 unități
     - name: Piața țintă
       type: text
       placeholder: de ex. Europa, America de Nord, Orientul Mijlociu
@@ -69,7 +69,7 @@ content_form:
       placeholder: de ex. culori personalizate, branding/logo, ambalare, accesorii speciale
     - name: Cronologie
       type: text
-      placeholder: de ex. livrare în termen de 90 days
+      placeholder: de ex. livrare în termen de 90 zile
     - name: Cerințe suplimentare
       type: textarea
       placeholder: Descrieți aplicația dvs., specificațiile tehnice sau orice cerințe speciale
@@ -89,12 +89,12 @@ content_rfq_types:
     - title: Interogare rapidă
       description: >-
         5-6 câmpuri, 30 de secunde. Pentru contact inițial, întrebări generale sau disponibilitatea piscinei. Răspundem
-        în termen de 24 hours.
+        în termen de 24 ore.
       icon: tabler:bolt
     - title: RFQ standard
       description: >-
-        8-10 câmpuri, 2 mminute. Pentru oferte specifice pentru piscine cu selecția modelului, cantitatea și cerințele
-        de livrare. Ofertă detaliată în 48 hours.
+        8-10 câmpuri, 2 minute. Pentru oferte specifice pentru piscine cu selecția modelului, cantitatea și cerințele de
+        livrare. Ofertă detaliată în 48 ore.
       icon: tabler:file-text
     - title: RFQ proiect
       description: >-
@@ -182,7 +182,7 @@ form_standard:
       label: Cantitate estimată
       type: text
       required: true
-      placeholder: de ex., 10-20 units
+      placeholder: de ex., 10-20 unități
     - name: targetMarket
       label: Piața țintă/Regiune
       type: text
@@ -193,9 +193,9 @@ form_standard:
       type: select
       required: true
       options:
-        - În 30 days
-        - 30-60 days
-        - 60-90 days
+        - În 30 zile
+        - 30-60 zile
+        - 60-90 zile
         - Planificare în avans (90+ zile)
         - Doar cercetând
     - name: message
@@ -253,7 +253,7 @@ form_project:
       label: Interval de cantitate
       type: text
       required: true
-      placeholder: de ex., 20-50 units peste 12 mluni
+      placeholder: de ex., 20-50 unități peste 12 luni
     - name: customRequirements
       label: Nevoi de configurare personalizată
       type: textarea
@@ -278,9 +278,9 @@ form_project:
       type: select
       required: true
       options:
-        - Urgent (în limita 30 days)
-        - Standard (30-60 days)
-        - Planificat (60-90 days)
+        - Urgent (în limita 30 zile)
+        - Standard (30-60 zile)
+        - Planificat (60-90 zile)
         - Planificare viitoare (90+ zile)
     - name: message
       label: Detalii și cerințe ale proiectului
@@ -289,7 +289,7 @@ form_project:
       placeholder: Descrieți proiectul dvs. și orice cerințe specifice...
 cta:
   title: Preferiți să discutați prin e-mail?
-  subtitle: Trimiteți întrebarea dvs. direct echipei noastre la info@felizbay.com și vă vom răspunde în termen de 24 hours.
+  subtitle: Trimiteți întrebarea dvs. direct echipei noastre la info@felizbay.com și vă vom răspunde în termen de 24 ore.
   actions:
     - variant: primary
       text: Trimite-ne un e-mail direct

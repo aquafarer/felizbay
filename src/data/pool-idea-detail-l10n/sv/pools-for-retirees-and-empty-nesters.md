@@ -52,4 +52,4 @@ Ingen skopan behövs någonsin:
 
 ## 6. Gör trädgården till en reträtt
 
-Installationen är ett jobb för en person, 15–30 minute med den medföljande elektriska pumpen ([installationsguide](/guides/inflatable-pool-setup/)) – blåsa upp för säsongen, blötlägg dagligen och fäll sedan ihop för vintern. Bläddra i [butiken](/products/) för storlekarna ovan, eller låt [Hitta din pool](/find-your-pool/) begränsa sortimentet i tre frågor.
+Installationen är ett jobb för en person, 15–30 minuter med den medföljande elektriska pumpen ([installationsguide](/guides/inflatable-pool-setup/)) – blåsa upp för säsongen, blötlägg dagligen och fäll sedan ihop för vintern. Bläddra i [butiken](/products/) för storlekarna ovan, eller låt [Hitta din pool](/find-your-pool/) begränsa sortimentet i tre frågor.

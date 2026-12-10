@@ -34,7 +34,7 @@ Wyrzucenie kilkuset litrów w stronę wspólnego płotu powoduje, że sąsiedzi 
 
 - **Użyj zaworu spustowego, a nie przewrotnego.** Zawór kompatybilny z wężem uwalnia wodę w kontrolowanym przepływie, który możesz skierować.
 - **Skieruj wodę do zatwierdzonych punktów** — kanalizacji burzowej, wyczystki lub rozprowadź ją po własnych grządkach ogrodowych.
-- **Zatrzymaj oczyszczanie chemiczne 48–72 hours przed odpływem**, jeśli woda kieruje się na obszary upraw.
+- **Zatrzymaj oczyszczanie chemiczne 48–72 godzin przed odpływem**, jeśli woda kieruje się na obszary upraw.
 - **Odprowadzaj stopniowo**, jeśli podwórko odpływa powoli; stawanie pod wspólnymi ścianami powoduje szkody i spory.
 
 ## 5. Zasady dotyczące prywatności, hałasu i HOA
@@ -46,6 +46,6 @@ Wyrzucenie kilkuset litrów w stronę wspólnego płotu powoduje, że sąsiedzi 
 
 ## 6. Rutyna na placu kompaktowym
 
-Małe objętości są zaletą: szybsze napełnianie, tańsze chemikalia, szybsze opróżnianie. Cotygodniowy rytm odpieniania, sprawdzanie tabletek i praca pompy filtrującej zapewnia świeżą wodę w ciągu kilku minut dziennie — [przewodnik konserwacji](/guides/inflatable-pool-maintenance/) zawiera pełną procedurę, a [przewodnik konfiguracji](/guides/inflatable-pool-setup/) opisuje instalację 15–30 minute z dołączoną pompą elektryczną.
+Małe objętości są zaletą: szybsze napełnianie, tańsze chemikalia, szybsze opróżnianie. Cotygodniowy rytm odpieniania, sprawdzanie tabletek i praca pompy filtrującej zapewnia świeżą wodę w ciągu kilku minut dziennie — [przewodnik konserwacji](/guides/inflatable-pool-maintenance/) zawiera pełną procedurę, a [przewodnik konfiguracji](/guides/inflatable-pool-setup/) opisuje instalację 15–30 minut z dołączoną pompą elektryczną.
 
 Zobacz, jak mało miejsca potrzebuje prawdziwy basen — przejrzyj [sklep](/products/) lub odpowiedz na trzy pytania w sekcji [Znajdź swój basen](/find-your-pool/).

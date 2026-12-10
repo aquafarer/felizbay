@@ -40,7 +40,7 @@ Voda je extrémne ťažká a výpočet celkovej hmotnosti je životne dôležit�
 **Hmotnostná rovnica:** 1 liter vody = 1 kilogram (1 galón ≈ 8,34 libier)
 
 - **Príklad výpočtu:**
-  - Kompaktný bazén obsahujúci 1,500 liters (396 galónov) vody váži **1,500 kg (3 300 libier)** len vo vode – plus hmotnosť bazéna a osôb.
+  - Kompaktný bazén obsahujúci 1,500 litrov (396 galónov) vody váži **1,500 kg (3 300 libier)** len vo vode – plus hmotnosť bazéna a osôb.
   - Takto sa rozloží zaťaženie približne 400 až 700 kg/m² (80 až 140 libier/ft²).
 
 > **Upozornenie na kritickú hmotnosť a umiestnenie:** Nikdy nepredpokladajte, že vyvýšené balkóny, terasy na vyšších poschodiach alebo štandardné obytné drevené terasy znesú zaťaženie naplneného bazéna. Štandardné obytné balkóny sú zvyčajne postavené pre základnú pochôdznosť a ľahký vonkajší nábytok (konštrukčné zaťaženie okolo 1,5 až 2,5 kN/m²). Plnenie bazéna na balkóne alebo terase bez hodnotenia riskuje štrukturálne zlyhanie. Bazén vždy umiestnite na pevnú, prízemnú pôdu alebo betónové platne, alebo sa poraďte s kvalifikovaným stavebným inžinierom skôr, ako ho umiestnite na akýkoľvek vyvýšený povrch.

@@ -60,7 +60,7 @@ Bløtleggingsbassenger er generelt mer kostnadseffektive og mindre vedlikeholdsv
 Å holde ditt private bløtleggingsbasseng krystallklart krever minimalt med tid når du følger en rutine:
 
 1. **Deksel umiddelbart etter bruk:** Fest alltid et termoreflekterende deksel rett etter bløtlegging for å låse temperaturen, kutte fordampning og holde vindbårent støv eller blader ute.
-2. **Filtrering på en tidtaker:** Still inn patronfilterpumpen på en tidtaker fra 2 til 4 hours daglig på tidspunkter som passer husholdningen din for å opprettholde vannets klarhet.
+2. **Filtrering på en tidtaker:** Still inn patronfilterpumpen på en tidtaker fra 2 til 4 timer daglig på tidspunkter som passer husholdningen din for å opprettholde vannets klarhet.
 3. **Skånsom desinfisering:** Bruk en flytende tablettdispenser med milde klor- eller brom-spa-tabletter for å holde vannet uberørt med minimal kjemisk lukt.
 
 Bring luksus, ro og minimalistisk eleganse til hagen din med et Felizbay utendørs badebasseng – din personlige ferie hjemme hele sommeren.
