@@ -16,6 +16,7 @@ const LOCALIZED_ROUTE_STEMS = new Set([
   '/contact',
   '/disclaimer',
   '/faq',
+  '/find-your-pool',
   '/privacy',
   '/request-quotation',
   '/search',

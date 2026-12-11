@@ -1,0 +1,337 @@
+metadata:
+  title: Leidke oma bassein
+  description: >-
+    Isiklikke ostjaid võrreldakse ainult kolme võrgus müüdava fikseeritud suurusega Felizbay jaemüügikomplektiga;
+    äriprojektid vaatavad kataloogist üle kandidaatvabrikute perekonnad – ausate mittesobivate, ebapiisavate andmete ja
+    ülevaatamist nõutavate olekutega.
+header:
+  eyebrow: Basseini leidja
+  title: Leidke oma bassein
+  subtitle: >-
+    Üks küsimustik, kaks ausat teed. Isiklikke ostjaid võrreldakse ainult kolme võrgus müüdava fikseeritud suurusega
+    jaemüügikomplektiga; äriprojektid hindavad kandidaatide tehaste perekondi kataloogist Felizbay. Kui midagi ei sobi –
+    või andmeid pole veel kinnitatud –, ütleme vaste sundimise asemel seda.
+questions:
+  purpose:
+    label: Kas see on isiklikuks kasutamiseks või äriprojektiks?
+    answers:
+      purpose-personal: Isiklik/pere kasutus
+      purpose-business: Äri- või üüriprojekt
+  install:
+    label: Kuhu see paigaldatakse?
+    answers:
+      install-ground: Maa tasapind (muru, terrass)
+      install-raised: Tõstetud tekk või rõdu
+  use:
+    label: Milleks sa seda kasutama hakkad?
+    answers:
+      use-play: Ujuda ja mängida
+      use-soak: Lõõgastuge ja leotage
+      use-entertain: Meelelahutage külalisi
+      use-cold: Külma sukeldumine ja taastumine
+      use-fitness: Water Fitness
+      use-pets: Pet Splash
+  features:
+    label: Milliseid funktsioone vajate?
+    hint: Valige kõik sobivad – kui valite „Ambient-water use” (Ambient-water use) tühjendage teised.
+    answers:
+      ambient: Välisvee kasutamine
+      heated: Soojendusega leotamine
+      bubble: Mullisüsteem
+      massage: Veejoaga massaaž
+  space:
+    label: Kui palju teil ligikaudu selget ja tasast ala kokku on?
+    hint: Jätke see vahele, kui sisestate allpool täpsed mõõdud.
+    answers:
+      space-compact: Kompaktne (alla 3 m)
+      space-medium: Keskmine (3 – 5 m)
+      space-large: Suur (üle 5 m)
+  who:
+    label: Kellele see peamiselt mõeldud on?
+    hint: Ainult selgitus – see ei filtreeri kunagi tulemusi.
+    answers:
+      who-family: Lapsed ja perekond
+      who-adults: Täiskasvanud
+      who-mixed: Külalised / Segatud
+dims:
+  label: Saadaval on täiesti selge ja tasane ala
+  note: (valikuline – eelistab ämbriid)
+  lengthLabel: Saadaval pikkus meetrites
+  widthLabel: Saadaval laius meetrites
+  lengthPlaceholder: Pikkus m
+  widthPlaceholder: Laius m
+  help: >-
+    Sisestage basseini kogupikkus ja laius, juurdepääs ja vajalikud seadmed. Ärge lahutage vaba liikumisruumi ise –
+    vajalik vahemaa sõltub valitud mudelist, seadmete paigutusest ja kehtivatest kohalikest nõuetest.
+country:
+  label: Tarneriik
+  note: (valikuline)
+  placeholder: nt. Saksamaa
+reset: Alusta otsast
+retail:
+  eyebrow: Jaemüügikomplektid
+  title: Ostke jaemüügikomplekti
+  subtitle: >-
+    Isiklikke oste võrreldakse ainult nende kolme fikseeritud suurusega komplektiga, mida müüakse veebis üksikute
+    tükkidena ja saadetakse otse teie ukseni. Täpset sobivust kontrollitakse teie sisestatud vaba alaga, kus mõõtmed
+    avaldatakse – ilma avaldatud mõõtmeteta komplektid jäävad automaatse sobitamise asemel nähtavaks ausa märkusega
+    „Ebapiisavad andmed”.
+  inBoxLabel: Kastis
+  sizeLabel: Suurus
+  skuLabel: SKU
+  importantLabel: Tähtis
+  viewCta: Vaadake seda täpset komplekti
+  available: Saadaval tellimiseks
+  sets:
+    round-blue:
+      title: Round Blue Drop Stitch Pool
+      summary: Klassikaline perebassein – jäigad kõrgsurve drop stitch seinad julge sinise viimistlusega.
+      included: 1000W elektriline õhupump, remondikomplekt, hoiukott
+      size: Üks fikseeritud tehasesuurus — enne tellimist küsige meilt täpseid mõõtmeid.
+      important: >-
+        Ebapiisavad andmed: selle komplekti täpseid välismõõtmeid pole veel avaldatud. Küsige neid ja kontrollige enne
+        tellimist sobivust oma mõõdetud alaga – me ei asenda tehase suurusi.
+    round-grey:
+      title: Ümmargune hall Drop Stitch bassein
+      summary: Esmaklassiline hall viimistlus kaasaegsetele tagaaedadele – valikuline paigaldatud kate müüakse eraldi.
+      included: 1000W elektriline õhupump, remondikomplekt, hoiukott
+      size: Üks fikseeritud tehasesuurus — enne tellimist küsige meilt täpseid mõõtmeid.
+      important: >-
+        Ebapiisavad andmed: selle komplekti täpseid välismõõtmeid pole veel avaldatud. Küsige neid ja kontrollige enne
+        tellimist sobivust oma mõõdetud alaga – me ei asenda tehase suurusi.
+    round-soak:
+      title: Ümmargune istmetega vann
+      summary: Sisseehitatud istmed ja 5 mm isoleeritud põhi – paarid välise soojendusega (müüakse eraldi).
+      included: Vanni kest sisseehitatud istmetega, 5 mm isoleeritud põhi
+      size: Ø 2 × 0.8 m (tehasetoode RS2018, 10 cm sein).
+      important: >-
+        Küttekeha ei kuulu komplekti. Välise küttekeha ühilduvus kinnitatakse iga tellimuse kohta – enne kütte
+        seadistuse kavandamist küsige ühilduvuse nõu.
+  caveats:
+    no-jets:
+      title: Massaažidüüsid puuduvad
+      text: >-
+        Ükski meie komplekt ei sisalda massaažijugasid. Meie vann on mõeldud seisvas vees leotamiseks – kui düüsid on
+        hädavajalikud, siis me ei sobi.
+    external-heat:
+      title: Küte on välimine
+      text: >-
+        Ükski komplekt ei sisalda kütteseadet. Vann ühendatakse välise küttekehaga, mida müüakse eraldi ja mille
+        paigaldab kvalifitseeritud spetsialist.
+    raised:
+      title: Suurenenud installid vajavad väljalogimist
+      text: >-
+        Täidetud bassein kaalub sadu kilogramme. Paigaldage rõdule või tõstetud tekile alles pärast professionaalset
+        konstruktsiooni allkirjastamist.
+    delivery:
+      title: Tarne kinnitatakse vastavalt tellimusele
+      text: Saatmiskulud ja saadavus teie aadressi jaoks kinnitatakse enne maksmist – kassasse ei lisandu üllatustasusid.
+business:
+  eyebrow: Äri- ja projektiplaneerija
+  title: Potentsiaalne tooteperekond ülevaatamiseks
+  subtitle: >-
+    Vabriku seeriad kataloogist Felizbay (tsiteeritud FOB Qingdao, hind 20 pcs kauba kohta) – puhkuseks üürimiseks,
+    turismiobjektide, hotellide, edasimüüjate ja sündmuste jaoks. Need on kandidaattootepered, mitte kinnitatud
+    soovitused: loendi kitsendamiseks vastake küsimustele, seejärel taotlege projekti ülevaatust – kinnitame mudeli,
+    varustuse ja sobivuse projekti kohta.
+  tableNotePre: >-
+    Iga pere loetleb oma täpsed tehasetooted koos suuruse, seina ja FOB võrdlushinnaga (FOB Qingdao, USD ühiku kohta,
+    hinnaalus 20 pcs kauba kohta). Pakendi kaal on näidatud
+  tableNoteLink: hulgimüügi hinnakiri
+  tableNotePost: kus avaldatud.
+  typicalSizeLabel: Tüüpiline suurus
+  familyLabel: Tooteperekond
+  tableHeaders:
+    item: Üksus
+    size: Suurus (m)
+    wall: Sein
+    fob: FOB*
+  fobNote: '*FOB Qingdao, USD ühiku kohta – hind 20 pcs kauba kohta. Lõplik hind ja MOQ kinnitatakse teie projekti ülevaatusega.'
+  reviewCta: Taotlege projekti ülevaatust
+  guideCta: Juhend
+  viewLine: Vaata tootesarja →
+  hintPre: >-
+    Näpunäide: täpsed mõõdud annavad kõige tihedama sobivuse ning vajalik vahemaa sõltub valitud mudelist, seadmete
+    paigutusest ja kehtivatest kohalikest nõuetest. Või sirvige kogu tehase suuruse ja hinna maatriksit lehel
+  hintLink: hulgimüügi hinnakiri
+  hintPost: .
+  setups:
+    family-splash:
+      title: Perekonna pritsimisbassein
+      description: Põlvist vööni ulatuv mänguruum jäikade drop-stitch seintega lastele. Täitub kiiresti, kuumeneb kergesti.
+      sizes: Ø 3 – 4 m ümmargune, 1 – 1.2 m sein
+      products: Classic Round Pool (S3012/S4012)
+    compact-plunge:
+      title: Kompaktne suplusbassein
+      description: >-
+        Väikseim tõeline bassein, mida me valmistame – sobib kõrvalõue või väikesesse terrassinurka, siiski jäik ja
+        piisavalt sügav, et end jahutada.
+      sizes: Ø 2 × 0.5 m ring
+      products: Classic Round Pool (S2005)
+    backyard-swim:
+      title: Tagahoovi bassein
+      description: Tõeline ujumissügavus jäikade drop-stitch seintega. Sügisel pakitav igapäevane perebassein.
+      sizes: Ø 5 – 6 m ümmargune või 4 × 3 m ristkülikukujuline
+      products: Ümmargune bassein (S5012 / S6012) ja ristkülikukujuline (SR341220)
+    patio-soak:
+      title: Terrassi vann
+      description: >-
+        Sisseehitatud istmed, 5 mm isoleeritud termopõhi ja jalajälg, mis sobib väikseimasse sisehoovi. Paar välise
+        küttekehaga (müüakse eraldi).
+      sizes: 1.5 × 1.5 m ruut või Ø 1.8 m ümmargune
+      products: Ruudukujuline SPA vann (SS151508) / ümmargune SPA vann (RS1808)
+    garden-soak:
+      title: Aia leotusvann
+      description: Täielik leotusspaa majapidamisse – isoleeritud, istuv ja tavalise aianurga jaoks mõeldud.
+      sizes: Ø 2 – 2.3 m ümmargune või 3 × 2 m ristkülikukujuline
+      products: Ümmargune SPA vann (RS2018 / RS2308) ja ruudukujuline SPA vann (SS302010)
+    gathering:
+      title: Kogunemisbassein
+      description: Pidude ja kokkutulekute keskne element – ​​tugevdatud õmbluste ja rõhualandusventiiliga ujumisala suurused.
+      sizes: Ø 6 – 10 m ümmargune või 6 × 5 m ristkülikukujuline
+      products: Suur ümmargune bassein (S6012 / S7012 / S10012) ja ristkülikukujuline (SR561250)
+    guest-amenity:
+      title: Külaliste mugavuste bassein
+      description: >-
+        Vähese kohustusega mugavus puhkuseks üürimiseks – 1000W elektripumbaga pumbatakse täis minutitega, äravoolud
+        hooaja lõpus, ehituseta.
+      sizes: Ø 4 – 5 m ümmargune tüüpiline
+      products: Round pool (S4012/S5012)
+    cabin-soak:
+      title: Salongi vann
+      description: 'Tunnustav hetk: metsaäärne vann kajutite ja butiikhotellide jaoks.'
+      sizes: Ø 1,8 – 2.3 m ring
+      products: Ring SPA vann (RS1808 / RS2018 / RS2308)
+    cold-plunge:
+      title: Külm sukeldumisvann
+      description: >-
+        Jäik, isoleeritud vann külma vette kastmiseks – sisseehitatud istmed ja isoleeritud alus. Enne tellimist
+        kontrollige oma vee sihttemperatuuri ja seadmete ühilduvust.
+      sizes: Ø 1,8 – 2.3 m ümmargune või 2 × 2 m ruut
+      products: Ümar SPA vann (RS1808 / RS2018 / RS2308) ja ruudukujuline SPA vann (SS202008)
+    couples-courtyard:
+      title: Paari õue leotamine
+      description: Disaini juhitud kahe inimese puhkekoht siseõuele ja siseõuele – väike veekogus ja kompaktne jalajälg.
+      sizes: 2.1 × 1.6 m ristkülikukujuline või Ø 1,8–2 m ümmargune
+      products: Ruudukujuline SPA vann (SS211608) / ümmargune SPA vann (RS1808 / RS2018)
+    water-fitness:
+      title: Veespordibassein
+      description: >-
+        Lai, stabiilne, vööni ulatuv vesi vesiaeroobikaks, venitamiseks ja aktiivseks peremänguks – ilma basseini
+        jalajälgedeta.
+      sizes: Ø 4 – 5 m ümmargune või 3 × 2 m ristkülikukujuline
+      products: Ümmargune bassein (S4012 / S5012) ja ruudukujuline SPA vann (SS302010)
+    pet-splash:
+      title: Lemmikloomade pritsmebassein
+      description: >-
+        Meie perebasseinidega samast kangast valmistatud jäigad seinad drop-stitch – järelevalvega suvine jahutus
+        koertele.
+      sizes: Ø 2 – 3 m ring
+      products: Classic Round Pool (S2005/S3010)
+    event-rental:
+      title: Ürituste ja laenutuste bassein
+      description: >-
+        Pargi jaoks valmis veefunktsioon festivalide, brändide aktiveerimise ja laenutamise jaoks – kiire juurutamine,
+        kiire streik, pakid tühjad.
+      sizes: Ø 4 – 6 m ümmargune tüüpiline
+      products: Suur ümmargune bassein (S4012–S6012)
+    hospitality-plunge:
+      title: Külalislahkus Plunge
+      description: >-
+        Butiikhotellide ja mõisate sviit-terrass või siseõue – mitteinvasiivne paigaldus; filtreerimis- ja kütteseadmed
+        hinnatakse ja kinnitatakse projekti kohta.
+      sizes: 1.8 × 1.8 m kuni 3 × 2 m
+      products: Ruudukujuline vann SPA (SS181808 / SS302010)
+howto:
+  measure:
+    title: Mõõtke kogu puhas ala
+    text: >-
+      Märkige nööri või teibiga kogu selge ja tasane ala – bassein, juurdepääs ja varustusruum. Ärge lahutage vaba
+      liikumisruumi ise: vajalik vahemaa sõltub valitud mudelist, seadmete paigutusest ja kehtivatest kohalikest
+      nõuetest. Pind peab kandma vett: ligikaudu 1 t/m³.
+  water:
+    title: Vee ja elektri planeerimine
+    text: >-
+      Kontrollige oma täiteaega aiakraanist, kavandage tühjendusklapi jaoks ohutu äravoolutee ja hoidke elektripumba
+      ühendus veepiirist eemal.
+  safety:
+    title: Planeerige ohutus
+    text: >-
+      Aktiivne täiskasvanu järelevalve basseini kasutamise ajal, tühjendage või katke see seansside vahel ja kontrollige
+      oma kohalikke tõkkereegleid – need kehtivad tavaliselt ka täispuhutavate basseinide kohta.
+tipPre: Kas vajate kõigepealt täpseid numbreid? The
+tipLink: Basseini mahu kalkulaator
+tipPost: arvutab välja liitrid, veekaal ja vooliku täitmisaeg mis tahes suuruse jaoks.
+browseCta: Sirvi kõiki Felizbay basseine
+js:
+  tagText:
+    use-play: ujumise ja mängimise kasutamine
+    use-soak: lõõgastuda ja leotada
+    use-entertain: külaliste võõrustamine
+    use-cold: külm sukeldumine ja taastumine
+    use-fitness: veesport
+    use-pets: lemmikloomade pritsmete kasutamine
+    who-family: lastele ja perele
+    who-adults: täiskasvanutele
+    who-mixed: segakülalistele
+  installText:
+    install-ground: maapealne paigaldus
+    install-raised: tõstetud install – nõutav inseneri sisselogimine
+  whyPrefix: 'Miks see sobib:'
+  or: või
+  footprintRound: Ø {d} m jalajälg
+  footprintRect: '{l} × {w} m jalajälg'
+  fitsLine: '{models} sobib teie {L} × {W} m vaba alaga'
+  modelLine: '{id} – {size} m, FOB ${fob}/tk @ 20 pcs'
+  notices:
+    partial: Täpse sobivuse kontrollimiseks sisestage nii pikkus kui laius – kuni selle ajani kehtivad töötlemata ala ämbrid.
+    invalid: >-
+      Sisestage kehtivad positiivsed arvud — 0, negatiivseid või mittenumbrilisi väärtusi ei saa kontrollida, seega
+      täpset sobivust ei soovitata.
+    business: >-
+      Äriprojekt: alltoodud perekonnad on ülevaatamiseks mõeldud – kinnitame mudeli, varustuse ja sobivuse projekti
+      kohta. Saatke oma riik, sait, kavandatud kasutus ja ajaskaala.
+    businessLink: Alustage projekti ülevaatamist →
+    personal: >-
+      Isiklik tee: Internetis müüdavate jaemüügikomplektide kuvamine üksikosadena. Kui vajate suurust, mida
+      jaemüügikomplektid ei kata (tehase vahemik on Ø 2–10 m ringi ja kuni 6 × 5 m ristkülikut), vahetage tehaseperede
+      ülevaatamiseks esimene vastus – need on FOB 20 pcs kohta, nii et need sobiksid projektide ja grupi ostmiseks,
+      mitte üksikosade ostmiseks.
+    personalLink: Vaadake kogu tehasevalikut →
+    country: >-
+      Enne tellimist kinnitage kohaletoimetamine aadressile {country}. Kohaletoimetamise saadavus ja saatmiskulu
+      kinnitatakse iga tellimuse kohta – saatke meile oma tarneaadress ja me kinnitame enne kohustuse võtmist.
+    countryLink: Kinnitage kohaletoimetamine →
+  status:
+    unsupportedTitle: Toetamata funktsioon
+    unsupportedMassage: >-
+      Me ei saa kinnitada teie vajadustele vastavat standardset massaažijoa konfiguratsiooni. Ükski meie komplekt ei
+      sisalda massaažijugasid – kui düüsid on hädavajalikud, siis me ei sobi.
+    unsupportedBubble: >-
+      Ükski meie komplekt ei sisalda standardse kontrollitud funktsioonina mullisüsteemi. Kui mullisüsteem on
+      hädavajalik, küsige enne tellimist ühilduvuse nõu.
+    unsupportedCta: Küsige ühilduvusnõuandeid
+    nofitTitleDims: Ei sobi sellesse ruumi
+    nofitTitleNoDims: Teie vastustele ei leitud ühtegi kinnitatud vastet
+    nofitTextDims: >-
+      Ükski {which} ei sobi {L} × {W} m. Meie väikseimad jalajäljed algavad umbes 1.5 × 1.5 m. Vaadake üle oma mõõdud
+      või küsige meilt kohandatud OEM suuruste kohta – ärge vähendage paigaldamiseks vajalikku paigaldusvahet.
+    whichRetail: jaemüügikomplektid
+    whichSizes: soovitatavad suurused
+    nofitTextNoDims: >-
+      Ükski standardmudel ei vasta teie vastustele. Ruumi, turvalisust ja vajalikke funktsioone ei vähendata, et sundida
+      sobima – vaadake vastust üle või küsige tootenõu.
+    nofitCta: Küsi tootealast nõu
+    reviewTitle: Vajalik on paigalduse ülevaatus
+    reviewText: >-
+      Täidetud bassein kaalub ligikaudu 1 t ühe m³ vee kohta – enne mis tahes tellimist peab tõstetud tekk või rõdu
+      hindama ehitusspetsialist. Näidatud kandidaadid on ainult ülevaatamiseks: paigaldussobivust ei kinnitata ja esmalt
+      tuleb planeerida drenaaž.
+    reviewCta: Vaadake täidetud kaalu matemaatikat suuruse järgi →
+    compatTitle: Nõutav ühilduvuse ülevaatus
+    compatText: >-
+      Soojendusega leotamiseks on vaja välist küttekeha (müüakse eraldi) — mudelitasemel küttekeha konfiguratsiooni pole
+      veel kinnitatud. Kuvatud vannikandidaadid on seotud väliste küttekehadega, kuid ühilduvus kinnitatakse tellimuse
+      alusel, mitte automaatselt.
+    compatCta: Küsige ühilduvusnõuandeid
+

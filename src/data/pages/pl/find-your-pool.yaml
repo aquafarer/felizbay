@@ -1,0 +1,354 @@
+metadata:
+  title: Znajdź swój basen
+  description: >-
+    Kupujący indywidualni są dopasowywani tylko do trzech zestawów detalicznych Felizbay o stałym rozmiarze
+    sprzedawanych online; projekty biznesowe przeglądają kandydujące rodziny fabryczne z katalogu — z uczciwymi stanami
+    niepasującymi, niewystarczającymi danymi i wymagającymi przeglądu.
+header:
+  eyebrow: Wyszukiwarka basenów
+  title: Znajdź swój basen
+  subtitle: >-
+    Jeden kwestionariusz, dwie uczciwe ścieżki. Kupujący indywidualni są porównywani tylko z trzema zestawami
+    detalicznymi o stałej wielkości sprzedawanymi online; projekty biznesowe przeglądają kandydujące rodziny fabryczne z
+    katalogu Felizbay. Kiedy nic nie pasuje — lub dane nie są jeszcze potwierdzone — mówimy to, zamiast na siłę
+    dopasowywać.
+questions:
+  purpose:
+    label: Czy to jest do użytku osobistego, czy do projektu biznesowego?
+    answers:
+      purpose-personal: Do użytku osobistego/rodzinnego
+      purpose-business: Projekt biznesowy lub pod wynajem
+  install:
+    label: Gdzie zostanie zainstalowany?
+    answers:
+      install-ground: Parter (trawnik, patio)
+      install-raised: Podniesiony taras lub balkon
+  use:
+    label: Do czego będziesz go używać?
+    answers:
+      use-play: Pływaj i baw się
+      use-soak: Zrelaksuj się i zanurz
+      use-entertain: Zabawiaj gości
+      use-cold: Zimne zanurzenie i regeneracja
+      use-fitness: Fitness w wodzie
+      use-pets: Plusk zwierzaka
+  features:
+    label: Jakich funkcji potrzebujesz?
+    hint: Zaznacz wszystkie, które mają zastosowanie — wybranie „Wykorzystanie wody z otoczenia” usuwa pozostałe.
+    answers:
+      ambient: Wykorzystanie wody otoczenia
+      heated: Podgrzewane moczenie
+      bubble: System bąbelkowy
+      massage: Masaż strumieniem wody
+  space:
+    label: Mniej więcej, ile masz w sumie czystego, równego obszaru?
+    hint: Pomiń to, jeśli poniżej podasz dokładne wymiary.
+    answers:
+      space-compact: Kompaktowy (poniżej 3 m)
+      space-medium: Średni (3 – 5 m)
+      space-large: Duży (ponad 5 m)
+  who:
+    label: Dla kogo jest głównie przeznaczony?
+    hint: Tylko wyjaśnienie — to nigdy nie filtruje wyników.
+    answers:
+      who-family: Dzieci i rodzina
+      who-adults: Dorośli
+      who-mixed: Goście / Mieszani
+dims:
+  label: Dostępny całkowicie czysty, równy teren
+  note: (opcjonalnie — ma pierwszeństwo przed segmentami)
+  lengthLabel: Dostępna długość w metrach
+  widthLabel: Dostępna szerokość w metrach
+  lengthPlaceholder: Długość m
+  widthPlaceholder: Szerokość m
+  help: >-
+    Wprowadź pełną dostępną długość i szerokość basenu, dostęp i wymagany sprzęt. Nie odejmuj samodzielnie luzu —
+    wymagany luz zależy od wybranego modelu, układu wyposażenia i obowiązujących wymagań lokalnych.
+country:
+  label: Kraj dostawy
+  note: (fakultatywny)
+  placeholder: np. Niemcy
+reset: Zacznij od nowa
+retail:
+  eyebrow: Zestawy detaliczne
+  title: Kup zestaw detaliczny
+  subtitle: >-
+    Zakupy osobiste są porównywane wyłącznie z tymi trzema zestawami o stałym rozmiarze, sprzedawanymi online w
+    pojedynczych sztukach i wysyłanymi bezpośrednio do Twoich drzwi. Dokładne dopasowanie jest sprawdzane w odniesieniu
+    do wprowadzonego wolnego obszaru, w którym publikowane są wymiary — zestawy bez opublikowanych wymiarów pozostają
+    widoczne z uczciwą notatką „niewystarczające dane” zamiast być automatycznie dopasowywane.
+  inBoxLabel: W pudełku
+  sizeLabel: Rozmiar
+  skuLabel: SKU
+  importantLabel: Ważny
+  viewCta: Zobacz ten dokładny zestaw
+  available: Dostępne na zamówienie
+  sets:
+    round-blue:
+      title: Okrągły niebieski basen Drop Stitch
+      summary: Klasyczny basen rodzinny — sztywne, wysokociśnieniowe drop stitch ściany z odważnym niebieskim wykończeniem.
+      included: 1000W elektryczna pompa powietrza, zestaw naprawczy, torba do przechowywania
+      size: Jeden stały rozmiar fabryczny — zapytaj nas o dokładne wymiary przed złożeniem zamówienia.
+      important: >-
+        Za mało danych: dokładne wymiary zewnętrzne tego zestawu nie są jeszcze opublikowane. Poproś o nie i przed
+        złożeniem zamówienia sprawdź dopasowanie w stosunku do zmierzonego obszaru — nie zastępujemy rozmiarów
+        fabrycznych.
+    round-grey:
+      title: Okrągły szary Drop Stitch Basen
+      summary: Szare wykończenie premium do nowoczesnych podwórek — opcjonalna dopasowana pokrywa sprzedawana osobno.
+      included: 1000W elektryczna pompa powietrza, zestaw naprawczy, torba do przechowywania
+      size: Jeden stały rozmiar fabryczny — zapytaj nas o dokładne wymiary przed złożeniem zamówienia.
+      important: >-
+        Za mało danych: dokładne wymiary zewnętrzne tego zestawu nie są jeszcze opublikowane. Poproś o nie i przed
+        złożeniem zamówienia sprawdź dopasowanie w stosunku do zmierzonego obszaru — nie zastępujemy rozmiarów
+        fabrycznych.
+    round-soak:
+      title: Okrągła wanna z siedziskami
+      summary: Wbudowane siedzenia i izolowane dno 5 mm — w połączeniu z zewnętrznym grzejnikiem (sprzedawanym osobno).
+      included: Korpus wanny z wbudowanymi siedziskami, izolowane dno 5 mm
+      size: Ø 2 × 0.8 m (element fabryczny RS2018, 10 cm ściana).
+      important: >-
+        Zestaw nie zawiera grzejnika. Zgodność grzejnika zewnętrznego potwierdzana jest na podstawie zamówienia — przed
+        zaplanowaniem konfiguracji z ogrzewaniem poproś o poradę dotyczącą kompatybilności.
+  caveats:
+    no-jets:
+      title: Brak dysz masujących
+      text: >-
+        Żaden z naszych zestawów nie zawiera dysz masujących. Nasza wanna służy do namaczania wody stojącej — jeśli
+        dysze są niezbędne, nie jesteśmy dla Ciebie odpowiedni.
+    external-heat:
+      title: Ogrzewanie jest zewnętrzne
+      text: >-
+        Żaden zestaw nie zawiera grzejnika. Wannę można podłączyć do zewnętrznego grzejnika, sprzedawanego osobno i
+        instalowanego przez wykwalifikowanego specjalistę.
+    raised:
+      title: Podwyższone instalacje wymagają podpisu
+      text: >-
+        Napełniony basen waży setki kilogramów. Instaluj na balkonie lub podniesionym tarasie wyłącznie po
+        profesjonalnym zatwierdzeniu konstrukcji.
+    delivery:
+      title: Dostawa potwierdzona na zamówienie
+      text: >-
+        Koszt wysyłki i dostępność dla Twojego adresu są potwierdzane przed dokonaniem płatności — bez niespodzianek
+        przy kasie.
+business:
+  eyebrow: Planista biznesowy i projektowy
+  title: Potencjalna rodzina produktów do przeglądu
+  subtitle: >-
+    Seria fabryczna z katalogu Felizbay (cytowana FOB Qingdao, cena podstawowa 20 pcs za sztukę) — dla obiektów wynajmu
+    wakacyjnego, obiektów glampingowych, hoteli, sprzedawców i wydarzeń. Są to potencjalne rodziny produktów, a nie
+    potwierdzone rekomendacje: odpowiedz na pytania, aby zawęzić listę, a następnie poproś o ocenę projektu —
+    potwierdzamy model, wyposażenie i przydatność dla każdego projektu.
+  tableNotePre: >-
+    Każda rodzina podaje dokładne produkty fabryczne, podając rozmiar, ścianę i FOB cenę referencyjną (FOB Qingdao, USD
+    za sztukę, cena podstawowa 20 pcs za sztukę). Waga opakowania jest pokazana na
+  tableNoteLink: cennik hurtowy
+  tableNotePost: gdzie opublikowano.
+  typicalSizeLabel: Typowy rozmiar
+  familyLabel: Rodzina produktów
+  tableHeaders:
+    item: Przedmiot
+    size: Rozmiar (m)
+    wall: Ściana
+    fob: FOB*
+  fobNote: >-
+    *FOB Qingdao, USD za jednostkę — podstawa ceny 20 pcs za sztukę. Ostateczna wycena i MOQ zostaną potwierdzone
+    podczas przeglądu Twojego projektu.
+  reviewCta: Poproś o recenzję projektu
+  guideCta: Przewodnik
+  viewLine: Zobacz linię produktów →
+  hintPre: >-
+    Wskazówka: dokładne pomiary zapewniają najściślejsze dopasowanie, a wymagany prześwit zależy od wybranego modelu,
+    układu wyposażenia i obowiązujących wymagań lokalnych. Lub przejrzyj pełną tabelę rozmiarów fabrycznych i cen na
+    stronie
+  hintLink: cennik hurtowy
+  hintPost: .
+  setups:
+    family-splash:
+      title: Rodzinny basen kąpielowy
+      description: >-
+        Głęboki od kolan do pasa obszar do zabawy dla dzieci ze sztywnymi drop-stitch ścianami. Szybko się napełnia,
+        łatwo się nagrzewa.
+      sizes: Ø 3 – 4 m okrągły, 1 – 1.2 m ściana
+      products: Klasyczny okrągły basen (S3012 / S4012)
+    compact-plunge:
+      title: Kompaktowy basen do zanurzania
+      description: >-
+        Najmniejszy prawdziwy basen, jaki produkujemy — pasuje do bocznego podwórka lub małego narożnika patio, wciąż
+        sztywny i wystarczająco głęboki, aby się w nim ochłodzić.
+      sizes: Ø 2 × 0.5 m okrągła
+      products: Klasyczny okrągły basen (S2005)
+    backyard-swim:
+      title: Przydomowy basen kąpielowy
+      description: >-
+        Prawdziwa głębokość pływania przy sztywnych drop-stitch ścianach. Codzienny basen rodzinny, który zapełnia się
+        jesienią.
+      sizes: Ø 5 – 6 m okrągły lub 4 × 3 m prostokątny
+      products: Basen okrągły (S5012 / S6012) i prostokątny (SR341220)
+    patio-soak:
+      title: Wanna tarasowa
+      description: >-
+        Wbudowane siedzenia, izolowane termicznie dno 5 mm i powierzchnia mieszcząca się na najmniejszym dziedzińcu.
+        Pasuje do zewnętrznego grzejnika (sprzedawany oddzielnie).
+      sizes: 1.5 × 1.5 m kwadratowy lub Ø 1.8 m okrągły
+      products: Kwadratowa SPA wanna (SS151508) / okrągła SPA wanna (RS1808)
+    garden-soak:
+      title: Wanna ogrodowa
+      description: >-
+        W pełni zanurzone spa dla gospodarstwa domowego — izolowane, z siedziskiem i wielkością dostosowaną do
+        normalnego kącika ogrodowego.
+      sizes: Ø 2 – 2.3 m okrągły lub 3 × 2 m prostokątny
+      products: Okrągła SPA wanna (RS2018 / RS2308) i kwadratowa SPA wanna (SS302010)
+    gathering:
+      title: Basen zbiorczy
+      description: Centralny element przyjęć i zjazdów — rozmiary do pływania ze wzmocnionymi szwami i zaworem nadmiarowym.
+      sizes: Ø 6 – 10 m okrągły lub 6 × 5 m prostokątny
+      products: Duży okrągły basen (S6012 / S7012 / S10012) i prostokątny (SR561250)
+    guest-amenity:
+      title: Basen dla gości
+      description: >-
+        Niewielkie udogodnienie dla wynajmu wakacyjnego — napompowanie w ciągu kilku minut za pomocą pompy elektrycznej
+        1000W, opróżnienie na koniec sezonu, brak konstrukcji.
+      sizes: Ø 4 – 5 m typowo okrągły
+      products: Okrągły basen (S4012 / S5012)
+    cabin-soak:
+      title: Wanna w kabinie
+      description: 'Charakterystyczny moment glampingu: drewniana wanna do pokładów kabin i butikowych obiektów hotelarskich.'
+      sizes: Ø 1,8 – 2.3 m okrągła
+      products: Okrągła SPA wanna (RS1808 / RS2018 / RS2308)
+    cold-plunge:
+      title: Wanna z zimną wodą
+      description: >-
+        Sztywna, izolowana wanna do zanurzenia w zimnej wodzie — wbudowane siedziska i izolowana podstawa. Przed
+        złożeniem zamówienia potwierdź docelową temperaturę wody i kompatybilność sprzętu.
+      sizes: Ø 1,8 – 2.3 m okrągły lub 2 × 2 m kwadratowy
+      products: Okrągła SPA wanna (RS1808 / RS2018 / RS2308) i kwadratowa SPA wanna (SS202008)
+    couples-courtyard:
+      title: Moczenie na dziedzińcu dla par
+      description: Zaprojektowany dla dwóch osób rezydencja na tarasy i dziedzińce — niewielka objętość wody i kompaktowe wymiary.
+      sizes: 2.1 × 1.6 m prostokątne lub Ø 1,8 – 2 m okrągłe
+      products: Kwadratowa SPA wanna (SS211608) / okrągła SPA wanna (RS1808 / RS2018)
+    water-fitness:
+      title: Wodny basen fitness
+      description: >-
+        Szeroka, stabilna, głęboka do pasa woda do aerobiku w wodzie, rozciągania i aktywnej zabawy rodzinnej — bez
+        zajmowania miejsca w basenie.
+      sizes: Ø 4 – 5 m okrągły lub 3 × 2 m prostokątny
+      products: Okrągły basen (S4012 / S5012) i kwadratowa SPA wanna (SS302010)
+    pet-splash:
+      title: Basen dla zwierząt
+      description: >-
+        Sztywne drop-stitch ściany zbudowane z tego samego materiału, co nasze baseny rodzinne — nadzorowane letnie
+        ochłodzenie dla psów.
+      sizes: Ø 2 – 3 m okrągła
+      products: Klasyczny okrągły basen (S2005 / S3010)
+    event-rental:
+      title: Impreza i wynajem basenu
+      description: >-
+        Fontanna wodna gotowa do użytku we flocie na festiwale, aktywacje marki i wypożyczenia — szybkie wdrożenie,
+        szybkie uderzenie, płaskie opakowanie.
+      sizes: Ø 4 – 6 m typowo okrągły
+      products: Duży okrągły basen (S4012 – S6012)
+    hospitality-plunge:
+      title: Zanurz się w gościnności
+      description: >-
+        Apartament z tarasem lub dziedzińcem dla hoteli butikowych i osiedli – montaż bezinwazyjny; sprzęt filtrujący i
+        grzewczy jest wyceniany i potwierdzany dla każdego projektu.
+      sizes: 1.8 × 1.8 m do 3 × 2 m
+      products: Kwadratowa SPA wanna (SS181808 / SS302010)
+howto:
+  measure:
+    title: Zmierz całkowitą wolną powierzchnię
+    text: >-
+      Oznacz całkowicie czysty, równy obszar sznurkiem lub taśmą — basen oraz dostęp i przestrzeń na sprzęt. Nie odejmuj
+      samodzielnie luzu: wymagany luz zależy od wybranego modelu, układu wyposażenia i obowiązujących wymagań lokalnych.
+      Powierzchnia musi przenosić wodę: około 1 t na m3.
+  water:
+    title: Zaplanuj wodę i energię
+    text: >-
+      Sprawdź czas napełniania z kranu ogrodowego, zaplanuj bezpieczną drogę drenażu dla zaworu spustowego i trzymaj
+      przyłącze pompy elektrycznej z dala od krawędzi wody.
+  safety:
+    title: Zaplanuj bezpieczeństwo
+    text: >-
+      Aktywny nadzór osoby dorosłej za każdym razem, gdy basen jest używany, opróżniaj go lub przykrywaj pomiędzy
+      sesjami i sprawdź lokalne przepisy dotyczące barierek — zwykle dotyczą one również basenów nadmuchiwanych.
+tipPre: Potrzebujesz najpierw dokładnych liczb? The
+tipLink: Kalkulator objętości basenu
+tipPost: oblicza litry, wagę wody i czas napełniania węża dla dowolnego rozmiaru.
+browseCta: Przeglądaj wszystkie Felizbay baseny
+js:
+  tagText:
+    use-play: pływaj i baw się
+    use-soak: zrelaksuj się i namocz
+    use-entertain: zabawiać gości
+    use-cold: Zastosowanie do zanurzania na zimno i odzyskiwania
+    use-fitness: fitness w wodzie
+    use-pets: użycie rozprysków zwierząt domowych
+    who-family: dla dzieci i rodziny
+    who-adults: dla dorosłych
+    who-mixed: dla gości mieszanych
+  installText:
+    install-ground: instalacja na poziomie gruntu
+    install-raised: instalacja podniesiona — wymagane zezwolenie inżyniera
+  whyPrefix: 'Dlaczego pasuje:'
+  or: Lub
+  footprintRound: Ø {d} m powierzchni
+  footprintRect: Powierzchnia {l} × {w} m
+  fitsLine: '{models} pasuje do Twojego wolnego obszaru o wymiarach {L} × {W} m'
+  modelLine: '{id} — {size} m, FOB ${fob}/szt. @ 20 pcs'
+  notices:
+    partial: >-
+      Wprowadź długość i szerokość, aby sprawdzić dokładne dopasowanie — do tego czasu obowiązują przedziały dotyczące
+      powierzchni szorstkiej.
+    invalid: >-
+      Wprowadź prawidłowe liczby dodatnie — nie można sprawdzić wartości 0, wartości ujemnych ani nieliczbowych, dlatego
+      nie są podawane żadne zalecenia dotyczące dokładnego dopasowania.
+    business: >-
+      Projekt biznesowy: poniższe rodziny są kandydatami do przeglądu — potwierdzamy model, wyposażenie i przydatność
+      dla każdego projektu. Wyślij swój kraj, lokalizację, planowane wykorzystanie i harmonogram.
+    businessLink: Rozpocznij recenzję projektu →
+    personal: >-
+      Ścieżka osobista: wyświetlanie zestawów detalicznych sprzedawanych online jako pojedyncze sztuki. Jeśli
+      potrzebujesz rozmiaru, którego nie obejmują zestawy detaliczne (zakres fabryczny obejmuje rundy Ø 2–10 m i do
+      prostokątów do 6 × 5 m), zmień pierwszą odpowiedź, aby przejrzeć rodziny fabryczne — są one podawane w liczbie FOB
+      za 20 pcs, więc pasują do projektów i zakupów grupowych, a nie pojedynczych sztuk.
+    personalLink: Zobacz pełną ofertę fabryczną →
+    country: >-
+      Przed złożeniem zamówienia potwierdź dostawę do {country}. Dostępność dostawy i koszt wysyłki są potwierdzane dla
+      każdego zamówienia — wyślij nam swój adres dostawy, a my potwierdzimy, zanim zatwierdzisz zamówienie.
+    countryLink: Potwierdź dostawę →
+  status:
+    unsupportedTitle: Nieobsługiwana funkcja
+    unsupportedMassage: >-
+      Nie możemy potwierdzić standardowej konfiguracji dyszy masującej spełniającej Twoje wymagania. Żaden z naszych
+      zestawów nie zawiera dysz masujących – jeśli dysze są niezbędne, to nie jesteśmy dla siebie odpowiedni.
+    unsupportedBubble: >-
+      Żaden z naszych zestawów nie posiada w standardzie systemu bąbelkowego, sprawdzonego. Jeśli niezbędny jest system
+      bąbelkowy, przed złożeniem zamówienia poproś o poradę dotyczącą kompatybilności.
+    unsupportedCta: Poproś o poradę dotyczącą kompatybilności
+    nofitTitleDims: Nie pasuje do tej przestrzeni
+    nofitTitleNoDims: Brak potwierdzonego dopasowania dla Twoich odpowiedzi
+    nofitTextDims: >-
+      Żadne z {which} nie pasuje do {L} × {W} m. Nasze najmniejsze ślady zaczynają się około 1.5 × 1.5 m. Sprawdź swoje
+      pomiary lub zapytaj nas o niestandardowe rozmiary OEM — nie zmniejszaj wymaganego luzu instalacyjnego, aby wymusić
+      dopasowanie.
+    whichRetail: zestawy detaliczne
+    whichSizes: zalecane rozmiary
+    nofitTextNoDims: >-
+      Żaden standardowy model nie pasuje do Twoich odpowiedzi. Przestrzeń, bezpieczeństwo i wymagane funkcje nie są tak
+      luźne, aby wymuszać dopasowanie — sprawdź odpowiedź lub poproś o poradę dotyczącą produktu.
+    nofitCta: Poproś o poradę dotyczącą produktu
+    reviewTitle: Wymagany przegląd instalacji
+    reviewText: >-
+      Napełniony basen waży około 1 t na m3 wody — podniesiony taras lub balkon musi zostać oceniony przez specjalistę
+      od konstrukcji, zanim cokolwiek zostanie zamówione. Przedstawieni kandydaci służą wyłącznie do przeglądu:
+      przydatność instalacji nie została potwierdzona i należy najpierw zaplanować drenaż.
+    reviewCta: Zobacz wypełnioną matematykę według rozmiaru →
+    compatTitle: Wymagana kontrola zgodności
+    compatText: >-
+      Nagrzewanie wymaga zewnętrznego grzejnika (sprzedawanego osobno) — nie zweryfikowano jeszcze konfiguracji
+      grzejnika na poziomie modelu. Przedstawione wanny chłonne są połączone z grzejnikami zewnętrznymi, ale zgodność
+      jest potwierdzana na podstawie zamówienia, a nie automatycznie.
+    compatCta: Poproś o poradę dotyczącą kompatybilności
+

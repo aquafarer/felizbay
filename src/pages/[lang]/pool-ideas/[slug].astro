@@ -246,7 +246,7 @@ const productsHref = (href: string) => localizeHref(href, lang);
           {t('Shop All Pools')}
         </a>
         <a
-          href="/find-your-pool/"
+          href={productsHref('/find-your-pool/')}
           class="inline-flex items-center gap-2 px-8 py-4 border-2 border-white/30 text-white font-medium rounded-full hover:bg-white/10 transition-all"
         >
           {t('Find Your Pool')}

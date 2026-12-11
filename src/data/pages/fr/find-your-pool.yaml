@@ -1,0 +1,322 @@
+metadata:
+  title: Trouvez votre piscine
+  description: "Les acheteurs personnels sont comparés uniquement aux trois ensembles de vente au détail Felizbay de taille fixe vendus en ligne\_; Les projets commerciaux examinent les familles d'usines candidates du catalogue - avec des états honnêtes de non-ajustement, de données insuffisantes et de révision requise."
+header:
+  eyebrow: Recherche de piscine
+  title: Trouvez votre piscine
+  subtitle: "Un questionnaire, deux parcours honnêtes. Les acheteurs personnels sont comparés uniquement aux trois ensembles de vente au détail de taille fixe vendus en ligne\_; les projets commerciaux examinent les familles d'usines candidates du catalogue Felizbay. Lorsque rien ne correspond – ou que les données ne sont pas encore confirmées – nous le disons au lieu de forcer une correspondance."
+questions:
+  purpose:
+    label: Est-ce pour un usage personnel ou un projet professionnel ?
+    answers:
+      purpose-personal: Usage personnel/familial
+      purpose-business: Projet d'entreprise ou de location
+  install:
+    label: Où sera-t-il installé ?
+    answers:
+      install-ground: Rez-de-chaussée (pelouse, patio)
+      install-raised: Terrasse ou balcon surélevé
+  use:
+    label: À quoi vas-tu l’utiliser ?
+    answers:
+      use-play: Nager et jouer
+      use-soak: Détendez-vous et trempez-vous
+      use-entertain: Divertir les invités
+      use-cold: Plongée à froid et récupération
+      use-fitness: Fitness aquatique
+      use-pets: Éclaboussure d'animaux
+  features:
+    label: De quelles fonctionnalités avez-vous besoin ?
+    hint: "Sélectionnez tout ce qui s’applique – sélectionner «\_Utilisation de l’eau ambiante\_» efface les autres."
+    answers:
+      ambient: Utilisation de l'eau ambiante
+      heated: Trempage chauffé
+      bubble: Système à bulles
+      massage: Massage au jet d'eau
+  space:
+    label: "Quelle est environ la superficie totale dégagée et nivelée dont vous disposez\_?"
+    hint: Ignorez ceci si vous entrez des mesures exactes ci-dessous.
+    answers:
+      space-compact: Compact (moins de 3 m)
+      space-medium: "Moyen (3 –\_5 m)"
+      space-large: "Grand (plus de\_5 m)"
+  who:
+    label: A qui s'adresse-t-il principalement ?
+    hint: Explication uniquement – ​​cela ne filtre jamais les résultats.
+    answers:
+      who-family: Enfants et famille
+      who-adults: Adultes
+      who-mixed: Invités / Mixte
+dims:
+  label: Surface totale dégagée et nivelée disponible
+  note: "(facultatif\_– a la priorité sur les buckets)"
+  lengthLabel: Longueur disponible en mètres
+  widthLabel: Largeur disponible en mètres
+  lengthPlaceholder: Longueur m
+  widthPlaceholder: Largeur m
+  help: >-
+    Entrez la longueur et la largeur totales disponibles pour la piscine, l'accès et l'équipement requis. Ne soustrayez
+    pas l'espace libre vous-même : l'espace libre requis dépend du modèle sélectionné, de la disposition de l'équipement
+    et des exigences locales applicables.
+country:
+  label: Pays de livraison
+  note: (facultatif)
+  placeholder: par ex. Allemagne
+reset: Recommencer
+retail:
+  eyebrow: Ensembles de vente au détail
+  title: Achetez un ensemble de vente au détail
+  subtitle: "Les achats personnels sont comparés uniquement à ces trois ensembles de taille fixe, vendus en ligne à l'unité et expédiés directement à votre porte. L'ajustement exact est vérifié par rapport à la zone claire saisie dans laquelle les dimensions sont publiées — les ensembles sans dimensions publiées restent visibles avec une note honnête de «\_données insuffisantes\_» au lieu d'être automatiquement mis en correspondance."
+  inBoxLabel: Dans la boîte
+  sizeLabel: Taille
+  skuLabel: SKU
+  importantLabel: Important
+  viewCta: Voir cet ensemble exact
+  available: Disponible sur commande
+  sets:
+    round-blue:
+      title: Piscine ronde bleue Drop Stitch
+      summary: "La piscine familiale classique\_: parois rigides à haute pression drop stitch dans une finition bleue audacieuse."
+      included: 1000W pompe à air électrique, kit de réparation, sac de rangement
+      size: Une taille d'usine fixe — demandez-nous les dimensions exactes avant de commander.
+      important: >-
+        Données insuffisantes : les dimensions extérieures exactes de cet ensemble ne sont pas encore publiées.
+        Demandez-les et vérifiez l’ajustement par rapport à votre zone mesurée avant de commander – nous ne substituons
+        pas les tailles d’usine.
+    round-grey:
+      title: Piscine ronde grise Drop Stitch
+      summary: Finition grise de qualité supérieure pour les jardins modernes — housse ajustée en option vendue séparément.
+      included: 1000W pompe à air électrique, kit de réparation, sac de rangement
+      size: Une taille d'usine fixe — demandez-nous les dimensions exactes avant de commander.
+      important: >-
+        Données insuffisantes : les dimensions extérieures exactes de cet ensemble ne sont pas encore publiées.
+        Demandez-les et vérifiez l’ajustement par rapport à votre zone mesurée avant de commander – nous ne substituons
+        pas les tailles d’usine.
+    round-soak:
+      title: Baignoire ronde avec sièges
+      summary: "Sièges intégrés et fond isolé 5 mm\_–\_s'associent à un chauffage externe (vendu séparément)."
+      included: Coque de baignoire avec sièges intégrés, fond isolé 5 mm
+      size: Ø 2 × 0.8 m (article d'usine RS2018, mur 10 cm).
+      important: >-
+        Aucun chauffage n'est inclus. La compatibilité du chauffage externe est confirmée par commande — demandez des
+        conseils de compatibilité avant de planifier une configuration chauffée.
+  caveats:
+    no-jets:
+      title: Pas de jets de massage
+      text: >-
+        Aucun de nos ensembles ne comprend de jets de massage. Notre baignoire de trempage est destinée au trempage dans
+        de l’eau plate – si les jets sont essentiels, nous ne sommes pas la bonne solution.
+    external-heat:
+      title: Le chauffage est externe
+      text: >-
+        Aucun ensemble ne comprend de radiateur. La baignoire se connecte à un radiateur externe, vendu séparément et
+        installé par un professionnel qualifié.
+    raised:
+      title: Les installations augmentées doivent être approuvées
+      text: >-
+        Une piscine remplie pèse des centaines de kilogrammes. Installez-le uniquement sur un balcon ou une terrasse
+        surélevée après l'approbation structurelle d'un professionnel.
+    delivery:
+      title: Livraison confirmée par commande
+      text: >-
+        Les frais d'expédition et la disponibilité pour votre adresse sont confirmés avant que vous payiez — pas de
+        frais surprises à la caisse.
+business:
+  eyebrow: Planificateur d'affaires et de projets
+  title: Famille de produits potentielle à examiner
+  subtitle: >-
+    Série d'usine du catalogue Felizbay (coté FOB Qingdao, base de prix 20 pcs par article) — pour les locations de
+    vacances, les sites de glamping, les hôtels, les revendeurs et les événements. Il s'agit de familles de produits
+    candidats, et non de recommandations confirmées : répondez aux questions pour affiner la liste, puis demandez une
+    revue de projet — nous confirmons le modèle, l'équipement et l'adéquation par projet.
+  tableNotePre: >-
+    Chaque famille répertorie ses articles d'usine exacts avec la taille, le mur et le prix de référence FOB (FOB
+    Qingdao, USD par unité, base de prix 20 pcs par article). Le poids emballé est indiqué sur le
+  tableNoteLink: liste de prix de gros
+  tableNotePost: où publié.
+  typicalSizeLabel: Taille typique
+  familyLabel: Famille de produits
+  tableHeaders:
+    item: Article
+    size: Taille (m)
+    wall: Mur
+    fob: FOB*
+  fobNote: >-
+    *FOB Qingdao, USD par unité — base de prix 20 pcs par article. Le prix final et MOQ sont confirmés lors de l'examen
+    de votre projet.
+  reviewCta: Demander une évaluation de projet
+  guideCta: Guide
+  viewLine: Voir la gamme de produits →
+  hintPre: "Astuce\_: les mesures exactes donnent la correspondance la plus étroite et le dégagement requis dépend du modèle sélectionné, de la disposition de l'équipement et des exigences locales applicables. Ou parcourez la matrice complète des tailles et des prix d'usine sur le"
+  hintLink: liste de prix de gros
+  hintPost: .
+  setups:
+    family-splash:
+      title: Piscine familiale
+      description: >-
+        Espace de jeu jusqu'aux genoux pour les enfants avec des murs rigides en drop-stitch. Se remplit rapidement,
+        chauffe facilement.
+      sizes: Ø 3 – 4 m rond, 1 – 1.2 m mur
+      products: Piscine ronde classique (S3012 / S4012)
+    compact-plunge:
+      title: Bassin profond compact
+      description: >-
+        La plus petite vraie piscine que nous fabriquons — s’adapte à une cour latérale ou à un petit coin de terrasse,
+        toujours rigide et suffisamment profonde pour s’y rafraîchir.
+      sizes: "Ø\_2 ×\_0.5 m\_tour"
+      products: Piscine ronde classique (S2005)
+    backyard-swim:
+      title: Piscine dans la cour arrière
+      description: >-
+        Véritable profondeur de nage avec des parois rigides drop-stitch. La piscine familiale de tous les jours qui se
+        remplit en automne.
+      sizes: Ø 5 – 6 m rond ou 4 × 3 m rectangulaire
+      products: Piscine ronde (S5012 / S6012) et rectangulaire (SR341220)
+    patio-soak:
+      title: Baignoire de patio
+      description: >-
+        Sièges intégrés, fond thermique isolé 5 mm et empreinte au sol adaptée à la plus petite cour. Se couple avec un
+        radiateur externe (vendu séparément).
+      sizes: 1.5 × 1.5 m carré ou Ø 1.8 m rond
+      products: Baignoire carrée SPA (SS151508) / Baignoire ronde SPA (RS1808)
+    garden-soak:
+      title: Baignoire de jardin
+      description: Un spa de trempage complet pour la maison – isolé, assis et dimensionné pour un coin de jardin normal.
+      sizes: Ø 2 – 2.3 m rond ou 3 × 2 m rectangulaire
+      products: Baignoire ronde SPA (RS2018 / RS2308) et baignoire carrée SPA (SS302010)
+    gathering:
+      title: Piscine de rassemblement
+      description: >-
+        La pièce maîtresse des fêtes et des réunions : dimensions de la zone de baignade avec coutures renforcées et
+        soupape de surpression.
+      sizes: Ø 6 – 10 m rond ou 6 × 5 m rectangulaire
+      products: Grande piscine ronde (S6012 / S7012 / S10012) et rectangulaire (SR561250)
+    guest-amenity:
+      title: Piscine d'agrément pour les clients
+      description: "Un équipement à faible engagement pour les locations de vacances\_: se gonfle en quelques minutes avec une pompe électrique 1000W, se vide en fin de saison, aucune construction."
+      sizes: "Ø 4 –\_5 m tour typique"
+      products: Piscine ronde (S4012 / S5012)
+    cabin-soak:
+      title: Baignoire de cabine
+      description: "Le moment signature du glamping\_: une baignoire au bord du bois pour les ponts des cabines et les sites d'accueil de charme."
+      sizes: Ø 1,8 – 2.3 m tour
+      products: Baignoire ronde SPA (RS1808 / RS2018 / RS2308)
+    cold-plunge:
+      title: Baignoire plongeante froide
+      description: >-
+        Une baignoire rigide et isolée pour l'immersion dans l'eau froide — sièges intégrés et base isolée. Confirmez la
+        température de votre eau cible et la compatibilité de l'équipement avant de commander.
+      sizes: Ø 1,8 – 2.3 m rond ou 2 × 2 m carré
+      products: Baignoire ronde SPA (RS1808 / RS2018 / RS2308) et baignoire carrée SPA (SS202008)
+    couples-courtyard:
+      title: Trempage dans la cour du couple
+      description: >-
+        Une retraite design pour deux personnes pour les patios et les cours : faible volume d'eau et empreinte
+        compacte.
+      sizes: 2.1 × 1.6 m rectangulaire ou Ø 1,8 – 2 m rond
+      products: Baignoire carrée SPA (SS211608) / Baignoire ronde SPA (RS1808 / RS2018)
+    water-fitness:
+      title: Piscine de remise en forme aquatique
+      description: >-
+        Eau large, stable et jusqu'à la taille pour l'aquagym, les étirements et les jeux actifs en famille - pas
+        d'empreinte dans la piscine.
+      sizes: Ø 4 – 5 m rond ou 3 × 2 m rectangulaire
+      products: Piscine ronde (S4012 / S5012) et baignoire carrée SPA (SS302010)
+    pet-splash:
+      title: Piscine pour animaux de compagnie
+      description: "Murs drop-stitch rigides construits à partir du même tissu que nos piscines familiales\_: un rafraîchissement estival supervisé pour les chiens."
+      sizes: "Ø 2 –\_3 m\_tour"
+      products: Piscine ronde classique (S2005 / S3010)
+    event-rental:
+      title: Piscine pour événements et locations
+      description: "Une fontaine prête pour la flotte pour les festivals, les activations de marque et les locations\_: déploiement rapide, frappe rapide, se range à plat."
+      sizes: "Ø 4 –\_6 m tour typique"
+      products: Grande piscine ronde (S4012 – S6012)
+    hospitality-plunge:
+      title: Plongée d’hospitalité
+      description: "Une suite-terrasse ou une cour pour les hôtels-boutiques et les domaines – installation non invasive\_; les équipements de filtration et de chauffage sont cotés et confirmés par projet."
+      sizes: 1.8 × 1.8 m à 3 × 2 m
+      products: Baignoire carrée SPA (SS181808 / SS302010)
+howto:
+  measure:
+    title: Mesurer la surface totale dégagée
+    text: "Marquez la zone entièrement dégagée et nivelée avec de la ficelle ou du ruban adhésif\_: piscine ainsi que l'espace d'accès et d'équipement. Ne soustrayez pas l'espace libre vous-même\_: l'espace libre requis dépend du modèle sélectionné, de la disposition de l'équipement et des exigences locales applicables. La surface doit supporter l'eau\_: environ 1 t par m³."
+  water:
+    title: Planifier l'eau et l'électricité
+    text: >-
+      Vérifiez votre temps de remplissage à partir d'un robinet de jardin, planifiez un itinéraire de drainage sûr pour
+      le robinet de vidange et éloignez le raccordement de la pompe électrique du bord de l'eau.
+  safety:
+    title: Planifier la sécurité
+    text: >-
+      Surveillance active d'un adulte chaque fois que la piscine est utilisée, videz-la ou couvrez-la entre les séances
+      et vérifiez vos règles de barrière locales – elles s'appliquent généralement également aux piscines gonflables.
+tipPre: Besoin de chiffres exacts d’abord ? Le
+tipLink: Calculateur de volume de piscine
+tipPost: calcule les litres, le poids de l'eau et le temps de remplissage du tuyau pour n'importe quelle taille.
+browseCta: "Parcourir tous les Felizbay\_pools"
+js:
+  tagText:
+    use-play: utilisation pour nager et jouer
+    use-soak: utilisation relaxante et trempage
+    use-entertain: divertir les invités
+    use-cold: utilisation en plongée à froid et en récupération
+    use-fitness: remise en forme aquatique
+    use-pets: utilisation des éclaboussures pour animaux de compagnie
+    who-family: pour les enfants et la famille
+    who-adults: pour adultes
+    who-mixed: pour les invités mixtes
+  installText:
+    install-ground: installation au niveau du sol
+    install-raised: "installation surélevée\_–\_approbation de l'ingénieur requise"
+  whyPrefix: "Pourquoi ça convient\_:"
+  or: ou
+  footprintRound: "Ø\_{d}\_m d'empreinte au sol"
+  footprintRect: "{l}\_×\_{w}\_m d'empreinte au sol"
+  fitsLine: "{models} correspond à votre zone dégagée de {L}\_×\_{W}\_m"
+  modelLine: "{id} —\_{size} m, FOB\_${fob}/pièce @ 20 pcs"
+  notices:
+    partial: >-
+      Entrez la longueur et la largeur pour vérifier l'ajustement exact. En attendant, les godets pour zones rugueuses
+      s'appliquent.
+    invalid: "Entrez des nombres positifs valides\_: 0, les valeurs négatives ou non numériques ne peuvent pas être vérifiées, donc aucune recommandation d'ajustement exact n'est faite."
+    business: >-
+      Projet d'entreprise : les familles ci-dessous sont candidates à l'examen — nous confirmons le modèle, l'équipement
+      et l'adéquation par projet. Envoyez votre pays, votre site, votre utilisation prévue et votre calendrier.
+    businessLink: Lancer une revue de projet →
+    personal: >-
+      Parcours personnel : présentation des sets vendus au détail en ligne à l'unité. Si vous avez besoin d'une taille
+      que les ensembles de vente au détail ne couvrent pas (la gamme d'usine s'étend sur Ø 2–10 m tours et jusqu'à 6 × 5
+      m rectangles), changez la première réponse pour examiner les familles d'usine - celles-ci sont cotées FOB par 20
+      pcs, elles conviennent donc aux projets et aux achats groupés plutôt qu'à l'achat d'une seule pièce.
+    personalLink: Voir la gamme complète d'usine →
+    country: >-
+      Avant de commander, confirmez la livraison à {country}. La disponibilité de livraison et les frais de port sont
+      confirmés par commande — envoyez-nous votre adresse de livraison et nous vous confirmerons avant de vous engager.
+    countryLink: Confirmer la livraison →
+  status:
+    unsupportedTitle: Fonctionnalité non prise en charge
+    unsupportedMassage: >-
+      Nous ne pouvons pas confirmer une configuration standard de jet de massage répondant à vos besoins. Aucun de nos
+      ensembles ne comprend de jets de massage. Si les jets sont essentiels, nous ne sommes pas la bonne personne.
+    unsupportedBubble: >-
+      Aucun de nos ensembles n'inclut de système à bulles comme fonctionnalité standard et vérifiée. Si un système à
+      bulles est indispensable, demandez des conseils de compatibilité avant de commander.
+    unsupportedCta: Demander des conseils de compatibilité
+    nofitTitleDims: Ne convient pas à cet espace
+    nofitTitleNoDims: Aucune correspondance confirmée pour vos réponses
+    nofitTextDims: "Aucun des {which} ne correspond à {L} × {W}\_m. Nos plus petites empreintes commencent vers\_1.5 ×\_1.5 m. Révisez vos mesures ou renseignez-vous sur les tailles OEM personnalisées\_–\_ne réduisez pas l'espace d'installation requis pour forcer un ajustement."
+    whichRetail: ensembles de vente au détail
+    whichSizes: tailles recommandées
+    nofitTextNoDims: "Aucun modèle standard ne correspond à vos réponses. L'espace, la sécurité et les fonctionnalités requises ne sont pas assouplis pour forcer un ajustement\_: révisez une réponse ou demandez des conseils sur le produit."
+    nofitCta: Demandez des conseils sur les produits
+    reviewTitle: Examen de l'installation requis
+    reviewText: "Une piscine remplie pèse environ 1 t par m³ d'eau\_: une terrasse ou un balcon surélevé doit être évalué par un professionnel en structure avant que quoi que ce soit ne soit commandé. Les candidats présentés sont uniquement à titre d'évaluation\_: la pertinence de l'installation n'est pas confirmée et le drainage doit être planifié en premier."
+    reviewCta: Voir les calculs de poids rempli par taille →
+    compatTitle: Examen de compatibilité requis
+    compatText: >-
+      Le trempage chauffé nécessite un chauffage externe (vendu séparément) — aucune configuration de chauffage au
+      niveau du modèle n'a encore été vérifiée. Les baignoires proposées présentées s'associent à des radiateurs
+      externes, mais la compatibilité est confirmée par commande, pas automatiquement.
+    compatCta: Demander des conseils de compatibilité
+

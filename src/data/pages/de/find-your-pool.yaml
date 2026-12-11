@@ -1,0 +1,360 @@
+metadata:
+  title: Finden Sie Ihren Pool
+  description: >-
+    Persönliche Käufer werden nur mit den drei online verkauften Felizbay-Einzelhandelssets mit fester Größe verglichen;
+    Geschäftsprojekte überprüfen Kandidatenfabrikfamilien aus dem Katalog – mit ehrlichen Status „Nicht geeignet“,
+    „Unzureichende Daten“ und „Überprüfung erforderlich“.
+header:
+  eyebrow: Poolfinder
+  title: Finden Sie Ihren Pool
+  subtitle: >-
+    Ein Fragebogen, zwei ehrliche Wege. Persönliche Käufer werden nur mit den drei online verkauften Einzelhandelssets
+    mit fester Größe verglichen; Geschäftsprojekte prüfen Kandidatenfabrikfamilien aus dem Felizbay-Katalog. Wenn nichts
+    passt – oder die Daten noch nicht bestätigt sind – sagen wir das, anstatt eine Übereinstimmung zu erzwingen.
+questions:
+  purpose:
+    label: Ist dies für den persönlichen Gebrauch oder ein Geschäftsprojekt?
+    answers:
+      purpose-personal: Persönlicher/familiärer Gebrauch
+      purpose-business: Geschäfts- oder Mietprojekt
+  install:
+    label: Wo wird es installiert?
+    answers:
+      install-ground: Erdgeschoss (Rasen, Terrasse)
+      install-raised: Erhöhtes Deck oder Balkon
+  use:
+    label: Wofür werden Sie es verwenden?
+    answers:
+      use-play: Schwimmen und spielen
+      use-soak: Entspannen und einweichen
+      use-entertain: Gäste unterhalten
+      use-cold: Kalter Sprung und Erholung
+      use-fitness: Wasserfitness
+      use-pets: Haustierspritzer
+  features:
+    label: Welche Funktionen benötigen Sie?
+    hint: Wählen Sie alles aus, was zutrifft. Wenn Sie „Umgebungswassernutzung“ auswählen, werden die anderen gelöscht.
+    answers:
+      ambient: Verwendung von Umgebungswasser
+      heated: Erhitztes Einweichen
+      bubble: Blasensystem
+      massage: Wasserstrahlmassage
+  space:
+    label: Wie viel freie, ebene Fläche haben Sie insgesamt ungefähr?
+    hint: Überspringen Sie dies, wenn Sie unten genaue Maße eingeben.
+    answers:
+      space-compact: Kompakt (unter 3 m)
+      space-medium: Mittel (3 – 5 m)
+      space-large: Groß (über 5 m)
+  who:
+    label: Für wen ist es hauptsächlich gedacht?
+    hint: Nur zur Erläuterung – die Ergebnisse werden dadurch nie gefiltert.
+    answers:
+      who-family: Kinder & Familie
+      who-adults: Erwachsene
+      who-mixed: Gäste / Gemischt
+dims:
+  label: Insgesamt freie, ebene Fläche verfügbar
+  note: (optional – hat Vorrang vor den Buckets)
+  lengthLabel: Verfügbare Länge in Metern
+  widthLabel: Verfügbare Breite in Metern
+  lengthPlaceholder: Länge m
+  widthPlaceholder: Breite m
+  help: >-
+    Geben Sie die gesamte verfügbare Länge und Breite des Pools, den Zugang und die erforderliche Ausrüstung ein. Ziehen
+    Sie den Freiraum nicht selbst ab – der erforderliche Freiraum hängt vom ausgewählten Modell, der Geräteanordnung und
+    den geltenden örtlichen Anforderungen ab.
+country:
+  label: Lieferland
+  note: (optional)
+  placeholder: z.B. Deutschland
+reset: Fangen Sie von vorne an
+retail:
+  eyebrow: Einzelhandelssets
+  title: Kaufen Sie ein Einzelhandelsset
+  subtitle: >-
+    Persönliche Einkäufe werden nur mit diesen drei Sets in fester Größe abgeglichen, online als Einzelstücke verkauft
+    und direkt an Ihre Haustür geliefert. Die genaue Passung wird anhand Ihres eingegebenen freien Bereichs überprüft,
+    in dem die Abmessungen veröffentlicht werden. Sätze ohne veröffentlichte Abmessungen bleiben mit einem ehrlichen
+    Hinweis „Nicht genügend Daten“ sichtbar, anstatt automatisch abgeglichen zu werden.
+  inBoxLabel: In der Box
+  sizeLabel: Größe
+  skuLabel: SKU
+  importantLabel: Wichtig
+  viewCta: Sehen Sie sich genau dieses Set an
+  available: Auf Bestellung verfügbar
+  sets:
+    round-blue:
+      title: Runder blauer Drop Stitch Pool
+      summary: Das klassische Familienschwimmbecken – starre drop stitch-Hochdruckwände in kräftigem Blau.
+      included: 1000W elektrische Luftpumpe, Reparaturset, Aufbewahrungstasche
+      size: Eine feste Werksgröße – fragen Sie uns vor Ihrer Bestellung nach den genauen Abmessungen.
+      important: >-
+        Unzureichende Daten: Die genauen Außenmaße dieses Sets sind noch nicht veröffentlicht. Fordern Sie sie an und
+        prüfen Sie vor der Bestellung die Passform anhand Ihrer gemessenen Fläche – wir ersetzen keine Werksgrößen.
+    round-grey:
+      title: Runder grauer Drop Stitch Pool
+      summary: Hochwertiges graues Finish für moderne Hinterhöfe – optionale passende Abdeckung separat erhältlich.
+      included: 1000W elektrische Luftpumpe, Reparaturset, Aufbewahrungstasche
+      size: Eine feste Werksgröße – fragen Sie uns vor Ihrer Bestellung nach den genauen Abmessungen.
+      important: >-
+        Unzureichende Daten: Die genauen Außenmaße dieses Sets sind noch nicht veröffentlicht. Fordern Sie sie an und
+        prüfen Sie vor der Bestellung die Passform anhand Ihrer gemessenen Fläche – wir ersetzen keine Werksgrößen.
+    round-soak:
+      title: Runde Badewanne mit Sitzen
+      summary: Eingebaute Sitze und ein 5 mm isolierter Boden – gepaart mit einer externen Heizung (separat erhältlich).
+      included: Wannenschale mit integrierten Sitzen, 5 mm isolierter Boden
+      size: Ø 2 × 0.8 m (Fabrikartikel RS2018, 10 cm Wand).
+      important: >-
+        Im Lieferumfang ist keine Heizung enthalten. Die Kompatibilität mit externen Heizgeräten wird je nach Bestellung
+        bestätigt. Fordern Sie Kompatibilitätsinformationen an, bevor Sie einen beheizten Aufbau planen.
+  caveats:
+    no-jets:
+      title: Keine Massagedüsen
+      text: >-
+        Keines unserer Sets enthält Massagedüsen. Unsere Badewanne ist zum Einweichen in stillem Wasser gedacht – wenn
+        Düsen unerlässlich sind, sind wir nicht die richtige Wahl.
+    external-heat:
+      title: Die Heizung erfolgt extern
+      text: >-
+        Kein Set beinhaltet eine Heizung. Die Badewanne wird an eine externe Heizung angeschlossen, die separat
+        erhältlich ist und von einem qualifizierten Fachmann installiert wird.
+    raised:
+      title: Erhöhte Installationen müssen genehmigt werden
+      text: >-
+        Ein gefüllter Pool wiegt Hunderte Kilogramm. Die Installation auf einem Balkon oder einer erhöhten Terrasse darf
+        nur nach professioneller Bauabnahme erfolgen.
+    delivery:
+      title: Lieferung pro Bestellung bestätigt
+      text: >-
+        Versandkosten und Verfügbarkeit für Ihre Adresse werden vor der Zahlung bestätigt – es fallen keine
+        Überraschungsgebühren an der Kasse an.
+business:
+  eyebrow: Geschäfts- und Projektplaner
+  title: Potenzielle Produktfamilie zur Überprüfung
+  subtitle: >-
+    Fabrikserie aus dem Felizbay-Katalog (Angabe FOB Qingdao, Preisbasis 20 pcs pro Artikel) – für Ferienwohnungen,
+    Glamping-Sites, Hotels, Wiederverkäufer und Veranstaltungen. Hierbei handelt es sich um mögliche Produktfamilien,
+    nicht um bestätigte Empfehlungen: Beantworten Sie die Fragen, um die Liste einzugrenzen, und fordern Sie dann eine
+    Projektbewertung an – wir bestätigen Modell, Ausstattung und Eignung für jedes Projekt.
+  tableNotePre: >-
+    Jede Familie listet ihre genauen Fabrikartikel mit Größe, Wand und FOB Referenzpreis auf (FOB Qingdao, USD pro
+    Einheit, Preisbasis 20 pcs pro Artikel). Das Packgewicht ist auf der Seite angegeben
+  tableNoteLink: Großhandelspreisliste
+  tableNotePost: wo veröffentlicht.
+  typicalSizeLabel: Typische Größe
+  familyLabel: Produktfamilie
+  tableHeaders:
+    item: Artikel
+    size: Größe (m)
+    wall: Wand
+    fob: FOB*
+  fobNote: >-
+    *FOB Qingdao, USD pro Einheit – Preisbasis 20 pcs pro Artikel. Die endgültigen Preise und MOQ werden mit Ihrer
+    Projektbewertung bestätigt.
+  reviewCta: Fordern Sie eine Projektbewertung an
+  guideCta: Führung
+  viewLine: Sehen Sie sich die Produktlinie an →
+  hintPre: >-
+    Tipp: Genaue Maße ergeben die beste Übereinstimmung, und der erforderliche Abstand hängt vom ausgewählten Modell,
+    der Geräteanordnung und den geltenden örtlichen Anforderungen ab. Oder durchsuchen Sie die vollständige
+    Fabrikgrößen- und Preismatrix auf der
+  hintLink: Großhandelspreisliste
+  hintPost: .
+  setups:
+    family-splash:
+      title: Familienplanschbecken
+      description: >-
+        Knie- bis hüfttiefer Spielraum für Kinder mit starren drop-stitch-Wänden. Lässt sich schnell füllen, lässt sich
+        leicht aufheizen.
+      sizes: Ø 3 – 4 m rund, 1 – 1.2 m Wand
+      products: Klassischer runder Pool (S3012 / S4012)
+    compact-plunge:
+      title: Kompaktes Tauchbecken
+      description: >-
+        Der kleinste echte Pool, den wir herstellen – passt in einen Seitenhof oder eine kleine Terrassenecke, ist aber
+        immer noch stabil und tief genug, um sich darin abzukühlen.
+      sizes: Ø 2 × 0.5 m rund
+      products: Klassischer runder Pool (S2005)
+    backyard-swim:
+      title: Hinterhof-Schwimmbecken
+      description: Echte Schwimmtiefe mit starren drop-stitch-Wänden. Der alltägliche Familienpool, der im Herbst weggepackt wird.
+      sizes: Ø 5 – 6 m rund oder 4 × 3 m rechteckig
+      products: Runder Pool (S5012 / S6012) und rechteckiger Pool (SR341220)
+    patio-soak:
+      title: Badewanne auf der Terrasse
+      description: >-
+        Eingebaute Sitze, ein 5 mm isolierter Thermoboden und eine Stellfläche, die auch in den kleinsten Innenhof
+        passt. Lässt sich mit einer externen Heizung kombinieren (separat erhältlich).
+      sizes: 1.5 × 1.5 m quadratisch oder Ø 1.8 m rund
+      products: Quadratische SPA Wanne (SS151508) / Runde SPA Wanne (RS1808)
+    garden-soak:
+      title: Gartenbadewanne
+      description: >-
+        Ein vollwertiger Whirlpool für den Haushalt – isoliert, mit Sitzgelegenheit und in der Größe einer normalen
+        Gartenecke.
+      sizes: Ø 2 – 2.3 m rund oder 3 × 2 m rechteckig
+      products: Runde SPA Wanne (RS2018 / RS2308) und quadratische SPA Wanne (SS302010)
+    gathering:
+      title: Sammelbecken
+      description: >-
+        Das Herzstück für Partys und Zusammenkünfte – Schwimmbereichsgrößen mit verstärkten Nähten und einem
+        Überdruckventil.
+      sizes: Ø 6 – 10 m rund oder 6 × 5 m rechteckig
+      products: Großer runder Pool (S6012 / S7012 / S10012) und rechteckiger (SR561250)
+    guest-amenity:
+      title: Gäste-Annehmlichkeiten-Pool
+      description: >-
+        Eine Annehmlichkeit mit geringem Aufwand für Ferienunterkünfte – lässt sich mit einer 1000W-Elektropumpe in
+        wenigen Minuten aufpumpen, lässt sich am Ende der Saison entleeren, keine Bauarbeiten.
+      sizes: Ø 4 – 5 m rund typisch
+      products: Runder Pool (S4012 / S5012)
+    cabin-soak:
+      title: Kabinenbadewanne
+      description: >-
+        Der unverwechselbare Glamping-Moment: eine Badewanne am Waldrand für Kabinendecks und
+        Boutique-Hoteleinrichtungen.
+      sizes: Ø 1,8 – 2.3 m rund
+      products: Runde SPA Wanne (RS1808 / RS2018 / RS2308)
+    cold-plunge:
+      title: Kaltes Tauchbecken
+      description: >-
+        Eine starre, isolierte Wanne zum Eintauchen in kaltes Wasser – eingebaute Sitze und eine isolierte Basis.
+        Bestätigen Sie vor der Bestellung Ihre Zielwassertemperatur und Gerätekompatibilität.
+      sizes: Ø 1,8 – 2.3 m rund oder 2 × 2 m quadratisch
+      products: Runde SPA-Wanne (RS1808 / RS2018 / RS2308) und quadratische SPA-Wanne (SS202008)
+    couples-courtyard:
+      title: Hofbad für Paare
+      description: >-
+        Ein designorientierter Rückzugsort für zwei Personen für Terrassen und Innenhöfe – geringes Wasservolumen und
+        kompakte Stellfläche.
+      sizes: 2.1 × 1.6 m rechteckig oder Ø 1,8 – 2 m rund
+      products: Quadratische SPA Wanne (SS211608) / Runde SPA Wanne (RS1808 / RS2018)
+    water-fitness:
+      title: Wasser-Fitness-Pool
+      description: >-
+        Breites, stabiles, hüfttiefes Wasser für Wassergymnastik, Dehnübungen und aktive Familienspiele – kein
+        Platzbedarf im Sportbecken.
+      sizes: Ø 4 – 5 m rund oder 3 × 2 m rechteckig
+      products: Runder Pool (S4012 / S5012) und quadratische SPA Wanne (SS302010)
+    pet-splash:
+      title: Planschbecken für Haustiere
+      description: >-
+        Starre drop-stitch-Wände aus dem gleichen Stoff wie unsere Familienpools – eine beaufsichtigte Abkühlung im
+        Sommer für Hunde.
+      sizes: Ø 2 – 3 m Runde
+      products: Klassischer runder Pool (S2005 / S3010)
+    event-rental:
+      title: Event- und Mietpool
+      description: >-
+        Ein flottenfertiges Wasserspiel für Festivals, Markenaktivierungen und Vermietung – schnell einsatzbereit,
+        schnell einsatzbereit, flach verpackbar.
+      sizes: Ø 4 – 6 m rund typisch
+      products: Großer runder Pool (S4012 – S6012)
+    hospitality-plunge:
+      title: Eintauchen in die Gastfreundschaft
+      description: >-
+        Eine Suite-Terrasse oder ein Innenhofbad für Boutique-Hotels und -Anwesen – nicht-invasive Installation; Filter-
+        und Heizgeräte werden pro Projekt angeboten und bestätigt.
+      sizes: 1.8 × 1.8 m bis 3 × 2 m
+      products: Quadratische SPA Wanne (SS181808 / SS302010)
+howto:
+  measure:
+    title: Messen Sie die gesamte freie Fläche
+    text: >-
+      Markieren Sie den gesamten freien, ebenen Bereich mit Schnur oder Klebeband – Pool sowie Zugangs- und Geräteraum.
+      Ziehen Sie den Freiraum nicht selbst ab: Der erforderliche Freiraum hängt vom ausgewählten Modell, der
+      Ausstattungskonfiguration und den geltenden örtlichen Anforderungen ab. Die Oberfläche muss das Wasser tragen:
+      etwa 1 t pro m³.
+  water:
+    title: Planen Sie Wasser und Strom ein
+    text: >-
+      Überprüfen Sie die Füllzeit an einem Gartenhahn, planen Sie einen sicheren Abflussweg für das Ablassventil und
+      halten Sie den Anschluss der Elektropumpe vom Wasserrand fern.
+  safety:
+    title: Planen Sie Sicherheit ein
+    text: >-
+      Beaufsichtigen Sie den Pool stets unter aktiver Aufsicht eines Erwachsenen, entleeren oder decken Sie ihn zwischen
+      den Sitzungen ab und überprüfen Sie die örtlichen Absperrvorschriften – diese gelten normalerweise auch für
+      aufblasbare Pools.
+tipPre: Benötigen Sie zunächst genaue Zahlen? Der
+tipLink: Poolvolumenrechner
+tipPost: Berechnet Liter, Wassergewicht und Schlauchfüllzeit für jede Größe.
+browseCta: Durchsuchen Sie alle Felizbay Pools
+js:
+  tagText:
+    use-play: Schwimmen und Spielen
+    use-soak: Entspannen und einweichen
+    use-entertain: Gäste unterhalten
+    use-cold: Kalttauchen und Erholungsanwendung
+    use-fitness: Wasserfitness
+    use-pets: Verwendung von Haustierspritzern
+    who-family: für Kinder & Familie
+    who-adults: für Erwachsene
+    who-mixed: für gemischte Gäste
+  installText:
+    install-ground: bodenebene Installation
+    install-raised: Erhöhte Installation – Genehmigung durch einen Techniker erforderlich
+  whyPrefix: 'Warum es passt:'
+  or: oder
+  footprintRound: Ø {d} m Grundfläche
+  footprintRect: '{l} × {w} m Grundfläche'
+  fitsLine: '{models} passt zu Ihrer lichten Fläche von {L} × {W} m'
+  modelLine: '{id} – {size} m, FOB ${fob}/Stk @ 20 pcs'
+  notices:
+    partial: >-
+      Geben Sie sowohl Länge als auch Breite ein, um die genaue Passform zu überprüfen – bis dahin gelten die groben
+      Bereichsangaben.
+    invalid: >-
+      Geben Sie gültige positive Zahlen ein – 0, negative oder nicht numerische Werte können nicht überprüft werden,
+      daher wird keine exakt passende Empfehlung abgegeben.
+    business: >-
+      Geschäftsprojekt: Die folgenden Familien kommen für eine Prüfung infrage – wir bestätigen Modell, Ausstattung und
+      Eignung für jedes Projekt. Senden Sie Ihr Land, Ihren Standort, Ihre geplante Nutzung und Ihren Zeitplan.
+    businessLink: Starten Sie eine Projektüberprüfung →
+    personal: >-
+      Persönlicher Weg: Anzeige der online verkauften Einzelhandelssets als Einzelstücke. Wenn Sie eine Größe benötigen,
+      die die Einzelhandelssets nicht abdecken (das Fabriksortiment umfasst Ø 2–10 m Runden und bis zu 6 × 5 m
+      Rechtecke), wechseln Sie die erste Antwort, um Fabrikfamilien zu überprüfen – diese werden mit FOB pro 20 pcs
+      angegeben, sodass sie eher für Projekte und Gruppenkäufe als für Einzelstückkäufe geeignet sind.
+    personalLink: Sehen Sie sich das gesamte Werkssortiment an →
+    country: >-
+      Bestätigen Sie vor der Bestellung die Lieferung an {country}. Lieferverfügbarkeit und Versandkosten werden pro
+      Bestellung bestätigt – senden Sie uns Ihre Lieferadresse und wir werden sie bestätigen, bevor Sie sich
+      verpflichten.
+    countryLink: Lieferung bestätigen →
+  status:
+    unsupportedTitle: Nicht unterstützte Funktion
+    unsupportedMassage: >-
+      Wir können keine Standard-Massagedüsenkonfiguration für Ihre Anforderungen bestätigen. Keines unserer Sets enthält
+      Massagedüsen – wenn Düsen unerlässlich sind, sind wir nicht die richtige Wahl.
+    unsupportedBubble: >-
+      Keines unserer Sets verfügt standardmäßig über ein Sprudelsystem. Wenn ein Blasensystem unbedingt erforderlich
+      ist, fordern Sie vor der Bestellung eine Kompatibilitätsberatung an.
+    unsupportedCta: Fordern Sie eine Kompatibilitätsberatung an
+    nofitTitleDims: Nicht für diesen Raum geeignet
+    nofitTitleNoDims: Keine bestätigte Übereinstimmung für Ihre Antworten
+    nofitTextDims: >-
+      Keines der {which} passt zu {L} × {W} m. Unsere kleinsten Fußabdrücke beginnen bei etwa 1.5 × 1.5 m. Überarbeiten
+      Sie Ihre Maße oder fragen Sie uns nach kundenspezifischen OEM-Größen – reduzieren Sie nicht den erforderlichen
+      Installationsspielraum, um eine Passung zu erzwingen.
+    whichRetail: Einzelhandelssets
+    whichSizes: empfohlene Größen
+    nofitTextNoDims: >-
+      Kein Standardmodell passt zu Ihren Antworten. Platz, Sicherheit und erforderliche Funktionen werden nicht
+      gelockert, um eine Passform zu erzwingen – überarbeiten Sie eine Antwort oder fragen Sie nach Produktberatung.
+    nofitCta: Bitten Sie um Produktberatung
+    reviewTitle: Installationsüberprüfung erforderlich
+    reviewText: >-
+      Ein gefüllter Pool wiegt ungefähr 1 t pro m³ Wasser – eine erhöhte Terrasse oder ein erhöhter Balkon muss von
+      einem Baufachmann bewertet werden, bevor etwas bestellt wird. Die angezeigten Kandidaten dienen nur zur
+      Überprüfung: Die Eignung für die Installation wird nicht bestätigt und die Entwässerung muss zuerst geplant
+      werden.
+    reviewCta: Siehe Füllgewichtsberechnung nach Größe →
+    compatTitle: Kompatibilitätsprüfung erforderlich
+    compatText: >-
+      Für das beheizte Einweichen ist eine externe Heizung (separat erhältlich) erforderlich – es wurde noch keine
+      Heizungskonfiguration auf Modellebene überprüft. Die abgebildeten Badewannenkandidaten lassen sich mit externen
+      Heizgeräten kombinieren, die Kompatibilität wird jedoch bei der Bestellung und nicht automatisch bestätigt.
+    compatCta: Fordern Sie eine Kompatibilitätsberatung an
+

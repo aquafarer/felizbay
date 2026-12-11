@@ -1,0 +1,355 @@
+metadata:
+  title: Encontre sua piscina
+  description: >-
+    Os compradores pessoais são comparados apenas com os três conjuntos de varejo de tamanho fixo Felizbay vendidos
+    on-line; projetos de negócios analisam famílias de fábricas candidatas do catálogo - com estados honestos de não
+    adequação, dados insuficientes e necessidade de revisão.
+header:
+  eyebrow: Localizador de piscina
+  title: Encontre sua piscina
+  subtitle: >-
+    Um questionário, dois caminhos honestos. Os compradores pessoais são comparados apenas com os três conjuntos de
+    varejo de tamanho fixo vendidos on-line; projetos de negócios analisam famílias de fábricas candidatas do catálogo
+    Felizbay. Quando nada cabe – ou os dados ainda não estão confirmados – dizemos isso em vez de forçar uma
+    correspondência.
+questions:
+  purpose:
+    label: Isso é para uso pessoal ou um projeto empresarial?
+    answers:
+      purpose-personal: Uso pessoal/familiar
+      purpose-business: Projeto comercial ou de aluguel
+  install:
+    label: Onde será instalado?
+    answers:
+      install-ground: Nível térreo (gramado, pátio)
+      install-raised: Deck elevado ou varanda
+  use:
+    label: Para que você vai usá-lo?
+    answers:
+      use-play: Nadar e Brincar
+      use-soak: Relaxe e mergulhe
+      use-entertain: Entreter convidados
+      use-cold: Mergulho a frio e recuperação
+      use-fitness: Fitness aquático
+      use-pets: Respingo de animal de estimação
+  features:
+    label: Quais recursos você precisa?
+    hint: Selecione todas as opções aplicáveis ​​– escolher “Uso de água ambiente” limpa as outras.
+    answers:
+      ambient: Uso de água ambiente
+      heated: Imersão aquecida
+      bubble: Sistema de bolha
+      massage: Massagem com jato de água
+  space:
+    label: Aproximadamente quanta área total limpa e nivelada você tem?
+    hint: Pule isso se você inserir as medidas exatas abaixo.
+    answers:
+      space-compact: Compacto (abaixo de 3 m)
+      space-medium: Médio (3 – 5 m)
+      space-large: Grande (mais de 5 m)
+  who:
+    label: Para quem se destina principalmente?
+    hint: Apenas explicação – isso nunca filtra os resultados.
+    answers:
+      who-family: Crianças e família
+      who-adults: Adultos
+      who-mixed: Convidados / Misto
+dims:
+  label: Área totalmente limpa e nivelada disponível
+  note: (opcional – tem prioridade sobre os buckets)
+  lengthLabel: Comprimento disponível em metros
+  widthLabel: Largura disponível em metros
+  lengthPlaceholder: Comprimento m
+  widthPlaceholder: Largura m
+  help: >-
+    Insira o comprimento e largura total disponível para a piscina, acessos e equipamentos necessários. Não subtraia a
+    folga você mesmo — a folga necessária depende do modelo selecionado, do layout do equipamento e dos requisitos
+    locais aplicáveis.
+country:
+  label: País de entrega
+  note: (opcional)
+  placeholder: por exemplo Alemanha
+reset: Recomeçar
+retail:
+  eyebrow: Conjuntos de varejo
+  title: Compre um conjunto de varejo
+  subtitle: >-
+    As compras pessoais são comparadas apenas com esses três conjuntos de tamanho fixo, vendidos online como peças
+    únicas e enviados diretamente para sua porta. O ajuste exato é verificado na área clara inserida onde as dimensões
+    são publicadas – os conjuntos sem dimensões publicadas permanecem visíveis com uma nota honesta de “dados
+    insuficientes” em vez de serem correspondidos automaticamente.
+  inBoxLabel: Na caixa
+  sizeLabel: Tamanho
+  skuLabel: SKU
+  importantLabel: Importante
+  viewCta: Veja este conjunto exato
+  available: Disponível para encomenda
+  sets:
+    round-blue:
+      title: Piscina Redonda Azul Drop Stitch
+      summary: 'A clássica piscina familiar: paredes rígidas de alta pressão drop stitch com acabamento em azul ousado.'
+      included: 1000W bomba de ar elétrica, kit de reparo, bolsa de armazenamento
+      size: Um tamanho fixo de fábrica – pergunte-nos as dimensões exatas antes de fazer o pedido.
+      important: >-
+        Dados insuficientes: as dimensões externas exatas deste conjunto ainda não foram publicadas. Solicite-os e
+        verifique o ajuste em relação à sua área medida antes de fazer o pedido - não substituímos os tamanhos de
+        fábrica.
+    round-grey:
+      title: Piscina Redonda Cinza Drop Stitch
+      summary: Acabamento cinza premium para quintais modernos – cobertura opcional vendida separadamente.
+      included: 1000W bomba de ar elétrica, kit de reparo, bolsa de armazenamento
+      size: Um tamanho fixo de fábrica – pergunte-nos as dimensões exatas antes de fazer o pedido.
+      important: >-
+        Dados insuficientes: as dimensões externas exatas deste conjunto ainda não foram publicadas. Solicite-os e
+        verifique o ajuste em relação à sua área medida antes de fazer o pedido - não substituímos os tamanhos de
+        fábrica.
+    round-soak:
+      title: Banheira de imersão redonda com assentos
+      summary: Assentos embutidos e fundo isolado 5 mm — emparelhados com um aquecedor externo (vendido separadamente).
+      included: Estrutura da banheira com assentos embutidos, fundo isolado 5 mm
+      size: Ø 2 × 0.8 m (item de fábrica RS2018, parede 10 cm).
+      important: >-
+        Nenhum aquecedor está incluído. A compatibilidade do aquecedor externo é confirmada por pedido – solicite
+        conselhos de compatibilidade antes de planejar uma configuração aquecida.
+  caveats:
+    no-jets:
+      title: Sem jatos de massagem
+      text: >-
+        Nenhum dos nossos conjuntos inclui jactos de massagem. Nossa banheira de imersão é para imersão em água parada –
+        se os jatos são essenciais, não somos a opção certa.
+    external-heat:
+      title: O aquecimento é externo
+      text: >-
+        Nenhum conjunto inclui um aquecedor. A banheira de imersão é conectada a um aquecedor externo, vendido
+        separadamente e instalado por profissional qualificado.
+    raised:
+      title: Instalações elevadas precisam de aprovação
+      text: >-
+        Uma piscina cheia pesa centenas de quilos. Instale apenas em uma varanda ou deck elevado após aprovação
+        estrutural profissional.
+    delivery:
+      title: Entrega confirmada por pedido
+      text: >-
+        O custo de envio e a disponibilidade para o seu endereço são confirmados antes do pagamento – sem taxas surpresa
+        na finalização da compra.
+business:
+  eyebrow: Planejador de negócios e projetos
+  title: Família de produtos potenciais para revisão
+  subtitle: >-
+    Série de fábrica do catálogo Felizbay (cotada em FOB Qingdao, preço base 20 pcs por item) — para aluguéis por
+    temporada, locais de glamping, hotéis, revendedores e eventos. Estas são famílias de produtos candidatos, não
+    recomendações confirmadas: responda às perguntas para restringir a lista e, em seguida, solicite uma revisão do
+    projeto — confirmamos modelo, equipamento e adequação por projeto.
+  tableNotePre: >-
+    Cada família lista seus itens exatos de fábrica com tamanho, parede e FOB preço de referência (FOB Qingdao, USD por
+    unidade, preço base 20 pcs por item). O peso embalado é mostrado no
+  tableNoteLink: lista de preços no atacado
+  tableNotePost: onde publicado.
+  typicalSizeLabel: Tamanho típico
+  familyLabel: Família de produtos
+  tableHeaders:
+    item: Item
+    size: Tamanho (m)
+    wall: Parede
+    fob: FOB*
+  fobNote: >-
+    *FOB Qingdao, USD por unidade — preço base 20 pcs por item. O preço final e MOQ são confirmados com a revisão do seu
+    projeto.
+  reviewCta: Solicite uma revisão do projeto
+  guideCta: Guia
+  viewLine: Veja a linha de produtos →
+  hintPre: >-
+    Dica: as medidas exatas fornecem a correspondência mais precisa e a folga necessária depende do modelo selecionado,
+    do layout do equipamento e dos requisitos locais aplicáveis. Ou navegue pelo tamanho completo da fábrica e pela
+    matriz de preços no
+  hintLink: lista de preços no atacado
+  hintPost: .
+  setups:
+    family-splash:
+      title: Piscina infantil para família
+      description: >-
+        Espaço de recreação na altura do joelho até a cintura para crianças com paredes rígidas drop-stitch. Enche
+        rápido, aquece facilmente.
+      sizes: Ø 3 – 4 m redondo, 1 – 1.2 m parede
+      products: Piscina Redonda Clássica (S3012 / S4012)
+    compact-plunge:
+      title: Piscina de imersão compacta
+      description: >-
+        A menor piscina verdadeira que fazemos - cabe em um quintal lateral ou em um pequeno canto de pátio, ainda
+        rígida e profunda o suficiente para se refrescar.
+      sizes: Ø 2 × 0.5 m rodada
+      products: Piscina Redonda Clássica (S2005)
+    backyard-swim:
+      title: Piscina no quintal
+      description: >-
+        Profundidade real de natação com paredes rígidas drop-stitch. A piscina familiar do dia a dia que fica pronta no
+        outono.
+      sizes: Ø 5 – 6 m redondo ou 4 × 3 m retangular
+      products: Piscina redonda (S5012 / S6012) e retangular (SR341220)
+    patio-soak:
+      title: Banheira de imersão no pátio
+      description: >-
+        Assentos embutidos, fundo térmico com isolamento 5 mm e tamanho que cabe no menor pátio. Combina com um
+        aquecedor externo (vendido separadamente).
+      sizes: 1.5 × 1.5 m quadrado ou Ø 1.8 m redondo
+      products: Banheira quadrada SPA (SS151508) / Banheira redonda SPA (RS1808)
+    garden-soak:
+      title: Banheira de imersão para jardim
+      description: Um spa completo para a família – isolado, sentado e dimensionado para um canto normal de jardim.
+      sizes: Ø 2 – 2.3 m redondo ou 3 × 2 m retangular
+      products: Banheira redonda SPA (RS2018 / RS2308) e banheira quadrada SPA (SS302010)
+    gathering:
+      title: Piscina de coleta
+      description: >-
+        A peça central para festas e reuniões - tamanhos de área de natação com costuras reforçadas e válvula de alívio
+        de pressão.
+      sizes: Ø 6 – 10 m redondo ou 6 × 5 m retangular
+      products: Piscina redonda grande (S6012 / S7012 / S10012) e retangular (SR561250)
+    guest-amenity:
+      title: Piscina de comodidades para hóspedes
+      description: >-
+        Uma comodidade de baixo comprometimento para aluguéis por temporada: infla em minutos com uma bomba elétrica
+        1000W, drena no final da temporada, sem construção.
+      sizes: Ø 4 – 5 m redondo típico
+      products: Piscina redonda (S4012 / S5012)
+    cabin-soak:
+      title: Banheira de imersão na cabine
+      description: >-
+        O momento de glamping exclusivo: uma banheira de imersão à beira da madeira para decks de cabines e locais de
+        hospitalidade boutique.
+      sizes: Ø 1,8 – 2.3 m rodada
+      products: Banheira redonda SPA (RS1808 / RS2018 / RS2308)
+    cold-plunge:
+      title: Banheira de imersão fria
+      description: >-
+        Uma banheira rígida e isolada para imersão em água fria – assentos embutidos e base isolada. Confirme a
+        temperatura desejada da água e a compatibilidade do equipamento antes de fazer o pedido.
+      sizes: Ø 1,8 – 2.3 m redondo ou 2 × 2 m quadrado
+      products: Banheira redonda SPA (RS1808 / RS2018 / RS2308) e banheira quadrada SPA (SS202008)
+    couples-courtyard:
+      title: Imersão no pátio do casal
+      description: Um retiro para duas pessoas com design para pátios e pátios - baixo volume de água e tamanho compacto.
+      sizes: 2.1 × 1.6 m retangular ou Ø 1,8 – 2 m redondo
+      products: Banheira quadrada SPA (SS211608) / Banheira redonda SPA (RS1808 / RS2018)
+    water-fitness:
+      title: Piscina de ginástica aquática
+      description: >-
+        Água ampla, estável e na altura da cintura para hidroginástica, alongamento e brincadeiras ativas em família –
+        sem ocupar espaço na piscina olímpica.
+      sizes: Ø 4 – 5 m redondo ou 3 × 2 m retangular
+      products: Piscina redonda (S4012 / S5012) e banheira quadrada SPA (SS302010)
+    pet-splash:
+      title: Piscina para animais de estimação
+      description: >-
+        Paredes rígidas drop-stitch construídas com o mesmo tecido das nossas piscinas familiares — um relaxamento de
+        verão supervisionado para cães.
+      sizes: Ø 2 – 3 m rodada
+      products: Piscina Redonda Clássica (S2005 / S3010)
+    event-rental:
+      title: Piscina para eventos e aluguel
+      description: >-
+        Um recurso aquático pronto para frota para festivais, ativações de marca e aluguéis – implantação rápida, ataque
+        rápido, pacotes vazios.
+      sizes: Ø 4 – 6 m redondo típico
+      products: Piscina redonda grande (S4012 – S6012)
+    hospitality-plunge:
+      title: Mergulho na hospitalidade
+      description: >-
+        Um terraço-suite ou pátio para hotéis boutique e propriedades - instalação não invasiva; equipamentos de
+        filtragem e aquecimento são cotados e confirmados por projeto.
+      sizes: 1.8 × 1.8 m a 3 × 2 m
+      products: Banheira quadrada SPA (SS181808 / SS302010)
+howto:
+  measure:
+    title: Meça a área livre total
+    text: >-
+      Marque toda a área nivelada e limpa com barbante ou fita adesiva - piscina mais acesso e espaço para equipamentos.
+      Não subtraia a folga: a folga necessária depende do modelo selecionado, do layout do equipamento e dos requisitos
+      locais aplicáveis. A superfície deve transportar a água: aproximadamente 1 t por m³.
+  water:
+    title: Planeje água e energia
+    text: >-
+      Verifique o tempo de enchimento de uma torneira de jardim, planeje uma rota de drenagem segura para a válvula de
+      drenagem e mantenha a conexão da bomba elétrica longe da borda da água.
+  safety:
+    title: Planeje a segurança
+    text: >-
+      Supervisão ativa de um adulto sempre que a piscina estiver em uso, esvazie-a ou cubra-a entre as sessões e
+      verifique as regras de barreira locais – elas geralmente também se aplicam a piscinas infláveis.
+tipPre: Precisa de números exatos primeiro? O
+tipLink: Calculadora de volume de piscina
+tipPost: calcula litros, peso da água e tempo de enchimento da mangueira para qualquer tamanho.
+browseCta: Navegar em todos os Felizbay pools
+js:
+  tagText:
+    use-play: nadar e brincar
+    use-soak: relaxe e mergulhe, use
+    use-entertain: entreter convidados
+    use-cold: mergulho a frio e uso de recuperação
+    use-fitness: aptidão aquática
+    use-pets: uso de respingos de animais de estimação
+    who-family: para crianças e família
+    who-adults: para adultos
+    who-mixed: para convidados mistos
+  installText:
+    install-ground: instalação no nível do solo
+    install-raised: instalação elevada – é necessária a aprovação do engenheiro
+  whyPrefix: 'Por que cabe:'
+  or: ou
+  footprintRound: Ø {d} m de pegada
+  footprintRect: Pegada de {l} × {w} m
+  fitsLine: '{models} cabe na sua área livre de {L} × {W} m'
+  modelLine: '{id} — {size} m, FOB ${fob}/pc @ 20 pcs'
+  notices:
+    partial: Insira o comprimento e a largura para verificar o ajuste exato – até então, aplicam-se os baldes de área áspera.
+    invalid: >-
+      Insira números positivos válidos — 0, valores negativos ou não numéricos não podem ser verificados, portanto,
+      nenhuma recomendação de ajuste exato é feita.
+    business: >-
+      Projeto empresarial: as famílias abaixo são candidatas à avaliação — confirmamos modelo, equipamentos e adequação
+      por projeto. Envie seu país, site, uso planejado e cronograma.
+    businessLink: Inicie uma revisão do projeto →
+    personal: >-
+      Trajetória pessoal: mostrando os conjuntos de varejo vendidos online como peças avulsas. Se você precisar de um
+      tamanho que os conjuntos de varejo não cobrem (a faixa de fábrica abrange Ø 2–10 m rodadas e até 6 × 5 m
+      retângulos), mude a primeira resposta para revisar as famílias de fábrica - elas são cotadas FOB por 20 pcs,
+      portanto, são adequadas para projetos e compras em grupo, em vez de compra de peça única.
+    personalLink: Veja a gama completa de fábrica →
+    country: >-
+      Antes de fazer o pedido, confirme a entrega para {country}. A disponibilidade de entrega e o custo de envio são
+      confirmados por pedido - envie-nos seu endereço de entrega e confirmaremos antes de você se comprometer.
+    countryLink: Confirmar entrega →
+  status:
+    unsupportedTitle: Recurso não suportado
+    unsupportedMassage: >-
+      Não podemos confirmar uma configuração de jato de massagem padrão para suas necessidades. Nenhum de nossos
+      conjuntos inclui jatos de massagem – se os jatos são essenciais, não somos a opção certa.
+    unsupportedBubble: >-
+      Nenhum de nossos conjuntos inclui um sistema de bolhas como recurso padrão verificado. Se um sistema de bolha for
+      essencial, solicite conselhos de compatibilidade antes de fazer o pedido.
+    unsupportedCta: Solicitar aconselhamento sobre compatibilidade
+    nofitTitleDims: Não é adequado para este espaço
+    nofitTitleNoDims: Nenhuma correspondência confirmada para suas respostas
+    nofitTextDims: >-
+      Nenhum dos {which} cabe em {L} × {W} m. Nossas menores pegadas começam por volta de 1.5 × 1.5 m. Revise suas
+      medidas ou pergunte-nos sobre tamanhos personalizados de OEM — não reduza o espaço de instalação necessário para
+      forçar um ajuste.
+    whichRetail: conjuntos de varejo
+    whichSizes: tamanhos recomendados
+    nofitTextNoDims: >-
+      Nenhum modelo padrão corresponde às suas respostas. Espaço, segurança e recursos necessários não são relaxados
+      para forçar um ajuste – revise uma resposta ou peça conselhos sobre o produto.
+    nofitCta: Peça conselhos sobre produtos
+    reviewTitle: Revisão de instalação necessária
+    reviewText: >-
+      Uma piscina cheia pesa aproximadamente 1 t por m³ de água – um deck elevado ou varanda deve ser avaliado por um
+      profissional estrutural antes de qualquer pedido ser encomendado. Os candidatos apresentados são apenas para
+      análise: a adequação da instalação não é confirmada e a drenagem deve ser planeada primeiro.
+    reviewCta: Veja a matemática do peso preenchido por tamanho →
+    compatTitle: Revisão de compatibilidade necessária
+    compatText: >-
+      A imersão aquecida precisa de um aquecedor externo (vendido separadamente) — nenhuma configuração de aquecedor em
+      nível de modelo foi verificada ainda. Os candidatos à banheira de imersão mostrados combinam com aquecedores
+      externos, mas a compatibilidade é confirmada por pedido, não automaticamente.
+    compatCta: Solicitar aconselhamento sobre compatibilidade
+

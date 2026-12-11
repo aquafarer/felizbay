@@ -2820,6 +2820,25 @@ GROUP CO.,LTD` 等任意空白断点，通用正则 `/QINGDAO[ \t\r\n]+VATRAD[ \
 
 ---
 
+### 19.48 find-your-pool 交互选池器全量本地化（37 语言） (2026-12-11)
+
+**背景**：§19.46 遗留清单中最大的英文专属页——find-your-pool（原 1354 行交互选池器，问卷→零售套装匹配/工厂系列评审双路径，含客户端 JS 匹配引擎）。prod-smoke 对该页有 11 项 markers 断言，重构不得破坏。
+
+**实现**：
+
+- **EN 源 SSOT** `src/data/pages/find-your-pool.yaml`（新，~205 字符串）：metadata/header/6 questions/dims/country/retail（3 sets+4 caveats）/business（14 setups）/howto/tip/js 客户端串。模板占位 `{L}{W}{models}{d}{l}{w}{id}{size}{fob}{country}{which}` 留在 js 节由客户端 fmt() 插值。与 rq 不同，本页 YAML 无任何程序字段——tags/opts/models/shopHref/ideaHref/price/sku/dimsKnown/heat 全部留在组件结构数组（14 setups：family-splash…hospitality-plunge；3 retail sets：round-blue $299 FZ-POOL-RND-BLUE/round-grey $399 FZ-POOL-RND-GREY/round-soak $499 FZ-SPA-RND Ø2m），翻译脚本可译全部叶子字符串，无 key-aware 跳表。
+- **共享组件** `src/components/pool/PoolFinder.astro`（新，~950 行）：根页 `pages/find-your-pool.astro` 与 `pages/[lang]/find-your-pool.astro`（getStaticPaths 37 语言）均为薄壳渲染。客户端 i18n 走 JSON blob（`<script type="application/json" id="finder-i18n" set:html>` + `\u003c` 转义，bundled TS script 不能 define:vars 的既定约束）；blob = strings（YAML js 节）+ links（contact/contactCompatibility/reviewGuide/specs 经 localizeHref 预计算）；点击埋点 regex 扩展匹配 /{lang}/products、/{lang}/pool-ideas、/{lang}/contact 前缀。
+- **路由接线**：`root-only.ts` LOCALIZED_ROUTE_STEMS + `routing.ts` LOCALIZED_ROUTES 加 `/find-your-pool` → hreflang/Layout/Header nav 自动生效；pool-ideas 两页的 find-your-pool 内链改本地化；`generate-data-json.mjs`/`_gen-pages.cjs` glob 自动收录（94 pages 含 find-your-pool.ts）；en 副本由 mirror-root-en 处理。
+- **翻译管线** `scripts/translate-fyp-yaml.mjs`（新）：复用 §19.47 加固三通道（translate_a/t 批量 → single → MyMemory）+ isFossil 全通道质量门 + keptFossil 恢复 + applyUnitFix 后处理 + fyp-yaml-cache.json 缓存；PRESERVE_PATTERNS 覆盖 `{占位符}`、型号代码 `\b[A-Z]{1,3}\d{3,8}\b`、`FZ-` 前缀、FOB/SKU/MOQ、`$\d+`、pcs、单位词前瞻。**结果**：198 串 ×36 语言 7112 段，279 次 API 调用 0 失败（fr…fa 各 198/198；tl 1 段例外见下）。
+- **tl 定点修复**：`{{0}} electric air pump, repair kit, storage bag` 三通道全化石（Google 整段回显、MyMemory 5-gram EN 残留）——探针证实这是塔加洛语 Taglish 确定性行为而非管线缺陷。手工 Tagalog 译文 `{{0}} na de-kuryenteng air pump, repair kit, at storage bag`（"na/de-kuryenteng/at" 打断 EN run，干净过门）同步写入缓存 + 输出 YAML，重跑幂等（§19.47 ru/he 定点修复同模式）。
+- **YAML 引号修复**：EN 源 9 处值含 `": "` 或 `'...':`（2× retail important、business subtitle、hintPre、howto measure text、js business/personal/reviewText）js-yaml 报 "bad indentation"——统一单引号包裹；cabin-soak description 同（§19.46 修复遗漏复查）。
+
+**验证**：`npm run check` 0 errors；build EXIT=0——**1375 页（+37）**、validate-dist PASS（1320 sitemap URLs）、audit-links PASS（0 断链/断 hreflang）、fold-canonical folded=17 与基线持平；37 个 YAML U+FFFD 零；dist 抽查——/de/find-your-pool/ blob 含 "Runder blauer Drop Stitch Pool"/"Kaufen Sie ein Einzelhandelsset" + FZ-POOL-RND-BLUE/FZ-SPA-RND/S3012 结构字段完整 + 38 hreflang；/ru/ "Найдите свой бассейн"；/ar/ RTL；EN 根页 prod-smoke markers 全保留（data-finder×5、Shop a Retail Set、View This Exact Set×3、notMarker 'Request a quote' 0）；/en/ 镜像页存在。
+
+**已知限制（§19.49 候选）**：①de "guideCta: Führung"（Guides & Care 误译家族，§19.47 ③延续）；②ar "طائرات"（jets 直译为"飞机"）、"تسجيل الخروج"（sign-off 误译）等 MT 语义错误——机翻语义抽样轮处理；③for-businesses ×7、guides、support、returns-and-warranty、products/specs|compare、best-drop-stitch、user-manual 仍 root-only（下一增量 for-businesses）。
+
+---
+
 ## 20. 业务交接：询盘回访模板与待解锁清单 (2026-11-14)
 
 本章为业务侧（销售/管理员）提供两份可直接使用的材料：**询盘回访邮件模板**（配合 `/keystatic/contact-submissions` 使用）与**待解锁数据项的实施方案映射**。技术侧红线：所有未发布数据（蓝/灰零售 SKU 尺寸、灰款溢价原因、加热器兼容清单、B2B 产能）**一律不得在回访中口头补造**，按模板的边界话术处理。

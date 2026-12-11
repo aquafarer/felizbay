@@ -1,0 +1,347 @@
+metadata:
+  title: Raskite savo baseiną
+  description: >-
+    Asmeniniai pirkėjai lyginami tik su trimis fiksuoto dydžio Felizbay mažmeniniais rinkiniais, parduodamais internetu;
+    verslo projektuose apžvelgiamos kandidatės gamyklų šeimos iš katalogo – su sąžiningomis netinkančiomis, nepakankamų
+    duomenų ir peržiūros būsenomis.
+header:
+  eyebrow: Baseino ieškiklis
+  title: Raskite savo baseiną
+  subtitle: >-
+    Viena anketa, du sąžiningi keliai. Asmeniniai pirkėjai lyginami tik su trimis fiksuoto dydžio mažmeninės prekybos
+    rinkiniais, parduodamais internetu; verslo projektai apžvelgia kandidatų gamyklų šeimas iš Felizbay katalogo. Kai
+    niekas netinka (arba duomenys dar nepatvirtinti), mes taip sakome, o ne priversdami atitikti.
+questions:
+  purpose:
+    label: Ar tai asmeniniam naudojimui ar verslo projektui?
+    answers:
+      purpose-personal: Asmeniniam/šeimyniniam naudojimui
+      purpose-business: Verslo ar nuomos projektas
+  install:
+    label: Kur jis bus sumontuotas?
+    answers:
+      install-ground: Žemės lygis (veja, terasa)
+      install-raised: Pakeltas denis arba balkonas
+  use:
+    label: Kam naudosi?
+    answers:
+      use-play: Plaukti ir žaisti
+      use-soak: Atsipalaiduokite ir pasinerkite
+      use-entertain: Pralinksminti Svečius
+      use-cold: Šaltas pasinerimas ir atsigavimas
+      use-fitness: Vandens fitnesas
+      use-pets: Pet Splash
+  features:
+    label: Kokių funkcijų jums reikia?
+    hint: Pasirinkite viską, kas tinka – pasirinkus „Aplinkos vandens naudojimas“ pašalinami kiti.
+    answers:
+      ambient: Aplinkos vandens naudojimas
+      heated: Šildomas mirkymas
+      bubble: Burbulų sistema
+      massage: Masažas vandens srove
+  space:
+    label: Kiek apytiksliai turite gryno, lygaus ploto?
+    hint: Praleiskite tai, jei žemiau įvesite tikslius išmatavimus.
+    answers:
+      space-compact: Kompaktiškas (pagal 3 m)
+      space-medium: Vidutinė (3–5 m)
+      space-large: Didelis (daugiau nei 5 m)
+  who:
+    label: Kam jis daugiausia skirtas?
+    hint: Tik paaiškinimas – tai niekada nefiltruoja rezultatų.
+    answers:
+      who-family: Vaikai ir šeima
+      who-adults: Suaugusieji
+      who-mixed: Svečiai / Mišrus
+dims:
+  label: Visas laisvas, lygus plotas
+  note: (neprivaloma – turi pirmenybę prieš kibirus)
+  lengthLabel: Galimas ilgis metrais
+  widthLabel: Galimas plotis metrais
+  lengthPlaceholder: Ilgis m
+  widthPlaceholder: Plotis m
+  help: >-
+    Įveskite visą turimą baseino ilgį ir plotį, prieigą ir reikalingą įrangą. Neatimkite atstumo patys – reikalingas
+    atstumas priklauso nuo pasirinkto modelio, įrangos išdėstymo ir taikomų vietinių reikalavimų.
+country:
+  label: Pristatymo šalis
+  note: (neprivaloma)
+  placeholder: pvz. Vokietija
+reset: Pradėkite iš naujo
+retail:
+  eyebrow: Mažmeninės prekybos rinkiniai
+  title: Įsigykite mažmeninės prekybos rinkinį
+  subtitle: >-
+    Asmeniniai pirkiniai suderinami tik su šiais trimis fiksuoto dydžio rinkiniais, parduodami internetu kaip atskiri
+    vienetai ir pristatomi tiesiai į jūsų duris. Tikslus atitikimas tikrinamas pagal įvestą aiškią sritį, kurioje
+    skelbiami matmenys – rinkiniai be paskelbtų matmenų lieka matomi su sąžininga pastaba „nepakankamai duomenų“, o ne
+    automatiškai suderinami.
+  inBoxLabel: Dėžutėje
+  sizeLabel: Dydis
+  skuLabel: SKU
+  importantLabel: Svarbu
+  viewCta: Peržiūrėkite šį tikslų rinkinį
+  available: Galima užsisakyti
+  sets:
+    round-blue:
+      title: Apvalus mėlynas Drop Stitch baseinas
+      summary: Klasikinis šeimos baseinas – tvirtos aukšto slėgio drop stitch sienos su ryškiai mėlyna apdaila.
+      included: 1000W elektrinis oro siurblys, remonto komplektas, laikymo krepšys
+      size: Vienas fiksuotas gamyklinis dydis – prieš užsakydami teiraukitės tikslių matmenų.
+      important: >-
+        Nepakanka duomenų: tikslūs šio rinkinio išoriniai matmenys dar neskelbti. Prieš užsakydami paprašykite jų ir
+        patikrinkite, ar jie atitinka išmatuotą plotą – mes nepakeičiame gamyklinių dydžių.
+    round-grey:
+      title: Apvalus pilkas Drop Stitch baseinas
+      summary: >-
+        Aukščiausios kokybės pilka apdaila šiuolaikiniams kiemams – pasirenkamas montuojamas dangtis parduodamas
+        atskirai.
+      included: 1000W elektrinis oro siurblys, remonto komplektas, laikymo krepšys
+      size: Vienas fiksuotas gamyklinis dydis – prieš užsakydami teiraukitės tikslių matmenų.
+      important: >-
+        Nepakanka duomenų: tikslūs šio rinkinio išoriniai matmenys dar neskelbti. Prieš užsakydami paprašykite jų ir
+        patikrinkite, ar jie atitinka išmatuotą plotą – mes nepakeičiame gamyklinių dydžių.
+    round-soak:
+      title: Apvali vonia su sėdynėmis
+      summary: Integruotos sėdynės ir 5 mm izoliuotas dugnas – poros su išoriniu šildytuvu (parduodama atskirai).
+      included: Vonios korpusas su įmontuotomis sėdynėmis, 5 mm izoliuotas dugnas
+      size: Ø 2 × 0.8 m (gamyklos prekė RS2018, 10 cm siena).
+      important: >-
+        Į komplektą neįeina šildytuvas. Suderinamumas su išoriniu šildytuvu patvirtinamas pagal užsakymą – prieš
+        planuodami šildymą teiraukitės patarimo dėl suderinamumo.
+  caveats:
+    no-jets:
+      title: Nėra masažo purkštukų
+      text: >-
+        Nė viename iš mūsų rinkinių nėra masažo purkštukų. Mūsų kubilas yra skirtas mirkymui nejudančiame vandenyje –
+        jei purkštukai būtini, mes netinkami.
+    external-heat:
+      title: Šildymas išorinis
+      text: >-
+        Į komplektaciją neįeina šildytuvas. Kubilas jungiamas prie išorinio šildytuvo, parduodamas atskirai ir
+        montuojamas kvalifikuoto specialisto.
+    raised:
+      title: Didesniems diegimams reikia atsijungti
+      text: >-
+        Užpildytas baseinas sveria šimtus kilogramų. Balkone arba paaukštintame denyje montuokite tik profesionaliai
+        atlikę konstrukciją.
+    delivery:
+      title: Pristatymas patvirtintas pagal užsakymą
+      text: Siuntimo kaina ir prieinamumas jūsų adresu patvirtinami prieš mokant – jokie netikėti mokesčiai atsiskaitant.
+business:
+  eyebrow: Verslo ir projektų planuotojas
+  title: Galima produktų šeima peržiūrai
+  subtitle: >-
+    Gamyklinė serija iš Felizbay katalogo (cituojama FOB Qingdao, kaina 20 pcs už prekę) – skirta nuomai atostogoms,
+    gamybinėms vietoms, viešbučiams, perpardavėjams ir renginiams. Tai yra kandidatų gaminių šeimos, nepatvirtintos
+    rekomendacijos: atsakykite į klausimus, kad susiaurintumėte sąrašą, tada paprašykite projekto peržiūros –
+    patvirtiname modelį, įrangą ir tinkamumą kiekvienam projektui.
+  tableNotePre: >-
+    Kiekviena šeima nurodo tikslius gamyklinius elementus, nurodydamas dydį, sieną ir FOB orientacinę kainą (FOB
+    Čingdao, USD už vienetą, kainos pagrindas 20 pcs už prekę). Pakuotės svoris rodomas ant
+  tableNoteLink: didmeninis kainoraštis
+  tableNotePost: kur paskelbta.
+  typicalSizeLabel: Tipiškas dydis
+  familyLabel: Produktų šeima
+  tableHeaders:
+    item: Prekė
+    size: Dydis (m)
+    wall: Siena
+    fob: FOB*
+  fobNote: >-
+    *FOB Čingdao, USD už vienetą – kainos pagrindas 20 pcs už prekę. Galutinė kaina ir MOQ patvirtinami jūsų projekto
+    peržiūroje.
+  reviewCta: Prašyti projekto peržiūros
+  guideCta: Vadovas
+  viewLine: Peržiūrėkite produktų liniją →
+  hintPre: >-
+    Patarimas: tikslūs išmatavimai duoda griežčiausią atitiktį, o reikalingas atstumas priklauso nuo pasirinkto modelio,
+    įrangos išdėstymo ir taikomų vietinių reikalavimų. Arba naršykite visą gamyklinio dydžio ir kainų matricą
+  hintLink: didmeninis kainoraštis
+  hintPost: .
+  setups:
+    family-splash:
+      title: Šeimos vandens purslų baseinas
+      description: >-
+        Vaikams skirta žaidimų erdvė iki kelių iki juosmens su tvirtomis drop-stitch sienomis. Greitai prisipildo,
+        lengvai įkaista.
+      sizes: Ø 3 – 4 m apvalus, 1 – 1.2 m siena
+      products: Klasikinis apvalus baseinas (S3012 / S4012)
+    compact-plunge:
+      title: Kompaktiškas gilus baseinas
+      description: >-
+        Mažiausias tikras mūsų sukurtas baseinas – tinka šoniniam kiemui arba nedideliam kiemo kampeliui, vis dar
+        tvirtas ir pakankamai gilus, kad jame atsivėsintų.
+      sizes: Ø 2 × 0.5 m turas
+      products: Klasikinis apvalus baseinas (S2005)
+    backyard-swim:
+      title: Kieme esantis baseinas
+      description: Tikras plaukimo gylis su standžiomis drop-stitch sienomis. Kasdienis šeimos baseinas, kuris rudenį pilnas.
+      sizes: Ø 5 – 6 m apvalus arba 4 × 3 m stačiakampis
+      products: Apvalus baseinas (S5012 / S6012) ir stačiakampis (SR341220)
+    patio-soak:
+      title: Patio mirkymo vonia
+      description: >-
+        Integruotos sėdynės, 5 mm izoliuotas šiluminis dugnas ir mažiausiam kiemui tinkantis plotas. Suporuotas su
+        išoriniu šildytuvu (parduodamas atskirai).
+      sizes: 1.5 × 1.5 m kvadratas arba Ø 1.8 m apvalus
+      products: Kvadratinė SPA vonia (SS151508) / apvali SPA vonia (RS1808)
+    garden-soak:
+      title: Sodo kubilas
+      description: Visiškai mirkantis SPA buičiai – izoliuotas, sėdimas ir pritaikytas įprastam sodo kampeliui.
+      sizes: Ø 2 – 2.3 m apvalus arba 3 × 2 m stačiakampis
+      products: Apvali SPA vonia (RS2018 / RS2308) ir kvadratinė SPA vonia (SS302010)
+    gathering:
+      title: Susibūrimo baseinas
+      description: Centrinė vakarėlių ir susitikimų detalė – maudymosi zonos su sustiprintomis siūlėmis ir slėgio mažinimo vožtuvu.
+      sizes: Ø 6 – 10 m apvalus arba 6 × 5 m stačiakampis
+      products: Didelis apvalus baseinas (S6012 / S7012 / S10012) ir stačiakampis (SR561250)
+    guest-amenity:
+      title: Svečių patogumų baseinas
+      description: >-
+        Mažai įsipareigojantis patogumas nuomojamiems atostogoms – pripučiama per kelias minutes naudojant 1000W
+        elektrinį siurblį, vandens nutekėjimas pasibaigus sezonui, be statybos.
+      sizes: Ø 4 – 5 m apvalus tipinis
+      products: Apvalus baseinas (S4012 / S5012)
+    cabin-soak:
+      title: Kabinos vonia
+      description: 'Ypatingas žavesio momentas: miško kubilas, skirtas kajučių deniams ir prabangioms svetingumo vietoms.'
+      sizes: Ø 1,8 – 2.3 m raundas
+      products: Apvalus SPA vonia (RS1808 / RS2018 / RS2308)
+    cold-plunge:
+      title: Šaltas giluminis kubilas
+      description: >-
+        Tvirta, izoliuota vonia, skirta panardinti į šaltą vandenį – įmontuotos sėdynės ir izoliuotas pagrindas. Prieš
+        užsakydami patvirtinkite savo tikslinę vandens temperatūrą ir įrangos suderinamumą.
+      sizes: Ø 1,8 – 2.3 m apvalus arba 2 × 2 m kvadratas
+      products: Apvali SPA vonia (RS1808 / RS2018 / RS2308) ir kvadratinė SPA vonia (SS202008)
+    couples-courtyard:
+      title: Poros kiemo mirkymas
+      description: >-
+        Dizaino vadovaujama dviejų asmenų poilsio vieta terasoms ir kiemams – mažas vandens kiekis ir kompaktiškas
+        plotas.
+      sizes: 2.1 × 1.6 m stačiakampis arba Ø 1,8 – 2 m apvalus
+      products: Kvadratinė SPA vonia (SS211608) / apvali SPA vonia (RS1808 / RS2018)
+    water-fitness:
+      title: Vandens fitneso baseinas
+      description: >-
+        Platus, stabilus, iki juosmens pasiekiantis vanduo skirtas vandens aerobikai, tempimui ir aktyviems šeimos
+        žaidimams – jokio pėdsako ant baseino.
+      sizes: Ø 4 – 5 m apvalus arba 3 × 2 m stačiakampis
+      products: Apvalus baseinas (S4012 / S5012) ir kvadratinė SPA vonia (SS302010)
+    pet-splash:
+      title: Gyvūnų purslų baseinas
+      description: >-
+        Standžios drop-stitch sienos, pagamintos iš to paties audinio, kaip ir mūsų šeimos baseinai – prižiūrimas
+        vasaros atvėsimas šunims.
+      sizes: Ø 2 – 3 m raundas
+      products: Klasikinis apvalus baseinas (S2005 / S3010)
+    event-rental:
+      title: Renginių ir nuomos baseinas
+      description: >-
+        Laivynui paruošta vandens funkcija, skirta festivaliams, prekių ženklų aktyvinimui ir nuomai – greitas
+        įdiegimas, greitas smūgis, supakuota.
+      sizes: Ø 4 – 6 m apvalus tipinis
+      products: Didelis apvalus baseinas (S4012–S6012)
+    hospitality-plunge:
+      title: Svetingumo Plungė
+      description: >-
+        Apartamentai-terasa arba vidinis kiemas butikiniams viešbučiams ir dvarams – neinvazinis įrengimas; filtravimo
+        ir šildymo įranga nurodoma ir patvirtinama pagal projektą.
+      sizes: 1.8 × 1.8 m–3 × 2 m
+      products: Kvadratinė SPA vonia (SS181808 / SS302010)
+howto:
+  measure:
+    title: Išmatuokite visą aiškų plotą
+    text: >-
+      Virvele arba juostele pažymėkite visą aiškų, lygų plotą – baseiną ir vietą prieigai bei įrangai. Neatimkite
+      atstumo patys: reikalingas atstumas priklauso nuo pasirinkto modelio, įrangos išdėstymo ir taikomų vietinių
+      reikalavimų. Ant paviršiaus turi būti vandens: maždaug 1 t/m³.
+  water:
+    title: Vandens ir elektros planas
+    text: >-
+      Patikrinkite užpildymo laiką iš sodo čiaupo, suplanuokite saugų išleidimo vožtuvo drenažo kelią ir laikykite
+      elektrinio siurblio jungtį toliau nuo vandens krašto.
+  safety:
+    title: Suplanuokite saugumą
+    text: >-
+      Aktyvi suaugusiųjų priežiūra, kai baseinas yra naudojamas, ištuštinkite arba uždenkite jį tarp seansų ir
+      patikrinkite vietines barjerų taisykles – jos dažniausiai taikomos ir pripučiamiems baseinams.
+tipPre: Pirmiausia reikia tikslių skaičių? The
+tipLink: Baseino tūrio skaičiuoklė
+tipPost: nustato litrus, vandens svorį ir bet kokio dydžio žarnos užpildymo laiką.
+browseCta: Naršyti visus Felizbay baseinus
+js:
+  tagText:
+    use-play: plaukimo ir žaidimo naudojimas
+    use-soak: atsipalaiduokite ir naudokite
+    use-entertain: linksminti svečius
+    use-cold: šalto pasinėrimo ir atkūrimo naudojimas
+    use-fitness: vandens fitnesas
+    use-pets: naminių gyvūnėlių purslų naudojimas
+    who-family: vaikams ir šeimai
+    who-adults: suaugusiems
+    who-mixed: mišriems svečiams
+  installText:
+    install-ground: montavimas ant žemės
+    install-raised: pakeltas diegimas – reikalingas inžinieriaus prisijungimas
+  whyPrefix: 'Kodėl tinka:'
+  or: arba
+  footprintRound: Ø {d} m pėdsakas
+  footprintRect: '{l} × {w} m pėdsakas'
+  fitsLine: '{models} tinka jūsų {L} × {W} m laisvai vietai'
+  modelLine: '{id} – {size} m, FOB ${fob}/vnt @ 20 pcs'
+  notices:
+    partial: Įveskite ilgį ir plotį, kad patikrintumėte tikslų atitikimą – iki tol bus taikomi grubūs plotai.
+    invalid: >-
+      Įveskite tinkamus teigiamus skaičius – 0, neigiamų ar neskaitinių reikšmių patikrinti negalima, todėl tikslios
+      atitikties rekomendacijos neteikiamos.
+    business: >-
+      Verslo projektas: toliau pateiktos šeimos yra kandidatės peržiūrėti – mes patvirtiname modelį, įrangą ir tinkamumą
+      kiekvienam projektui. Atsiųskite savo šalį, svetainę, planuojamą naudojimą ir laiko juostą.
+    businessLink: Pradėkite projekto peržiūrą →
+    personal: >-
+      Asmeninis kelias: rodomi mažmeninės prekybos rinkiniai, parduodami internetu kaip atskiri vienetai. Jei jums
+      reikia dydžio, kurio mažmeninės prekybos rinkiniai neapima (gamyklinis asortimentas apima Ø 2–10 m apskritimus ir
+      iki 6 × 5 m stačiakampių), pakeiskite pirmąjį atsakymą, kad peržiūrėtumėte gamyklines šeimas – jos nurodytos FOB
+      už 20 pcs, todėl jos tinka projektams ir grupiniam pirkimui, o ne vienetui.
+    personalLink: Peržiūrėkite visą gamyklos asortimentą →
+    country: >-
+      Prieš užsakydami patvirtinkite pristatymą adresu {country}. Pristatymo prieinamumas ir pristatymo kaina
+      patvirtinami kiekvienam užsakymui – atsiųskite mums savo pristatymo adresą ir mes patvirtinsime prieš jums
+      įsipareigojant.
+    countryLink: Patvirtinti pristatymą →
+  status:
+    unsupportedTitle: Nepalaikoma funkcija
+    unsupportedMassage: >-
+      Negalime patvirtinti standartinės masažo srovės konfigūracijos pagal jūsų poreikius. Nė viename iš mūsų rinkinių
+      nėra masažinių purkštukų – jei purkštukai būtini, mes netinkamai tinkame.
+    unsupportedBubble: >-
+      Nė viename iš mūsų rinkinių nėra standartinės, patikrintos funkcijos burbulų sistemos. Jei burbulų sistema yra
+      būtina, prieš užsakydami paprašykite patarimo dėl suderinamumo.
+    unsupportedCta: Prašykite suderinamumo patarimo
+    nofitTitleDims: Netinka šiai erdvei
+    nofitTitleNoDims: Nėra patvirtintų jūsų atsakymų atitikčių
+    nofitTextDims: >-
+      Nė vienas iš {which} netelpa {L} × {W} m. Mažiausi mūsų pėdsakai prasideda maždaug 1.5 × 1.5 m. Peržiūrėkite savo
+      išmatavimus arba paklauskite mūsų apie pasirinktinius OEM dydžius – nesumažinkite reikiamo įrengimo atstumo, kad
+      priverstumėte pritaikyti.
+    whichRetail: mažmeninės prekybos rinkiniai
+    whichSizes: rekomenduojami dydžiai
+    nofitTextNoDims: >-
+      Nė vienas standartinis modelis neatitinka jūsų atsakymų. Erdvė, saugumas ir reikalingos funkcijos nėra
+      sušvelnintos, kad priderintumėte – pataisykite atsakymą arba klauskite produkto patarimo.
+    nofitCta: Klauskite produkto patarimų
+    reviewTitle: Reikalinga montavimo peržiūra
+    reviewText: >-
+      Užpildytas baseinas sveria apytiksliai 1 t vienam m³ vandens – prieš ką nors užsakant pakeltą denį arba balkoną
+      turi įvertinti statybos specialistas. Pateikti kandidatai yra skirti tik peržiūrai: montavimo tinkamumas
+      nepatvirtintas, o pirmiausia reikia suplanuoti drenažą.
+    reviewCta: Žr. užpildyto svorio matematiką pagal dydį →
+    compatTitle: Reikalinga suderinamumo peržiūra
+    compatText: >-
+      Šildomam mirkymui reikalingas išorinis šildytuvas (parduodamas atskirai) – modelio lygio šildytuvo konfigūracija
+      dar nepatvirtinta. Parodytos vonios su išoriniais šildytuvais, tačiau suderinamumas patvirtinamas pagal užsakymą,
+      o ne automatiškai.
+    compatCta: Prašykite suderinamumo patarimo
+

@@ -1,0 +1,353 @@
+metadata:
+  title: Hovuzingizni toping
+  description: >-
+    Shaxsiy xaridorlar faqat onlayn sotiladigan uchta qat'iy Felizbay chakana to'plamga mos keladi; biznes loyihalari
+    katalogdan nomzod zavod oilalarini ko'rib chiqadi - halol mos kelmaydigan, ma'lumotlar etarli emas va ko'rib chiqish
+    talab qilinadigan holatlar bilan.
+header:
+  eyebrow: Hovuz topuvchi
+  title: Hovuzingizni toping
+  subtitle: >-
+    Bitta anketa, ikkita halol yo'l. Shaxsiy xaridorlar faqat onlayn sotiladigan uchta sobit o'lchamli chakana to'plamga
+    mos keladi; biznes loyihalari Felizbay katalogidan nomzod zavod oilalarini koʻrib chiqadi. Hech narsa mos kelmasa
+    yoki ma'lumotlar hali tasdiqlanmagan bo'lsa, biz moslashishni majburlash o'rniga shunday deymiz.
+questions:
+  purpose:
+    label: Bu shaxsiy foydalanish uchunmi yoki biznes loyihasimi?
+    answers:
+      purpose-personal: Shaxsiy / oilaviy foydalanish
+      purpose-business: Biznes yoki ijara loyihasi
+  install:
+    label: U qayerga o'rnatiladi?
+    answers:
+      install-ground: Zamin darajasi (maysazor, veranda)
+      install-raised: Ko'tarilgan paluba yoki balkon
+  use:
+    label: Undan nima uchun foydalanasiz?
+    answers:
+      use-play: Suzing va o'ynang
+      use-soak: Dam oling va ho'llang
+      use-entertain: Mehmonlarni xursand qilish
+      use-cold: Sovuqqa tushish va tiklanish
+      use-fitness: Suvdagi fitnes
+      use-pets: Uy hayvonlari Splash
+  features:
+    label: Sizga qaysi xususiyatlar kerak?
+    hint: Tegishli hamma narsani tanlang - "Atrof-muhitdan foydalanish" ni tanlasangiz, qolganlari tozalanadi.
+    answers:
+      ambient: Atrof-muhit suvidan foydalanish
+      heated: Issiq namlash
+      bubble: Pufak tizimi
+      massage: Suv oqimi massaji
+  space:
+    label: Taxminan qancha toza, tekis maydonga egasiz?
+    hint: Agar quyida aniq o'lchovlarni kiritsangiz, buni o'tkazib yuboring.
+    answers:
+      space-compact: Ixcham (3 m ostida)
+      space-medium: Oʻrtacha (3 – 5 m)
+      space-large: Katta (5 m dan ortiq)
+  who:
+    label: U asosan kimga mo'ljallangan?
+    hint: Faqat tushuntirish - bu hech qachon natijalarni filtrlamaydi.
+    answers:
+      who-family: Bolalar va oila
+      who-adults: Kattalar
+      who-mixed: Mehmonlar / Aralash
+dims:
+  label: Jami toza, tekis maydon mavjud
+  note: (ixtiyoriy - chelaklardan ustun turadi)
+  lengthLabel: Mavjud uzunlik metrda
+  widthLabel: Mavjud kenglik metrda
+  lengthPlaceholder: Uzunligi m
+  widthPlaceholder: Kengligi m
+  help: >-
+    Hovuz, kirish va kerakli jihozlar uchun mavjud bo'lgan to'liq uzunlik va kenglikni kiriting. Bo'shliqni o'zingiz
+    olib tashlamang - kerakli bo'sh joy tanlangan modelga, uskunaning joylashishiga va tegishli mahalliy talablarga
+    bog'liq.
+country:
+  label: Yetkazib berish mamlakati
+  note: (ixtiyoriy)
+  placeholder: masalan. Germaniya
+reset: Qaytadan boshlang
+retail:
+  eyebrow: Chakana savdo to'plamlari
+  title: Chakana savdo to'plamini xarid qiling
+  subtitle: >-
+    Shaxsiy xaridlar faqat ushbu uchta sobit o'lchamli to'plamga mos keladi, onlaynda bitta bo'lak sifatida sotiladi va
+    to'g'ridan-to'g'ri eshigingizga jo'natiladi. Toʻliq moslik siz kiritgan oʻlchamlar eʼlon qilingan aniq maydonga
+    nisbatan tekshiriladi — eʼlon qilingan oʻlchamlarsiz toʻplamlar avtomatik moslashish oʻrniga halol “maʼlumotlar
+    yetarli emas” yozuvi bilan koʻrinadi.
+  inBoxLabel: Qutida
+  sizeLabel: Hajmi
+  skuLabel: SKU
+  importantLabel: Muhim
+  viewCta: Ushbu aniq to'plamni ko'ring
+  available: Buyurtma berish mumkin
+  sets:
+    round-blue:
+      title: Dumaloq koʻk Drop Stitch basseyn
+      summary: Klassik oilaviy suzish havzasi - qalin ko'k rangdagi qattiq yuqori bosimli drop stitch devorlar.
+      included: 1000W elektr havo nasosi, ta'mirlash to'plami, saqlash sumkasi
+      size: Bitta qattiq zavod o'lchami - buyurtma berishdan oldin bizdan aniq o'lchamlarni so'rang.
+      important: >-
+        Maʼlumotlar yetarli emas: ushbu toʻplamning aniq tashqi oʻlchamlari hali eʼlon qilinmagan. Buyurtma berishdan
+        oldin ularni so'rang va o'lchov maydoniga mosligini tekshiring - biz zavod o'lchamlarini almashtirmaymiz.
+    round-grey:
+      title: Dumaloq kulrang Drop Stitch basseyn
+      summary: Zamonaviy hovlilar uchun yuqori darajadagi kulrang qoplama - ixtiyoriy o'rnatilgan qopqoq alohida sotiladi.
+      included: 1000W elektr havo nasosi, ta'mirlash to'plami, saqlash sumkasi
+      size: Bitta qattiq zavod o'lchami - buyurtma berishdan oldin bizdan aniq o'lchamlarni so'rang.
+      important: >-
+        Maʼlumotlar yetarli emas: ushbu toʻplamning aniq tashqi oʻlchamlari hali eʼlon qilinmagan. Buyurtma berishdan
+        oldin ularni so'rang va o'lchov maydoniga mosligini tekshiring - biz zavod o'lchamlarini almashtirmaymiz.
+    round-soak:
+      title: O‘rindiqli dumaloq vanna
+      summary: >-
+        Oʻrnatilgan oʻrindiqlar va 5 mm izolyatsiyalangan taglik — tashqi isitgich bilan birlashtirilgan (alohida
+        sotiladi).
+      included: Oʻrnatilgan oʻrindiqli vanna qobigʻi, pastki izolatsiyasi 5 mm
+      size: Ø 2 × 0.8 m (zavod elementi RS2018, 10 cm devor).
+      important: >-
+        Hech qanday isitgich kiritilmagan. Isitgichning tashqi mosligi buyurtma bo'yicha tasdiqlanadi — isitish
+        moslamasini rejalashtirishdan oldin moslik bo'yicha maslahat so'rang.
+  caveats:
+    no-jets:
+      title: Massaj jetlari yo'q
+      text: >-
+        Bizning to'plamlarimizning hech biri massaj jetilarini o'z ichiga olmaydi. Bizning ho'llash vannamiz gazsiz
+        suvda namlash uchun mo'ljallangan - agar reaktivlar zarur bo'lsa, biz mos emasmiz.
+    external-heat:
+      title: Isitish tashqi
+      text: >-
+        Hech qanday to'plamda isitgich mavjud emas. Namlash vannasi tashqi isitgichga ulanadi, alohida sotiladi va
+        malakali mutaxassis tomonidan o'rnatiladi.
+    raised:
+      title: Ko'tarilgan o'rnatishlar ro'yxatdan o'tishni talab qiladi
+      text: >-
+        To'ldirilgan hovuzning og'irligi yuzlab kilogrammni tashkil qiladi. Balkonga yoki baland maydonchaga faqat
+        professional tuzilmani imzolagandan so'ng o'rnating.
+    delivery:
+      title: Buyurtma bo'yicha etkazib berish tasdiqlangan
+      text: >-
+        Yetkazib berish narxi va manzilingizning mavjudligi toʻlovdan oldin tasdiqlanadi — kassada kutilmagan toʻlovlar
+        olinmaydi.
+business:
+  eyebrow: Biznes va loyihani rejalashtiruvchi
+  title: Ko'rib chiqish uchun potentsial mahsulotlar oilasi
+  subtitle: >-
+    Felizbay katalogidagi zavod seriyalari (FOB Qingdao, har bir mahsulot uchun narx asosi 20 pcs) — dam olish
+    maskanlari, glamping saytlari, mehmonxonalar, sotuvchilar va tadbirlar uchun. Bular nomzod mahsulot oilalari,
+    tasdiqlangan tavsiyalar emas: roʻyxatni toraytirish uchun savollarga javob bering, soʻngra loyihani koʻrib chiqishni
+    soʻrang — biz model, uskuna va loyihaga muvofiqligini tasdiqlaymiz.
+  tableNotePre: >-
+    Har bir oila oʻzining aniq zavod mahsulotlarini oʻlchami, devori va FOB mos yozuvlar narxi (FOB Qingdao, birlik
+    uchun AQSH dollari, har bir buyum uchun narx asosi 20 pcs) bilan sanab oʻtadi. Qadoqlangan vaznda ko'rsatilgan
+  tableNoteLink: ulgurji narxlar ro'yxati
+  tableNotePost: qaerda nashr etilgan.
+  typicalSizeLabel: Oddiy o'lcham
+  familyLabel: Mahsulotlar oilasi
+  tableHeaders:
+    item: Element
+    size: Hajmi (m)
+    wall: Devor
+    fob: FOB*
+  fobNote: >-
+    *FOB Qingdao, birlik uchun AQSh dollari — har bir mahsulot uchun narx asosi 20 pcs. Yakuniy narx va MOQ loyiha
+    koʻrib chiqishingiz bilan tasdiqlanadi.
+  reviewCta: Loyihani ko'rib chiqishni talab qiling
+  guideCta: Qoʻllanma
+  viewLine: Mahsulot qatorini ko'rish →
+  hintPre: >-
+    Maslahat: aniq o'lchovlar eng aniq moslikni beradi va kerakli bo'sh joy tanlangan modelga, uskunaning joylashishiga
+    va tegishli mahalliy talablarga bog'liq. Yoki to'liq zavod hajmi va narx matritsasi bilan tanishing
+  hintLink: ulgurji narxlar ro'yxati
+  hintPost: .
+  setups:
+    family-splash:
+      title: Oilaviy suv havzasi
+      description: >-
+        Devorlari qattiq drop-stitch boʻlgan bolalar uchun tizzadan beligacha boʻlgan oʻyin maydoni. Tez to'ldiradi,
+        oson isitiladi.
+      sizes: Ø 3 – 4 m dumaloq, 1 – 1.2 m devor
+      products: Klassik dumaloq basseyn (S3012 / S4012)
+    compact-plunge:
+      title: Yilni cho'milish hovuzi
+      description: >-
+        Biz qiladigan eng kichik haqiqiy basseyn - yon hovliga yoki kichik veranda burchagiga mos keladi, u hali ham
+        qattiq va salqinlash uchun etarlicha chuqurdir.
+      sizes: Ø 2 × 0.5 m aylana
+      products: Klassik dumaloq basseyn (S2005)
+    backyard-swim:
+      title: Hovlidagi suzish havzasi
+      description: Qattiq drop-stitch devorlar bilan haqiqiy suzish chuqurligi. Kuzda to'planadigan kundalik oilaviy hovuz.
+      sizes: Ø 5 – 6 m dumaloq yoki 4 × 3 m to‘rtburchak
+      products: Dumaloq basseyn (S5012 / S6012) va to'rtburchaklar (SR341220)
+    patio-soak:
+      title: Verandada namlangan vanna
+      description: >-
+        Oʻrnatilgan oʻrindiqlar, 5 mm izolyatsiyalangan termal taglik va eng kichik hovliga mos keladigan oyoq izi.
+        Tashqi isitgich bilan birlashadi (alohida sotiladi).
+      sizes: 1.5 × 1.5 m kvadrat yoki Ø 1.8 m dumaloq
+      products: Kvadrat SPA vanna (SS151508) / dumaloq SPA vanna (RS1808)
+    garden-soak:
+      title: Bog'da cho'milish vannasi
+      description: Uy xo'jaligi uchun to'liq ho'llash kurort - oddiy bog 'burchagi uchun izolyatsiyalangan, o'tirgan va o'lchamli.
+      sizes: Ø 2 – 2.3 m dumaloq yoki 3 × 2 m to‘rtburchak
+      products: Dumaloq SPA vanna (RS2018 / RS2308) va kvadrat SPA vanna (SS302010)
+    gathering:
+      title: Yig'ish hovuzi
+      description: >-
+        Partiyalar va uchrashuvlar uchun markaziy qism - mustahkamlangan tikuv va bosim o'tkazuvchi valfli suzish
+        maydoni o'lchamlari.
+      sizes: Ø 6 – 10 m dumaloq yoki 6 × 5 m to‘rtburchak
+      products: Katta dumaloq basseyn (S6012 / S7012 / S10012) va toʻrtburchak (SR561250)
+    guest-amenity:
+      title: Mehmonlar uchun qulay hovuz
+      description: >-
+        Dam olish uchun ijaraga beriladigan arzon qulaylik — 1000W elektr nasos bilan bir necha daqiqada shishiradi,
+        mavsum oxirida drenajlar, qurilishsiz.
+      sizes: Ø 4 – 5 m dumaloq odatiy
+      products: Dumaloq basseyn (S4012 / S5012)
+    cabin-soak:
+      title: Idish uchun vanna
+      description: 'O''ziga xos glamping lahzasi: kabinalar va butik mehmondo''stlik joylari uchun o''rmon bo''yidagi ho''llash vannasi.'
+      sizes: Ø 1,8 – 2.3 m dumaloq
+      products: Davra SPA vanna (RS1808 / RS2018 / RS2308)
+    cold-plunge:
+      title: Sovuq vanna
+      description: >-
+        Sovuq suvga cho'mish uchun qattiq, izolyatsiyalangan vanna - o'rnatilgan o'rindiqlar va izolyatsiyalangan
+        taglik. Buyurtma berishdan oldin maqsadli suv harorati va uskunaning mosligini tasdiqlang.
+      sizes: Ø 1,8 – 2.3 m dumaloq yoki 2 × 2 m kvadrat
+      products: Dumaloq SPA vanna (RS1808 / RS2018 / RS2308) va kvadrat SPA vanna (SS202008)
+    couples-courtyard:
+      title: Er-xotinning hovlisi
+      description: Verandalar va hovlilar uchun dizayndagi ikki kishilik dam olish maskani - kam suv hajmi va ixcham joy.
+      sizes: 2.1 × 1.6 m to‘rtburchak yoki Ø 1,8 – 2 m dumaloq
+      products: Kvadrat SPA vanna (SS211608) / dumaloq SPA vanna (RS1808 / RS2018)
+    water-fitness:
+      title: Suv fitnes basseyni
+      description: >-
+        Suv aerobikasi, cho'zish va faol oilaviy o'yinlar uchun keng, barqaror, beligacha bo'lgan chuqur suv - hovlida
+        oyoq izi yo'q.
+      sizes: Ø 4 – 5 m dumaloq yoki 3 × 2 m to‘rtburchak
+      products: Dumaloq basseyn (S4012 / S5012) va kvadrat SPA vanna (SS302010)
+    pet-splash:
+      title: Uy hayvonlari uchun chayqalish basseyni
+      description: >-
+        Bizning oilaviy basseynlarimiz bilan bir xil matodan qurilgan qattiq drop-stitch devorlar — itlar uchun nazorat
+        ostida yozgi salqinlash.
+      sizes: Ø 2 – 3 m dumaloq
+      products: Klassik dumaloq basseyn (S2005 / S3010)
+    event-rental:
+      title: Hodisa va ijara hovuzi
+      description: >-
+        Festivallar, brendni faollashtirish va ijaraga olish uchun flotga tayyor suv funksiyasi - tez o'rnatish, tezkor
+        zarba, tekis paketlar.
+      sizes: Ø 4 – 6 m dumaloq odatiy
+      products: Katta dumaloq basseyn (S4012 – S6012)
+    hospitality-plunge:
+      title: Mehmondo'stlik
+      description: >-
+        Butik mehmonxonalar va mulklar uchun lyuks-terrasa yoki hovli - invaziv bo'lmagan o'rnatish; filtrlash va
+        isitish uskunalari har bir loyiha uchun kotirovka qilinadi va tasdiqlanadi.
+      sizes: 1.8 × 1.8 m dan 3 × 2 m gacha
+      products: Kvadrat SPA vanna (SS181808 / SS302010)
+howto:
+  measure:
+    title: Umumiy toza maydonni o'lchang
+    text: >-
+      To'liq toza, tekis maydonni ip yoki lenta bilan belgilang - hovuzga qo'shimcha ravishda kirish va jihozlar
+      maydoni. Bo'shliqni o'zingiz olib tashlamang: kerakli bo'sh joy tanlangan modelga, uskunaning joylashishiga va
+      tegishli mahalliy talablarga bog'liq. Sirt suvni o'tkazishi kerak: taxminan 1 t m³.
+  water:
+    title: Suv va quvvat uchun reja
+    text: >-
+      To'ldirish vaqtini bog 'krandan tekshiring, drenaj valfi uchun xavfsiz drenaj yo'lini rejalashtiring va elektr
+      nasos ulanishini suv chetidan uzoqroq tuting.
+  safety:
+    title: Xavfsizlik rejasi
+    text: >-
+      Hovuz ishlatilayotganda kattalar nazoratini faollashtiring, uni seanslar oralig‘ida bo‘shatib qo‘ying yoki to‘sib
+      qo‘ying va mahalliy to‘siq qoidalarini tekshiring – ular odatda shamollatiladigan basseynlarga ham tegishli.
+tipPre: Avval aniq raqamlar kerakmi? The
+tipLink: Hovuz hajmi kalkulyatori
+tipPost: har qanday o'lcham uchun litr, suv og'irligi va shlangni to'ldirish vaqtini ishlab chiqadi.
+browseCta: Barcha Felizbay hovuzlarni koʻrib chiqish
+js:
+  tagText:
+    use-play: suzish va o'yin ishlatish
+    use-soak: dam oling va foydalaning
+    use-entertain: ko'ngilochar mehmonlar
+    use-cold: sovuqdan tushirish va tiklashdan foydalanish
+    use-fitness: suv fitnes
+    use-pets: uy hayvonlari chayqalishidan foydalanish
+    who-family: bolalar va oila uchun
+    who-adults: kattalar uchun
+    who-mixed: aralash mehmonlar uchun
+  installText:
+    install-ground: yer darajasida o'rnatish
+    install-raised: ko'tarilgan o'rnatish - muhandisning imzosi talab qilinadi
+  whyPrefix: 'Nima uchun mos keladi:'
+  or: yoki
+  footprintRound: Ø {d} m oyoq izi
+  footprintRect: '{l} × {w} m oyoq izi'
+  fitsLine: '{models} sizning {L} × {W} m toza hududingizga mos keladi'
+  modelLine: '{id} — {size} m, FOB ${2}}/dona @ 20 pcs'
+  notices:
+    partial: >-
+      To'liq mosligini tekshirish uchun uzunlik va kenglikni kiriting - shu vaqtgacha qo'pol maydon chelaklari amal
+      qiladi.
+    invalid: >-
+      To'g'ri musbat raqamlarni kiriting - 0, manfiy yoki raqamli bo'lmagan qiymatlarni tekshirib bo'lmaydi, shuning
+      uchun aniq moslik tavsiya etilmaydi.
+    business: >-
+      Biznes-loyiha: quyida keltirilgan oilalar ko'rib chiqish uchun nomzodlar - biz model, jihoz va loyihaga
+      muvofiqligini tasdiqlaymiz. Mamlakatingiz, saytingiz, rejalashtirilgan foydalanish va vaqt jadvalini yuboring.
+    businessLink: Loyihani ko'rib chiqishni boshlash →
+    personal: >-
+      Shaxsiy yo'l: onlayn sotiladigan chakana to'plamlarni bitta bo'lak sifatida ko'rsatish. Agar sizga chakana
+      to'plamlar qamrab ololmaydigan o'lcham kerak bo'lsa (zavod diapazoni Ø 2–10 m dumaloq va 6 × 5 m
+      to'rtburchaklargacha), birinchi javobni zavod guruhlarini ko'rib chiqish uchun almashtiring — ular har 20 pcs
+      uchun FOB kotirovka qilinadi, shuning uchun ular bir dona xarid qilishdan ko'ra loyihalar va guruh xaridlariga mos
+      keladi.
+    personalLink: Toʻliq zavod assortimentini koʻring →
+    country: >-
+      Buyurtma berishdan oldin {country} manziliga yetkazib berishni tasdiqlang. Yetkazib berishning mavjudligi va
+      yetkazib berish narxi har bir buyurtma uchun tasdiqlanadi - bizga yetkazib berish manzilingizni yuboring va biz
+      sizdan oldin tasdiqlaymiz.
+    countryLink: Yetkazib berishni tasdiqlang →
+  status:
+    unsupportedTitle: Qo'llab-quvvatlanmaydigan xususiyat
+    unsupportedMassage: >-
+      Sizning talablaringiz uchun standart massaj-jet konfiguratsiyasini tasdiqlay olmaymiz. Bizning to'plamlarimizning
+      hech biri massaj jetilarini o'z ichiga olmaydi - agar reaktivlar zarur bo'lsa, biz mos emasmiz.
+    unsupportedBubble: >-
+      Bizning to'plamlarimizning hech biri standart, tasdiqlangan xususiyat sifatida pufakchali tizimni o'z ichiga
+      olmaydi. Agar pufakchali tizim zarur bo'lsa, buyurtma berishdan oldin muvofiqlik bo'yicha maslahat so'rang.
+    unsupportedCta: Muvofiqlik boʻyicha maslahat soʻrang
+    nofitTitleDims: Bu joy uchun mos emas
+    nofitTitleNoDims: Javoblaringiz uchun tasdiqlangan moslik topilmadi
+    nofitTextDims: >-
+      {which} ning hech biri {L} × {W} m ga mos kelmaydi. Bizning eng kichik izlarimiz 1.5 × 1.5 m atrofida boshlanadi.
+      Oʻlchovlaringizni qayta koʻrib chiqing yoki bizdan maxsus OEM oʻlchamlar haqida soʻrang — oʻrnatish uchun zarur
+      boʻlgan masofani kamaytirmang.
+    whichRetail: chakana to'plamlar
+    whichSizes: tavsiya etilgan o'lchamlar
+    nofitTextNoDims: >-
+      Hech qanday standart model javoblaringizga mos kelmaydi. Bo'sh joy, xavfsizlik va kerakli xususiyatlar
+      moslashishga majburlash uchun qulay emas - javobni qayta ko'rib chiqing yoki mahsulot bo'yicha maslahat so'rang.
+    nofitCta: Mahsulot bo'yicha maslahat so'rang
+    reviewTitle: O'rnatishni tekshirish talab qilinadi
+    reviewText: >-
+      To‘ldirilgan basseynning og‘irligi har m³ suv uchun taxminan 1 t ni tashkil qiladi - ko‘tarilgan paluba yoki
+      balkon biror narsaga buyurtma berishdan oldin mutaxassis tomonidan baholanishi kerak. Ko'rsatilgan nomzodlar faqat
+      ko'rib chiqish uchundir: o'rnatish mosligi tasdiqlanmagan va birinchi navbatda drenajni rejalashtirish kerak.
+    reviewCta: Hajmi bo'yicha to'ldirilgan vazn matematikasiga qarang →
+    compatTitle: Muvofiqlikni tekshirish talab qilinadi
+    compatText: >-
+      Issiq namlash uchun tashqi isitgich kerak (alohida sotiladi) - model darajasidagi isitgich konfiguratsiyasi hali
+      tasdiqlanmagan. Namlikka nomzodlar tashqi isitgichlar bilan birlashadi, ammo moslik avtomatik ravishda emas, balki
+      buyurtma bo'yicha tasdiqlanadi.
+    compatCta: Muvofiqlik boʻyicha maslahat soʻrang
+

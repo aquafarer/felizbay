@@ -1,0 +1,352 @@
+metadata:
+  title: Vind uw zwembad
+  description: >-
+    Persoonlijke kopers worden alleen vergeleken met de drie vaste maten Felizbay retailsets die online worden verkocht;
+    zakelijke projecten beoordelen kandidaat-fabrieksfamilies uit de catalogus – met eerlijke niet-fit, onvoldoende
+    gegevens en beoordelingsvereisten.
+header:
+  eyebrow: Zwembadzoeker
+  title: Vind uw zwembad
+  subtitle: >-
+    Eén vragenlijst, twee eerlijke paden. Persoonlijke kopers worden alleen vergeleken met de drie retailsets met een
+    vaste maat die online worden verkocht; zakelijke projecten beoordelen kandidaat-fabrieksfamilies uit de Felizbay
+    catalogus. Als er niets klopt – of de gegevens nog niet zijn bevestigd – zeggen we dat in plaats van een match te
+    forceren.
+questions:
+  purpose:
+    label: Is dit voor persoonlijk gebruik of een zakelijk project?
+    answers:
+      purpose-personal: Persoonlijk/familiegebruik
+      purpose-business: Zakelijk of verhuurproject
+  install:
+    label: Waar wordt het geïnstalleerd?
+    answers:
+      install-ground: Begane grond (gazon, terras)
+      install-raised: Verhoogd terras of balkon
+  use:
+    label: Waar ga je het voor gebruiken?
+    answers:
+      use-play: Zwem en speel
+      use-soak: Ontspan en geniet
+      use-entertain: Gasten vermaken
+      use-cold: Koude duik en herstel
+      use-fitness: Waterfitness
+      use-pets: Huisdierenplons
+  features:
+    label: Welke functies heeft u nodig?
+    hint: Selecteer alles wat van toepassing is. Als u 'Omgevingswatergebruik' kiest, worden de andere gewist.
+    answers:
+      ambient: Gebruik van omgevingswater
+      heated: Verwarmd weken
+      bubble: Bubble-systeem
+      massage: Waterstraalmassage
+  space:
+    label: Hoeveel totaal vrij, vlak gebied heeft u ongeveer?
+    hint: Sla dit over als u hieronder de exacte afmetingen invoert.
+    answers:
+      space-compact: Compact (minder dan 3 m)
+      space-medium: Middelmatig (3 – 5 m)
+      space-large: Groot (meer dan 5 m)
+  who:
+    label: Voor wie is het vooral bedoeld?
+    hint: 'Alleen uitleg: dit filtert nooit de resultaten.'
+    answers:
+      who-family: Kinderen en familie
+      who-adults: Volwassenen
+      who-mixed: Gasten / Gemengd
+dims:
+  label: Totaal helder, vlak gebied beschikbaar
+  note: (optioneel — heeft voorrang op de buckets)
+  lengthLabel: Beschikbare lengte in meters
+  widthLabel: Beschikbare breedte in meters
+  lengthPlaceholder: Lengte m
+  widthPlaceholder: Breedte m
+  help: >-
+    Voer de volledige lengte en breedte in die beschikbaar is voor het zwembad, de toegang en de benodigde uitrusting.
+    Trek de vrije ruimte niet zelf af; de vereiste vrije ruimte is afhankelijk van het geselecteerde model, de
+    uitrustingsindeling en de toepasselijke lokale vereisten.
+country:
+  label: Land van levering
+  note: (optioneel)
+  placeholder: bijv. Duitsland
+reset: Begin opnieuw
+retail:
+  eyebrow: Detailhandelssets
+  title: Koop een retailset
+  subtitle: >-
+    Persoonlijke aankopen worden alleen vergeleken met deze drie sets met een vast formaat, die online als afzonderlijke
+    stuks worden verkocht en rechtstreeks naar uw deur worden verzonden. De exacte pasvorm wordt gecontroleerd aan de
+    hand van het door u ingevoerde vrije gebied waar de afmetingen worden gepubliceerd - sets zonder gepubliceerde
+    afmetingen blijven zichtbaar met een eerlijke opmerking "onvoldoende gegevens" in plaats van automatisch te worden
+    gematcht.
+  inBoxLabel: In de doos
+  sizeLabel: Maat
+  skuLabel: SKU
+  importantLabel: Belangrijk
+  viewCta: Bekijk deze exacte set
+  available: Beschikbaar om te bestellen
+  sets:
+    round-blue:
+      title: Rond blauw Drop Stitch zwembad
+      summary: Het klassieke familiezwembad — stijve hogedrukwanden drop stitch met een opvallende blauwe afwerking.
+      included: 1000W elektrische luchtpomp, reparatieset, opbergtas
+      size: Eén vaste fabrieksmaat — vraag ons naar de exacte afmetingen voordat u bestelt.
+      important: >-
+        Onvoldoende gegevens: de exacte buitenafmetingen van deze set zijn nog niet gepubliceerd. Vraag ze aan en
+        controleer de pasvorm in uw gemeten gebied voordat u bestelt - wij vervangen geen fabrieksmaten.
+    round-grey:
+      title: Rond grijs Drop Stitch zwembad
+      summary: Premium grijze afwerking voor moderne achtertuinen – optionele hoes wordt apart verkocht.
+      included: 1000W elektrische luchtpomp, reparatieset, opbergtas
+      size: Eén vaste fabrieksmaat — vraag ons naar de exacte afmetingen voordat u bestelt.
+      important: >-
+        Onvoldoende gegevens: de exacte buitenafmetingen van deze set zijn nog niet gepubliceerd. Vraag ze aan en
+        controleer de pasvorm in uw gemeten gebied voordat u bestelt - wij vervangen geen fabrieksmaten.
+    round-soak:
+      title: Rond ligbad met zitjes
+      summary: >-
+        Ingebouwde stoelen en een 5 mm geïsoleerde bodem — kan worden gecombineerd met een externe verwarming (apart
+        verkrijgbaar).
+      included: Kuipschaal met ingebouwde stoelen, 5 mm geïsoleerde bodem
+      size: Ø 2 × 0.8 m (fabrieksitem RS2018, 10 cm muur).
+      important: >-
+        Er is geen verwarming inbegrepen. De compatibiliteit van externe verwarmers wordt per bestelling bevestigd.
+        Vraag compatibiliteitsadvies aan voordat u een verwarmde opstelling plant.
+  caveats:
+    no-jets:
+      title: Geen massagejets
+      text: >-
+        Geen van onze sets bevat massagejets. Onze badkuip is bedoeld voor het weken in stilstaand water; als jets
+        essentieel zijn, zijn wij niet de juiste keuze.
+    external-heat:
+      title: Verwarming is extern
+      text: >-
+        Geen enkele set bevat een verwarming. Het ligbad wordt aangesloten op een externe verwarming, apart verkrijgbaar
+        en geïnstalleerd door een gekwalificeerde professional.
+    raised:
+      title: Voor verhoogde installaties is aftekening vereist
+      text: >-
+        Een gevuld zwembad weegt honderden kilo’s. Alleen op een balkon of verhoogd terras installeren na professionele
+        bouwkundige aftekening.
+    delivery:
+      title: Levering bevestigd per bestelling
+      text: >-
+        De verzendkosten en beschikbaarheid voor uw adres worden bevestigd voordat u betaalt. Er zijn geen onverwachte
+        kosten bij het afrekenen.
+business:
+  eyebrow: Bedrijfs- en projectplanner
+  title: Potentiële productfamilie voor beoordeling
+  subtitle: >-
+    Fabrieksseries uit de catalogus Felizbay (geciteerd in FOB Qingdao, prijsbasis 20 pcs per item) — voor
+    vakantiewoningen, glampingsites, hotels, wederverkopers en evenementen. Dit zijn kandidaat-productfamilies, geen
+    bevestigde aanbevelingen: beantwoord de vragen om de lijst te verfijnen en vraag vervolgens een projectbeoordeling
+    aan – we bevestigen het model, de uitrusting en de geschiktheid per project.
+  tableNotePre: >-
+    Elke familie vermeldt de exacte fabrieksartikelen met maat, muur en FOB referentieprijs (FOB Qingdao, USD per
+    eenheid, prijsbasis 20 pcs per artikel). Het verpakte gewicht staat vermeld op de verpakking
+  tableNoteLink: groothandelsprijslijst
+  tableNotePost: waar gepubliceerd.
+  typicalSizeLabel: Typische maat
+  familyLabel: Productfamilie
+  tableHeaders:
+    item: Item
+    size: Maat (m)
+    wall: Muur
+    fob: FOB*
+  fobNote: >-
+    *FOB Qingdao, USD per eenheid — prijsbasis 20 pcs per item. De definitieve prijs en MOQ worden bevestigd bij uw
+    projectbeoordeling.
+  reviewCta: Vraag een projectbeoordeling aan
+  guideCta: Gids
+  viewLine: Bekijk de productlijn →
+  hintPre: >-
+    Tip: exacte metingen geven de beste match, en de vereiste speling is afhankelijk van het geselecteerde model, de
+    uitrustingsindeling en de toepasselijke lokale vereisten. Of blader door de volledige fabrieksgrootte en prijsmatrix
+    op de
+  hintLink: groothandelsprijslijst
+  hintPost: .
+  setups:
+    family-splash:
+      title: Familie splash-zwembad
+      description: Knie-tot-middeldiepe speelruimte voor kinderen met stevige drop-stitch wanden. Vult snel, warmt gemakkelijk op.
+      sizes: Ø 3 – 4 m rond, 1 – 1.2 m muur
+      products: Klassiek rond zwembad (S3012 / S4012)
+    compact-plunge:
+      title: Compact dompelbad
+      description: >-
+        Het kleinste echte zwembad dat we maken – past in een zijtuin of een kleine patiohoek, nog steeds stevig en diep
+        genoeg om in af te koelen.
+      sizes: Ø 2 × 0.5 m ronde
+      products: Klassiek rond zwembad (S2005)
+    backyard-swim:
+      title: Achtertuin zwembad
+      description: Echte zwemdiepte met stijve drop-stitch wanden. Het alledaagse familiezwembad dat zich in de herfst kan vullen.
+      sizes: Ø 5 – 6 m rond of 4 × 3 m rechthoekig
+      products: Rond zwembad (S5012 / S6012) en rechthoekig (SR341220)
+    patio-soak:
+      title: Patio-bad
+      description: >-
+        Ingebouwde stoelen, een 5 mm geïsoleerde thermische bodem en een vloeroppervlak dat op de kleinste binnenplaats
+        past. Te combineren met een externe verwarming (apart verkrijgbaar).
+      sizes: 1.5 × 1.5 m vierkant of Ø 1.8 m rond
+      products: Vierkant SPA kuip (SS151508) / rond SPA kuip (RS1808)
+    garden-soak:
+      title: Tuinbad
+      description: Een volledig doorweekte spa voor het huishouden – geïsoleerd, zittend en geschikt voor een normale tuinhoek.
+      sizes: Ø 2 – 2.3 m rond of 3 × 2 m rechthoekig
+      products: Ronde SPA kuip (RS2018 / RS2308) en vierkante SPA kuip (SS302010)
+    gathering:
+      title: Verzamelzwembad
+      description: 'Het middelpunt voor feesten en reünies: zwemgedeeltematen met versterkte naden en een overdrukventiel.'
+      sizes: Ø 6 – 10 m rond of 6 × 5 m rechthoekig
+      products: Groot rond zwembad (S6012 / S7012 / S10012) en rechthoekig (SR561250)
+    guest-amenity:
+      title: Gastenvoorziening zwembad
+      description: >-
+        Een voorziening met weinig verplichtingen voor vakantiewoningen: wordt binnen enkele minuten opgeblazen met een
+        elektrische pomp van 1000W, loopt leeg aan het einde van het seizoen, geen constructiewerk.
+      sizes: Ø 4 – 5 m ronde typisch
+      products: Rond zwembad (S4012 / S5012)
+    cabin-soak:
+      title: Cabinebad
+      description: 'Het kenmerkende glamping-moment: een ligbad aan de houten kant voor hutten en boetiekhotels.'
+      sizes: Ø 1,8 – 2.3 m rond
+      products: Rond SPA kuipje (RS1808 / RS2018 / RS2308)
+    cold-plunge:
+      title: Koud dompelbad
+      description: >-
+        Een stijve, geïsoleerde kuip voor onderdompeling in koud water – ingebouwde stoelen en een geïsoleerde bodem.
+        Bevestig uw beoogde watertemperatuur en compatibiliteit van de apparatuur voordat u bestelt.
+      sizes: Ø 1,8 – 2.3 m rond of 2 × 2 m vierkant
+      products: Ronde SPA kuip (RS1808 / RS2018 / RS2308) en vierkante SPA kuip (SS202008)
+    couples-courtyard:
+      title: Binnenplaats van een stel
+      description: >-
+        Een door design geleid toevluchtsoord voor twee personen voor patio's en binnenplaatsen - laag watervolume en
+        een compacte voetafdruk.
+      sizes: 2.1 × 1.6 m rechthoekig of Ø 1,8 – 2 m rond
+      products: Vierkant SPA kuip (SS211608) / rond SPA kuip (RS1808 / RS2018)
+    water-fitness:
+      title: Waterfitnesszwembad
+      description: >-
+        Breed, stabiel, middeldiep water voor wateraerobics, stretching en actief gezinsspel - geen voetafdruk in het
+        zwembad.
+      sizes: Ø 4 – 5 m rond of 3 × 2 m rechthoekig
+      products: Rond zwembad (S4012 / S5012) en vierkant SPA bad (SS302010)
+    pet-splash:
+      title: Plonszwembad voor huisdieren
+      description: >-
+        Stevige drop-stitch wanden gebouwd van dezelfde stof als onze gezinszwembaden – een zomerse verkoeling onder
+        toezicht voor honden.
+      sizes: Ø 2 – 3 m rond
+      products: Klassiek rond zwembad (S2005 / S3010)
+    event-rental:
+      title: Evenementen- en verhuurzwembad
+      description: >-
+        Een gebruiksklaar waterelement voor festivals, merkactivaties en verhuur – snel inzetbaar, snel in te zetten,
+        plat in te pakken.
+      sizes: Ø 4 – 6 m ronde typisch
+      products: Groot rond zwembad (S4012 – S6012)
+    hospitality-plunge:
+      title: Gastvrijheid duik
+      description: >-
+        Een suiteterras of binnenplaats voor boetiekhotels en landgoederen – niet-invasieve installatie; filtratie- en
+        verwarmingsapparatuur worden per project geoffreerd en bevestigd.
+      sizes: 1.8 × 1.8 m tot 3 × 2 m
+      products: Vierkant SPA kuipje (SS181808 / SS302010)
+howto:
+  measure:
+    title: Meet het totale vrije gebied
+    text: >-
+      Markeer het volledig vrije, vlakke gebied met touw of tape – zwembad plus toegang en apparatuurruimte. Trek de
+      vrije ruimte niet zelf af: de vereiste vrije ruimte is afhankelijk van het geselecteerde model, de
+      uitrustingsindeling en de toepasselijke lokale vereisten. Het oppervlak moet het water dragen: grofweg 1 t per m³.
+  water:
+    title: Plan voor water en stroom
+    text: >-
+      Controleer uw vultijd via een tuinkraan, plan een veilige afvoerroute voor de aftapkraan en houd de elektrische
+      pompaansluiting uit de buurt van de waterkant.
+  safety:
+    title: Plan voor veiligheid
+    text: >-
+      Actief toezicht van volwassenen wanneer het zwembad in gebruik is, maak het leeg of dek het af tussen sessies, en
+      controleer de lokale barrièreregels; deze zijn meestal ook van toepassing op opblaasbare zwembaden.
+tipPre: Eerst exacte cijfers nodig? De
+tipLink: Zwembadvolumecalculator
+tipPost: berekent liters, watergewicht en slangvultijd voor elk formaat.
+browseCta: Blader door alle Felizbay pools
+js:
+  tagText:
+    use-play: gebruik zwemmen en spelen
+    use-soak: ontspannen en genieten gebruik
+    use-entertain: gasten vermaken
+    use-cold: gebruik bij koude duik en herstel
+    use-fitness: waterfitness
+    use-pets: gebruik van huisdierenspatten
+    who-family: voor kinderen en familie
+    who-adults: voor volwassenen
+    who-mixed: voor gemengde gasten
+  installText:
+    install-ground: montage op grondniveau
+    install-raised: verhoogde installatie - aftekening door ingenieur vereist
+  whyPrefix: 'Waarom het past:'
+  or: of
+  footprintRound: Ø {d} m voetafdruk
+  footprintRect: Voetafdruk van {l} × {w} m
+  fitsLine: '{models} past in uw vrije ruimte van {L} × {W} m'
+  modelLine: '{id} — {size} m, FOB ${fob}/stuk @ 20 pcs'
+  notices:
+    partial: >-
+      Voer zowel de lengte als de breedte in om de exacte pasvorm te controleren. Tot die tijd zijn de bakken voor ruwe
+      oppervlakken van toepassing.
+    invalid: >-
+      Voer geldige positieve getallen in: 0, negatieve of niet-numerieke waarden kunnen niet worden gecontroleerd, dus
+      er wordt geen exacte pasvorm aanbevolen.
+    business: >-
+      Zakelijk project: de onderstaande families komen in aanmerking voor beoordeling – we bevestigen het model, de
+      uitrusting en de geschiktheid per project. Stuur uw land, site, gepland gebruik en tijdlijn.
+    businessLink: Start een projectbeoordeling →
+    personal: >-
+      Persoonlijk pad: toont de online verkochte retailsets als losse stuks. Als je een maat nodig hebt die niet in de
+      detailhandelssets past (het fabrieksassortiment omvat Ø 2–10 m ronden en maximaal 6 × 5 m rechthoeken), schakel
+      dan het eerste antwoord over naar de beoordeling van fabrieksfamilies. Deze worden FOB per 20 pcs vermeld, zodat
+      ze geschikt zijn voor projecten en groepsaankopen in plaats van voor afzonderlijke aankopen.
+    personalLink: Bekijk het volledige fabrieksassortiment →
+    country: >-
+      Bevestig de levering aan {country} voordat u bestelt. De leveringsbeschikbaarheid en verzendkosten worden per
+      bestelling bevestigd. Stuur ons uw afleveradres en wij bevestigen het voordat u zich vastlegt.
+    countryLink: Bevestig levering →
+  status:
+    unsupportedTitle: Niet-ondersteunde functie
+    unsupportedMassage: >-
+      We kunnen geen standaard massagejetconfiguratie voor uw vereisten bevestigen. Geen van onze sets bevat
+      massagejets. Als jets essentieel zijn, zijn wij niet de juiste keuze.
+    unsupportedBubble: >-
+      Geen van onze sets bevat standaard een bellensysteem, geverifieerd. Als een bellensysteem essentieel is, vraag dan
+      compatibiliteitsadvies aan voordat u bestelt.
+    unsupportedCta: Vraag compatibiliteitsadvies aan
+    nofitTitleDims: Niet geschikt voor deze ruimte
+    nofitTitleNoDims: Geen bevestigde match voor uw antwoorden
+    nofitTextDims: >-
+      Geen van de {which} past in {L} × {W} m. Onze kleinste voetafdrukken beginnen rond 1.5 × 1.5 m. Herzie uw
+      afmetingen of vraag ons naar aangepaste OEM maten. Verklein de vereiste installatieruimte niet om een ​​pasvorm te
+      forceren.
+    whichRetail: detailhandelssets
+    whichSizes: aanbevolen maten
+    nofitTextNoDims: >-
+      Geen enkel standaardmodel komt overeen met uw antwoorden. Ruimte, veiligheid en vereiste functies zijn niet
+      beperkt om een ​​pasvorm te forceren - herzie een antwoord of vraag om productadvies.
+    nofitCta: Vraag om productadvies
+    reviewTitle: Installatiebeoordeling vereist
+    reviewText: >-
+      Een gevuld zwembad weegt ongeveer 1 t per m³ water. Een verhoogd terras of balkon moet door een bouwprofessional
+      worden beoordeeld voordat er iets wordt besteld. De getoonde kandidaten zijn alleen ter beoordeling: de
+      geschiktheid van de installatie is niet bevestigd en de afvoer moet eerst worden gepland.
+    reviewCta: Zie berekeningen met gevuld gewicht per grootte →
+    compatTitle: Compatibiliteitsbeoordeling vereist
+    compatText: >-
+      Voor verwarmd weken is een externe verwarming nodig (apart verkrijgbaar) – er is nog geen verwarmingsconfiguratie
+      op modelniveau geverifieerd. De getoonde badkuipkandidaten kunnen worden gecombineerd met externe verwarmingen,
+      maar de compatibiliteit wordt per bestelling bevestigd en niet automatisch.
+    compatCta: Vraag compatibiliteitsadvies aan
+

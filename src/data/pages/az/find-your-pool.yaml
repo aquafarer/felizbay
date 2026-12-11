@@ -1,0 +1,348 @@
+metadata:
+  title: Hovuzunuzu tapın
+  description: >-
+    Şəxsi alıcılar yalnız onlayn satılan üç sabit ölçülü Felizbay pərakəndə satış dəstinə uyğunlaşdırılır; biznes
+    layihələri kataloqdan namizəd fabrik ailələrini nəzərdən keçirir - vicdanla uyğun olmayan, qeyri-kafi məlumat və
+    nəzərdən keçirilməsi tələb olunan vəziyyətlərlə.
+header:
+  eyebrow: Hovuz Axtaran
+  title: Hovuzunuzu tapın
+  subtitle: >-
+    Bir anket, iki dürüst yol. Şəxsi alıcılar yalnız onlayn satılan üç sabit ölçülü pərakəndə satış dəstinə
+    uyğunlaşdırılır; biznes layihələri Felizbay kataloqundan namizəd fabrik ailələrini nəzərdən keçirin. Heç bir şey
+    uyğun gəlmədikdə - və ya məlumatlar hələ təsdiqlənmədikdə - uyğunluğu məcbur etmək əvəzinə deyirik.
+questions:
+  purpose:
+    label: Bu şəxsi istifadə üçündür, yoxsa biznes layihəsi?
+    answers:
+      purpose-personal: Şəxsi / ailə istifadəsi
+      purpose-business: Biznes və ya icarə layihəsi
+  install:
+    label: Harada quraşdırılacaq?
+    answers:
+      install-ground: Yer səviyyəsi (çəmən, veranda)
+      install-raised: Yüksək göyərtə və ya balkon
+  use:
+    label: Onu nə üçün istifadə edəcəksən?
+    answers:
+      use-play: Üzmək və Oynamaq
+      use-soak: Rahatlayın və isladın
+      use-entertain: Qonaqları əyləndirin
+      use-cold: Soyuq Dalma və Bərpa
+      use-fitness: Su Fitness
+      use-pets: Pet Splash
+  features:
+    label: Hansı xüsusiyyətlərə ehtiyacınız var?
+    hint: Tətbiq olunanların hamısını seçin - "Ətraf mühitdən su istifadəsi" seçimi digərlərini təmizləyir.
+    answers:
+      ambient: Ətraf sudan istifadə
+      heated: Qızdırılan islatma
+      bubble: Bubble sistemi
+      massage: Su axını masajı
+  space:
+    label: Təxminən nə qədər təmiz, səviyyəli sahəniz var?
+    hint: Aşağıda dəqiq ölçmələri daxil etsəniz, bunu atlayın.
+    answers:
+      space-compact: Yığcam (3 m altında)
+      space-medium: Orta (3 – 5 m)
+      space-large: Böyük (5 m-dən çox)
+  who:
+    label: Əsasən kimin üçündür?
+    hint: Yalnız izahat - bu heç vaxt nəticələri filtrləmir.
+    answers:
+      who-family: Uşaqlar və Ailə
+      who-adults: Böyüklər
+      who-mixed: Qonaqlar / Qarışıq
+dims:
+  label: Ümumi aydın, səviyyəli sahə mövcuddur
+  note: (isteğe bağlı - vedrələrə üstünlük verilir)
+  lengthLabel: Mövcud uzunluq metrlərlə
+  widthLabel: Mövcud eni metrlərlə
+  lengthPlaceholder: Uzunluq m
+  widthPlaceholder: Eni m
+  help: >-
+    Hovuz, giriş və tələb olunan avadanlıq üçün mövcud olan tam uzunluq və eni daxil edin. Boşluğu özünüz çıxarmayın -
+    tələb olunan boşluq seçilmiş modeldən, avadanlığın sxemindən və tətbiq olunan yerli tələblərdən asılıdır.
+country:
+  label: Çatdırılma ölkəsi
+  note: (isteğe bağlı)
+  placeholder: məs. Almaniya
+reset: Yenidən başla
+retail:
+  eyebrow: Pərakəndə satış dəstləri
+  title: Pərakəndə satış dəsti alın
+  subtitle: >-
+    Şəxsi satınalmalar yalnız bu üç sabit ölçülü dəstlə uyğunlaşdırılır, onlayn tək hissələr şəklində satılır və birbaşa
+    qapınıza göndərilir. Dəqiq uyğunluq ölçülərin dərc olunduğu daxil etdiyiniz aydın sahə ilə yoxlanılır – dərc edilmiş
+    ölçüləri olmayan dəstlər avtomatik uyğunlaşdırılmaq əvəzinə vicdanlı “qeyri-kafi məlumat” qeydi ilə görünür.
+  inBoxLabel: Qutuda
+  sizeLabel: Ölçü
+  skuLabel: SKU
+  importantLabel: Əhəmiyyətli
+  viewCta: Bu Dəqiq Setə baxın
+  available: Sifarişlə əldə edilə bilər
+  sets:
+    round-blue:
+      title: Dairəvi Mavi Drop Stitch Hovuz
+      summary: Klassik ailə üzgüçülük hovuzu — qalın mavi rəngdə sərt yüksək təzyiqli drop stitch divarlar.
+      included: 1000W elektrik hava nasosu, təmir dəsti, saxlama çantası
+      size: Bir sabit zavod ölçüsü — sifariş etməzdən əvvəl dəqiq ölçüləri bizdən soruşun.
+      important: >-
+        Qeyri-kafi məlumat: bu dəstin dəqiq xarici ölçüləri hələ dərc edilməyib. Onları tələb edin və sifariş verməzdən
+        əvvəl ölçdüyünüz sahəyə uyğunluğunu yoxlayın — biz zavod ölçülərini əvəz etmirik.
+    round-grey:
+      title: Dairəvi Boz Drop Stitch Hovuz
+      summary: Müasir həyətyanı sahələr üçün yüksək dərəcəli boz örtük — ayrıca satılır isteğe bağlı quraşdırılmış örtük.
+      included: 1000W elektrik hava nasosu, təmir dəsti, saxlama çantası
+      size: Bir sabit zavod ölçüsü — sifariş etməzdən əvvəl dəqiq ölçüləri bizdən soruşun.
+      important: >-
+        Qeyri-kafi məlumat: bu dəstin dəqiq xarici ölçüləri hələ dərc edilməyib. Onları tələb edin və sifariş verməzdən
+        əvvəl ölçdüyünüz sahəyə uyğunluğunu yoxlayın — biz zavod ölçülərini əvəz etmirik.
+    round-soak:
+      title: Oturacaqları olan dəyirmi çəllək
+      summary: Quraşdırılmış oturacaqlar və 5 mm izolyasiya edilmiş altlıq — xarici qızdırıcı ilə birləşir (ayrıca satılır).
+      included: Quraşdırılmış oturacaqları olan çəllək qabığı, 5 mm izolyasiyalı dibi
+      size: Ø 2 × 0.8 m (zavod elementi RS2018, 10 cm divar).
+      important: >-
+        Qızdırıcı daxil deyil. Xarici qızdırıcının uyğunluğu hər sifariş üzrə təsdiqlənir — qızdırılan quraşdırmanı
+        planlaşdırmazdan əvvəl uyğunluq məsləhətini tələb edin.
+  caveats:
+    no-jets:
+      title: Masaj jetləri yoxdur
+      text: >-
+        Dəstlərimizin heç birinə masaj jetləri daxil deyil. Bizim islatma vannamız qazsız suda islatma üçündür – əgər
+        reaktivlər vacibdirsə, biz uyğun deyilik.
+    external-heat:
+      title: İstilik xaricdəndir
+      text: >-
+        Heç bir komplektdə qızdırıcı yoxdur. Nəmləndirici vanna xarici qızdırıcıya qoşulur, ayrıca satılır və ixtisaslı
+        mütəxəssis tərəfindən quraşdırılır.
+    raised:
+      title: Yüksəltilmiş quraşdırmalar qeydiyyatdan keçməlidir
+      text: >-
+        Doldurulmuş hovuz yüzlərlə kiloqram ağırlığındadır. Balkonda və ya qaldırılmış göyərtədə yalnız peşəkar
+        konstruktiv imzadan sonra quraşdırın.
+    delivery:
+      title: Sifariş üzrə çatdırılma təsdiqlənir
+      text: >-
+        Göndərmə dəyəri və ünvanınız üçün mövcudluq ödəniş etməzdən əvvəl təsdiqlənir - ödəniş zamanı sürpriz ödəniş
+        yoxdur.
+business:
+  eyebrow: Biznes və Layihə Planlayıcısı
+  title: Nəzərdən keçirilməsi üçün potensial məhsul ailəsi
+  subtitle: >-
+    Felizbay kataloqundan zavod seriyası (sitat FOB Qingdao, qiymət əsasında 20 pcs hər bir maddə) — tətil icarələri,
+    glampinq saytları, otellər, satıcılar və tədbirlər üçün. Bunlar namizəd məhsul ailələridir, təsdiqlənmiş tövsiyələr
+    deyil: siyahını daraltmaq üçün suallara cavab verin, sonra layihənin nəzərdən keçirilməsini tələb edin — biz model,
+    avadanlıq və layihəyə uyğunluğu təsdiq edirik.
+  tableNotePre: >-
+    Hər bir ailə ölçüsü, divarı və FOB istinad qiyməti (FOB Qingdao, vahid başına ABŞ dolları, hər bir maddə üçün qiymət
+    əsası 20 pcs) ilə öz dəqiq zavod məhsullarını sadalayır. Qablaşdırılmış çəki üzərində göstərilir
+  tableNoteLink: topdansatış qiymət siyahısı
+  tableNotePost: harada nəşr olunur.
+  typicalSizeLabel: Tipik ölçü
+  familyLabel: Məhsul ailəsi
+  tableHeaders:
+    item: Maddə
+    size: Ölçü (m)
+    wall: Divar
+    fob: FOB*
+  fobNote: >-
+    *FOB Qingdao, vahid üçün ABŞ dolları — hər bir maddə üçün qiymət əsasında 20 pcs. Yekun qiymət və MOQ layihənin
+    nəzərdən keçirilməsi ilə təsdiqlənir.
+  reviewCta: Layihənin nəzərdən keçirilməsini tələb edin
+  guideCta: Bələdçi
+  viewLine: Məhsul xəttinə baxın →
+  hintPre: >-
+    İpucu: dəqiq ölçmələr ən sıx uyğunluğu verir və tələb olunan boşluq seçilmiş modeldən, avadanlıq sxemindən və tətbiq
+    olunan yerli tələblərdən asılıdır. Və ya tam zavod ölçüsünə və qiymət matrisinə baxın
+  hintLink: topdansatış qiymət siyahısı
+  hintPost: .
+  setups:
+    family-splash:
+      title: Ailə Sıçrama Hovuzu
+      description: Sərt drop-stitch divarları olan uşaqlar üçün dizdən belə qədər oyun sahəsi. Tez doldurur, asanlıqla qızdırır.
+      sizes: Ø 3 – 4 m dairə, 1 – 1.2 m divar
+      products: Klassik Dairəvi Hovuz (S3012 / S4012)
+    compact-plunge:
+      title: Kompakt Dalma Hovuzu
+      description: >-
+        Hazırladığımız ən kiçik həqiqi hovuz - yan həyətə və ya kiçik veranda küncünə uyğundur, hələ də sərt və
+        sərinləmək üçün kifayət qədər dərindir.
+      sizes: Ø 2 × 0.5 m dairə
+      products: Klassik Dairəvi Hovuz (S2005)
+    backyard-swim:
+      title: Həyətdə üzgüçülük hovuzu
+      description: Sərt drop-stitch divarlarla həqiqi üzgüçülük dərinliyi. Payızda yığılan gündəlik ailə hovuzu.
+      sizes: Ø 5 – 6 m dəyirmi və ya 4 × 3 m düzbucaqlı
+      products: Dairəvi Hovuz (S5012 / S6012) və Düzbucaqlı (SR341220)
+    patio-soak:
+      title: Veranda islatma vannası
+      description: >-
+        Quraşdırılmış oturacaqlar, 5 mm izolyasiya edilmiş istilik altlığı və ən kiçik həyətə uyğun ayaq izi. Xarici
+        qızdırıcı ilə birləşir (ayrıca satılır).
+      sizes: 1.5 × 1.5 m kvadrat və ya Ø 1.8 m dairə
+      products: Kvadrat SPA Küvet (SS151508) / Dairəvi SPA Küvet (RS1808)
+    garden-soak:
+      title: Bağda islatma vannası
+      description: Ev təsərrüfatları üçün tam isladılmış spa - normal bağ küncü üçün izolyasiya edilmiş, oturmuş və ölçülü.
+      sizes: Ø 2 – 2.3 m dəyirmi və ya 3 × 2 m düzbucaqlı
+      products: Dairəvi SPA Küvet (RS2018 / RS2308) və Kvadrat SPA Küvet (SS302010)
+    gathering:
+      title: Toplama Hovuzu
+      description: >-
+        Partiyalar və görüşlər üçün mərkəzi element - gücləndirilmiş tikişlər və təzyiq tənzimləyicisi olan üzgüçülük
+        sahəsi ölçüləri.
+      sizes: Ø 6 – 10 m dəyirmi və ya 6 × 5 m düzbucaqlı
+      products: Böyük Dairəvi Hovuz (S6012 / S7012 / S10012) və Düzbucaqlı (SR561250)
+    guest-amenity:
+      title: Qonaq Hovuzu
+      description: >-
+        Tətil kirayələri üçün aşağı ödənişli rahatlıq — 1000W elektrik nasosu ilə dəqiqələr ərzində şişirilir, mövsümün
+        sonunda drenajlar, tikinti yoxdur.
+      sizes: Ø 4 – 5 m dəyirmi tipik
+      products: Dairəvi Hovuz (S4012 / S5012)
+    cabin-soak:
+      title: Kabin islatma vannası
+      description: 'İmza qlampinq anı: kabin göyərtələri və butik qonaqpərvərlik saytları üçün meşə kənarında isladılmış vanna.'
+      sizes: Ø 1.8 – 2.3 m dəyirmi
+      products: Dəyirmi SPA Küvet (RS1808 / RS2018 / RS2308)
+    cold-plunge:
+      title: Soyuq çəllək
+      description: >-
+        Soyuq suya batırmaq üçün sərt, izolyasiya edilmiş vanna - quraşdırılmış oturacaqlar və izolyasiya edilmiş baza.
+        Sifariş verməzdən əvvəl hədəf suyun temperaturu və avadanlıq uyğunluğunu təsdiqləyin.
+      sizes: Ø 1.8 – 2.3 m dairəvi və ya 2 × 2 m kvadrat
+      products: Dairəvi SPA Küvet (RS1808 / RS2018 / RS2308) və Kvadrat SPA Küvet (SS202008)
+    couples-courtyard:
+      title: Cütlük həyətində islatmaq
+      description: >-
+        Verandalar və həyətlər üçün dizaynla idarə olunan iki nəfərlik istirahət yeri - aşağı su həcmi və yığcam ayaq
+        izi.
+      sizes: 2.1 × 1.6 m düzbucaqlı və ya Ø 1,8 – 2 m dəyirmi
+      products: Kvadrat SPA Küvet (SS211608) / Dairəvi SPA Küvet (RS1808 / RS2018)
+    water-fitness:
+      title: Su Fitnes Hovuzu
+      description: >-
+        Su aerobikası, dartınma və aktiv ailə oyunları üçün geniş, sabit, bel dərinliyi olan su - hovuzda ayaq izi
+        yoxdur.
+      sizes: Ø 4 – 5 m dəyirmi və ya 3 × 2 m düzbucaqlı
+      products: Dairəvi hovuz (S4012 / S5012) və kvadrat SPA çəllək (SS302010)
+    pet-splash:
+      title: Pet Splash Hovuzu
+      description: >-
+        Ailə hovuzlarımızla eyni parçadan tikilmiş sərt drop-stitch divarlar — itlər üçün nəzarət altında olan yay
+        sərinləməsi.
+      sizes: Ø 2 – 3 m dəyirmi
+      products: Klassik Dairəvi Hovuz (S2005 / S3010)
+    event-rental:
+      title: Tədbir və İcarə Hovuzu
+      description: >-
+        Festivallar, brend aktivləşdirmələr və icarələr üçün donanmaya hazır su xüsusiyyəti - sürətli yerləşdirmə,
+        sürətli zərbə, düz paketlər.
+      sizes: Ø 4 – 6 m dəyirmi tipik
+      products: Böyük Dairəvi Hovuz (S4012 – S6012)
+    hospitality-plunge:
+      title: Qonaqpərvərlik dalışı
+      description: >-
+        Butik mehmanxanalar və mülklər üçün dəst-terras və ya həyət - qeyri-invaziv quraşdırma; filtrasiya və istilik
+        avadanlığı hər bir layihə üzrə kotirovka edilir və təsdiqlənir.
+      sizes: 1.8 × 1.8 m - 3 × 2 m
+      products: Kvadrat SPA Küvet (SS181808 / SS302010)
+howto:
+  measure:
+    title: Ümumi təmiz sahəni ölçün
+    text: >-
+      Tam təmiz, səviyyəli ərazini sim və ya lentlə qeyd edin - hovuz üstəgəl giriş və avadanlıq sahəsi. Boşluğu özünüz
+      çıxarmayın: tələb olunan boşluq seçilmiş modeldən, avadanlığın sxemindən və müvafiq yerli tələblərdən asılıdır.
+      Səth suyu daşımalıdır: hər m³ üçün təxminən 1 t.
+  water:
+    title: Su və enerji üçün plan
+    text: >-
+      Doldurma vaxtınızı bağ kranından yoxlayın, drenaj klapanı üçün təhlükəsiz drenaj marşrutu planlaşdırın və elektrik
+      nasosunun bağlantısını suyun kənarından uzaq tutun.
+  safety:
+    title: Təhlükəsizliyi planlaşdırın
+    text: >-
+      Hovuz istifadə edildikdə, böyüklər üçün aktiv nəzarət, seanslar arasında onu boşaltın və ya örtün və yerli maneə
+      qaydalarınızı yoxlayın – onlar adətən şişmə hovuzlara da aiddir.
+tipPre: Əvvəlcə dəqiq rəqəmlər lazımdır? The
+tipLink: Hovuz həcmi kalkulyatoru
+tipPost: litr, suyun çəkisi və istənilən ölçü üçün şlanqın doldurulma vaxtını hesablayır.
+browseCta: Bütün Felizbay Hovuzlara Baxın
+js:
+  tagText:
+    use-play: üzmək və oynamaqdan istifadə edin
+    use-soak: istirahət və islatmaq istifadə edin
+    use-entertain: qonaqları əyləndirir
+    use-cold: soyuqdəymə və bərpa istifadəsi
+    use-fitness: su fitnes
+    use-pets: pet sıçrama istifadəsi
+    who-family: uşaqlar və ailə üçün
+    who-adults: böyüklər üçün
+    who-mixed: qarışıq qonaqlar üçün
+  installText:
+    install-ground: yer səviyyəsində quraşdırma
+    install-raised: qaldırılmış quraşdırma — mühəndisin qeydiyyatı tələb olunur
+  whyPrefix: 'Niyə uyğun gəlir:'
+  or: və ya
+  footprintRound: Ø {d} m ayaq izi
+  footprintRect: '{l} × {w} m ayaq izi'
+  fitsLine: '{models} sizin {L} × {W} m təmiz sahənizə uyğundur'
+  modelLine: '{id} — {size} m, FOB ${2}}/pc @ 20 pcs'
+  notices:
+    partial: >-
+      Dəqiq uyğunluğu yoxlamaq üçün həm uzunluq, həm də eni daxil edin - o vaxta qədər kobud sahə vedrələri tətbiq
+      olunur.
+    invalid: >-
+      Etibarlı müsbət ədədlər daxil edin — 0, mənfi və ya qeyri-rəqəm dəyərləri yoxlanıla bilməz, ona görə də dəqiq
+      uyğunluq tövsiyə edilmir.
+    business: >-
+      Biznes layihəsi: aşağıda göstərilən ailələr nəzərdən keçirilmək üçün namizəddir — biz model, avadanlıq və layihəyə
+      uyğunluğu təsdiq edirik. Ölkənizi, saytınızı, planlaşdırılan istifadənizi və qrafikinizi göndərin.
+    businessLink: Layihənin nəzərdən keçirilməsinə başlayın →
+    personal: >-
+      Şəxsi yol: onlayn olaraq satılan pərakəndə satış dəstlərini tək ədəd kimi göstərmək. Əgər pərakəndə satış
+      dəstlərinin əhatə etmədiyi ölçüyə ehtiyacınız varsa (zavod diapazonu Ø 2–10 m dairəni əhatə edir və 6 × 5 m
+      düzbucaqlıya qədər) birinci cavabı fabrik ailələrini nəzərdən keçirmək üçün dəyişin — bunlar hər 20 pcs üçün FOB
+      sitat gətirilir, ona görə də tək parça satınalma əvəzinə layihələrə və qrup alışına uyğundur.
+    personalLink: Tam zavod çeşidinə baxın →
+    country: >-
+      Sifariş etməzdən əvvəl {country} ünvanına çatdırılmanı təsdiqləyin. Çatdırılmanın mövcudluğu və çatdırılma qiyməti
+      hər bir sifariş üçün təsdiqlənir — bizə çatdırılma ünvanınızı göndərin və biz siz öhdəlik götürməzdən əvvəl təsdiq
+      edəcəyik.
+    countryLink: Çatdırılmanı təsdiqləyin →
+  status:
+    unsupportedTitle: Dəstəklənməyən xüsusiyyət
+    unsupportedMassage: >-
+      Tələbləriniz üçün standart masaj reaktiv konfiqurasiyasını təsdiq edə bilmirik. Dəstlərimizin heç birinə masaj
+      reaktivləri daxil deyil - əgər reaktivlər vacibdirsə, biz uyğun deyilik.
+    unsupportedBubble: >-
+      Dəstlərimizin heç birində standart, təsdiqlənmiş xüsusiyyət kimi qabarcıq sistemi yoxdur. Bubble sistemi
+      vacibdirsə, sifariş verməzdən əvvəl uyğunluq məsləhətini tələb edin.
+    unsupportedCta: Uyğunluq Məsləhətini Sorğu Edin
+    nofitTitleDims: Bu yer üçün uyğun deyil
+    nofitTitleNoDims: Cavablarınız üçün təsdiqlənmiş uyğunluq yoxdur
+    nofitTextDims: >-
+      {which} ölçülərinin heç biri {L} × {W} m-ə uyğun deyil. Ən kiçik izlərimiz 1.5 × 1.5 m ətrafında başlayır.
+      Ölçmələrinizi nəzərdən keçirin və ya fərdi OEM ölçülər haqqında bizdən soruşun — məcbur etmək üçün tələb olunan
+      quraşdırma boşluğunu azaltmayın.
+    whichRetail: pərakəndə satış dəstləri
+    whichSizes: tövsiyə olunan ölçülər
+    nofitTextNoDims: >-
+      Heç bir standart model cavablarınıza uyğun gəlmir. Məkan, təhlükəsizlik və tələb olunan funksiyalar uyğunlaşmağa
+      məcbur etmək üçün rahat deyil – cavabı nəzərdən keçirin və ya məhsulla bağlı məsləhət istəyin.
+    nofitCta: Məhsul Məsləhətini soruşun
+    reviewTitle: Quraşdırmanın nəzərdən keçirilməsi tələb olunur
+    reviewText: >-
+      Doldurulmuş hovuzun hər m³ su üçün təxminən 1 t ağırlığındadır - yüksək göyərtə və ya eyvan sifariş verilməzdən
+      əvvəl struktur mütəxəssisi tərəfindən qiymətləndirilməlidir. Göstərilən namizədlər yalnız nəzərdən keçirmək
+      üçündür: quraşdırmanın uyğunluğu təsdiqlənmir və ilk növbədə drenaj planlaşdırılmalıdır.
+    reviewCta: Ölçüyə görə doldurulmuş çəki riyaziyyatına baxın →
+    compatTitle: Uyğunluğun nəzərdən keçirilməsi tələb olunur
+    compatText: >-
+      Qızdırılan islatmaq üçün xarici qızdırıcı lazımdır (ayrıca satılır) — model səviyyəsində qızdırıcının
+      konfiqurasiyası hələ təsdiqlənməmişdir. Vanna üçün çəllək namizədləri xarici qızdırıcılarla birləşir, lakin
+      uyğunluq avtomatik deyil, sifariş üzrə təsdiqlənir.
+    compatCta: Uyğunluq Məsləhətini Sorğu Edin
+

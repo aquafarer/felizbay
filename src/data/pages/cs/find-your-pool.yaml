@@ -1,0 +1,337 @@
+metadata:
+  title: Najděte svůj bazén
+  description: >-
+    Osobní kupující se porovnávají pouze se třemi maloobchodními sadami pevné velikosti Felizbay prodávanými online;
+    obchodní projekty zhodnocují kandidátské tovární rodiny z katalogu – s poctivými stavy nevyhovující, nedostatečná
+    data a požadovaná revize.
+header:
+  eyebrow: Pool Finder
+  title: Najděte svůj bazén
+  subtitle: >-
+    Jeden dotazník, dvě poctivé cesty. Osobní kupující se porovnávají pouze se třemi maloobchodními sadami pevné
+    velikosti prodávanými online; obchodní projekty hodnotí kandidátské tovární rodiny z katalogu Felizbay. Když nic
+    nesedí – nebo data ještě nejsou potvrzena – říkáme to místo vynucení shody.
+questions:
+  purpose:
+    label: Je to pro osobní potřebu nebo obchodní projekt?
+    answers:
+      purpose-personal: Osobní / rodinné použití
+      purpose-business: Projekt podnikání nebo pronájmu
+  install:
+    label: Kde se bude instalovat?
+    answers:
+      install-ground: Přízemí (trávník, terasa)
+      install-raised: Zvýšená terasa nebo balkon
+  use:
+    label: K čemu to budete používat?
+    answers:
+      use-play: Plavat a hrát
+      use-soak: Relax & Soak
+      use-entertain: Pobavit hosty
+      use-cold: Studený ponor a zotavení
+      use-fitness: Vodní fitness
+      use-pets: Pet Splash
+  features:
+    label: Které funkce požadujete?
+    hint: Vyberte vše, co platí – výběr „Použití okolní vody“ vymaže ostatní.
+    answers:
+      ambient: Použití okolní vody
+      heated: Vyhřívané namáčení
+      bubble: Bublinový systém
+      massage: Masáž vodním paprskem
+  space:
+    label: Kolik zhruba máte celkově čisté, rovné plochy?
+    hint: Toto přeskočte, pokud níže zadáte přesné míry.
+    answers:
+      space-compact: Kompaktní (do 3 m)
+      space-medium: Střední (3 – 5 m)
+      space-large: Velké (přes 5 m)
+  who:
+    label: Pro koho je to hlavně?
+    hint: Pouze vysvětlení – toto nikdy nefiltruje výsledky.
+    answers:
+      who-family: Děti a rodina
+      who-adults: Dospělí
+      who-mixed: Hosté / Smíšené
+dims:
+  label: Celkem čistá, rovná plocha k dispozici
+  note: (volitelné – má přednost před kbelíky)
+  lengthLabel: Dostupná délka v metrech
+  widthLabel: Dostupná šířka v metrech
+  lengthPlaceholder: Délka m
+  widthPlaceholder: Šířka m
+  help: >-
+    Zadejte celou délku a šířku dostupnou pro bazén, přístup a požadované vybavení. Vůli sami neodečítajte – požadovaná
+    vzdálenost závisí na vybraném modelu, uspořádání zařízení a příslušných místních požadavcích.
+country:
+  label: Země dodání
+  note: (volitelný)
+  placeholder: např. Německo
+reset: Začněte znovu
+retail:
+  eyebrow: Maloobchodní sady
+  title: Kupte si maloobchodní sadu
+  subtitle: >-
+    Osobní nákupy se porovnávají pouze s těmito třemi sadami pevné velikosti, které se prodávají online jako jednotlivé
+    kusy a doručují se přímo k vašim dveřím. Přesné přizpůsobení se kontroluje proti zadané volné oblasti, kde jsou
+    rozměry publikovány – sady bez publikovaných rozměrů zůstávají viditelné s upřímnou poznámkou „nedostatečná data“,
+    místo aby byly automaticky spárovány.
+  inBoxLabel: V krabici
+  sizeLabel: Velikost
+  skuLabel: SKU
+  importantLabel: Důležité
+  viewCta: Zobrazit tuto přesnou sadu
+  available: K dispozici na objednávku
+  sets:
+    round-blue:
+      title: Kulatý modrý bazén Drop Stitch
+      summary: Klasický rodinný bazén – pevné vysokotlaké drop stitch stěny s výrazným modrým povrchem.
+      included: 1000W elektrické vzduchové čerpadlo, opravná sada, úložná taška
+      size: Jedna pevná tovární velikost – požádejte nás o přesné rozměry před objednávkou.
+      important: >-
+        Nedostatečná data: přesné vnější rozměry této sady zatím nejsou zveřejněny. Vyžádejte si je a před objednáním
+        zkontrolujte, zda sedí na vaší měřené ploše – nenahrazujeme tovární velikosti.
+    round-grey:
+      title: Kulatý šedý Drop Stitch bazén
+      summary: Prémiový šedý povrch pro moderní dvorky – volitelný namontovaný kryt se prodává samostatně.
+      included: 1000W elektrické vzduchové čerpadlo, opravná sada, úložná taška
+      size: Jedna pevná tovární velikost – požádejte nás o přesné rozměry před objednávkou.
+      important: >-
+        Nedostatečná data: přesné vnější rozměry této sady zatím nejsou zveřejněny. Vyžádejte si je a před objednáním
+        zkontrolujte, zda sedí na vaší měřené ploše – nenahrazujeme tovární velikosti.
+    round-soak:
+      title: Kulatá vana se sedadly
+      summary: Vestavěná sedadla a izolované dno 5 mm – páry s externím topením (prodává se samostatně).
+      included: Skořepina vany se zabudovanými sedadly, 5 mm izolované dno
+      size: Ø 2 × 0.8 m (výrobní položka RS2018, 10 cm stěna).
+      important: >-
+        V ceně není ohřívač. Kompatibilita externího ohřívače je potvrzena na objednávku – před plánováním ohřívače si
+        vyžádejte radu ohledně kompatibility.
+  caveats:
+    no-jets:
+      title: Žádné masážní trysky
+      text: >-
+        Žádná z našich sad neobsahuje masážní trysky. Naše namáčecí vana je určena pro namáčení neperlivé vody – pokud
+        jsou trysky nezbytné, nejsme tou správnou volbou.
+    external-heat:
+      title: Topení je venkovní
+      text: >-
+        Žádná sada neobsahuje ohřívač. Napouštěcí vana se připojuje k externímu ohřívači, který se prodává samostatně a
+        instaluje jej kvalifikovaný odborník.
+    raised:
+      title: Zvýšené instalace vyžadují odhlášení
+      text: Napuštěný bazén váží stovky kilogramů. Na balkón nebo vyvýšenou terasu instalujte pouze po odborném odhlášení.
+    delivery:
+      title: Dodání potvrzeno na objednávku
+      text: >-
+        Náklady na dopravu a dostupnost pro vaši adresu jsou potvrzeny před zaplacením – žádné překvapivé poplatky při
+        placení.
+business:
+  eyebrow: Business & Project Planner
+  title: Potenciální produktová řada ke kontrole
+  subtitle: >-
+    Tovární série z katalogu Felizbay (uváděno FOB Qingdao, základ ceny 20 pcs za položku) – pro rekreační pronájmy,
+    glampingové stránky, hotely, prodejce a akce. Toto jsou kandidátské rodiny produktů, nepotvrzená doporučení:
+    odpovězte na otázky, abyste zúžili seznam, poté požádejte o přezkoumání projektu – potvrdíme model, vybavení a
+    vhodnost pro každý projekt.
+  tableNotePre: >-
+    Každá rodina uvádí přesné tovární položky s velikostí, stěnou a FOB referenční cenou (FOB Qingdao, USD za jednotku,
+    cenový základ 20 pcs za položku). Hmotnost balení je uvedena na
+  tableNoteLink: velkoobchodní ceník
+  tableNotePost: kde byl zveřejněn.
+  typicalSizeLabel: Typická velikost
+  familyLabel: Produktová rodina
+  tableHeaders:
+    item: Položka
+    size: Velikost (m)
+    wall: Zeď
+    fob: FOB*
+  fobNote: >-
+    *FOB Qingdao, USD za jednotku – cenový základ 20 pcs za položku. Konečná cena a MOQ jsou potvrzeny kontrolou vašeho
+    projektu.
+  reviewCta: Požádejte o revizi projektu
+  guideCta: Průvodce
+  viewLine: Zobrazit produktovou řadu →
+  hintPre: >-
+    Tip: Přesné rozměry poskytují nejtěsnější shodu a požadovaná vzdálenost závisí na vybraném modelu, uspořádání
+    zařízení a příslušných místních požadavcích. Nebo si prohlédněte celou tovární velikost a cenovou matici na
+  hintLink: velkoobchodní ceník
+  hintPost: .
+  setups:
+    family-splash:
+      title: Rodinný bazén
+      description: Hrací prostor pro děti od kolena po pas s pevnými drop-stitch stěnami. Rychle se plní, snadno se zahřívá.
+      sizes: Ø 3 – 4 m kruhová, 1 – 1.2 m stěna
+      products: Klasický kruhový bazén (S3012 / S4012)
+    compact-plunge:
+      title: Kompaktní ponorný bazén
+      description: >-
+        Nejmenší skutečný bazén, který vyrábíme – hodí se na boční dvorek nebo malou terasu, stále pevný a dostatečně
+        hluboký, aby se v něm mohl ochladit.
+      sizes: Ø 2 × 0.5 m kolo
+      products: Klasický kruhový bazén (S2005)
+    backyard-swim:
+      title: Zahradní bazén
+      description: Skutečná hloubka plavání s pevnými drop-stitch stěnami. Každodenní rodinný bazén, který se na podzim hromadí.
+      sizes: Ø 5 – 6 m kulaté nebo 4 × 3 m obdélníkové
+      products: Kulatý bazén (S5012 / S6012) a obdélníkový (SR341220)
+    patio-soak:
+      title: Terasová vana
+      description: >-
+        Vestavěná sedadla, 5 mm zateplené dno a půdorys, který se hodí do nejmenšího dvora. Pár s externím ohřívačem
+        (prodává se samostatně).
+      sizes: 1.5 × 1.5 m čtvercový nebo Ø 1.8 m kulatý
+      products: Čtvercová SPA vana (SS151508) / kulatá SPA vana (RS1808)
+    garden-soak:
+      title: Zahradní vana
+      description: Plnohodnotná vířivka pro domácnost – izolovaná, sedící a dimenzovaná pro běžný zahradní kout.
+      sizes: Ø 2 – 2.3 m kulaté nebo 3 × 2 m obdélníkové
+      products: Kulatá SPA vana (RS2018 / RS2308) a čtvercová SPA vana (SS302010)
+    gathering:
+      title: Shromažďovací bazén
+      description: Středobodem večírků a srazů — velikosti plavecké oblasti se zesílenými švy a přetlakovým ventilem.
+      sizes: Ø 6 – 10 m kulaté nebo 6 × 5 m obdélníkové
+      products: Velký kulatý bazén (S6012 / S7012 / S10012) a obdélníkový (SR561250)
+    guest-amenity:
+      title: Bazén pro hosty
+      description: >-
+        Vybavení s nízkým závazkem pro rekreační pronájmy – nafoukne se během několika minut pomocí 1000W elektrického
+        čerpadla, na konci sezóny se vypustí, žádná stavba.
+      sizes: Typické Ø 4 – 5 m kulaté
+      products: Kulatý fond (S4012 / S5012)
+    cabin-soak:
+      title: Kabina napuštěná vana
+      description: 'Typický glamping moment: namáčecí vana u lesa na paluby kabin a butikové pohostinské stránky.'
+      sizes: Ø 1,8 – 2.3 m kolo
+      products: Kulatá SPA vana (RS1808 / RS2018 / RS2308)
+    cold-plunge:
+      title: Studená ponorná vana
+      description: >-
+        Pevná, izolovaná vana pro ponoření do studené vody – vestavěná sedadla a izolovaná základna. Před objednávkou si
+        ověřte cílovou teplotu vody a kompatibilitu zařízení.
+      sizes: Ø 1,8 – 2.3 m kulaté nebo 2 × 2 m čtvercové
+      products: Kulatá SPA vana (RS1808 / RS2018 / RS2308) a čtvercová SPA vana (SS202008)
+    couples-courtyard:
+      title: Couple's Courtyard Soak
+      description: Designové útočiště pro dvě osoby na terasy a nádvoří – nízký objem vody a kompaktní půdorys.
+      sizes: 2.1 × 1.6 m obdélníkový nebo Ø 1,8 – 2 m kulatý
+      products: Čtvercová SPA vana (SS211608) / kulatá SPA vana (RS1808 / RS2018)
+    water-fitness:
+      title: Vodní fitness bazén
+      description: Široká, stabilní voda do pasu pro vodní aerobik, strečink a aktivní rodinnou hru – bez stopy v bazénu.
+      sizes: Ø 4 – 5 m kulaté nebo 3 × 2 m obdélníkové
+      products: Kulatý bazén (S4012 / S5012) a čtvercová SPA vana (SS302010)
+    pet-splash:
+      title: Bazén pro domácí mazlíčky
+      description: >-
+        Pevné drop-stitch stěny vyrobené ze stejné látky jako naše rodinné bazény – letní ochlazení pro psy pod
+        dohledem.
+      sizes: Ø 2 – 3 m kolo
+      products: Klasický kruhový bazén (S2005 / S3010)
+    event-rental:
+      title: Bazén pro akce a pronájem
+      description: >-
+        Vodní funkce připravená pro vozový park pro festivaly, aktivace značek a pronájmy – rychlé nasazení, rychlý
+        zásah, balení bez problémů.
+      sizes: Typické Ø 4 – 6 m kulaté
+      products: Velký kruhový bazén (S4012 – S6012)
+    hospitality-plunge:
+      title: Pohostinství Ponořit
+      description: >-
+        Terasa nebo nádvoří apartmá pro butikové hotely a statky – neinvazivní instalace; filtrační a topná zařízení
+        jsou uvedena a potvrzena podle projektu.
+      sizes: 1.8 × 1.8 m až 3 × 2 m
+      products: Čtvercová SPA vana (SS181808 / SS302010)
+howto:
+  measure:
+    title: Změřte celkovou čistou plochu
+    text: >-
+      Označte celou čistou, rovnou oblast provázkem nebo páskou – bazén plus prostor pro přístup a vybavení. Vůli sami
+      neodečítajte: požadovaná vzdálenost závisí na zvoleném modelu, uspořádání zařízení a příslušných místních
+      požadavcích. Povrch musí přenášet vodu: zhruba 1 t na m³.
+  water:
+    title: Plán pro vodu a energii
+    text: >-
+      Zkontrolujte dobu plnění ze zahradního kohoutku, naplánujte bezpečnou drenážní trasu pro vypouštěcí ventil a
+      udržujte připojení elektrického čerpadla mimo okraj vody.
+  safety:
+    title: Plánujte bezpečnost
+    text: >-
+      Aktivní dohled dospělých, kdykoli je bazén v provozu, mezi jednotlivými sezeními jej vyprázdněte nebo zakryjte a
+      zkontrolujte místní bariérová pravidla – obvykle platí i pro nafukovací bazény.
+tipPre: Potřebujete nejprve přesná čísla? The
+tipLink: Kalkulačka objemu bazénu
+tipPost: vypočítá litry, hmotnost vody a dobu plnění hadice pro jakoukoli velikost.
+browseCta: Procházet všechny fondy Felizbay
+js:
+  tagText:
+    use-play: použití plavání a hraní
+    use-soak: relax & namočit použití
+    use-entertain: pobavení hostů
+    use-cold: použití při studeném ponoru a zotavení
+    use-fitness: vodní fitness
+    use-pets: pet splash použití
+    who-family: pro děti a rodinu
+    who-adults: pro dospělé
+    who-mixed: pro smíšené hosty
+  installText:
+    install-ground: instalace na úrovni země
+    install-raised: zvýšená instalace – je vyžadováno odhlášení inženýra
+  whyPrefix: 'Proč se hodí:'
+  or: nebo
+  footprintRound: Ø {d} m půdorysu
+  footprintRect: Půdorys {l} × {w} m
+  fitsLine: '{models} odpovídá vaší volné ploše {L} × {W} m'
+  modelLine: '{id} – {size} m, FOB ${fob}/pc @ 20 pcs'
+  notices:
+    partial: Zadáním délky i šířky zkontrolujte, zda přesně sedí – do té doby platí kbelíky hrubé plochy.
+    invalid: >-
+      Zadejte platná kladná čísla — 0, záporné nebo nečíselné hodnoty nelze zkontrolovat, takže se neuvádí žádné
+      doporučení přesné shody.
+    business: >-
+      Obchodní projekt: níže uvedené rodiny jsou kandidáty na přezkoumání – potvrzujeme model, vybavení a vhodnost pro
+      každý projekt. Odešlete svou zemi, web, plánované použití a časovou osu.
+    businessLink: Zahájit kontrolu projektu →
+    personal: >-
+      Osobní cesta: zobrazení maloobchodních sad prodávaných online jako jednotlivé kusy. Pokud potřebujete velikost,
+      kterou maloobchodní sady nepokrývají (výrobní sortiment zahrnuje Ø 2–10 m kruhů a až 6 × 5 m obdélníků), změňte
+      první odpověď na recenze továrních rodin – ty jsou uváděny FOB za 20 pcs, takže se hodí spíše pro projekty a
+      skupinový nákup než pro nákup jednotlivých kusů.
+    personalLink: Podívejte se na celý výrobní sortiment →
+    country: >-
+      Před objednáním potvrďte doručení na adresu {country}. Dostupnost doručení a náklady na dopravu jsou potvrzeny na
+      objednávku – zašlete nám svou doručovací adresu a my vám potvrdíme, než se zavážete.
+    countryLink: Potvrdit doručení →
+  status:
+    unsupportedTitle: Nepodporovaná funkce
+    unsupportedMassage: >-
+      Nemůžeme potvrdit standardní konfiguraci masážních trysek pro vaše požadavky. Žádná z našich sad neobsahuje
+      masážní trysky – pokud jsou trysky nezbytné, nejsme pro nás tou správnou volbou.
+    unsupportedBubble: >-
+      Žádná z našich sad neobsahuje bublinkový systém jako standardní, ověřený prvek. Pokud je bublinový systém
+      nezbytný, vyžádejte si před objednávkou radu ohledně kompatibility.
+    unsupportedCta: Požádejte o radu ohledně kompatibility
+    nofitTitleDims: Do tohoto prostoru se nehodí
+    nofitTitleNoDims: Žádná potvrzená shoda pro vaše odpovědi
+    nofitTextDims: >-
+      Žádná z {which} se nevejde {L} × {W} m. Naše nejmenší stopy začínají kolem 1.5 × 1.5 m. Upravte své míry nebo se
+      nás zeptejte na vlastní velikosti OEM – nesnižujte požadovanou instalační vůli, abyste si vynutili lícování.
+    whichRetail: maloobchodní sady
+    whichSizes: doporučené velikosti
+    nofitTextNoDims: >-
+      Vašim odpovědím neodpovídá žádný standardní model. Prostor, bezpečnost a požadované funkce nejsou uvolněné, aby si
+      vynutily nasazení – upravte odpověď nebo požádejte o radu ohledně produktu.
+    nofitCta: Požádejte o radu produktu
+    reviewTitle: Vyžaduje se kontrola instalace
+    reviewText: >-
+      Napuštěný bazén váží zhruba 1 t na m³ vody – vyvýšenou terasu nebo balkon musí před objednáním ohodnotit stavební
+      odborník. Uvedení kandidáti jsou pouze pro kontrolu: vhodnost instalace není potvrzena a nejprve je třeba
+      naplánovat odvodnění.
+    reviewCta: Podívejte se na matematiku plné hmotnosti podle velikosti →
+    compatTitle: Je vyžadována kontrola kompatibility
+    compatText: >-
+      Vyhřívané namáčení vyžaduje externí ohřívač (prodává se samostatně) — zatím nebyla ověřena žádná konfigurace
+      ohřívače na úrovni modelu. Kandidáti na namáčecí vanu jsou uvedeni v páru s externími ohřívači, ale kompatibilita
+      je potvrzena na objednávku, nikoli automaticky.
+    compatCta: Požádejte o radu ohledně kompatibility
+

@@ -1,0 +1,342 @@
+metadata:
+  title: Löydä oma uima-allas
+  description: >-
+    Henkilökohtaisia ​​ostajia verrataan vain kolmeen kiinteän kokoiseen Felizbay vähittäismyyntisarjaan, joita myydään
+    verkossa. yritysprojektit tarkastelevat ehdokastehdasperheitä luettelosta – rehellisillä sopimattomilla,
+    riittämättömillä tiedoilla ja tarkastusta vaativilla tiloilla.
+header:
+  eyebrow: Pool Finder
+  title: Löydä oma uima-allas
+  subtitle: >-
+    Yksi kyselylomake, kaksi rehellistä tietä. Henkilökohtaisia ​​ostajia verrataan vain kolmeen verkossa myytävään
+    kiinteän kokoiseen vähittäismyyntisarjaan; yritysprojektit arvioivat ehdokkaiden tehdasperheitä luettelosta
+    Felizbay. Kun mikään ei sovi – tai tietoja ei ole vielä vahvistettu – sanomme niin sen sijaan, että pakottaisimme
+    vastaavuuden.
+questions:
+  purpose:
+    label: Onko tämä henkilökohtaiseen käyttöön vai yritysprojektiin?
+    answers:
+      purpose-personal: Henkilökohtainen/perhekäyttö
+      purpose-business: Liike- tai vuokraprojekti
+  install:
+    label: Mihin se asennetaan?
+    answers:
+      install-ground: Maanpinnan taso (nurmikko, patio)
+      install-raised: Korotettu terassi tai parveke
+  use:
+    label: Mihin aiot käyttää sitä?
+    answers:
+      use-play: Swim & Play
+      use-soak: Rentoudu & Liota
+      use-entertain: Viihdyttää vieraita
+      use-cold: Kylmä syöksy ja palautuminen
+      use-fitness: Water Fitness
+      use-pets: Pet Splash
+  features:
+    label: Mitä ominaisuuksia tarvitset?
+    hint: Valitse kaikki sopivat - "Ambient-water use" -vaihtoehdon valitseminen tyhjentää muut.
+    answers:
+      ambient: Ympäristön veden käyttö
+      heated: Lämmitetty liotus
+      bubble: Kuplajärjestelmä
+      massage: Vesisuihkuhieronta
+  space:
+    label: Kuinka paljon selvää, tasaista aluetta teillä on suunnilleen?
+    hint: Ohita tämä, jos annat tarkat mitat alle.
+    answers:
+      space-compact: Kompakti (alle 3 m)
+      space-medium: Keskitaso (3 – 5 m)
+      space-large: Suuri (yli 5 m)
+  who:
+    label: Kenelle se on pääasiassa tarkoitettu?
+    hint: Vain selitys – tämä ei koskaan suodata tuloksia.
+    answers:
+      who-family: Lapset & Perhe
+      who-adults: Aikuiset
+      who-mixed: Vieraat / Sekalaiset
+dims:
+  label: Täysin selkeä, tasainen alue käytettävissä
+  note: (valinnainen - on etusijalla ämpäriin nähden)
+  lengthLabel: Saatavana pituus metreinä
+  widthLabel: Saatavana leveys metreinä
+  lengthPlaceholder: Pituus m
+  widthPlaceholder: Leveys m
+  help: >-
+    Syötä uima-altaan, pääsyn ja tarvittavien varusteiden koko pituus ja leveys. Älä vähennä vapaata tilaa itse –
+    vaadittava välys riippuu valitusta mallista, laitteiston asettelusta ja sovellettavista paikallisista vaatimuksista.
+country:
+  label: Toimitusmaa
+  note: (valinnainen)
+  placeholder: esim. Saksa
+reset: Aloita alusta
+retail:
+  eyebrow: Vähittäiskaupan setit
+  title: Osta vähittäismyyntisetti
+  subtitle: >-
+    Henkilökohtaiset ostokset verrataan vain näihin kolmeen kiinteän kokoiseen sarjaan, jotka myydään verkossa
+    yksittäisinä kappaleina ja toimitetaan suoraan kotiovellesi. Tarkka istuvuus tarkistetaan syöttämääsi selkeään
+    alueeseen, jossa mitat julkaistaan ​​– sarjat, joissa ei ole julkaistuja mittoja, pysyvät näkyvissä rehellisen
+    "riittämättömän datan" merkinnällä sen sijaan, että niitä määritettäisiin automaattisesti.
+  inBoxLabel: Laatikossa
+  sizeLabel: Koko
+  skuLabel: SKU
+  importantLabel: Tärkeää
+  viewCta: Katso tämä tarkka sarja
+  available: Tilattavissa
+  sets:
+    round-blue:
+      title: Pyöreä sininen Drop Stitch allas
+      summary: Klassinen perheuima-allas – jäykät korkeapaineiset drop stitch seinät rohkealla sinisellä viimeistelyllä.
+      included: 1000W sähköinen ilmapumppu, korjaussarja, säilytyspussi
+      size: Yksi kiinteä tehdaskoko – kysy meiltä tarkat mitat ennen tilaamista.
+      important: >-
+        Riittämättömät tiedot: tämän sarjan tarkkoja ulkomittoja ei ole vielä julkaistu. Pyydä niitä ja tarkista
+        sopivuus mitattuun alueeseesi ennen tilaamista – emme korvaa tehdaskokoja.
+    round-grey:
+      title: Pyöreä harmaa Drop Stitch allas
+      summary: Ensiluokkainen harmaa viimeistely nykyaikaisille takapihoille – valinnainen asennettu kansi myydään erikseen.
+      included: 1000W sähköinen ilmapumppu, korjaussarja, säilytyspussi
+      size: Yksi kiinteä tehdaskoko – kysy meiltä tarkat mitat ennen tilaamista.
+      important: >-
+        Riittämättömät tiedot: tämän sarjan tarkkoja ulkomittoja ei ole vielä julkaistu. Pyydä niitä ja tarkista
+        sopivuus mitattuun alueeseesi ennen tilaamista – emme korvaa tehdaskokoja.
+    round-soak:
+      title: Pyöreä kylpyamme istuimilla
+      summary: Sisäänrakennetut istuimet ja 5 mm eristetty pohja – pariksi ulkoisen lämmittimen kanssa (myydään erikseen).
+      included: Kylpyammeen kuori sisäänrakennetuilla istuimilla, 5 mm eristetty pohja
+      size: Ø 2 × 0.8 m (tehdastuote RS2018, 10 cm seinä).
+      important: >-
+        Ei sisälly lämmitintä. Ulkoisen lämmittimen yhteensopivuus vahvistetaan tilauskohtaisesti – pyydä
+        yhteensopivuusneuvontaa ennen lämmityksen suunnittelua.
+  caveats:
+    no-jets:
+      title: Ei hierontasuuttimia
+      text: >-
+        Yksikään sarjoistamme ei sisällä hierontasuihkuja. Kylpyammeemme on tarkoitettu hiljaiseen liotukseen – jos
+        suihkut ovat välttämättömiä, emme ole oikea istuvuus.
+    external-heat:
+      title: Lämmitys on ulkoinen
+      text: >-
+        Yksikään sarja ei sisällä lämmitintä. Kylpyallas liitetään ulkoiseen lämmittimeen, myydään erikseen ja jonka
+        asentaa pätevä ammattilainen.
+    raised:
+      title: Korotetut asennukset vaativat kirjautumisen
+      text: >-
+        Täytetty allas painaa satoja kiloja. Asenna parvekkeelle tai korotetulle kannelle vasta ammattimaisen
+        rakennetarkastuksen jälkeen.
+    delivery:
+      title: Toimitus vahvistettu tilauksen mukaan
+      text: Toimituskulut ja osoitteesi saatavuus vahvistetaan ennen maksamista – ei yllätyskuluja kassalla.
+business:
+  eyebrow: Liiketoiminta- ja projektisuunnittelija
+  title: Potentiaalinen tuoteperhe tarkistettavaksi
+  subtitle: >-
+    Tehdassarjat luettelosta Felizbay (lainattu FOB Qingdao, hintaperuste 20 pcs per tuote) – loma-asunnoille,
+    käyntikohteille, hotelleille, jälleenmyyjille ja tapahtumille. Nämä ovat ehdokastuoteperheitä, ei vahvistettuja
+    suosituksia: vastaa kysymyksiin listan kaventamiseksi ja pyydä sitten projektiarviointi – vahvistamme mallin,
+    varusteet ja sopivuuden projektikohtaisesti.
+  tableNotePre: >-
+    Jokainen perhe ilmoittaa tarkat tehdastuotteensa koon, seinän ja FOB viitehinnan kanssa (FOB Qingdao, USD per
+    yksikkö, hintaperuste 20 pcs per tuote). Pakkauksen paino näkyy
+  tableNoteLink: tukkuhinnasto
+  tableNotePost: missä julkaistu.
+  typicalSizeLabel: Tyypillinen koko
+  familyLabel: Tuoteperhe
+  tableHeaders:
+    item: Tuote
+    size: Koko (m)
+    wall: Seinä
+    fob: FOB*
+  fobNote: >-
+    *FOB Qingdao, USD per yksikkö – hintaperuste 20 pcs per tuote. Lopullinen hinta ja MOQ vahvistetaan projektin
+    tarkistuksessa.
+  reviewCta: Pyydä projektiarviointi
+  guideCta: Opas
+  viewLine: Katso tuotevalikoima →
+  hintPre: >-
+    Vinkki: tarkat mitat antavat tiukimman yhteensopivuuden, ja tarvittava välys riippuu valitusta mallista,
+    varustelujärjestyksestä ja sovellettavista paikallisista vaatimuksista. Tai selaa koko tehdaskoko- ja hintamatriisia
+  hintLink: tukkuhinnasto
+  hintPost: .
+  setups:
+    family-splash:
+      title: Perhevesiallas
+      description: >-
+        Polvista vyötäröön ulottuva leikkitila lapsille, joissa on jäykät drop-stitch seinät. Täyttyy nopeasti, lämpenee
+        helposti.
+      sizes: Ø 3 – 4 m pyöreä, 1 – 1.2 m seinä
+      products: Classic Round Pool (S3012 / S4012)
+    compact-plunge:
+      title: Kompakti pulahdusallas
+      description: >-
+        Pienin valmistamamme todellinen uima-allas – sopii sivupihalle tai pieneen pationurkkaan, silti jäykkä ja
+        riittävän syvä jäähtyäkseen.
+      sizes: Ø 2 × 0.5 m kierros
+      products: Classic Round Pool (S2005)
+    backyard-swim:
+      title: Takapihan uima-allas
+      description: Todellinen uimasyvyys jäykillä drop-stitch seinämillä. Syksyllä pakattu arjen perheen allas.
+      sizes: Ø 5 – 6 m pyöreä tai 4 × 3 m suorakaiteen muotoinen
+      products: Pyöreä allas (S5012 / S6012) ja suorakaiteen muotoinen (SR341220)
+    patio-soak:
+      title: Patio kylpytynnyri
+      description: >-
+        Sisäänrakennetut istuimet, 5 mm eristetty lämpöpohja ja pienimmälle sisäpihalle sopiva jalanjälki. Yhdistetään
+        ulkoiseen lämmittimeen (myydään erikseen).
+      sizes: 1.5 × 1.5 m neliö tai Ø 1.8 m pyöreä
+      products: Neliö SPA Kylpyamme (SS151508) / Pyöreä SPA Kylpyamme (RS1808)
+    garden-soak:
+      title: Puutarhakylpytynnyri
+      description: Täysi kylpylä kotitalouksille – eristetty, istuva ja normaaliin puutarhanurkkaan mitoitettu.
+      sizes: Ø 2 – 2.3 m pyöreä tai 3 × 2 m suorakaiteen muotoinen
+      products: Pyöreä SPA amme (RS2018 / RS2308) ja neliömäinen SPA amme (SS302010)
+    gathering:
+      title: Kokoontumisallas
+      description: Juhlien ja tapaamisten keskipiste – uima-alueiden koot, joissa vahvistetut saumat ja paineenalennusventtiili.
+      sizes: Ø 6 – 10 m pyöreä tai 6 × 5 m suorakaiteen muotoinen
+      products: Suuri pyöreä allas (S6012 / S7012 / S10012) ja suorakaiteen muotoinen (SR561250)
+    guest-amenity:
+      title: Vieraiden viihde-allas
+      description: >-
+        Edullinen palvelu loma-asunnoille – täyttyy minuuteissa 1000W sähköpumpulla, tyhjennys kauden lopussa, ei
+        rakentamista.
+      sizes: Ø 4 – 5 m pyöreä tyypillinen
+      products: Pyöreä allas (S4012 / S5012)
+    cabin-soak:
+      title: Mökin kylpytynnyri
+      description: 'Ainutlaatuinen loistohetki: metsänvarsikylpytynnyri hyttien kansille ja putiikeille.'
+      sizes: Ø 1,8 – 2.3 m kierrosta
+      products: Pyöreä SPA kylpyamme (RS1808 / RS2018 / RS2308)
+    cold-plunge:
+      title: Kylmä uppoallas
+      description: >-
+        Jäykkä, eristetty kylpyamme kylmään veteen – sisäänrakennetut istuimet ja eristetty pohja. Varmista veden
+        tavoitelämpötila ja laitteiden yhteensopivuus ennen tilaamista.
+      sizes: Ø 1,8 – 2.3 m pyöreä tai 2 × 2 m neliö
+      products: Pyöreä SPA kylpyamme (RS1808 / RS2018 / RS2308) ja neliömäinen SPA kylpyamme (SS202008)
+    couples-courtyard:
+      title: Pariskunnan sisäpihan liotus
+      description: Suunniteltu kahden hengen pakopaikka patioille ja sisäpihoille – pieni vesimäärä ja pieni koko.
+      sizes: 2.1 × 1.6 m suorakaiteen muotoinen tai Ø 1,8 – 2 m pyöreä
+      products: Neliö SPA Kylpyamme (SS211608) / Pyöreä SPA Kylpyamme (RS1808 / RS2018)
+    water-fitness:
+      title: Water Fitness Pool
+      description: >-
+        Leveä, vakaa, vyötärölle ulottuva vesi vesiaerobiciin, venyttelyyn ja aktiiviseen perheen leikkimiseen – ei
+        sylissä altaan jalanjälkeä.
+      sizes: Ø 4 – 5 m pyöreä tai 3 × 2 m suorakaiteen muotoinen
+      products: Pyöreä allas (S4012 / S5012) ja neliöallas SPA (SS302010)
+    pet-splash:
+      title: Pet Splash Pool
+      description: >-
+        Jäykät drop-stitch seinät, jotka on rakennettu samasta kankaasta kuin meidän perhealtaat – valvottu kesäviihde
+        koirille.
+      sizes: Ø 2 – 3 m kierros
+      products: Classic Round Pool (S2005 / S3010)
+    event-rental:
+      title: Tapahtuma- ja vuokra-allas
+      description: >-
+        Laivastovalmius vesiominaisuus festivaaleja, brändiaktivointia ja vuokrausta varten – nopea käyttöönotto, nopea
+        lakko, pakkauksessa.
+      sizes: Ø 4 – 6 m pyöreä tyypillinen
+      products: Suuri pyöreä allas (S4012 – S6012)
+    hospitality-plunge:
+      title: Hospitality Plunge
+      description: >-
+        Sviitti-terassi tai sisäpihan liotus boutique-hotelleihin ja -tiloihin – ei-invasiivinen asennus; suodatus- ja
+        lämmityslaitteet ilmoitetaan ja vahvistetaan projektikohtaisesti.
+      sizes: 1.8 × 1.8 m - 3 × 2 m
+      products: Neliö SPA kylpyamme (SS181808 / SS302010)
+howto:
+  measure:
+    title: Mittaa vapaa kokonaispinta-ala
+    text: >-
+      Merkitse koko selkeä, tasainen alue narulla tai teipillä – allas sekä pääsy- ja varustetila. Älä vähennä vapaata
+      tilaa itse: vaadittava välys riippuu valitusta mallista, laitteiston asettelusta ja sovellettavista paikallisista
+      vaatimuksista. Pinnan tulee kuljettaa vettä: noin 1 t/m³.
+  water:
+    title: Suunnittele vesi ja sähkö
+    text: >-
+      Tarkista täyttöaika puutarhahanasta, suunnittele tyhjennysventtiilille turvallinen tyhjennysreitti ja pidä
+      sähköpumpun liitäntä poissa veden rajasta.
+  safety:
+    title: Suunnittele turvallisuutta
+    text: >-
+      Aktiivinen aikuisten valvonta aina, kun allas on käytössä, tyhjennä tai peitä se istuntojen välillä ja tarkista
+      paikalliset estesäännöt – ne koskevat yleensä myös puhallettavia uima-altaita.
+tipPre: Tarvitsetko tarkat numerot ensin? The
+tipLink: Allastilavuuslaskin
+tipPost: laskee litrat, veden painon ja letkun täyttöajan mille tahansa koolle.
+browseCta: Selaa kaikkia Felizbay altaita
+js:
+  tagText:
+    use-play: uima- ja leikkikäyttöön
+    use-soak: rentoutua ja liota käyttöä
+    use-entertain: vieraiden viihdyttäminen
+    use-cold: kylmä- ja palautuskäyttö
+    use-fitness: vesikuntoilua
+    use-pets: lemmikkieläinten käyttö
+    who-family: lapsille & perheelle
+    who-adults: aikuisille
+    who-mixed: sekavieraille
+  installText:
+    install-ground: maanpinnan tason asennus
+    install-raised: korotettu asennus — vaaditaan insinöörin kirjautuminen
+  whyPrefix: 'Miksi se sopii:'
+  or: tai
+  footprintRound: Ø {d} m jalanjälki
+  footprintRect: '{l} × {w} m jalanjälki'
+  fitsLine: '{models} sopii {L} × {W} m vapaalle alueelle'
+  modelLine: '{id} – {size} m, FOB ${fob}/pc @ 20 pcs'
+  notices:
+    partial: Syötä sekä pituus että leveys tarkistaaksesi tarkan istuvuuden – siihen asti sovelletaan karkeaa aluetta.
+    invalid: >-
+      Syötä kelvollisia positiivisia lukuja — 0, negatiivisia tai ei-numeerisia arvoja ei voida tarkistaa, joten tarkkaa
+      sopivuutta ei suositella.
+    business: >-
+      Yritysprojekti: alla olevat perheet ovat ehdokkaita arvioitavaksi – vahvistamme mallin, varusteet ja sopivuuden
+      projektikohtaisesti. Lähetä maasi, sivustosi, suunniteltu käyttö ja aikajana.
+    businessLink: Aloita projektin tarkistus →
+    personal: >-
+      Henkilökohtainen polku: näyttää verkossa myytävät vähittäismyyntisarjat yksittäisinä kappaleina. Jos tarvitset
+      koon, jota vähittäismyyntisarjat eivät kata (tehdasvalikoima kattaa Ø 2–10 m kierrosta ja enintään 6 × 5 m
+      suorakulmiota), vaihda ensimmäinen vastaus arvioidaksesi tehdasperheitä – niiden hinta on FOB per 20 pcs, joten ne
+      sopivat projekteihin ja ryhmäostoihin yksittäisten ostojen sijaan.
+    personalLink: Katso koko tehdasvalikoima →
+    country: >-
+      Vahvista toimitus osoitteeseen {country} ennen tilaamista. Toimituksen saatavuus ja toimituskulut vahvistetaan
+      tilauskohtaisesti – lähetä meille toimitusosoitteesi, niin vahvistamme ennen kuin sitoudut.
+    countryLink: Vahvista toimitus →
+  status:
+    unsupportedTitle: Ominaisuutta ei tueta
+    unsupportedMassage: >-
+      Emme voi vahvistaa standardihierontasuihkukokoonpanoa tarpeidesi mukaan. Yhdessäkään sarjassamme ei ole
+      hierontasuuttimia – jos suihkut ovat välttämättömiä, emme ole oikea istuvuus.
+    unsupportedBubble: >-
+      Yhdessäkään sarjassamme ei ole kuplajärjestelmää vakiona, todennettuna ominaisuutena. Jos kuplajärjestelmä on
+      välttämätön, pyydä yhteensopivuusneuvontaa ennen tilaamista.
+    unsupportedCta: Pyydä yhteensopivuusneuvontaa
+    nofitTitleDims: Ei sovi tähän tilaan
+    nofitTitleNoDims: Vastauksillasi ei ole vahvistettua vastaavuutta
+    nofitTextDims: >-
+      Mikään {which} ei sovi {L} × {W} m. Pienimmät jalanjälkemme alkavat noin 1.5 × 1.5 m. Tarkista mittasi tai kysy
+      meiltä mukautettuja OEM-kokoja – älä vähennä asennusväliä pakottaaksesi sovituksen.
+    whichRetail: vähittäiskaupan setit
+    whichSizes: suositellut koot
+    nofitTextNoDims: >-
+      Mikään vakiomalli ei vastaa vastauksiasi. Tilaa, turvallisuutta ja vaadittuja ominaisuuksia ei kevennetä
+      istuvuuden pakottamiseksi – tarkista vastaus tai kysy tuoteneuvoja.
+    nofitCta: Kysy tuoteneuvoja
+    reviewTitle: Asennustarkistus vaaditaan
+    reviewText: >-
+      Täytetty uima-allas painaa noin 1 t per m³ vettä – korotetun kannen tai parvekkeen on arvioitava rakennusalan
+      ammattilainen, ennen kuin mitään tilataan. Esitetyt ehdokkaat ovat vain tarkastelua varten: asennussoveltuvuutta
+      ei ole vahvistettu, ja viemäröinti on suunniteltava ensin.
+    reviewCta: Katso täytepainon matematiikka koon mukaan →
+    compatTitle: Yhteensopivuustarkastus vaaditaan
+    compatText: >-
+      Lämmitetty liotus vaatii ulkoisen lämmittimen (myydään erikseen) – mallitason lämmittimen konfiguraatiota ei ole
+      vielä vahvistettu. Esitetyt allasehdokkaat yhdistetään ulkoisten lämmittimien kanssa, mutta yhteensopivuus
+      vahvistetaan tilauskohtaisesti, ei automaattisesti.
+    compatCta: Pyydä yhteensopivuusneuvontaa
+

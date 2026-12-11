@@ -1,0 +1,312 @@
+metadata:
+  title: Atrodiet savu baseinu
+  description: "Personīgie pircēji tiek salīdzināti tikai ar trim fiksēta izmēra Felizbay mazumtirdzniecības komplektiem, kas tiek pārdoti tiešsaistē; biznesa projektos tiek pārskatītas kandidātu rūpnīcu ģimenes no kataloga\_— ar godīgu neatbilstību, nepietiekamiem datiem un pārskatāmiem stāvokļiem."
+header:
+  eyebrow: Baseina meklētājs
+  title: Atrodiet savu baseinu
+  subtitle: >-
+    Viena anketa, divi godīgi ceļi. Personīgie pircēji tiek salīdzināti tikai ar trim fiksēta izmēra mazumtirdzniecības
+    komplektiem, kas tiek pārdoti tiešsaistē; biznesa projektos tiek pārskatītas kandidātu rūpnīcu ģimenes no kataloga
+    Felizbay. Ja nekas neder vai dati vēl nav apstiprināti, mēs to sakām, nevis piespiedām atbilstību.
+questions:
+  purpose:
+    label: Vai tas ir paredzēts personīgai lietošanai vai biznesa projektam?
+    answers:
+      purpose-personal: Personīgai / ģimenes lietošanai
+      purpose-business: Biznesa vai īres projekts
+  install:
+    label: Kur tas tiks uzstādīts?
+    answers:
+      install-ground: Zemes līmenis (zāliens, terase)
+      install-raised: Paaugstināts klājs vai balkons
+  use:
+    label: Kam tu to izmantosi?
+    answers:
+      use-play: Peldēt un spēlēt
+      use-soak: Relax & Soak
+      use-entertain: Izklaidējiet viesus
+      use-cold: Aukstā iegremdēšana un atveseļošanās
+      use-fitness: Ūdens fitness
+      use-pets: Pet Splash
+  features:
+    label: Kuras funkcijas jums ir nepieciešamas?
+    hint: "Atlasiet visus atbilstošos\_— izvēloties “Apkārtējā ūdens izmantošana”, tiek notīrīti pārējie."
+    answers:
+      ambient: Apkārtējā ūdens izmantošana
+      heated: Apsildāma mērcēšana
+      bubble: Burbuļu sistēma
+      massage: Ūdens strūklas masāža
+  space:
+    label: Cik aptuveni jums ir kopējā skaidrā, līdzenā platība?
+    hint: Izlaidiet šo, ja zemāk ievadāt precīzus mērījumus.
+    answers:
+      space-compact: Kompakts (zem 3 m)
+      space-medium: Vidēja (3–5 m)
+      space-large: Liels (vairāk nekā 5 m)
+  who:
+    label: Kam tas galvenokārt paredzēts?
+    hint: "Tikai skaidrojums\_— tas nekad nefiltrē rezultātus."
+    answers:
+      who-family: Bērni un ģimene
+      who-adults: Pieaugušie
+      who-mixed: Viesi / Jaukti
+dims:
+  label: Pieejama pilnīga skaidra, līdzena teritorija
+  note: "(pēc izvēles\_— ir prioritāte pār spaiņiem)"
+  lengthLabel: Pieejamais garums metros
+  widthLabel: Pieejamais platums metros
+  lengthPlaceholder: Garums m
+  widthPlaceholder: Platums m
+  help: >-
+    Ievadiet visu pieejamo baseina garumu un platumu, piekļuvi un nepieciešamo aprīkojumu. Neatņemiet attālumu pats —
+    nepieciešamā atstarpe ir atkarīga no izvēlētā modeļa, aprīkojuma izkārtojuma un piemērojamām vietējām prasībām.
+country:
+  label: Piegādes valsts
+  note: (pēc izvēles)
+  placeholder: piem. Vācija
+reset: Sāciet no jauna
+retail:
+  eyebrow: Mazumtirdzniecības komplekti
+  title: Iegādājieties mazumtirdzniecības komplektu
+  subtitle: "Personīgie pirkumi tiek salīdzināti tikai ar šiem trim fiksēta izmēra komplektiem, kas tiek pārdoti tiešsaistē kā atsevišķi gabali un tiek nosūtīti tieši uz jūsu durvīm. Precīza atbilstība tiek pārbaudīta, salīdzinot ar ievadīto brīvo apgabalu, kurā tiek publicēti izmēri\_— komplekti bez publicētiem izmēriem paliek redzami ar godīgu piezīmi “nepietiekami dati”, nevis tiek automātiski saskaņoti."
+  inBoxLabel: Kastē
+  sizeLabel: Izmērs
+  skuLabel: SKU
+  importantLabel: Svarīgi
+  viewCta: Skatīt šo precīzo komplektu
+  available: Pieejams pēc pasūtījuma
+  sets:
+    round-blue:
+      title: Apaļš zils Drop Stitch baseins
+      summary: "Klasisks ģimenes peldbaseins\_— stingras augsta spiediena drop stitch sienas treknā zilā krāsā."
+      included: 1000W elektriskais gaisa sūknis, remonta komplekts, uzglabāšanas soma
+      size: Viens fiksēts rūpnīcas izmērs — pirms pasūtīšanas jautājiet mums precīzus izmērus.
+      important: >-
+        Nepietiekami dati: šī komplekta precīzi ārējie izmēri vēl nav publicēti. Pirms pasūtīšanas pieprasiet tos un
+        pārbaudiet atbilstību jūsu izmērītajam laukumam — mēs neaizstājam rūpnīcas izmērus.
+    round-grey:
+      title: Apaļš pelēks Drop Stitch baseins
+      summary: >-
+        Augstākās kvalitātes pelēka apdare moderniem pagalmiem — pēc izvēles uzstādīts pārsegs, kas tiek pārdots
+        atsevišķi.
+      included: 1000W elektriskais gaisa sūknis, remonta komplekts, uzglabāšanas soma
+      size: Viens fiksēts rūpnīcas izmērs — pirms pasūtīšanas jautājiet mums precīzus izmērus.
+      important: >-
+        Nepietiekami dati: šī komplekta precīzi ārējie izmēri vēl nav publicēti. Pirms pasūtīšanas pieprasiet tos un
+        pārbaudiet atbilstību jūsu izmērītajam laukumam — mēs neaizstājam rūpnīcas izmērus.
+    round-soak:
+      title: Apaļa vanna ar sēdekļiem
+      summary: "Iebūvēti sēdekļi un 5 mm izolēta apakšdaļa\_— kopā ar ārējo sildītāju (nopērkams atsevišķi)."
+      included: Vannas korpuss ar iebūvētiem sēdekļiem, 5 mm izolēta apakšdaļa
+      size: Ø 2 × 0.8 m (rūpnīcas prece RS2018, 10 cm siena).
+      important: >-
+        Nav iekļauts sildītājs. Ārējā sildītāja saderība tiek apstiprināta pēc pasūtījuma — pirms apkures sistēmas
+        plānošanas pieprasiet padomu par saderību.
+  caveats:
+    no-jets:
+      title: Nav masāžas strūklu
+      text: >-
+        Nevienā no mūsu komplektiem nav iekļautas masāžas strūklas. Mūsu vanna ir paredzēta mērcēšanai negāzētā ūdenī —
+        ja strūklas ir būtiskas, mēs neesam piemēroti.
+    external-heat:
+      title: Apkure ir ārēja
+      text: >-
+        Nevienā komplektā nav iekļauts sildītājs. Vannu var savienot ar ārējo sildītāju, ko pārdod atsevišķi un uzstāda
+        kvalificēts speciālists.
+    raised:
+      title: Palielinātām instalācijām ir nepieciešama pierakstīšanās
+      text: >-
+        Piepildīts baseins sver simtiem kilogramu. Uzstādiet uz balkona vai paaugstināta klāja tikai pēc profesionālas
+        konstrukcijas parakstīšanas.
+    delivery:
+      title: Piegāde apstiprināta pēc pasūtījuma
+      text: "Piegādes izmaksas un pieejamība jūsu adresē tiek apstiprināta pirms maksāšanas\_— bez pārsteiguma maksām izrakstīšanās laikā."
+business:
+  eyebrow: Biznesa un projektu plānotājs
+  title: Potenciālā produktu saime pārskatīšanai
+  subtitle: "Rūpnīcas sērija no kataloga Felizbay (citēta FOB Qingdao, cena par pamatu ir 20 pcs par vienumu)\_— īrei brīvdienām, apskates vietām, viesnīcām, tālākpārdevējiem un pasākumiem. Šīs ir kandidātu produktu ģimenes, nevis apstiprināti ieteikumi: atbildiet uz jautājumiem, lai sašaurinātu sarakstu, pēc tam pieprasiet projekta pārskatīšanu — mēs apstiprinām modeli, aprīkojumu un piemērotību katram projektam."
+  tableNotePre: >-
+    Katra ģimene uzskaita precīzas rūpnīcas preces, norādot izmēru, sienu un FOB atsauces cenu (FOB Qingdao, USD par
+    vienību, cena ir 20 pcs par vienību). Iepakojuma svars ir norādīts uz
+  tableNoteLink: vairumtirdzniecības cenrādis
+  tableNotePost: kur publicēts.
+  typicalSizeLabel: Tipisks izmērs
+  familyLabel: Produktu saime
+  tableHeaders:
+    item: Vienums
+    size: Izmērs (m)
+    wall: Siena
+    fob: FOB*
+  fobNote: "*FOB Qingdao, USD par vienību\_— cenas pamatā ir 20 pcs par vienību. Galīgā cena un MOQ ir apstiprinātas jūsu projekta pārskatā."
+  reviewCta: Pieprasiet projekta pārskatīšanu
+  guideCta: Ceļvedis
+  viewLine: Skatiet produktu līniju →
+  hintPre: >-
+    Padoms: precīzi mērījumi nodrošina visciešāko atbilstību, un nepieciešamais attālums ir atkarīgs no izvēlētā modeļa,
+    aprīkojuma izkārtojuma un piemērojamām vietējām prasībām. Vai pārlūkojiet pilnu rūpnīcas izmēru un cenu matricu
+    vietnē
+  hintLink: vairumtirdzniecības cenrādis
+  hintPost: .
+  setups:
+    family-splash:
+      title: Ģimenes šļakatu baseins
+      description: >-
+        No ceļiem līdz viduklim dziļa rotaļu vieta bērniem ar stingrām drop-stitch sienām. Ātri piepildās, viegli
+        uzsilst.
+      sizes: Ø 3 – 4 m apaļš, 1 – 1.2 m siena
+      products: Klasiskais apaļais baseins (S3012/S4012)
+    compact-plunge:
+      title: Kompakts dziļais baseins
+      description: >-
+        Mazākais īstais baseins, ko mēs izgatavojam — der sānu pagalmam vai nelielam terases stūrim, joprojām ir stingrs
+        un pietiekami dziļš, lai tajā atvēsinātos.
+      sizes: Ø 2 × 0.5 m kārta
+      products: Klasiskais apaļais baseins (S2005)
+    backyard-swim:
+      title: Piemājas peldbaseins
+      description: Reāls peldēšanas dziļums ar stingrām drop-stitch sienām. Ikdienas ģimenes baseins, kas rudenī piepildās.
+      sizes: "Ø 5\_— 6 m apaļš vai 4 × 3 m taisnstūrveida"
+      products: Apaļais baseins (S5012/S6012) un taisnstūrveida (SR341220)
+    patio-soak:
+      title: Terases vanna
+      description: >-
+        Iebūvēti sēdekļi, 5 mm izolēts termodibens un nospiedums, kas atbilst mazākajam pagalmam. Pārī ar ārējo
+        sildītāju (nopērkams atsevišķi).
+      sizes: 1.5 × 1.5 m kvadrāts vai Ø 1.8 m apaļš
+      products: Kvadrātveida SPA vanna (SS151508) / apaļa SPA vanna (RS1808)
+    garden-soak:
+      title: Dārza vanna
+      description: "Pilns ūdens spa mājsaimniecībai\_— izolēts, sēdošs un piemērots parastam dārza stūrim."
+      sizes: "Ø 2\_— 2.3 m apaļš vai 3 × 2 m taisnstūrveida"
+      products: Apaļa SPA vanna (RS2018/RS2308) un kvadrātveida SPA vanna (SS302010)
+    gathering:
+      title: Pulcēšanās baseins
+      description: Centrs ballītēm un tikšanās reizēm — peldvietas izmēri ar pastiprinātām šuvēm un spiediena samazināšanas vārstu.
+      sizes: "Ø 6\_— 10 m apaļš vai 6 × 5 m taisnstūrveida"
+      products: Liels apaļš baseins (S6012/S7012/S10012) un taisnstūrveida (SR561250)
+    guest-amenity:
+      title: Viesu ērtības baseins
+      description: "Ērtība ar zemām saistībām īrēšanai brīvdienās\_— piepūšas dažu minūšu laikā ar 1000W elektrisko sūkni, iztukšošana sezonas beigās, bez būvniecības."
+      sizes: Ø 4 – 5 m apaļš tipisks
+      products: Apaļais baseins (S4012/S5012)
+    cabin-soak:
+      title: Kabīnes vanna
+      description: 'Īpašs brīnišķīgs brīdis: koka malas vanna kajīšu klājiem un modes preču veikaliem.'
+      sizes: Ø 1,8 – 2.3 m kārta
+      products: Apaļa SPA vanna (RS1808/RS2018/RS2308)
+    cold-plunge:
+      title: Aukstā iegremdēšanas vanna
+      description: >-
+        Stingra, izolēta vanna iegremdēšanai aukstā ūdenī — iebūvēti sēdekļi un izolēta pamatne. Pirms pasūtīšanas
+        apstipriniet savu mērķa ūdens temperatūru un aprīkojuma saderību.
+      sizes: "Ø 1,8\_— 2.3 m apaļš vai 2 × 2 m kvadrāts"
+      products: Apaļa SPA vanna (RS1808/RS2018/RS2308) un kvadrātveida SPA vanna (SS202008)
+    couples-courtyard:
+      title: Pāra pagalma mērcēšana
+      description: "Dizaina vadīta divu cilvēku atpūtas vieta iekšpagalmiem un pagalmiem\_— mazs ūdens daudzums un kompakts nospiedums."
+      sizes: 2.1 × 1.6 m taisnstūrveida vai Ø 1,8–2 m apaļš
+      products: Kvadrātveida SPA vanna (SS211608) / apaļa SPA vanna (RS1808 / RS2018)
+    water-fitness:
+      title: Ūdens fitnesa baseins
+      description: >-
+        Plašs, stabils, līdz viduklim dziļš ūdens ūdens aerobikai, stiepšanai un aktīvai ģimenes spēlei — bez pēdas no
+        klēpja baseina.
+      sizes: "Ø 4\_— 5 m apaļš vai 3 × 2 m taisnstūrveida"
+      products: Apaļais baseins (S4012/S5012) un kvadrātveida SPA vanna (SS302010)
+    pet-splash:
+      title: Mājdzīvnieku šļakatu baseins
+      description: "Stingras drop-stitch sienas, kas izgatavotas no tā paša auduma kā mūsu ģimenes baseini\_— uzraudzīta vasaras atvēsināšana suņiem."
+      sizes: Ø 2 – 3 m kārta
+      products: Klasiskais apaļais baseins (S2005/S3010)
+    event-rental:
+      title: Pasākumu un nomas baseins
+      description: "Autoparkam gatava ūdens funkcija festivāliem, zīmolu aktivizēšanai un nomai\_— ātra izvietošana, ātrs trieciens, tukša komplektācija."
+      sizes: Ø 4 – 6 m apaļš tipisks
+      products: Lielais apaļais baseins (S4012–S6012)
+    hospitality-plunge:
+      title: Viesmīlība Plunge
+      description: "Apartamentu terase vai pagalma iegremdēšana butika viesnīcām un īpašumiem\_— neinvazīva uzstādīšana; filtrācijas un apkures iekārtas tiek kotētas un apstiprinātas katram projektam."
+      sizes: 1.8 × 1.8 m līdz 3 × 2 m
+      products: Kvadrātveida SPA vanna (SS181808/SS302010)
+howto:
+  measure:
+    title: Izmēriet kopējo brīvo laukumu
+    text: >-
+      Atzīmējiet visu skaidru, līdzenu laukumu ar auklu vai lenti — baseinu, kā arī piekļuves un aprīkojuma vietu.
+      Neatņemiet attālumu pats: nepieciešamais attālums ir atkarīgs no izvēlētā modeļa, aprīkojuma izkārtojuma un
+      piemērojamām vietējām prasībām. Virsmai ir jānes ūdens: aptuveni 1 t uz m³.
+  water:
+    title: Plānojiet ūdeni un enerģiju
+    text: >-
+      Pārbaudiet piepildīšanas laiku no dārza krāna, plānojiet drošu drenāžas ceļu drenāžas vārstam un turiet elektriskā
+      sūkņa savienojumu tālāk no ūdens malas.
+  safety:
+    title: Plānojiet drošību
+    text: >-
+      Aktīva pieaugušo uzraudzība ikreiz, kad baseins tiek izmantots, iztukšojiet vai pārklājiet to starp seansiem un
+      pārbaudiet vietējos barjeras noteikumus — tie parasti attiecas arī uz piepūšamajiem baseiniem.
+tipPre: Vispirms vajag precīzus skaitļus? The
+tipLink: Baseina tilpuma kalkulators
+tipPost: nosaka litrus, ūdens svaru un šļūtenes piepildīšanas laiku jebkura izmēra.
+browseCta: Pārlūkot visus Felizbay baseinus
+js:
+  tagText:
+    use-play: peldēt un spēlēt
+    use-soak: atslābināties un uzsūkties
+    use-entertain: viesu izklaidēšana
+    use-cold: aukstā iegremdēšana un atjaunošana
+    use-fitness: ūdens fitness
+    use-pets: mājdzīvnieku šļakatu lietošana
+    who-family: bērniem un ģimenei
+    who-adults: pieaugušajiem
+    who-mixed: jauktiem viesiem
+  installText:
+    install-ground: zemes līmeņa uzstādīšana
+    install-raised: paaugstināta instalēšana — nepieciešama inženiera pierakstīšanās
+  whyPrefix: 'Kāpēc tas der:'
+  or: vai
+  footprintRound: "Ø {d}\_m nospiedums"
+  footprintRect: '{l} × {w} m nospiedums'
+  fitsLine: '{models} atbilst jūsu {L} × {W} m brīvajam laukumam'
+  modelLine: "{id} — {size}\_m, FOB ${fob}/gab @ 20 pcs"
+  notices:
+    partial: "Ievadiet gan garumu, gan platumu, lai pārbaudītu precīzu atbilstību\_— līdz tam tiek piemēroti aptuvenās zonas spaiņi."
+    invalid: "Ievadiet derīgus pozitīvos skaitļus\_— 0, negatīvas vai neskaitliskas vērtības nevar pārbaudīt, tāpēc precīzas atbilstības ieteikums netiek sniegts."
+    business: >-
+      Biznesa projekts: tālāk norādītās ģimenes ir kandidātes pārskatīšanai — mēs apstiprinām modeli, aprīkojumu un
+      piemērotību katram projektam. Nosūtiet savu valsti, vietni, plānoto lietojumu un laika skalu.
+    businessLink: Sāciet projekta pārskatīšanu →
+    personal: "Personīgais ceļš: tiek rādīti tiešsaistē pārdotie mazumtirdzniecības komplekti kā atsevišķi gabali. Ja jums ir nepieciešams izmērs, ko mazumtirdzniecības komplekti nenodrošina (rūpnīcas diapazons ir Ø 2–10 m apaļi un līdz pat 6 × 5 m taisnstūriem), mainiet pirmo atbildi, lai pārskatītu rūpnīcas ģimenes\_— tās ir norādītas FOB par 20 pcs, lai tās būtu piemērotas projektiem un grupu pirkumiem, nevis vienas gabala iegādei."
+    personalLink: Skatiet pilnu rūpnīcas klāstu →
+    country: >-
+      Pirms pasūtīšanas apstipriniet piegādi uz {country}. Piegādes pieejamība un piegādes izmaksas tiek apstiprinātas
+      katram pasūtījumam — nosūtiet mums savu piegādes adresi, un mēs apstiprināsim, pirms jūs apņematies.
+    countryLink: Apstiprināt piegādi →
+  status:
+    unsupportedTitle: Neatbalstīta funkcija
+    unsupportedMassage: >-
+      Mēs nevaram apstiprināt standarta masāžas strūklas konfigurāciju jūsu prasībām. Nevienā no mūsu komplektiem nav
+      masāžas strūklu — ja strūklas ir būtiskas, mēs neesam piemēroti.
+    unsupportedBubble: >-
+      Nevienā no mūsu komplektiem nav iekļauta burbuļu sistēma kā standarta, pārbaudīta funkcija. Ja burbuļu sistēma ir
+      būtiska, pirms pasūtīšanas pieprasiet padomu par saderību.
+    unsupportedCta: Pieprasiet saderības padomu
+    nofitTitleDims: Nav piemērots šai telpai
+    nofitTitleNoDims: Jūsu atbildēm nav apstiprinātas atbilstības
+    nofitTextDims: "Neviens no {which} neatbilst {L} × {W} m. Mūsu mazākās pēdas sākas aptuveni 1.5 × 1.5 m. Pārskatiet savus mērījumus vai jautājiet mums par pielāgotajiem OEM izmēriem\_— nesamaziniet nepieciešamo uzstādīšanas attālumu, lai piespiestu piemērotību."
+    whichRetail: mazumtirdzniecības komplekti
+    whichSizes: ieteicamie izmēri
+    nofitTextNoDims: >-
+      Neviens standarta modelis neatbilst jūsu atbildēm. Vieta, drošība un nepieciešamās funkcijas netiek atvieglotas,
+      lai piespiestu piemēroties — pārskatiet atbildi vai lūdziet padomu par produktu.
+    nofitCta: Jautājiet produktu padomu
+    reviewTitle: Nepieciešama uzstādīšanas pārbaude
+    reviewText: "Piepildīts baseins sver aptuveni 1 t uz m³ ūdens\_— celtnieks vai balkons pirms pasūtījuma ir jānovērtē būvniecības speciālistam. Parādītie kandidāti ir paredzēti tikai pārskatīšanai: uzstādīšanas piemērotība nav apstiprināta, un vispirms ir jāplāno drenāža."
+    reviewCta: Skatiet aizpildītā svara matemātiku pēc izmēra →
+    compatTitle: Nepieciešama saderības pārbaude
+    compatText: >-
+      Apsildāmai mērcēšanai nepieciešams ārējais sildītājs (nopērkams atsevišķi) — vēl nav pārbaudīta modeļa līmeņa
+      sildītāja konfigurācija. Parādītie vannu kandidāti ir savienoti pārī ar ārējiem sildītājiem, taču saderība tiek
+      apstiprināta pēc pasūtījuma, nevis automātiski.
+    compatCta: Pieprasiet saderības padomu
+

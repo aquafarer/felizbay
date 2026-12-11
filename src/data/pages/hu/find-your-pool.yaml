@@ -1,0 +1,346 @@
+metadata:
+  title: Találja meg medencéjét
+  description: >-
+    A személyes vásárlókat csak az online árusított három fix méretű Felizbay kiskereskedelmi készlettel hasonlítjuk
+    össze; Az üzleti projektek áttekintik a katalógusból a jelölt gyárcsaládokat – őszinte, nem megfelelő, elégtelen
+    adatokkal és felülvizsgálatot igénylő állapotokkal.
+header:
+  eyebrow: Medence kereső
+  title: Találja meg medencéjét
+  subtitle: >-
+    Egy kérdőív, két őszinte út. A személyes vásárlókat csak a három, online értékesített fix méretű kiskereskedelmi
+    készlettel mérik össze; üzleti projektek áttekintik a jelölt gyárcsaládokat a Felizbay katalógusból. Ha semmi sem
+    stimmel – vagy még nem erősítették meg az adatokat –, akkor ezt mondjuk, ahelyett, hogy erőltetnénk az egyezést.
+questions:
+  purpose:
+    label: Ez személyes használatra vagy üzleti projektre szolgál?
+    answers:
+      purpose-personal: Személyes/családi használatra
+      purpose-business: Üzleti vagy bérbeadási projekt
+  install:
+    label: Hol lesz telepítve?
+    answers:
+      install-ground: Földszint (gyep, terasz)
+      install-raised: Emelt fedélzet vagy erkély
+  use:
+    label: Mire fogod használni?
+    answers:
+      use-play: Swim & Play
+      use-soak: Relax & Soak
+      use-entertain: Vendégek szórakoztatása
+      use-cold: Cold Plunge & Recovery
+      use-fitness: Vízi Fitness
+      use-pets: Pet Splash
+  features:
+    label: Milyen funkciókra van szüksége?
+    hint: Válassza ki az összes megfelelőt – a „Környezeti vízhasználat” kiválasztásával törli a többit.
+    answers:
+      ambient: Környezeti víz felhasználás
+      heated: Fűtött áztatás
+      bubble: Buborékrendszer
+      massage: Vízsugár masszázs
+  space:
+    label: Körülbelül mekkora teljes tiszta, sík területe van?
+    hint: Hagyja ki ezt, ha pontos méreteket ad meg alább.
+    answers:
+      space-compact: Kompakt (3 m alatt)
+      space-medium: Közepes (3 – 5 m)
+      space-large: Nagy (több mint 5 m)
+  who:
+    label: Kinek szól elsősorban?
+    hint: Csak magyarázat – ez soha nem szűri az eredményeket.
+    answers:
+      who-family: Gyerekek és család
+      who-adults: Felnőttek
+      who-mixed: Vendégek / Vegyes
+dims:
+  label: Teljesen tiszta, sík terület áll rendelkezésre
+  note: (opcionális – elsőbbséget élvez a vödrökkel szemben)
+  lengthLabel: Elérhető hosszúság méterben
+  widthLabel: Elérhető szélesség méterben
+  lengthPlaceholder: Hossza m
+  widthPlaceholder: szélessége m
+  help: >-
+    Adja meg a medence teljes hosszát és szélességét, a hozzáférést és a szükséges felszerelést. Ne vonja le saját maga
+    a távolságot – a szükséges távolság a kiválasztott modelltől, a berendezés elrendezésétől és a vonatkozó helyi
+    követelményektől függ.
+country:
+  label: Szállítási ország
+  note: (választható)
+  placeholder: például Németország
+reset: Kezdje elölről
+retail:
+  eyebrow: Kiskereskedelmi készletek
+  title: Vásároljon kiskereskedelmi készletet
+  subtitle: >-
+    A személyes vásárlások csak ehhez a három fix méretű készlethez tartoznak, amelyeket online árusítanak egy
+    darabként, és közvetlenül házhoz szállítják. A pontos illeszkedést a rendszer a beírt üres területhez viszonyítja,
+    ahol a méretek közzé vannak téve – a közzétett méretek nélküli készletek az automatikus egyeztetés helyett egy
+    őszinte „nincs elegendő adat” megjegyzéssel láthatók.
+  inBoxLabel: A dobozban
+  sizeLabel: Méret
+  skuLabel: SKU
+  importantLabel: Fontos
+  viewCta: Tekintse meg ezt a pontos készletet
+  available: Rendelhető
+  sets:
+    round-blue:
+      title: Kerek kék Drop Stitch medence
+      summary: A klasszikus családi úszómedence – merev, nagynyomású drop stitch falak merész kék színben.
+      included: 1000W elektromos légszivattyú, javítókészlet, tárolótáska
+      size: Egy fix gyári méret — rendelje meg tőlünk a pontos méreteket.
+      important: >-
+        Nincs elegendő adat: ennek a készletnek a pontos külső méretei még nincsenek közzétéve. Kérje meg őket, és
+        rendelés előtt ellenőrizze a mért területhez való illeszkedést – a gyári méreteket nem helyettesítjük.
+    round-grey:
+      title: Kerek szürke Drop Stitch medence
+      summary: Prémium szürke bevonat a modern hátsó udvarokhoz – opcionálisan felszerelhető burkolat külön megvásárolható.
+      included: 1000W elektromos légszivattyú, javítókészlet, tárolótáska
+      size: Egy fix gyári méret — rendelje meg tőlünk a pontos méreteket.
+      important: >-
+        Nincs elegendő adat: ennek a készletnek a pontos külső méretei még nincsenek közzétéve. Kérje meg őket, és
+        rendelés előtt ellenőrizze a mért területhez való illeszkedést – a gyári méreteket nem helyettesítjük.
+    round-soak:
+      title: Kerek fürdőkád ülésekkel
+      summary: Beépített ülések és 5 mm szigetelt alsó rész – párosítás külső fűtéssel (külön megvásárolható).
+      included: Kádhéj beépített ülésekkel, 5 mm szigetelt aljzattal
+      size: 'Ø 2 × 0.8 m (gyári cikk: RS2018, 10 cm fal).'
+      important: >-
+        Fűtőberendezés nem tartozék. A külső fűtőberendezés kompatibilitása megrendelésenként megerősített – kérjen
+        kompatibilitási tanácsot, mielőtt fűtött beállítást tervez.
+  caveats:
+    no-jets:
+      title: Nincsenek masszázsfúvókák
+      text: >-
+        Egyik készletünk sem tartalmaz masszázsfúvókákat. A mi kádunk állóvizes áztatásra való – ha a fúvókák
+        elengedhetetlenek, akkor nem vagyunk megfelelőek.
+    external-heat:
+      title: A fűtés külső
+      text: >-
+        Egy készlet sem tartalmaz fűtést. Az áztatókád külső fűtőtesthez csatlakozik, külön kapható, és képzett
+        szakember szereli fel.
+    raised:
+      title: A megemelt telepítésekhez kijelentkezés szükséges
+      text: >-
+        Egy feltöltött medence több száz kilogrammot nyom. Erkélyre vagy emelt fedélzetre csak professzionális
+        szerkezeti kijelölés után szerelje fel.
+    delivery:
+      title: Megrendelésenként visszaigazolt szállítás
+      text: >-
+        A szállítási költséget és a címedhez tartozó elérhetőséget a fizetés előtt megerősítjük – nincs meglepetés a
+        fizetéskor.
+business:
+  eyebrow: Üzleti és projekttervező
+  title: Lehetséges termékcsalád felülvizsgálatra
+  subtitle: >-
+    Gyári sorozatok a Felizbay katalógusból (FOB Qingdao idézet, ár alapja 20 pcs darabonként) – nyaralókhoz, glamping
+    helyszínekhez, szállodákhoz, viszonteladókhoz és rendezvényekhez. Ezek jelölt termékcsaládok, nem megerősített
+    ajánlások: válaszoljon a kérdésekre a lista szűkítéséhez, majd kérjen projektértékelést – projektenként megerősítjük
+    a modellt, a felszerelést és az alkalmasságot.
+  tableNotePre: >-
+    Minden család feltünteti a pontos gyári termékeit mérettel, falakkal és FOB referenciaárral (FOB Qingdao, USD
+    egységenként, ár alapja 20 pcs darabonként). A csomagolt súlyt a
+  tableNoteLink: nagykereskedelmi árlista
+  tableNotePost: ahol megjelent.
+  typicalSizeLabel: Tipikus méret
+  familyLabel: Termékcsalád
+  tableHeaders:
+    item: Tétel
+    size: Méret (m)
+    wall: Fal
+    fob: FOB*
+  fobNote: >-
+    *FOB Qingdao, USD egységenként – ár 20 pcs tételenként. A végleges árat és a MOQ összeget a projekt felülvizsgálata
+    megerősíti.
+  reviewCta: Kérjen projekt felülvizsgálatot
+  guideCta: Útmutató
+  viewLine: Tekintse meg a termékcsaládot →
+  hintPre: >-
+    Tipp: a pontos méretek adják a legszorosabb egyezést, a szükséges távolság pedig a kiválasztott modelltől, a
+    berendezés elrendezésétől és a vonatkozó helyi követelményektől függ. Vagy böngésszen a teljes gyári méret- és
+    ármátrixban a
+  hintLink: nagykereskedelmi árlista
+  hintPost: .
+  setups:
+    family-splash:
+      title: Családi csobbanó medence
+      description: Térdig érő játéktér merev drop-stitch falú gyerekeknek. Gyorsan töltődik, könnyen felmelegszik.
+      sizes: Ø 3 – 4 m kör, 1 – 1.2 m fal
+      products: Klasszikus kerek medence (S3012/S4012)
+    compact-plunge:
+      title: Kompakt merülőmedence
+      description: >-
+        Az általunk készített legkisebb valódi medence – egy oldalsó udvarhoz vagy egy kis teraszsarokhoz illeszkedik,
+        még mindig merev és elég mély ahhoz, hogy lehűljön.
+      sizes: Ø 2 × 0.5 m kör
+      products: Klasszikus kerek medence (S2005)
+    backyard-swim:
+      title: Háztáji úszómedence
+      description: Valódi úszásmélység merev drop-stitch falakkal. A mindennapi családi medence, amely ősszel megpakol.
+      sizes: Ø 5 – 6 m kerek vagy 4 × 3 m téglalap alakú
+      products: Kerek medence (S5012 / S6012) és négyszögletes (SR341220)
+    patio-soak:
+      title: Teraszos áztatókád
+      description: >-
+        Beépített ülések, 5 mm hőszigetelt alsó rész és a legkisebb udvarba illeszkedő lábnyom. Külső fűtéssel
+        párosítható (külön megvásárolható).
+      sizes: 1.5 × 1.5 m négyzet vagy Ø 1.8 m kerek
+      products: Négyzet alakú SPA kád (SS151508) / kerek SPA kád (RS1808)
+    garden-soak:
+      title: Kerti fürdőkád
+      description: Teljesen áztató fürdő a háztartás számára – szigetelve, ülve és normál kerti sarokba méretezett.
+      sizes: Ø 2 – 2.3 m kerek vagy 3 × 2 m téglalap alakú
+      products: Kerek SPA kád (RS2018 / RS2308) és négyzet alakú SPA kád (SS302010)
+    gathering:
+      title: Gyülekező medence
+      description: >-
+        A bulik és összejövetelek központi eleme – úszófelület-méretek megerősített varratokkal és nyomáscsökkentő
+        szeleppel.
+      sizes: Ø 6 – 10 m kerek vagy 6 × 5 m téglalap alakú
+      products: Nagy, kerek medence (S6012 / S7012 / S10012) és téglalap alakú (SR561250)
+    guest-amenity:
+      title: Vendégszerviz
+      description: >-
+        Alacsony kötelezettségvállalású kényelem nyaralók számára – percek alatt felfújható egy 1000W elektromos
+        szivattyúval, a szezon végén lefolyik, nincs építkezés.
+      sizes: Ø 4 – 5 m kör jellemző
+      products: Kerek medence (S4012/S5012)
+    cabin-soak:
+      title: Kabin áztató kád
+      description: 'A jellegzetes csillogó pillanat: egy erdős fürdőkád a kabinok fedélzetére és a butikok vendéglátóhelyeire.'
+      sizes: Ø 1,8 – 2.3 m kör
+      products: Kerek SPA kád (RS1808 / RS2018 / RS2308)
+    cold-plunge:
+      title: Hideg merülőkád
+      description: >-
+        Merev, szigetelt kád hidegvízbe merüléshez – beépített ülések és szigetelt talp. Rendelés előtt ellenőrizze a
+        víz célhőmérsékletét és a berendezés kompatibilitását.
+      sizes: Ø 1,8 – 2.3 m kerek vagy 2 × 2 m négyzet
+      products: Kerek SPA kád (RS1808 / RS2018 / RS2308) és négyzet alakú SPA kád (SS202008)
+    couples-courtyard:
+      title: Pár udvari áztatása
+      description: Dizájnvezérelt, kétszemélyes pihenőhely teraszokhoz és udvarokhoz – alacsony vízmennyiség és kompakt hely.
+      sizes: 2.1 × 1.6 m téglalap vagy Ø 1,8 – 2 m kerek
+      products: Négyzet alakú SPA kád (SS211608) / kerek SPA kád (RS1808 / RS2018)
+    water-fitness:
+      title: Vízi fitnesz medence
+      description: >-
+        Széles, stabil, derékig érő víz vízi aerobikhoz, nyújtáshoz és aktív családi játékhoz – nincs lábnyom a
+        medencében.
+      sizes: Ø 4 – 5 m kerek vagy 3 × 2 m téglalap alakú
+      products: Kerek medence (S4012 / S5012) és négyzet alakú SPA kád (SS302010)
+    pet-splash:
+      title: Pet Splash Pool
+      description: Merev drop-stitch falak ugyanabból a szövetből, mint a családi medencéink – felügyelt nyári lehűlés kutyáknak.
+      sizes: Ø 2 – 3 m kör
+      products: Klasszikus kerek medence (S2005/S3010)
+    event-rental:
+      title: Rendezvény- és bérelhető medence
+      description: >-
+        Flottakész vízi szolgáltatás fesztiválokhoz, márkaaktiválásokhoz és kölcsönzésekhez – gyors telepítés, gyors
+        lecsapás, teljes csomagolás.
+      sizes: Ø 4 – 6 m kör jellemző
+      products: Nagy, kerek medence (S4012 – S6012)
+    hospitality-plunge:
+      title: Vendéglátás Plunge
+      description: >-
+        Lakosztály-terasz vagy udvari áztatás butikhotelekhez és birtokokhoz – nem invazív telepítés; szűrő- és
+        fűtőberendezések árajánlatot és visszaigazolást kapnak projektenként.
+      sizes: 1.8 × 1.8 m - 3 × 2 m
+      products: Négyzet alakú SPA kád (SS181808 / SS302010)
+howto:
+  measure:
+    title: Mérje meg a teljes tiszta területet
+    text: >-
+      Jelölje meg a teljes tiszta, vízszintes területet zsinórral vagy szalaggal – a medencét, valamint a hozzáférési és
+      felszerelési helyet. Ne vonja le saját maga a távolságot: a szükséges távolság a kiválasztott modelltől, a
+      berendezés elrendezésétől és a vonatkozó helyi követelményektől függ. A felszínnek el kell vinnie a vizet:
+      körülbelül 1 t/m³.
+  water:
+    title: Tervezze meg a vizet és az áramot
+    text: >-
+      Ellenőrizze a feltöltési időt egy kerti csapból, tervezzen biztonságos vízelvezető útvonalat a leeresztő
+      szelephez, és tartsa távol az elektromos szivattyú csatlakozását a víz szélétől.
+  safety:
+    title: Tervezze meg a biztonságot
+    text: >-
+      Aktív felnőtt felügyelet, amikor a medence használatban van, ürítse ki vagy fedje le az ülések között, és
+      ellenőrizze a helyi akadályszabályokat – általában a felfújható medencékre is vonatkoznak.
+tipPre: Pontos számokra van szüksége először? A
+tipLink: Medence térfogat kalkulátor
+tipPost: kiszámítja a litereket, a vízsúlyt és a tömlőtöltési időt bármilyen méretnél.
+browseCta: Tallózás az összes Felizbay medencében
+js:
+  tagText:
+    use-play: úszni és játszani
+    use-soak: relax & áztassa használat
+    use-entertain: vendégek szórakoztatása
+    use-cold: hideg merülés és helyreállítás
+    use-fitness: vízi fitnesz
+    use-pets: kisállat fröccsenés használata
+    who-family: gyerekeknek és családnak
+    who-adults: felnőtteknek
+    who-mixed: vegyes vendégek számára
+  installText:
+    install-ground: földszinti telepítés
+    install-raised: emelt telepítés – mérnöki kijelentkezés szükséges
+  whyPrefix: 'Miért illik:'
+  or: vagy
+  footprintRound: Ø {d} m lábnyom
+  footprintRect: '{l} × {w} m lábnyom'
+  fitsLine: A {models} illeszkedik az Ön {L} × {W} m szabad területére
+  modelLine: '{id} – {size} m, FOB ${fob}/db @ 20 pcs'
+  notices:
+    partial: Adja meg a hosszt és a szélességet a pontos illeszkedés ellenőrzéséhez – addig a durva felületű vödrök érvényesek.
+    invalid: >-
+      Érvényes pozitív számokat adjon meg – 0, a negatív vagy nem numerikus értékek nem ellenőrizhetők, ezért nincs
+      pontos illeszkedési javaslat.
+    business: >-
+      Üzleti projekt: az alábbi családok jelöltek felülvizsgálatra – projektenként megerősítjük a modellt, a
+      felszerelést és az alkalmasságot. Küldje el országát, webhelyét, tervezett használatát és idővonalát.
+    businessLink: Indítsa el a projekt felülvizsgálatát →
+    personal: >-
+      Személyes elérési út: az online árusított kiskereskedelmi készletek egyenkénti megjelenítése. Ha olyan méretre van
+      szüksége, amelyet a kiskereskedelmi készletek nem fednek le (a gyári tartomány Ø 2–10 m kört és legfeljebb 6 × 5 m
+      téglalapot foglal magában), váltsa át az első választ a gyári családok áttekintéséhez – ezek ára FOB per 20 pcs,
+      így inkább projektekhez és csoportos vásárlásokhoz illeszkedik, nem pedig egyrészes vásárláshoz.
+    personalLink: Tekintse meg a teljes gyári választékot →
+    country: >-
+      Megrendelés előtt erősítse meg a szállítást a következő címre: {country}. A szállítás elérhetőségét és a
+      szállítási költséget megrendelésenként erősítjük meg – küldje el nekünk szállítási címét, és mi megerősítjük,
+      mielőtt elkötelezi magát.
+    countryLink: Szállítás megerősítése →
+  status:
+    unsupportedTitle: Nem támogatott funkció
+    unsupportedMassage: >-
+      Nem tudjuk megerősíteni az Ön igényeinek megfelelő szabványos masszázsfúvóka konfigurációt. Egyik készletünk sem
+      tartalmaz masszázsfúvókákat – ha a fúvókák elengedhetetlenek, akkor nem vagyunk megfelelőek.
+    unsupportedBubble: >-
+      Egyik készletünk sem tartalmaz buborékrendszert standard, ellenőrzött funkcióként. Ha a buborékrendszer
+      elengedhetetlen, rendelés előtt kérjen tanácsot a kompatibilitásról.
+    unsupportedCta: Kérjen kompatibilitási tanácsot
+    nofitTitleDims: Nem alkalmas erre a helyre
+    nofitTitleNoDims: Nincs megerősített egyezés a válaszai között
+    nofitTextDims: >-
+      Egyik {which} sem illeszkedik a {L} × {W} m. A legkisebb lábnyomunk 1.5 × 1.5 m körül kezdődik. Tekintse át a
+      méreteit, vagy érdeklődjön az egyéni OEM méretekről – ne csökkentse a szükséges beépítési távolságot az
+      illeszkedéshez.
+    whichRetail: kiskereskedelmi készletek
+    whichSizes: ajánlott méretek
+    nofitTextNoDims: >-
+      Egyetlen szabványos modell sem felel meg a válaszainak. A hely, a biztonság és a szükséges funkciók nem lazulnak
+      az illeszkedés kényszere miatt – módosítsa a választ, vagy kérjen terméktanácsot.
+    nofitCta: Kérjen terméktanácsot
+    reviewTitle: Telepítési felülvizsgálat szükséges
+    reviewText: >-
+      Egy feltöltött medence tömege nagyjából 1 t/m³ víz – a megemelt fedélzetet vagy erkélyt építkezési szakembernek
+      kell minősítenie, mielőtt bármit rendelne. A bemutatott jelöltek csak felülvizsgálatra szolgálnak: a beépítési
+      alkalmasság nincs megerősítve, és először a vízelvezetést kell megtervezni.
+    reviewCta: Tekintse meg a kitöltött súlyú matematikát méret szerint →
+    compatTitle: Kompatibilitási felülvizsgálat szükséges
+    compatText: >-
+      A fűtött áztatáshoz külső fűtőelem szükséges (külön megvásárolható) – még nem ellenőrizték a modellszintű
+      fűtőberendezés konfigurációját. A bemutatott kádjelöltek külső melegítőkkel párosulnak, de a kompatibilitást
+      megrendelésenként igazoljuk, nem automatikusan.
+    compatCta: Kérjen kompatibilitási tanácsot
+

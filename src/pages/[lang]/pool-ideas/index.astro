@@ -101,7 +101,7 @@ const seriesLabel = (series: string) =>
       </p>
       <div class="flex flex-wrap items-center justify-center gap-4">
         <a
-          href="/find-your-pool/"
+          href={lang === 'en' ? '/find-your-pool/' : `/${lang}/find-your-pool/`}
           class="inline-flex items-center gap-2 px-8 py-3.5 bg-white text-gray-900 font-semibold rounded-full hover:bg-gray-100 transition-all"
         >
           {t('Find Your Pool')}

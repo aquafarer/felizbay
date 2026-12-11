@@ -1,0 +1,342 @@
+metadata:
+  title: Pronađite svoj bazen
+  description: >-
+    Osobni kupci se uspoređuju samo s tri maloprodajna kompleta fiksne veličine Felizbay koji se prodaju na mreži;
+    poslovni projekti pregledavaju kandidatske tvorničke obitelji iz kataloga — s iskrenim stanjima neprikladnih,
+    nedovoljno podataka i potrebnih pregleda.
+header:
+  eyebrow: Tražilica bazena
+  title: Pronađite svoj bazen
+  subtitle: >-
+    Jedan upitnik, dva poštena puta. Osobni kupci se uspoređuju samo s tri maloprodajna kompleta fiksne veličine koji se
+    prodaju online; pregled poslovnih projekata obitelji kandidata za tvornice iz kataloga Felizbay. Kada ništa ne
+    odgovara — ili podaci još nisu potvrđeni — to kažemo umjesto da forsiramo podudaranje.
+questions:
+  purpose:
+    label: Je li ovo za osobnu upotrebu ili poslovni projekt?
+    answers:
+      purpose-personal: Osobna/obiteljska upotreba
+      purpose-business: Poslovni ili najamni projekt
+  install:
+    label: Gdje će se instalirati?
+    answers:
+      install-ground: Razina tla (travnjak, terasa)
+      install-raised: Povišena terasa ili balkon
+  use:
+    label: Za što ćete ga koristiti?
+    answers:
+      use-play: Plivajte i igrajte se
+      use-soak: Opustite se i namačite
+      use-entertain: Zabavljajte goste
+      use-cold: Hladno poniranje i oporavak
+      use-fitness: Fitnes u vodi
+      use-pets: Pet Splash
+  features:
+    label: Koje značajke trebate?
+    hint: Odaberite sve što je primjenjivo — odabirom "Korištenje ambijentalne vode" brišu se ostali.
+    answers:
+      ambient: Korištenje okolišne vode
+      heated: Zagrijano namakanje
+      bubble: Sustav mjehurića
+      massage: Masaža vodenim mlazom
+  space:
+    label: Koliko otprilike imate čistog, ravnog područja?
+    hint: Preskočite ovo ako ispod unesete točne mjere.
+    answers:
+      space-compact: Kompaktno (ispod 3 m)
+      space-medium: Srednje (3 – 5 m)
+      space-large: Velika (preko 5 m)
+  who:
+    label: Za koga je uglavnom?
+    hint: Samo objašnjenje — ovo nikada ne filtrira rezultate.
+    answers:
+      who-family: Djeca i obitelj
+      who-adults: Odrasle osobe
+      who-mixed: Gosti / Mješovito
+dims:
+  label: Dostupno potpuno čisto, ravno područje
+  note: (neobavezno — ima prioritet nad korpama)
+  lengthLabel: Dostupna duljina u metrima
+  widthLabel: Dostupna širina u metrima
+  lengthPlaceholder: Duljina m
+  widthPlaceholder: Širina m
+  help: >-
+    Unesite punu duljinu i širinu dostupnu za bazen, pristup i potrebnu opremu. Nemojte sami oduzimati razmak — potreban
+    razmak ovisi o odabranom modelu, rasporedu opreme i primjenjivim lokalnim zahtjevima.
+country:
+  label: Zemlja isporuke
+  note: (neobavezno)
+  placeholder: npr. Njemačka
+reset: Kreni ispočetka
+retail:
+  eyebrow: Maloprodajni setovi
+  title: Kupite maloprodajni set
+  subtitle: >-
+    Osobne kupnje uspoređuju se samo s ova tri kompleta fiksne veličine, koji se prodaju online kao pojedinačni komadi i
+    šalju izravno na vaša vrata. Točno uklapanje provjerava se prema vašem unesenom čistom području gdje su dimenzije
+    objavljene — skupovi bez objavljenih dimenzija ostaju vidljivi s iskrenom napomenom "nedovoljno podataka" umjesto da
+    se automatski podudaraju.
+  inBoxLabel: U kutiji
+  sizeLabel: Veličina
+  skuLabel: SKU
+  importantLabel: Važno
+  viewCta: Pogledajte točan set
+  available: Dostupno za narudžbu
+  sets:
+    round-blue:
+      title: Okrugli plavi Drop Stitch bazen
+      summary: Klasični obiteljski bazen — krute visokotlačne drop stitch stijenke u izrazito plavoj boji.
+      included: 1000W električna zračna pumpa, set za popravak, torba za pohranu
+      size: Jedna fiksna tvornička veličina — pitajte nas za točne dimenzije prije naručivanja.
+      important: >-
+        Nema dovoljno podataka: točne vanjske dimenzije ovog kompleta još nisu objavljene. Zatražite ih i provjerite
+        odgovaraju li vašoj izmjerenoj površini prije naručivanja — ne zamjenjujemo tvorničke veličine.
+    round-grey:
+      title: Okrugli sivi Drop Stitch bazen
+      summary: Vrhunska siva završna obrada za moderna dvorišta — opcijski postavljeni poklopac prodaje se zasebno.
+      included: 1000W električna zračna pumpa, set za popravak, torba za pohranu
+      size: Jedna fiksna tvornička veličina — pitajte nas za točne dimenzije prije naručivanja.
+      important: >-
+        Nema dovoljno podataka: točne vanjske dimenzije ovog kompleta još nisu objavljene. Zatražite ih i provjerite
+        odgovaraju li vašoj izmjerenoj površini prije naručivanja — ne zamjenjujemo tvorničke veličine.
+    round-soak:
+      title: Okrugla kada sa sjedalima
+      summary: Ugrađena sjedala i 5 mm izolirano dno — u kombinaciji s vanjskim grijačem (prodaje se zasebno).
+      included: Školjka kade s ugrađenim sjedalima, 5 mm izolirano dno
+      size: Ø 2 × 0.8 m (tvornička stavka RS2018, 10 cm zid).
+      important: >-
+        Nije uključen grijač. Kompatibilnost vanjskog grijača potvrđuje se po narudžbi — zatražite savjet o
+        kompatibilnosti prije planiranja postavljanja grijanja.
+  caveats:
+    no-jets:
+      title: Nema masažnih mlaznica
+      text: >-
+        Nijedan od naših setova ne uključuje masažne mlaznice. Naša kada za namakanje je za namakanje u mirnoj vodi —
+        ako su mlaznice neophodne, mi nismo pravi izbor.
+    external-heat:
+      title: Grijanje je vanjsko
+      text: >-
+        Nijedan set ne uključuje grijač. Kada za namakanje povezuje se s vanjskim grijačem koji se prodaje zasebno i
+        postavlja ga kvalificirani stručnjak.
+    raised:
+      title: Povećane instalacije zahtijevaju odjavu
+      text: >-
+        Napunjeni bazen težak je stotine kilograma. Instalirajte na balkon ili povišenu palubu samo nakon stručne
+        strukturne prijave.
+    delivery:
+      title: Dostava potvrđena po narudžbi
+      text: >-
+        Trošak dostave i dostupnost za vašu adresu potvrđuju se prije nego što platite — nema iznenađujućih troškova na
+        blagajni.
+business:
+  eyebrow: Poslovni i projektni planer
+  title: Potencijalna obitelj proizvoda za pregled
+  subtitle: >-
+    Tvorničke serije iz kataloga Felizbay (navedeno FOB Qingdao, cijena na bazi 20 pcs po artiklu) — za iznajmljivanje
+    na odmoru, glamping mjesta, hotele, preprodavače i događaje. Ovo su kandidatske obitelji proizvoda, a ne potvrđene
+    preporuke: odgovorite na pitanja kako biste suzili popis, zatim zatražite pregled projekta — potvrđujemo model,
+    opremu i prikladnost po projektu.
+  tableNotePre: >-
+    Svaka obitelj navodi svoje točne tvorničke artikle s veličinom, zidom i FOB referentnom cijenom (FOB Qingdao, USD po
+    jedinici, osnovica cijene 20 pcs po artiklu). Masa pakiranja prikazana je na
+  tableNoteLink: veleprodajni cjenik
+  tableNotePost: gdje je objavljeno.
+  typicalSizeLabel: Tipična veličina
+  familyLabel: Obitelj proizvoda
+  tableHeaders:
+    item: Artikal
+    size: Veličina (m)
+    wall: Zid
+    fob: FOB*
+  fobNote: >-
+    *FOB Qingdao, USD po jedinici — osnovica cijene 20 pcs po artiklu. Konačna cijena i MOQ potvrđeni su vašom
+    recenzijom projekta.
+  reviewCta: Zatražite pregled projekta
+  guideCta: Vodič
+  viewLine: Pogledajte liniju proizvoda →
+  hintPre: >-
+    Savjet: točne mjere daju najtočnije podudaranje, a potrebni razmak ovisi o odabranom modelu, rasporedu opreme i
+    primjenjivim lokalnim zahtjevima. Ili pregledajte punu tvorničku matricu veličina i cijena na
+  hintLink: veleprodajni cjenik
+  hintPost: .
+  setups:
+    family-splash:
+      title: Obiteljski bazen za prskanje
+      description: Prostor za igru ​​od koljena do struka za djecu s krutim drop-stitch zidovima. Brzo se puni, lako zagrijava.
+      sizes: Ø 3 – 4 m okruglo, 1 – 1.2 m zid
+      products: Klasični okrugli bazen (S3012 / S4012)
+    compact-plunge:
+      title: Kompaktni bazen za poniranje
+      description: >-
+        Najmanji pravi bazen koji izrađujemo — odgovara bočnom dvorištu ili kutu male terase, još uvijek čvrst i
+        dovoljno dubok da se u njemu možete rashladiti.
+      sizes: Ø 2 × 0.5 m krug
+      products: Klasični okrugli bazen (S2005)
+    backyard-swim:
+      title: Bazen u dvorištu
+      description: Prava dubina plivanja s krutim drop-stitch zidovima. Svakodnevni obiteljski bazen koji se pakira u jesen.
+      sizes: Ø 5 – 6 m okrugli ili 4 × 3 m pravokutni
+      products: Okrugli bazen (S5012 / S6012) i pravokutni (SR341220)
+    patio-soak:
+      title: Terasna kada za namakanje
+      description: >-
+        Ugrađena sjedala, 5 mm izolirano toplinsko dno i otisak koji odgovara najmanjem dvorištu. Spaja se s vanjskim
+        grijačem (prodaje se zasebno).
+      sizes: 1.5 × 1.5 m kvadratni ili Ø 1.8 m okrugli
+      products: Četvrtasta SPA kada (SS151508) / okrugla SPA kada (RS1808)
+    garden-soak:
+      title: Vrtna kada za namakanje
+      description: Potpuna toplica za kućanstvo — izolirana, sa sjedištem i veličine za normalan vrtni kutak.
+      sizes: Ø 2 – 2.3 m okrugli ili 3 × 2 m pravokutni
+      products: Okrugla SPA kada (RS2018 / RS2308) i četvrtasta SPA kada (SS302010)
+    gathering:
+      title: Bazen za okupljanje
+      description: Središnji dio za zabave i okupljanja — veličine za plivanje s ojačanim šavovima i ventilom za smanjenje tlaka.
+      sizes: Ø 6 – 10 m okrugli ili 6 × 5 m pravokutni
+      products: Veliki okrugli bazen (S6012 / S7012 / S10012) i pravokutni (SR561250)
+    guest-amenity:
+      title: Bazen za goste
+      description: >-
+        Pogodnost za niske obveze za iznajmljivanje na odmoru — napuhava se za nekoliko minuta s 1000W električnom
+        pumpom, ispušta se na kraju sezone, nema radova.
+      sizes: Ø 4 – 5 m tipično okruglo
+      products: Okrugli bazen (S4012 / S5012)
+    cabin-soak:
+      title: Kabina za namakanje
+      description: 'Trenutak glampinga s potpisom: kada za kupanje uz šumu za palube kabina i butik ugostiteljska mjesta.'
+      sizes: Ø 1,8 – 2.3 m okrugli
+      products: Okrugla SPA kada (RS1808 / RS2018 / RS2308)
+    cold-plunge:
+      title: Hladna kada za uranjanje
+      description: >-
+        Čvrsta, izolirana kada za uranjanje u hladnu vodu — ugrađena sjedala i izolirana baza. Prije naručivanja
+        provjerite ciljanu temperaturu vode i kompatibilnost opreme.
+      sizes: Ø 1,8 – 2.3 m okrugli ili 2 × 2 m kvadratni
+      products: Okrugla SPA kada (RS1808 / RS2018 / RS2308) i četvrtasta SPA kada (SS202008)
+    couples-courtyard:
+      title: Kupanje u dvorištu za parove
+      description: Dizajnirano utočište za dvije osobe za terase i dvorišta — mala količina vode i kompaktan otisak.
+      sizes: 2.1 × 1.6 m pravokutni ili Ø 1,8 – 2 m okrugli
+      products: Četvrtasta SPA kada (SS211608) / okrugla SPA kada (RS1808 / RS2018)
+    water-fitness:
+      title: Vodeni fitness bazen
+      description: >-
+        Široka, stabilna voda duboka do struka za vodeni aerobik, istezanje i aktivnu obiteljsku igru ​​— bez traga
+        bazena.
+      sizes: Ø 4 – 5 m okrugli ili 3 × 2 m pravokutni
+      products: Okrugli bazen (S4012 / S5012) i kvadratna SPA kada (SS302010)
+    pet-splash:
+      title: Bazen za prskanje kućnih ljubimaca
+      description: >-
+        Čvrsti drop-stitch zidovi izrađeni od iste tkanine kao i naši obiteljski bazeni — nadzirano ljetno hlađenje za
+        pse.
+      sizes: Ø 2 – 3 m okruglo
+      products: Klasični okrugli bazen (S2005 / S3010)
+    event-rental:
+      title: Bazen za događaje i iznajmljivanje
+      description: >-
+        Vodena značajka spremna za flotu za festivale, aktivacije robnih marki i iznajmljivanje — brzo postavljanje,
+        brzi udar, paketi su ravni.
+      sizes: Ø 4 – 6 m tipično okruglo
+      products: Veliki okrugli bazen (S4012 – S6012)
+    hospitality-plunge:
+      title: Ugostiteljstvo
+      description: >-
+        Apartman-terasa ili dvorište za kupanje u butik hotelima i imanjima - neinvazivna instalacija; oprema za
+        filtriranje i grijanje navedena je i potvrđena po projektu.
+      sizes: 1.8 × 1.8 m do 3 × 2 m
+      products: Četvrtasta SPA kada (SS181808 / SS302010)
+howto:
+  measure:
+    title: Izmjerite ukupnu čistu površinu
+    text: >-
+      Označite cijelo čisto, ravno područje uzicom ili trakom — bazen plus prostor za pristup i opremu. Nemojte sami
+      oduzimati razmak: potreban razmak ovisi o odabranom modelu, rasporedu opreme i primjenjivim lokalnim zahtjevima.
+      Površina mora nositi vodu: otprilike 1 t po m³.
+  water:
+    title: Plan za vodu i struju
+    text: >-
+      Provjerite vrijeme punjenja iz vrtne slavine, isplanirajte sigurnu rutu odvodnje za odvodni ventil i držite
+      priključak električne pumpe podalje od ruba vode.
+  safety:
+    title: Planirajte sigurnost
+    text: >-
+      Aktivni nadzor odrasle osobe kad god je bazen u upotrebi, ispraznite ga ili pokrijte između sesija i provjerite
+      svoja lokalna pravila o barijerama — ona se obično primjenjuju i na bazene na napuhavanje.
+tipPre: Prvo trebate točne brojke? The
+tipLink: Kalkulator volumena bazena
+tipPost: izračunava litre, težinu vode i vrijeme punjenja crijeva za bilo koju veličinu.
+browseCta: Pregledaj sve Felizbay bazene
+js:
+  tagText:
+    use-play: koristiti za plivanje i igranje
+    use-soak: opustite se i namačite korištenje
+    use-entertain: zabavljati goste
+    use-cold: korištenje za hladno poniranje i oporavak
+    use-fitness: fitness u vodi
+    use-pets: upotreba prskanja kućnih ljubimaca
+    who-family: za djecu i obitelj
+    who-adults: za odrasle
+    who-mixed: za mješovite goste
+  installText:
+    install-ground: prizemna instalacija
+    install-raised: povišena instalacija — potrebna je odjava inženjera
+  whyPrefix: 'Zašto odgovara:'
+  or: ili
+  footprintRound: Ø {d} m otiska
+  footprintRect: '{l} × {w} m otiska'
+  fitsLine: '{models} odgovara vašoj {L} × {W} m čistoj površini'
+  modelLine: '{id} — {size} m, FOB ${fob}/kom @ 20 pcs'
+  notices:
+    partial: Unesite i duljinu i širinu kako biste provjerili točnu prilagodbu — do tada se primjenjuju korpe grube površine.
+    invalid: >-
+      Unesite valjane pozitivne brojeve — 0, negativne ili nenumeričke vrijednosti ne mogu se provjeriti, tako da se ne
+      daje preporuka za točno uklapanje.
+    business: >-
+      Poslovni projekt: dolje navedene obitelji kandidati su za pregled — potvrđujemo model, opremu i prikladnost po
+      projektu. Pošaljite svoju državu, mjesto, planiranu upotrebu i vremenski okvir.
+    businessLink: Započnite pregled projekta →
+    personal: >-
+      Osobni put: prikazuje maloprodajne setove koji se prodaju online kao pojedinačne komade. Ako vam je potrebna
+      veličina koju maloprodajni setovi ne pokrivaju (tvornički raspon obuhvaća Ø 2–10 m krugova i do 6 × 5 m
+      pravokutnika), prebacite prvi odgovor na pregled tvorničkih obitelji — one se kotiraju FOB po 20 pcs, tako da
+      odgovaraju projektima i grupnoj kupnji, a ne pojedinačnoj kupnji.
+    personalLink: Pogledajte cijeli tvornički asortiman →
+    country: >-
+      Prije narudžbe potvrdite dostavu na {country}. Dostupnost dostave i troškovi dostave potvrđuju se po narudžbi —
+      pošaljite nam svoju adresu za dostavu i mi ćemo potvrditi prije nego što se obvežete.
+    countryLink: Potvrdite dostavu →
+  status:
+    unsupportedTitle: Nepodržana značajka
+    unsupportedMassage: >-
+      Ne možemo potvrditi standardnu ​​konfiguraciju masažne mlaznice za vaše zahtjeve. Nijedan od naših kompleta ne
+      uključuje mlaznice za masažu — ako su mlaznice neophodne, mi nismo pravi izbor.
+    unsupportedBubble: >-
+      Nijedan od naših setova ne uključuje sustav mjehurića kao standardnu, provjerenu značajku. Ako je sustav mjehurića
+      neophodan, zatražite savjet o kompatibilnosti prije naručivanja.
+    unsupportedCta: Zatražite savjet o kompatibilnosti
+    nofitTitleDims: Ne odgovara ovom prostoru
+    nofitTitleNoDims: Nema potvrđenog podudaranja za vaše odgovore
+    nofitTextDims: >-
+      Nijedan od {which} ne odgovara {L} × {W} m. Naši najmanji otisci počinju oko 1.5 × 1.5 m. Pregledajte svoje mjere
+      ili nas pitajte o prilagođenim OEM veličinama — nemojte smanjivati ​​potreban razmak za ugradnju da biste prisilno
+      prilagodili.
+    whichRetail: maloprodajni setovi
+    whichSizes: preporučene veličine
+    nofitTextNoDims: >-
+      Nijedan standardni model ne odgovara vašim odgovorima. Prostor, sigurnost i potrebne značajke nisu opušteni da bi
+      se natjerali na uklapanje - revidirajte odgovor ili zatražite savjet o proizvodu.
+    nofitCta: Zatražite savjet o proizvodu
+    reviewTitle: Potreban je pregled instalacije
+    reviewText: >-
+      Napunjeni bazen teži otprilike 1 t po m³ vode — podignutu palubu ili balkon mora ocijeniti stručnjak za
+      konstrukcije prije nego što se nešto naruči. Prikazani kandidati služe samo za pregled: prikladnost ugradnje nije
+      potvrđena, a odvodnja se prvo mora planirati.
+    reviewCta: Pogledajte matematiku popunjene težine prema veličini →
+    compatTitle: Potreban pregled kompatibilnosti
+    compatText: >-
+      Za grijano namakanje potreban je vanjski grijač (prodaje se zasebno) — konfiguracija grijača na razini modela još
+      nije potvrđena. Prikazani kandidati za kupanje u kadi povezuju se s vanjskim grijačima, ali kompatibilnost se
+      potvrđuje po narudžbi, a ne automatski.
+    compatCta: Zatražite savjet o kompatibilnosti
+

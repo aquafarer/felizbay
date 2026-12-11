@@ -1,0 +1,1225 @@
+---
+/**
+ * Pool Finder v2 (docx review) — shared interactive finder body.
+ *
+ * Rendered by src/pages/find-your-pool.astro (EN root) and
+ * src/pages/[lang]/find-your-pool.astro (37 locales). All display text comes
+ * from the per-language page YAML (src/data/pages[/{lang}]/find-your-pool.yaml,
+ * generated pipeline §19.48); this file carries only structure: catalog wiring
+ * (pool-catalog.ts SSOT), program fields (tags/opts/models/links) and the
+ * client-side rule engine. Client-visible strings (notices, why-lines, status
+ * panel) are serialized into a JSON blob (`#finder-i18n`) read by the bundled
+ * script — bundled TS scripts cannot use define:vars, so the blob keeps the
+ * engine compilable while the strings stay per-language YAML data.
+ */
+import Icon from '~/components/ui/Icon.astro';
+import { poolSeries } from '~/data/pool-catalog';
+import { localizeHref } from '~/i18n/routing';
+
+interface Props {
+  page: any;
+  lang?: string;
+}
+
+interface FitOption {
+  /** Round diameter in meters */
+  d?: number;
+  /** Rectangular length in meters */
+  l?: number;
+  /** Rectangular width in meters */
+  w?: number;
+}
+
+/**
+ * Engine 2 (docx §5): factory / project recommendations read the full 48-SKU
+ * catalog (pool-catalog.ts SSOT) — every model listed on a business card is a
+ * real catalog item with size, wall, packed weight and FOB reference pulled
+ * at build time, so the finder, the wholesale price list and the compare
+ * tables can never drift apart.
+ */
+interface CatalogModel {
+  id: string;
+  seriesId: string;
+  size: string;
+  wall: string;
+  weightKg: number | null;
+  fobUsd: number;
+  fit: FitOption;
+}
+
+function parseCatalogFit(size: string): FitOption {
+  const nums = size
+    .replace('Ø', '')
+    .split('×')
+    .map((p) => parseFloat(p.trim()))
+    .filter((n) => !Number.isNaN(n));
+  if (size.includes('Ø') && nums.length >= 2) return { d: nums[0] };
+  if (nums.length >= 3) return { l: nums[0], w: nums[1] };
+  if (nums.length === 2) return { d: nums[0] };
+  return {};
+}
+
+const catalogModels: CatalogModel[] = poolSeries.flatMap((s: any) =>
+  s.items.map((it: any) => ({
+    id: it.item,
+    seriesId: s.id,
+    size: it.size,
+    wall: it.wall,
+    weightKg: it.weightKg,
+    fobUsd: it.fobUsd,
+    fit: parseCatalogFit(it.size),
+  }))
+);
+
+const modelById = new Map(catalogModels.map((m) => [m.id, m]));
+
+const { page, lang = 'en' } = Astro.props;
+
+// Per-language content (YAML SSOT; page-content fallback guarantees EN)
+const c: any = page ?? {};
+const q: any = c.questions ?? {};
+const dimsT: any = c.dims ?? {};
+const countryT: any = c.country ?? {};
+const retailT: any = c.retail ?? {};
+const bizT: any = c.business ?? {};
+const howtoT: any = c.howto ?? {};
+const jsT: any = c.js ?? {};
+
+const L = (href: string): string => localizeHref(href, lang);
+
+/**
+ * Question order per docx §2/§9: purpose FIRST and it truly splits the flow
+ * (personal → retail candidates only; business → project-family candidates).
+ * 'features' is multi-select ("Ambient-water use" clears the rest).
+ * 'who' is explanation-only — it never filters results (docx §9).
+ */
+const questionOrder: Array<{ qid: string; filter: 'tag' | 'info' | 'features'; answers: string[] }> = [
+  { qid: 'purpose', filter: 'info', answers: ['purpose-personal', 'purpose-business'] },
+  { qid: 'install', filter: 'info', answers: ['install-ground', 'install-raised'] },
+  {
+    qid: 'use',
+    filter: 'tag',
+    answers: ['use-play', 'use-soak', 'use-entertain', 'use-cold', 'use-fitness', 'use-pets'],
+  },
+  { qid: 'features', filter: 'features', answers: ['ambient', 'heated', 'bubble', 'massage'] },
+  { qid: 'space', filter: 'tag', answers: ['space-compact', 'space-medium', 'space-large'] },
+  { qid: 'who', filter: 'info', answers: ['who-family', 'who-adults', 'who-mixed'] },
+];
+
+/**
+ * Retail candidates (2026-11 docx review, P0-1): the three fixed-size sets
+ * sold online as single pieces. Personal-path results are filtered ONLY
+ * against these. Sets whose exact dimensions are not yet published carry
+ * dimsKnown=false — they are never auto-matched against factory sizes and
+ * keep a visible "insufficient data" note instead.
+ */
+const retailStructure: Array<{
+  id: string;
+  price: string;
+  sku: string;
+  href: string;
+  tags: string[];
+  dimsKnown: boolean;
+  heat?: boolean;
+  opts: FitOption[];
+}> = [
+  {
+    id: 'round-blue',
+    price: '$299',
+    sku: 'FZ-POOL-RND-BLUE',
+    href: '/products/round-blue-drop-stitch-pool/',
+    tags: ['use-play'],
+    dimsKnown: false,
+    opts: [],
+  },
+  {
+    id: 'round-grey',
+    price: '$399',
+    sku: 'FZ-POOL-RND-GREY',
+    href: '/products/round-grey-drop-stitch-pool/',
+    tags: ['use-play'],
+    dimsKnown: false,
+    opts: [],
+  },
+  {
+    id: 'round-soak',
+    price: '$499',
+    sku: 'FZ-SPA-RND',
+    href: '/products/hot-tub-round/',
+    tags: ['use-soak'],
+    dimsKnown: true,
+    heat: true,
+    opts: [{ d: 2 }],
+  },
+];
+
+const retailSetById = (id: string): any => (retailT.sets ?? {})[id] ?? {};
+
+const caveatStructure: Array<{ id: string; icon: string }> = [
+  { id: 'no-jets', icon: 'tabler:ripple-off' },
+  { id: 'external-heat', icon: 'tabler:flame' },
+  { id: 'raised', icon: 'tabler:building-bridge' },
+  { id: 'delivery', icon: 'tabler:truck-delivery' },
+];
+
+/**
+ * Business / project planner — Engine 2 (docx §5): factory / project
+ * recommendations query the full 48-SKU catalog (pool-catalog.ts SSOT),
+ * quoted FOB Qingdao. These are NOT retail recommendations — the section is
+ * framed as "Potential Product Family for Review" and every CTA requests a
+ * project review. `models` lists real catalog items rendered as a per-model
+ * size/wall/FOB table; sizes in `opts` mirror them for the exact-area fit
+ * check (rect 90° rotation included) and the why-line names the exact
+ * fitting items with their FOB reference price.
+ */
+const setupStructure: Array<{
+  id: string;
+  shopHref: string;
+  ideaHref?: string;
+  tags: string[];
+  models?: string[];
+  heat?: boolean;
+  opts: FitOption[];
+}> = [
+  {
+    id: 'family-splash',
+    shopHref: '/products/round-blue-drop-stitch-pool/',
+    ideaHref: '/pool-ideas/backyard-pools-for-families/',
+    tags: ['use-play', 'space-medium'],
+    models: ['S3012', 'S4012'],
+    opts: [{ d: 3 }, { d: 4 }],
+  },
+  {
+    id: 'compact-plunge',
+    shopHref: '/products/round-blue-drop-stitch-pool/',
+    ideaHref: '/pool-ideas/pools-for-small-backyards/',
+    tags: ['use-play', 'space-compact', 'space-medium'],
+    models: ['S2005'],
+    opts: [{ d: 2 }],
+  },
+  {
+    id: 'backyard-swim',
+    shopHref: '/products/round-blue-drop-stitch-pool/',
+    ideaHref: '/pool-ideas/backyard-pools-for-families/',
+    tags: ['use-play', 'space-large'],
+    models: ['S5012', 'S6012', 'SR341220'],
+    opts: [{ d: 5 }, { d: 6 }, { l: 4, w: 3 }],
+  },
+  {
+    id: 'patio-soak',
+    shopHref: '/products/hot-tub-square-rect/',
+    ideaHref: '/pool-ideas/outdoor-soaking-pools/',
+    tags: ['use-soak', 'space-compact', 'space-medium'],
+    heat: true,
+    models: ['SS151508', 'RS1808'],
+    opts: [{ l: 1.5, w: 1.5 }, { d: 1.8 }],
+  },
+  {
+    id: 'garden-soak',
+    shopHref: '/products/hot-tub-round/',
+    ideaHref: '/pool-ideas/outdoor-soaking-pools/',
+    tags: ['use-soak', 'space-medium'],
+    heat: true,
+    models: ['RS2018', 'RS2308', 'SS302010'],
+    opts: [{ d: 2 }, { d: 2.3 }, { l: 3, w: 2 }],
+  },
+  {
+    id: 'gathering',
+    shopHref: '/products/round-blue-drop-stitch-pool/',
+    ideaHref: '/pool-ideas/large-pools-for-family-gatherings/',
+    tags: ['use-entertain', 'space-large'],
+    models: ['S6012', 'S7012', 'S10012', 'SR561250'],
+    opts: [{ d: 6 }, { d: 7 }, { d: 10 }, { l: 6, w: 5 }],
+  },
+  {
+    id: 'guest-amenity',
+    shopHref: '/products/round-blue-drop-stitch-pool/',
+    ideaHref: '/pool-ideas/pools-for-vacation-rentals/',
+    tags: ['use-entertain', 'space-medium'],
+    models: ['S4012', 'S5012'],
+    opts: [{ d: 4 }, { d: 5 }],
+  },
+  {
+    id: 'cabin-soak',
+    shopHref: '/products/hot-tub-round/',
+    ideaHref: '/pool-ideas/pools-for-glamping-and-hospitality/',
+    tags: ['use-soak', 'space-compact', 'space-medium'],
+    heat: true,
+    models: ['RS1808', 'RS2018', 'RS2308'],
+    opts: [{ d: 1.8 }, { d: 2 }, { d: 2.3 }],
+  },
+  {
+    id: 'cold-plunge',
+    shopHref: '/products/hot-tub-round/',
+    ideaHref: '/pool-ideas/cold-plunge-and-recovery-pools/',
+    tags: ['use-cold', 'space-compact', 'space-medium'],
+    models: ['RS1808', 'RS2018', 'RS2308', 'SS202008'],
+    opts: [{ d: 1.8 }, { d: 2 }, { d: 2.3 }, { l: 2, w: 2 }],
+  },
+  {
+    id: 'couples-courtyard',
+    shopHref: '/products/hot-tub-square-rect/',
+    ideaHref: '/pool-ideas/pools-for-dink-households/',
+    tags: ['use-soak', 'space-compact', 'space-medium'],
+    heat: true,
+    models: ['SS211608', 'RS1808', 'RS2018'],
+    opts: [{ l: 2.1, w: 1.6 }, { d: 1.8 }, { d: 2 }],
+  },
+  {
+    id: 'water-fitness',
+    shopHref: '/products/rectangular-drop-stitch-pool/',
+    ideaHref: '/pool-ideas/pools-for-water-fitness-and-recreation/',
+    tags: ['use-fitness', 'space-medium'],
+    models: ['S4012', 'S5012', 'SS302010'],
+    opts: [{ d: 4 }, { d: 5 }, { l: 3, w: 2 }],
+  },
+  {
+    id: 'pet-splash',
+    shopHref: '/products/round-blue-drop-stitch-pool/',
+    ideaHref: '/pool-ideas/pools-for-pet-families/',
+    tags: ['use-pets', 'space-compact', 'space-medium'],
+    models: ['S2005', 'S3010'],
+    opts: [{ d: 2 }, { d: 3 }],
+  },
+  {
+    id: 'event-rental',
+    shopHref: '/products/round-blue-drop-stitch-pool/',
+    ideaHref: '/pool-ideas/pools-for-rental-and-event-operators/',
+    tags: ['use-entertain', 'space-medium', 'space-large'],
+    models: ['S4012', 'S5012', 'S6012'],
+    opts: [{ d: 4 }, { d: 5 }, { d: 6 }],
+  },
+  {
+    id: 'hospitality-plunge',
+    shopHref: '/products/hot-tub-square-rect/',
+    ideaHref: '/pool-ideas/pools-for-boutique-hotels-and-luxury-estates/',
+    tags: ['use-entertain', 'space-compact', 'space-medium'],
+    heat: true,
+    models: ['SS181808', 'SS302010'],
+    opts: [
+      { l: 1.8, w: 1.8 },
+      { l: 3, w: 2 },
+    ],
+  },
+];
+
+const setupById = (id: string): any => (bizT.setups ?? {})[id] ?? {};
+
+const howtoStructure: Array<{ id: string; icon: string }> = [
+  { id: 'measure', icon: 'tabler:ruler' },
+  { id: 'water', icon: 'tabler:flame' },
+  { id: 'safety', icon: 'tabler:shield-check' },
+];
+
+// Client-side i18n payload: per-language strings (YAML js section) + localized
+// links. Rendered as a JSON blob — see the component doc comment.
+const finderI18n = {
+  strings: jsT,
+  links: {
+    contact: L('/contact/'),
+    contactCompatibility: L('/contact/?topic=compatibility'),
+    reviewGuide: L('/guides/how-much-does-a-filled-inflatable-pool-weigh/'),
+    specs: L('/products/specs/'),
+  },
+};
+const i18nJson = JSON.stringify(finderI18n).replace(/</g, '\\u003c');
+---
+
+<section class="px-4 md:px-6 py-12 sm:py-16 lg:py-20 mx-auto max-w-6xl" id="finder-root">
+  <script type="application/json" id="finder-i18n" set:html={i18nJson} />
+  <header class="mb-10 md:mb-12 text-center max-w-3xl mx-auto">
+    <p class="text-sm font-semibold uppercase tracking-wider text-primary dark:text-blue-400 mb-2">
+      {c.header?.eyebrow}
+    </p>
+    <h1 class="text-4xl md:text-5xl font-bold leading-tighter tracking-tighter font-heading">{c.header?.title}</h1>
+    <p class="mt-4 text-xl text-gray-500 dark:text-slate-400 font-medium">{c.header?.subtitle}</p>
+  </header>
+
+  <!-- Questionnaire (purpose first — it splits retail vs business) -->
+  <div class="mb-10 space-y-5" data-finder>
+    {questionOrder.map((question) => (
+      <div class="text-center" data-qid={question.qid} data-filter={question.filter}>
+        <p class="text-sm font-semibold text-gray-700 dark:text-slate-300 mb-2">
+          {q[question.qid]?.label}
+          {q[question.qid]?.hint && (
+            <span class="font-normal text-gray-400 dark:text-slate-500"> ({q[question.qid].hint})</span>
+          )}
+        </p>
+        <div class="flex flex-wrap items-center justify-center gap-2">
+          {question.answers.map((answerId) => (
+            <button
+              type="button"
+              data-answer={answerId}
+              class="finder-chip inline-flex items-center px-5 py-2.5 rounded-full text-sm font-medium border transition-colors bg-white dark:bg-slate-800 border-gray-200 dark:border-slate-700 text-default dark:text-slate-200 hover:bg-gray-50 dark:hover:bg-slate-700"
+            >
+              {q[question.qid]?.answers?.[answerId]}
+            </button>
+          ))}
+        </div>
+      </div>
+    ))}
+
+    <!-- Total clear, level area (docx P0-2: one unified input definition) -->
+    <div class="text-center" data-qid="dims" data-filter="dim">
+      <p class="text-sm font-semibold text-gray-700 dark:text-slate-300 mb-2">
+        {dimsT.label}
+        <span class="font-normal text-gray-400 dark:text-slate-500"> {dimsT.note}</span>
+      </p>
+      <div class="flex flex-wrap items-center justify-center gap-2">
+        <label for="finder-len" class="sr-only">
+          {dimsT.lengthLabel}
+        </label>
+        <input
+          id="finder-len"
+          type="number"
+          min="0"
+          max="30"
+          step="0.1"
+          inputmode="decimal"
+          placeholder={dimsT.lengthPlaceholder}
+          data-dim-l
+          class="w-28 px-4 py-2.5 rounded-full text-sm border bg-white dark:bg-slate-800 border-gray-200 dark:border-slate-700 text-default dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-primary/50"
+        />
+        <span class="text-sm text-gray-400 dark:text-slate-500">×</span>
+        <label for="finder-wid" class="sr-only">
+          {dimsT.widthLabel}
+        </label>
+        <input
+          id="finder-wid"
+          type="number"
+          min="0"
+          max="30"
+          step="0.1"
+          inputmode="decimal"
+          placeholder={dimsT.widthPlaceholder}
+          data-dim-w
+          class="w-28 px-4 py-2.5 rounded-full text-sm border bg-white dark:bg-slate-800 border-gray-200 dark:border-slate-700 text-default dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-primary/50"
+        />
+      </div>
+      <p class="mt-2 text-xs text-gray-400 dark:text-slate-500 max-w-xl mx-auto">{dimsT.help}</p>
+    </div>
+
+    <!-- Delivery country -->
+    <div class="text-center" data-qid="country" data-filter="info">
+      <p class="text-sm font-semibold text-gray-700 dark:text-slate-300 mb-2">
+        {countryT.label} <span class="font-normal text-gray-400 dark:text-slate-500">{countryT.note}</span>
+      </p>
+      <label for="finder-country" class="sr-only">
+        {countryT.label}
+      </label>
+      <input
+        id="finder-country"
+        type="text"
+        maxlength="60"
+        placeholder={countryT.placeholder}
+        data-country
+        class="w-56 px-4 py-2.5 rounded-full text-sm border bg-white dark:bg-slate-800 border-gray-200 dark:border-slate-700 text-default dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-primary/50"
+      />
+    </div>
+
+    <div class="text-center">
+      <button
+        type="button"
+        data-finder-reset
+        class="inline-flex items-center gap-1.5 px-4 py-2 text-sm font-medium text-gray-500 dark:text-slate-400 hover:text-gray-800 dark:hover:text-slate-200 transition-colors"
+      >
+        <Icon name="tabler:refresh" class="w-4 h-4" />
+        {c.reset}
+      </button>
+    </div>
+  </div>
+
+  <!-- Contextual notices (routing, input guidance, delivery) -->
+  <div class="mb-8 space-y-3 empty:hidden" data-finder-notices aria-live="polite"></div>
+
+  <!-- Result status panel: unsupported / no-fit / review-required / compatibility (docx §6) -->
+  <div
+    class="hidden mb-8 rounded-2xl border border-amber-200 dark:border-amber-900/50 bg-amber-50 dark:bg-amber-950/30 p-6 md:p-8 text-center"
+    data-finder-status
+  >
+    <h2 class="text-lg font-semibold font-heading text-amber-900 dark:text-amber-100" data-status-title></h2>
+    <p class="mt-2 text-sm text-amber-800 dark:text-amber-200 leading-relaxed max-w-2xl mx-auto" data-status-text></p>
+    <div class="mt-5">
+      <a
+        data-status-cta
+        href={L('/contact/')}
+        class="inline-flex items-center justify-center px-5 py-2.5 bg-amber-600 hover:bg-amber-500 text-white text-sm font-semibold rounded-lg transition-colors"
+      ></a>
+    </div>
+  </div>
+
+  <!-- Personal path: retail sets (shown when purpose = personal) -->
+  <div id="retail-results" style="display:none" class="mb-16 md:mb-20 scroll-mt-24">
+    <div class="mb-6 max-w-3xl">
+      <p class="text-sm font-semibold uppercase tracking-wider text-primary dark:text-blue-400 mb-2">
+        {retailT.eyebrow}
+      </p>
+      <h2 class="text-2xl md:text-3xl font-bold font-heading dark:text-slate-100">{retailT.title}</h2>
+      <p class="mt-2 text-sm md:text-base text-gray-500 dark:text-slate-400">{retailT.subtitle}</p>
+    </div>
+    <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3" data-retail-grid>
+      {retailStructure.map((s) => {
+        const t = retailSetById(s.id);
+        return (
+          <article
+            class="card-premium flex flex-col bg-white dark:bg-slate-900 rounded-2xl border border-gray-100 dark:border-slate-800 shadow-sm hover:shadow-xl transition-shadow p-6"
+            data-tags={s.tags.join(' ')}
+            data-opts={JSON.stringify(s.opts)}
+            data-dims-known={s.dimsKnown ? 'true' : 'false'}
+            data-heat={s.heat ? 'candidate' : ''}
+          >
+            <div class="flex items-baseline justify-between gap-2">
+              <h3 class="text-lg font-semibold font-heading dark:text-slate-100">{t.title}</h3>
+              <span class="text-2xl font-bold text-gray-900 dark:text-slate-100 shrink-0">{s.price}</span>
+            </div>
+            <p class="mt-2 text-sm text-gray-500 dark:text-slate-400 leading-relaxed">{t.summary}</p>
+            <p
+              class="mt-3 hidden rounded-lg bg-sky-50 dark:bg-sky-950/30 border border-sky-100 dark:border-sky-900/50 px-3 py-2 text-xs leading-relaxed text-sky-900 dark:text-sky-200"
+              data-why
+            />
+            <dl class="mt-4 space-y-2 text-sm">
+              <div>
+                <dt class="text-[10px] font-semibold uppercase tracking-wider text-gray-400 dark:text-slate-500">
+                  {retailT.inBoxLabel}
+                </dt>
+                <dd class="text-gray-700 dark:text-slate-300">{t.included}</dd>
+              </div>
+              <div>
+                <dt class="text-[10px] font-semibold uppercase tracking-wider text-gray-400 dark:text-slate-500">
+                  {retailT.sizeLabel}
+                </dt>
+                <dd class="text-gray-700 dark:text-slate-300">{t.size}</dd>
+              </div>
+              <div>
+                <dt class="text-[10px] font-semibold uppercase tracking-wider text-gray-400 dark:text-slate-500">
+                  {retailT.skuLabel}
+                </dt>
+                <dd class="font-mono text-xs text-gray-500 dark:text-slate-400">{s.sku}</dd>
+              </div>
+              <div>
+                <dt class="text-[10px] font-semibold uppercase tracking-wider text-gray-400 dark:text-slate-500">
+                  {retailT.importantLabel}
+                </dt>
+                <dd class="text-xs text-gray-600 dark:text-slate-400 leading-relaxed">{t.important}</dd>
+              </div>
+            </dl>
+            <div class="mt-5 flex items-center gap-3">
+              <a
+                href={L(s.href)}
+                class="inline-flex items-center justify-center gap-2 flex-1 px-4 py-2.5 bg-primary text-white text-sm font-semibold rounded-lg hover:bg-primary/90 transition-colors"
+              >
+                {retailT.viewCta}
+                <Icon name="tabler:arrow-right" class="w-4 h-4" />
+              </a>
+              <span class="text-xs font-medium text-green-600 whitespace-nowrap">{retailT.available}</span>
+            </div>
+          </article>
+        );
+      })}
+    </div>
+
+    <!-- Honest exclusion boundaries for the retail sets -->
+    <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      {caveatStructure.map((caveat) => (
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-gray-100 dark:border-slate-800 p-5">
+          <Icon name={caveat.icon} class="w-6 h-6 text-primary dark:text-blue-400 mb-2" />
+          <h3 class="text-sm font-semibold font-heading dark:text-slate-100">{retailT.caveats?.[caveat.id]?.title}</h3>
+          <p class="mt-1.5 text-xs text-gray-500 dark:text-slate-400 leading-relaxed">
+            {retailT.caveats?.[caveat.id]?.text}
+          </p>
+        </div>
+      ))}
+    </div>
+  </div>
+
+  <!-- Business path: candidate product families for review (docx P0-4) -->
+  <div id="project-planner" class="mb-10 scroll-mt-24">
+    <div class="mb-6 max-w-3xl">
+      <p class="text-sm font-semibold uppercase tracking-wider text-sky-600 dark:text-sky-400 mb-2">{bizT.eyebrow}</p>
+      <h2 class="text-2xl md:text-3xl font-bold font-heading dark:text-slate-100">{bizT.title}</h2>
+      <p class="mt-2 text-sm md:text-base text-gray-500 dark:text-slate-400">{bizT.subtitle}</p>
+    </div>
+
+    <!-- Engine 2 model table note -->
+    <p class="mb-4 text-xs text-gray-400 dark:text-slate-500">
+      {bizT.tableNotePre}
+      <a href={L('/products/specs/')} class="text-primary dark:text-blue-400 underline underline-offset-2">
+        {bizT.tableNoteLink}
+      </a>
+      {bizT.tableNotePost}
+    </p>
+
+    <!-- Result cards -->
+    <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3" data-setup-grid>
+      {setupStructure.map((s) => {
+        const t = setupById(s.id);
+        return (
+          <article
+            class="card-premium flex flex-col bg-white dark:bg-slate-900 rounded-2xl border border-gray-100 dark:border-slate-800 shadow-sm hover:shadow-xl transition-shadow p-6"
+            data-tags={s.tags.join(' ')}
+            data-opts={JSON.stringify(s.opts)}
+            data-models={JSON.stringify(
+              (s.models ?? [])
+                .map((id) => modelById.get(id))
+                .filter((m): m is CatalogModel => Boolean(m))
+                .map((m) => ({ id: m.id, size: m.size, fob: m.fobUsd, fit: m.fit }))
+            )}
+            data-heat={s.heat ? 'candidate' : ''}
+          >
+            <h3 class="text-lg font-semibold font-heading dark:text-slate-100 mb-2">{t.title}</h3>
+            <p class="text-sm text-gray-500 dark:text-slate-400 leading-relaxed">{t.description}</p>
+            <p
+              class="mt-3 hidden rounded-lg bg-sky-50 dark:bg-sky-950/30 border border-sky-100 dark:border-sky-900/50 px-3 py-2 text-xs leading-relaxed text-sky-900 dark:text-sky-200"
+              data-why
+            />
+            <dl class="mt-4 space-y-2 text-sm">
+              <div>
+                <dt class="text-[10px] font-semibold uppercase tracking-wider text-gray-400 dark:text-slate-500">
+                  {bizT.typicalSizeLabel}
+                </dt>
+                <dd class="font-medium text-primary dark:text-blue-400">{t.sizes}</dd>
+              </div>
+              <div>
+                <dt class="text-[10px] font-semibold uppercase tracking-wider text-gray-400 dark:text-slate-500">
+                  {bizT.familyLabel}
+                </dt>
+                <dd class="text-gray-700 dark:text-slate-300">{t.products}</dd>
+              </div>
+            </dl>
+            {s.models && s.models.length > 0 && (
+              <div class="mt-3 overflow-x-auto rounded-xl border border-gray-100 dark:border-slate-800">
+                <table class="w-full text-xs">
+                  <thead>
+                    <tr class="bg-gray-50 dark:bg-slate-800/60 text-left text-[10px] uppercase tracking-wider text-gray-400 dark:text-slate-500">
+                      <th class="px-2.5 py-2 font-semibold">{bizT.tableHeaders?.item}</th>
+                      <th class="px-2.5 py-2 font-semibold">{bizT.tableHeaders?.size}</th>
+                      <th class="px-2.5 py-2 font-semibold">{bizT.tableHeaders?.wall}</th>
+                      <th class="px-2.5 py-2 font-semibold text-right">{bizT.tableHeaders?.fob}</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-gray-100 dark:divide-slate-800">
+                    {s.models.map((id) => {
+                      const m = modelById.get(id);
+                      if (!m) return null;
+                      return (
+                        <tr>
+                          <td class="px-2.5 py-1.5 font-mono font-medium text-gray-700 dark:text-slate-300">{m.id}</td>
+                          <td class="px-2.5 py-1.5 text-gray-600 dark:text-slate-400 whitespace-nowrap">{m.size}</td>
+                          <td class="px-2.5 py-1.5 text-gray-600 dark:text-slate-400 whitespace-nowrap">{m.wall}</td>
+                          <td class="px-2.5 py-1.5 text-right font-medium text-primary dark:text-blue-400 whitespace-nowrap">
+                            ${m.fobUsd.toFixed(2)}
+                          </td>
+                        </tr>
+                      );
+                    })}
+                  </tbody>
+                </table>
+              </div>
+            )}
+            {s.models && s.models.length > 0 && (
+              <p class="mt-1.5 text-[10px] leading-relaxed text-gray-400 dark:text-slate-500">{bizT.fobNote}</p>
+            )}
+            <div class="mt-5 flex items-center gap-3">
+              <a
+                href={L(
+                  `/contact/?project=${encodeURIComponent(`${t.title} — ${t.products}${s.models && s.models.length > 0 ? ` (items: ${s.models.join(', ')})` : ''}`)}`
+                )}
+                class="inline-flex items-center justify-center gap-2 flex-1 px-4 py-2.5 bg-primary text-white text-sm font-semibold rounded-lg hover:bg-primary/90 transition-colors"
+              >
+                {bizT.reviewCta}
+              </a>
+              {s.ideaHref && (
+                <a
+                  href={L(s.ideaHref)}
+                  class="inline-flex items-center justify-center px-4 py-2.5 border border-gray-200 dark:border-slate-700 text-gray-600 dark:text-slate-300 text-sm font-medium rounded-lg hover:bg-gray-50 dark:hover:bg-slate-800 transition-colors"
+                >
+                  {bizT.guideCta}
+                </a>
+              )}
+            </div>
+            <a
+              href={L(s.shopHref)}
+              class="mt-2.5 inline-block text-xs font-medium text-gray-400 dark:text-slate-500 hover:text-primary dark:hover:text-blue-400 transition-colors"
+            >
+              {bizT.viewLine}
+            </a>
+          </article>
+        );
+      })}
+    </div>
+
+    <p class="mt-6 text-center text-sm text-gray-400 dark:text-slate-500" data-finder-hint>
+      {bizT.hintPre}
+      <a href={L('/products/specs/')} class="text-primary dark:text-blue-400 underline underline-offset-2 font-medium">
+        {bizT.hintLink}
+      </a>
+      {bizT.hintPost}
+    </p>
+  </div>
+
+  <!-- How to measure -->
+  <div class="mt-14 grid gap-6 lg:grid-cols-3">
+    {howtoStructure.map((step) => (
+      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-gray-100 dark:border-slate-800 p-6">
+        <Icon name={step.icon} class="w-8 h-8 text-primary dark:text-blue-400 mb-3" />
+        <h3 class="font-semibold font-heading dark:text-slate-100 mb-2">{howtoT[step.id]?.title}</h3>
+        <p class="text-sm text-gray-500 dark:text-slate-400 leading-relaxed">{howtoT[step.id]?.text}</p>
+      </div>
+    ))}
+  </div>
+
+  <p class="mt-6 text-center text-sm text-gray-500 dark:text-slate-400">
+    {c.tipPre}
+    <a
+      href={L('/pool-volume-calculator/')}
+      class="text-primary dark:text-blue-400 underline underline-offset-2 font-medium"
+    >
+      {c.tipLink}
+    </a>
+    {c.tipPost}
+  </p>
+
+  <div class="mt-14 text-center">
+    <a
+      href={L('/products/')}
+      class="inline-flex items-center gap-2 px-8 py-4 bg-primary text-white font-semibold rounded-full hover:bg-primary/90 transition-all"
+    >
+      {c.browseCta}
+      <Icon name="tabler:arrow-right" class="w-5 h-5" />
+    </a>
+  </div>
+
+  <!-- No-JS fallback: reveal the retail sets (JS hides #retail-results until purpose = personal) -->
+  <noscript>
+    <style>
+      #retail-results {
+        display: block !important;
+      }
+    </style>
+  </noscript>
+
+  <script>
+    (function () {
+      interface FitOption {
+        d?: number;
+        l?: number;
+        w?: number;
+      }
+
+      /** Engine 2 model info serialized from the build-time catalog SSOT */
+      interface ModelInfo {
+        id: string;
+        size: string;
+        fob: number;
+        fit: FitOption;
+      }
+
+      /** Client i18n payload rendered by the component from page YAML (#finder-i18n) */
+      interface FinderI18n {
+        strings: {
+          tagText: Record<string, string>;
+          installText: Record<string, string>;
+          whyPrefix: string;
+          or: string;
+          footprintRound: string;
+          footprintRect: string;
+          fitsLine: string;
+          modelLine: string;
+          notices: Record<string, string>;
+          status: Record<string, string>;
+        };
+        links: Record<string, string>;
+      }
+
+      const root = document.getElementById('finder-root');
+      if (!root) return;
+      const grid = root.querySelector<HTMLElement>('[data-setup-grid]');
+      const retailGrid = root.querySelector<HTMLElement>('[data-retail-grid]');
+      const retailSection = document.getElementById('retail-results');
+      const businessSection = document.getElementById('project-planner');
+      const chips = root.querySelectorAll<HTMLElement>('[data-answer]');
+      const reset = root.querySelector<HTMLElement>('[data-finder-reset]');
+      const notices = root.querySelector<HTMLElement>('[data-finder-notices]');
+      const statusPanel = root.querySelector<HTMLElement>('[data-finder-status]');
+      const statusTitle = root.querySelector<HTMLElement>('[data-status-title]');
+      const statusText = root.querySelector<HTMLElement>('[data-status-text]');
+      const statusCta = root.querySelector<HTMLAnchorElement>('[data-status-cta]');
+      const lenEl = root.querySelector<HTMLInputElement>('[data-dim-l]');
+      const widEl = root.querySelector<HTMLInputElement>('[data-dim-w]');
+      const countryEl = root.querySelector<HTMLInputElement>('[data-country]');
+
+      // --- i18n blob (page-YAML strings + localized links) ---
+      let I18N: FinderI18n = {
+        strings: {
+          tagText: {},
+          installText: {},
+          whyPrefix: '',
+          or: '',
+          footprintRound: '',
+          footprintRect: '',
+          fitsLine: '',
+          modelLine: '',
+          notices: {},
+          status: {},
+        },
+        links: {},
+      };
+      try {
+        const blob = document.getElementById('finder-i18n')?.textContent;
+        if (blob) I18N = JSON.parse(blob) as FinderI18n;
+      } catch {
+        /* i18n must never break the finder — engines fall back to empty strings */
+      }
+      const S = I18N.strings;
+      const LINKS = I18N.links;
+
+      function fmt(tpl: string, vars: Record<string, string | number>): string {
+        return tpl.replace(/\{(\w+)\}/g, (m, k: string) => (k in vars ? String(vars[k]) : m));
+      }
+
+      const sel: Record<string, string> = {};
+      const features = new Set<string>();
+
+      // --- Anonymous advisor analytics (GEO KPI: filter → click → no-match) ---
+      // Coarse answer buckets only, no PII — the free-text country field is
+      // never included. Each event is sent at most once per answer-set per
+      // page session; failures never break the finder.
+      const sentEvents = new Set<string>();
+      let trackTimer: ReturnType<typeof setTimeout> | null = null;
+
+      function trackLang(): string {
+        const l = (document.documentElement.lang || 'en').toLowerCase();
+        return /^[a-z]{2}(-[a-z]{2})?$/.test(l) ? l : 'en';
+      }
+
+      function answerSnapshot(): Record<string, string> {
+        const a: Record<string, string> = {};
+        for (const k of ['purpose', 'install', 'use', 'space', 'who']) {
+          if (sel[k]) a[k] = sel[k];
+        }
+        if (features.size > 0) a.features = Array.from(features).sort().join('+');
+        if (dimsState() === 'valid') {
+          const d = readDims();
+          a.dims = `${d.L}x${d.W}`;
+        }
+        return a;
+      }
+
+      function sendTrack(type: string, product: string | null, answers: Record<string, string>): void {
+        try {
+          const body = JSON.stringify({ type, product, lang: trackLang(), answers });
+          if (navigator.sendBeacon) {
+            navigator.sendBeacon('/api/track', new Blob([body], { type: 'application/json' }));
+          } else {
+            void fetch('/api/track', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body,
+              keepalive: true,
+            });
+          }
+        } catch {
+          /* analytics must never break the finder */
+        }
+      }
+
+      function queueTrack(visible: number, hasInput: boolean): void {
+        if (trackTimer !== null) clearTimeout(trackTimer);
+        trackTimer = setTimeout(() => {
+          trackTimer = null;
+          if (!hasInput) return;
+          const answers = answerSnapshot();
+          const type = visible === 0 ? 'no_match' : 'quiz_filter';
+          const key = `${type}|${JSON.stringify(answers)}`;
+          if (sentEvents.has(key)) return;
+          sentEvents.add(key);
+          sendTrack(type, null, answers);
+        }, 900);
+      }
+
+      root.addEventListener('click', (ev: MouseEvent) => {
+        const target = ev.target as HTMLElement | null;
+        const anchor = target && target.closest ? target.closest('a') : null;
+        if (!anchor) return;
+        const href = anchor.getAttribute('href') || '';
+        const productMatch =
+          href.match(/^\/[a-z]{2}\/products\/([a-z0-9-]+)/) || href.match(/^\/products\/([a-z0-9-]+)/);
+        const ideaMatch =
+          href.match(/^\/[a-z]{2}\/pool-ideas\/([a-z0-9-]+)/) || href.match(/^\/pool-ideas\/([a-z0-9-]+)/);
+        if (productMatch) {
+          sendTrack('result_click', productMatch[1], { ...answerSnapshot(), target: 'shop' });
+        } else if (ideaMatch) {
+          sendTrack('result_click', ideaMatch[1], { ...answerSnapshot(), target: 'guide' });
+        } else if (href.indexOf('/contact/?project=') >= 0) {
+          sendTrack('result_click', 'project-review', { ...answerSnapshot(), target: 'review' });
+        } else if (href.split('?')[0].endsWith('/contact/')) {
+          sendTrack('result_click', 'contact-advice', { ...answerSnapshot(), target: 'advice' });
+        }
+      });
+
+      // --- Exact-area input: four states (none / partial / invalid / valid) ---
+      function readRaw(el: HTMLInputElement | null): string {
+        return el ? el.value.trim() : '';
+      }
+
+      function dimsState(): 'none' | 'partial' | 'invalid' | 'valid' {
+        const rl = readRaw(lenEl);
+        const rw = readRaw(widEl);
+        const hasL = rl !== '';
+        const hasW = rw !== '';
+        if (!hasL && !hasW) return 'none';
+        if (hasL !== hasW) return 'partial';
+        const l = parseFloat(rl);
+        const w = parseFloat(rw);
+        if (!isFinite(l) || !isFinite(w) || l <= 0 || w <= 0) return 'invalid';
+        return 'valid';
+      }
+
+      function readDims(): { L: number; W: number } {
+        return {
+          L: parseFloat(lenEl ? lenEl.value : '0'),
+          W: parseFloat(widEl ? widEl.value : '0'),
+        };
+      }
+
+      // --- Fit math: circle = diameter vs both sides; rect = 90° rotation allowed ---
+      function optFits(o: FitOption, L: number, W: number): boolean {
+        if (typeof o.d === 'number') return o.d <= L && o.d <= W;
+        if (typeof o.l === 'number' && typeof o.w === 'number') {
+          return (o.l <= L && o.w <= W) || (o.w <= L && o.l <= W);
+        }
+        return true;
+      }
+
+      function parseOpts(card: HTMLElement): FitOption[] {
+        try {
+          return JSON.parse(card.getAttribute('data-opts') || '[]') as FitOption[];
+        } catch {
+          return [];
+        }
+      }
+
+      function cardFitsDims(card: HTMLElement, L: number, W: number): boolean {
+        return parseOpts(card).some((o) => optFits(o, L, W));
+      }
+
+      function optLabel(o: FitOption): string {
+        if (typeof o.d === 'number') return fmt(S.footprintRound, { d: o.d });
+        if (typeof o.l === 'number' && typeof o.w === 'number') return fmt(S.footprintRect, { l: o.l, w: o.w });
+        return '';
+      }
+
+      function makeBanner(tone: 'amber' | 'sky', text: string, link?: { href: string; label: string }): HTMLElement {
+        const wrap = document.createElement('div');
+        wrap.className =
+          tone === 'amber'
+            ? 'rounded-xl border border-amber-200 dark:border-amber-900/50 bg-amber-50 dark:bg-amber-950/30 px-5 py-4 text-sm leading-relaxed text-amber-900 dark:text-amber-200'
+            : 'rounded-xl border border-sky-200 dark:border-sky-900/50 bg-sky-50 dark:bg-sky-950/30 px-5 py-4 text-sm leading-relaxed text-sky-900 dark:text-sky-200';
+        const p = document.createElement('p');
+        p.textContent = text;
+        wrap.appendChild(p);
+        if (link) {
+          const a = document.createElement('a');
+          a.href = link.href;
+          a.textContent = link.label;
+          a.className = 'mt-1.5 inline-block font-semibold underline underline-offset-2';
+          wrap.appendChild(a);
+        }
+        return wrap;
+      }
+
+      function renderNotices(ds: 'none' | 'partial' | 'invalid' | 'valid'): void {
+        if (!notices) return;
+        notices.replaceChildren();
+        if (ds === 'partial') {
+          notices.appendChild(makeBanner('sky', S.notices['partial'] || ''));
+        }
+        if (ds === 'invalid') {
+          notices.appendChild(makeBanner('amber', S.notices['invalid'] || ''));
+        }
+        if (sel['purpose'] === 'purpose-business') {
+          notices.appendChild(
+            makeBanner('sky', S.notices['business'] || '', {
+              href: LINKS['contact'] || '/contact/',
+              label: S.notices['businessLink'] || '',
+            })
+          );
+        }
+        if (sel['purpose'] === 'purpose-personal') {
+          notices.appendChild(
+            makeBanner('sky', S.notices['personal'] || '', {
+              href: '#project-planner',
+              label: S.notices['personalLink'] || '',
+            })
+          );
+        }
+        if (countryEl && countryEl.value.trim()) {
+          const c = countryEl.value.trim();
+          notices.appendChild(
+            makeBanner('sky', fmt(S.notices['country'] || '', { country: c }), {
+              href: LINKS['contact'] || '/contact/',
+              label: S.notices['countryLink'] || '',
+            })
+          );
+        }
+      }
+
+      function parseModels(card: HTMLElement): ModelInfo[] {
+        try {
+          return JSON.parse(card.getAttribute('data-models') || '[]') as ModelInfo[];
+        } catch {
+          return [];
+        }
+      }
+
+      function renderWhy(card: HTMLElement, show: boolean, dimsValid: boolean, L: number, W: number): void {
+        const why = card.querySelector<HTMLElement>('[data-why]');
+        if (!why) return;
+        const parts: string[] = [];
+        if (show && dimsValid) {
+          // Engine 2: business cards name the exact fitting catalog items with FOB
+          const models = parseModels(card);
+          const fitting = models.filter((m) => optFits(m.fit, L, W));
+          if (fitting.length > 0) {
+            const modelText = fitting
+              .slice(0, 2)
+              .map((m) => fmt(S.modelLine, { id: m.id, size: m.size, fob: Math.round(m.fob) }))
+              .join(` ${S.or} `);
+            parts.push(fmt(S.fitsLine, { models: modelText, L, W }));
+          } else {
+            const fits = parseOpts(card)
+              .filter((o) => optFits(o, L, W))
+              .map(optLabel)
+              .filter(Boolean);
+            if (fits.length > 0) {
+              parts.push(fmt(S.fitsLine, { models: fits.slice(0, 2).join(` ${S.or} `), L, W }));
+            }
+          }
+        }
+        const useT = S.tagText[sel['use'] || ''];
+        if (useT) parts.push(useT);
+        const whoT = S.tagText[sel['who'] || ''];
+        if (whoT) parts.push(whoT);
+        const instT = S.installText[sel['install'] || ''];
+        if (instT) parts.push(instT);
+        if (show && parts.length > 0) {
+          why.textContent = `${S.whyPrefix} ${parts.join(' · ')}`;
+          why.classList.remove('hidden');
+        } else {
+          why.classList.add('hidden');
+        }
+      }
+
+      // --- Result status panel (docx §6: no-fit / unsupported / review / compatibility) ---
+      function setStatus(
+        state: 'none' | 'unsupported' | 'nofit' | 'review' | 'compat',
+        dimsValid: boolean,
+        L: number,
+        W: number,
+        purpose: string
+      ): void {
+        if (!statusPanel) return;
+        if (state === 'none') {
+          statusPanel.classList.add('hidden');
+          return;
+        }
+        let title: string;
+        let text: string;
+        let ctaHref: string;
+        let ctaLabel: string;
+        if (state === 'unsupported') {
+          title = S.status['unsupportedTitle'] || '';
+          text = features.has('massage') ? S.status['unsupportedMassage'] || '' : S.status['unsupportedBubble'] || '';
+          ctaHref = LINKS['contactCompatibility'] || '/contact/?topic=compatibility';
+          ctaLabel = S.status['unsupportedCta'] || '';
+        } else if (state === 'nofit') {
+          title = dimsValid ? S.status['nofitTitleDims'] || '' : S.status['nofitTitleNoDims'] || '';
+          text = dimsValid
+            ? fmt(S.status['nofitTextDims'] || '', {
+                which: purpose === 'purpose-personal' ? S.status['whichRetail'] || '' : S.status['whichSizes'] || '',
+                L,
+                W,
+              })
+            : S.status['nofitTextNoDims'] || '';
+          ctaHref = LINKS['contact'] || '/contact/';
+          ctaLabel = S.status['nofitCta'] || '';
+        } else if (state === 'review') {
+          title = S.status['reviewTitle'] || '';
+          text = S.status['reviewText'] || '';
+          ctaHref = LINKS['reviewGuide'] || '/guides/how-much-does-a-filled-inflatable-pool-weigh/';
+          ctaLabel = S.status['reviewCta'] || '';
+        } else {
+          title = S.status['compatTitle'] || '';
+          text = S.status['compatText'] || '';
+          ctaHref = LINKS['contactCompatibility'] || '/contact/?topic=compatibility';
+          ctaLabel = S.status['compatCta'] || '';
+        }
+        if (statusTitle) statusTitle.textContent = title;
+        if (statusText) statusText.textContent = text;
+        if (statusCta) {
+          statusCta.href = ctaHref;
+          statusCta.textContent = ctaLabel;
+        }
+        statusPanel.classList.remove('hidden');
+      }
+
+      // --- Rule pipeline (docx §9, simplified to the front-end subset) ---
+      function apply(): void {
+        const ds = dimsState();
+        const dimsValid = ds === 'valid';
+        const d = dimsValid ? readDims() : { L: 0, W: 0 };
+        const L = d.L;
+        const W = d.W;
+        const p = sel['purpose'] || '';
+        const unsupported = features.has('bubble') || features.has('massage');
+        const heated = features.has('heated');
+        const raised = sel['install'] === 'install-raised';
+        const useSel = sel['use'] || '';
+        const spaceSel = sel['space'] || '';
+
+        // 1. Retail / business routing (P0-1)
+        if (retailSection) retailSection.style.display = p === 'purpose-personal' ? '' : 'none';
+        if (businessSection) businessSection.style.display = p === 'purpose-personal' ? 'none' : '';
+
+        // 2. Business candidates (P0-1: family review, never a confirmed recommendation)
+        let bizVisible = 0;
+        if (grid) {
+          const cards = Array.from(grid.children) as HTMLElement[];
+          for (const card of cards) {
+            const tags = (card.getAttribute('data-tags') || '').split(' ');
+            let show = true;
+            if (unsupported) {
+              show = false;
+            } else {
+              if (heated && card.getAttribute('data-heat') !== 'candidate') show = false;
+              if (show && useSel && !tags.includes(useSel)) show = false;
+              if (show && dimsValid) {
+                show = cardFitsDims(card, L, W);
+              } else if (show && spaceSel && !tags.includes(spaceSel)) {
+                show = false;
+              }
+            }
+            card.style.display = show ? '' : 'none';
+            renderWhy(card, show, dimsValid, L, W);
+            if (show) bizVisible++;
+          }
+        }
+
+        // 3. Retail candidates (P0-1: only the three retail SKUs; P1: sets
+        //    without published dimensions are never auto-matched)
+        let retailVisible = 0;
+        if (retailGrid) {
+          const cards = Array.from(retailGrid.children) as HTMLElement[];
+          for (const card of cards) {
+            const tags = (card.getAttribute('data-tags') || '').split(' ');
+            let show = true;
+            if (unsupported) {
+              show = false;
+            } else {
+              if (heated && card.getAttribute('data-heat') !== 'candidate') show = false;
+              if (show && useSel && !tags.includes(useSel)) show = false;
+              if (show && dimsValid && card.getAttribute('data-dims-known') === 'true') {
+                show = cardFitsDims(card, L, W);
+              }
+            }
+            card.style.display = show ? '' : 'none';
+            renderWhy(card, show, dimsValid, L, W);
+            if (show) retailVisible++;
+          }
+        }
+
+        const activeVisible = p === 'purpose-personal' ? retailVisible : bizVisible;
+        const hasInput =
+          Object.keys(sel).length > 0 || features.size > 0 || dimsValid || ds === 'invalid' || ds === 'partial';
+
+        // 4. Status panel priority: unsupported > no-fit > install review > heated compat
+        let state: 'none' | 'unsupported' | 'nofit' | 'review' | 'compat' = 'none';
+        if (unsupported) {
+          state = 'unsupported';
+        } else if (activeVisible === 0 && (dimsValid || useSel || spaceSel || heated)) {
+          state = 'nofit';
+        } else if (raised) {
+          state = 'review';
+        } else if (heated) {
+          state = 'compat';
+        }
+        setStatus(state, dimsValid, L, W, p);
+
+        renderNotices(ds);
+        queueTrack(activeVisible, hasInput);
+      }
+
+      function setChip(chip: HTMLElement, on: boolean): void {
+        chip.classList.toggle('bg-primary', on);
+        chip.classList.toggle('text-white', on);
+        chip.classList.toggle('border-primary', on);
+        chip.classList.toggle('dark:bg-blue-500', on);
+        chip.classList.toggle('dark:border-blue-500', on);
+      }
+
+      function syncFeatureChips(): void {
+        if (!root) return;
+        const fGroup = root.querySelector<HTMLElement>('[data-qid="features"]');
+        if (!fGroup) return;
+        fGroup.querySelectorAll<HTMLElement>('[data-answer]').forEach((c) => {
+          setChip(c, features.has(c.getAttribute('data-answer') || ''));
+        });
+      }
+
+      chips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          const groupEl = chip.closest<HTMLElement>('[data-qid]');
+          const qid = groupEl?.getAttribute('data-qid') || '';
+          const id = chip.getAttribute('data-answer') || '';
+          const filter = groupEl?.getAttribute('data-filter') || '';
+          if (filter === 'features') {
+            if (id === 'ambient') {
+              if (features.has('ambient')) {
+                features.clear();
+              } else {
+                features.clear();
+                features.add('ambient');
+              }
+            } else {
+              features.delete('ambient');
+              if (features.has(id)) {
+                features.delete(id);
+              } else {
+                features.add(id);
+              }
+            }
+            syncFeatureChips();
+          } else {
+            const wasOn = sel[qid] === id;
+            if (wasOn) {
+              delete sel[qid];
+              setChip(chip, false);
+            } else {
+              const prev = groupEl?.querySelector<HTMLElement>('[data-answer].bg-primary');
+              if (prev) setChip(prev, false);
+              sel[qid] = id;
+              setChip(chip, true);
+            }
+          }
+          apply();
+        });
+      });
+
+      if (lenEl) lenEl.addEventListener('input', apply);
+      if (widEl) widEl.addEventListener('input', apply);
+      if (countryEl) countryEl.addEventListener('input', apply);
+
+      if (reset) {
+        reset.addEventListener('click', () => {
+          for (const key of Object.keys(sel)) delete sel[key];
+          features.clear();
+          chips.forEach((chip) => setChip(chip, false));
+          if (lenEl) lenEl.value = '';
+          if (widEl) widEl.value = '';
+          if (countryEl) countryEl.value = '';
+          apply();
+        });
+      }
+    })();
+  </script>
+</section>

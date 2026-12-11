@@ -1,0 +1,356 @@
+metadata:
+  title: Trova la tua piscina
+  description: >-
+    Gli acquirenti personali vengono confrontati solo con i tre set al dettaglio di Felizbay dimensioni fisse venduti
+    online; i progetti aziendali esaminano le famiglie di fabbriche candidate dal catalogo, con stati onesti di non
+    idoneità, dati insufficienti e richiesta di revisione.
+header:
+  eyebrow: Trova piscina
+  title: Trova la tua piscina
+  subtitle: >-
+    Un questionario, due percorsi onesti. Gli acquirenti personali vengono confrontati solo con i tre set al dettaglio
+    di dimensioni fisse venduti online; i progetti aziendali esaminano le famiglie di fabbriche candidate dal catalogo
+    Felizbay. Quando non c'è nulla che vada bene, o i dati non sono ancora confermati, lo diciamo invece di forzare una
+    corrispondenza.
+questions:
+  purpose:
+    label: È per uso personale o per un progetto aziendale?
+    answers:
+      purpose-personal: Uso personale/familiare
+      purpose-business: Progetto aziendale o di locazione
+  install:
+    label: Dove verrà installato?
+    answers:
+      install-ground: Piano terra (prato, patio)
+      install-raised: Terrazzo o balcone rialzato
+  use:
+    label: Per cosa lo utilizzerai?
+    answers:
+      use-play: Nuota e gioca
+      use-soak: Rilassati e immergiti
+      use-entertain: Intrattieni gli ospiti
+      use-cold: Tuffo freddo e recupero
+      use-fitness: Fitness in acqua
+      use-pets: Spruzzo di animali domestici
+  features:
+    label: Di quali funzionalità hai bisogno?
+    hint: 'Seleziona tutto ciò che si applica: selezionando "Utilizzo acqua ambiente" si cancellano gli altri.'
+    answers:
+      ambient: Utilizzo dell'acqua ambiente
+      heated: Ammollo riscaldato
+      bubble: Sistema a bolle
+      massage: Massaggio con getto d'acqua
+  space:
+    label: Approssimativamente quanta area libera e livellata hai?
+    hint: Salta questo se inserisci le misure esatte di seguito.
+    answers:
+      space-compact: Compatto (sotto 3 m)
+      space-medium: Medio (3 – 5 m)
+      space-large: Grande (oltre 5 m)
+  who:
+    label: A chi è rivolto principalmente?
+    hint: 'Solo spiegazione: non filtra mai i risultati.'
+    answers:
+      who-family: Bambini e famiglia
+      who-adults: Adulti
+      who-mixed: Ospiti / Misti
+dims:
+  label: Disponibile un'area totalmente libera e pianeggiante
+  note: '(facoltativo: ha la priorità sui bucket)'
+  lengthLabel: Lunghezza disponibile in metri
+  widthLabel: Larghezza disponibile in metri
+  lengthPlaceholder: Lunghezza m
+  widthPlaceholder: Larghezza mt
+  help: >-
+    Inserisci l'intera lunghezza e larghezza disponibili per la piscina, l'accesso e l'attrezzatura richiesta. Non
+    sottrarre tu stesso lo spazio: lo spazio richiesto dipende dal modello selezionato, dalla disposizione
+    dell'apparecchiatura e dai requisiti locali applicabili.
+country:
+  label: Paese di consegna
+  note: (opzionale)
+  placeholder: per esempio. Germania
+reset: Ricominciare
+retail:
+  eyebrow: Set al dettaglio
+  title: Acquista un set al dettaglio
+  subtitle: >-
+    Gli acquisti personali vengono abbinati solo a questi tre set di dimensioni fisse, venduti online come pezzi singoli
+    e spediti direttamente a casa tua. L'adattamento esatto viene controllato rispetto all'area chiara inserita in cui
+    le dimensioni vengono pubblicate: i set senza dimensioni pubblicate rimangono visibili con una nota onesta "dati
+    insufficienti" invece di essere abbinati automaticamente.
+  inBoxLabel: Nella scatola
+  sizeLabel: Misurare
+  skuLabel: SKU
+  importantLabel: Importante
+  viewCta: Visualizza questo set esatto
+  available: Disponibile su ordinazione
+  sets:
+    round-blue:
+      title: Piscina rotonda blu Drop Stitch
+      summary: 'La classica piscina per famiglie: pareti rigide ad alta pressione drop stitch con una vivace finitura blu.'
+      included: 1000W pompa ad aria elettrica, kit di riparazione, custodia
+      size: 'Una dimensione fissa di fabbrica: chiedici le dimensioni esatte prima di ordinare.'
+      important: >-
+        Dati insufficienti: le dimensioni esterne esatte di questo set non sono ancora state pubblicate. Richiedili e
+        verifica la vestibilità rispetto all'area misurata prima di ordinare: non sostituiamo le taglie di fabbrica.
+    round-grey:
+      title: Piscina rotonda grigia Drop Stitch
+      summary: 'Finitura grigia premium per cortili moderni: copertura su misura opzionale venduta separatamente.'
+      included: 1000W pompa ad aria elettrica, kit di riparazione, custodia
+      size: 'Una dimensione fissa di fabbrica: chiedici le dimensioni esatte prima di ordinare.'
+      important: >-
+        Dati insufficienti: le dimensioni esterne esatte di questo set non sono ancora state pubblicate. Richiedili e
+        verifica la vestibilità rispetto all'area misurata prima di ordinare: non sostituiamo le taglie di fabbrica.
+    round-soak:
+      title: Vasca da bagno rotonda con sedili
+      summary: 'Sedili integrati e fondo isolato 5 mm: si abbina a un riscaldatore esterno (venduto separatamente).'
+      included: Scocca della vasca con sedili integrati, fondo coibentato 5 mm
+      size: Ø 2 × 0.8 m (articolo di fabbrica RS2018, 10 cm muro).
+      important: >-
+        Nessun riscaldatore è incluso. La compatibilità del riscaldatore esterno è confermata per ordine: richiedere
+        consigli sulla compatibilità prima di pianificare un'installazione riscaldata.
+  caveats:
+    no-jets:
+      title: Nessun getto massaggiante
+      text: >-
+        Nessuno dei nostri set include getti massaggianti. La nostra vasca da bagno è pensata per l'ammollo in acqua
+        ferma: se i getti sono essenziali, non siamo la soluzione giusta.
+    external-heat:
+      title: Il riscaldamento è esterno
+      text: >-
+        Nessun set include un riscaldatore. La vasca da bagno si collega a un riscaldatore esterno, venduto
+        separatamente e installato da un professionista qualificato.
+    raised:
+      title: Le installazioni sollevate richiedono l'approvazione
+      text: >-
+        Una piscina piena pesa centinaia di chilogrammi. Installare su un balcone o su una terrazza rialzata solo dopo
+        l'approvazione strutturale professionale.
+    delivery:
+      title: Consegna confermata per ordine
+      text: >-
+        I costi di spedizione e la disponibilità per il tuo indirizzo sono confermati prima del pagamento: senza costi a
+        sorpresa al momento del pagamento.
+business:
+  eyebrow: Pianificatore aziendale e di progetto
+  title: Potenziale famiglia di prodotti da sottoporre a revisione
+  subtitle: >-
+    Serie di fabbrica dal catalogo Felizbay (quotato FOB Qingdao, base prezzo 20 pcs per articolo) — per case vacanze,
+    glamping, hotel, rivenditori ed eventi. Queste sono famiglie di prodotti candidati, non raccomandazioni confermate:
+    rispondi alle domande per restringere l'elenco, quindi richiedi una revisione del progetto: confermiamo modello,
+    attrezzatura e idoneità per progetto.
+  tableNotePre: >-
+    Ogni famiglia elenca i suoi esatti articoli di fabbrica con dimensioni, parete e prezzo di riferimento FOB (FOB
+    Qingdao, USD per unità, base prezzo 20 pcs per articolo). Il peso imballato è indicato sul
+  tableNoteLink: listino prezzi all'ingrosso
+  tableNotePost: dove pubblicato.
+  typicalSizeLabel: Dimensione tipica
+  familyLabel: Famiglia di prodotti
+  tableHeaders:
+    item: Articolo
+    size: Taglia (m)
+    wall: Parete
+    fob: FOB*
+  fobNote: >-
+    *FOB Qingdao, USD per unità — prezzo base 20 pcs per articolo. Il prezzo finale e MOQ sono confermati con la
+    revisione del progetto.
+  reviewCta: Richiedi una revisione del progetto
+  guideCta: Guida
+  viewLine: Visualizza la linea di prodotti →
+  hintPre: >-
+    Suggerimento: le misurazioni esatte danno la corrispondenza più precisa e lo spazio richiesto dipende dal modello
+    selezionato, dalla disposizione dell'apparecchiatura e dai requisiti locali applicabili. Oppure sfoglia le
+    dimensioni complete della fabbrica e la matrice dei prezzi su
+  hintLink: listino prezzi all'ingrosso
+  hintPost: .
+  setups:
+    family-splash:
+      title: Piscina per famiglie
+      description: >-
+        Spazio di gioco profondo fino alle ginocchia per i bambini con pareti rigide drop-stitch. Si riempie
+        velocemente, si riscalda facilmente.
+      sizes: Ø 3 – 4 m rotondo, 1 – 1.2 m muro
+      products: Piscina rotonda classica (S3012 / S4012)
+    compact-plunge:
+      title: Piscina ad immersione compatta
+      description: >-
+        La vera piscina più piccola che produciamo: si adatta a un cortile laterale o a un piccolo angolo del patio, pur
+        essendo rigida e sufficientemente profonda per rinfrescarsi.
+      sizes: Ø 2 × 0.5 m giro
+      products: Piscina rotonda classica (S2005)
+    backyard-swim:
+      title: Piscina nel cortile
+      description: >-
+        Profondità di nuoto reale con pareti rigide drop-stitch. La piscina per famiglie di tutti i giorni che si
+        riempie in autunno.
+      sizes: Ø 5 – 6 m rotondo o 4 × 3 m rettangolare
+      products: Piscina rotonda (S5012 / S6012) e rettangolare (SR341220)
+    patio-soak:
+      title: Vasca da bagno nel patio
+      description: >-
+        Sedili integrati, fondo termico isolato 5 mm e ingombro adatto al cortile più piccolo. Si abbina a un
+        riscaldatore esterno (venduto separatamente).
+      sizes: 1.5 × 1.5 m quadrato o Ø 1.8 m rotondo
+      products: Vasca SPA quadrata (SS151508) / Vasca SPA rotonda (RS1808)
+    garden-soak:
+      title: Vasca da giardino
+      description: 'Una spa completa per la casa: isolata, con seduta e dimensionata per un normale angolo di giardino.'
+      sizes: Ø 2 – 2.3 m rotondo o 3 × 2 m rettangolare
+      products: Vasca SPA rotonda (RS2018 / RS2308) e vasca SPA quadrata (SS302010)
+    gathering:
+      title: Piscina di raccolta
+      description: >-
+        Il pezzo forte per feste e riunioni: dimensioni da zona nuoto con cuciture rinforzate e valvola limitatrice di
+        pressione.
+      sizes: Ø 6 – 10 m rotondo o 6 × 5 m rettangolare
+      products: Piscina rotonda grande (S6012 / S7012 / S10012) e rettangolare (SR561250)
+    guest-amenity:
+      title: Piscina per gli ospiti
+      description: >-
+        Un servizio a basso impegno per le case vacanze: si gonfia in pochi minuti con una pompa elettrica 1000W,
+        scarica a fine stagione, nessuna costruzione.
+      sizes: Ø 4 – 5 m rotondo tipico
+      products: Girone (S4012 / S5012)
+    cabin-soak:
+      title: Vasca da bagno in cabina
+      description: >-
+        Il momento glamping caratteristico: una vasca da bagno in legno per ponti di cabine e siti di ospitalità
+        boutique.
+      sizes: Ø 1,8 – 2.3 m rotondo
+      products: Vasca rotonda SPA (RS1808 / RS2018 / RS2308)
+    cold-plunge:
+      title: Vasca per immersione fredda
+      description: >-
+        Una vasca rigida e isolata per l'immersione in acqua fredda: sedili integrati e base isolata. Conferma la
+        temperatura dell'acqua target e la compatibilità dell'attrezzatura prima di ordinare.
+      sizes: Ø 1,8 – 2.3 m rotondo o 2 × 2 m quadrato
+      products: Vasca SPA rotonda (RS1808 / RS2018 / RS2308) e vasca SPA quadrata (SS202008)
+    couples-courtyard:
+      title: Immersione nel cortile di coppia
+      description: 'Un rifugio per due persone di design per cortili e cortili: volume d''acqua ridotto e ingombro compatto.'
+      sizes: 2.1 × 1.6 m rettangolare o Ø 1,8 – 2 m rotondo
+      products: Vasca SPA quadrata (SS211608) / Vasca SPA rotonda (RS1808 / RS2018)
+    water-fitness:
+      title: Piscina per l'acquafitness
+      description: >-
+        Acqua ampia, stabile e profonda fino alla cintola per l'aerobica in acqua, lo stretching e il gioco attivo in
+        famiglia, senza l'ingombro della piscina.
+      sizes: Ø 4 – 5 m rotondo o 3 × 2 m rettangolare
+      products: Piscina rotonda (S4012 / S5012) e vasca quadrata SPA (SS302010)
+    pet-splash:
+      title: Piscina per animali domestici
+      description: >-
+        Pareti rigide drop-stitch costruite con lo stesso tessuto delle nostre piscine per famiglie: un raffreddamento
+        estivo supervisionato per i cani.
+      sizes: Ø 2 – 3 m giro
+      products: Piscina rotonda classica (S2005 / S3010)
+    event-rental:
+      title: Piscina per eventi e noleggio
+      description: >-
+        Una caratteristica acquatica pronta per la flotta per festival, attivazioni di marchi e noleggi: implementazione
+        rapida, attacco rapido, confezione piatta.
+      sizes: Ø 4 – 6 m rotondo tipico
+      products: Piscina rotonda grande (S4012 – S6012)
+    hospitality-plunge:
+      title: Il tuffo dell'ospitalità
+      description: >-
+        Una suite-terrazza o un cortile per boutique hotel e tenute: installazione non invasiva; le apparecchiature di
+        filtrazione e riscaldamento sono quotate e confermate per progetto.
+      sizes: da 1.8 × 1.8 m a 3 × 2 m
+      products: Vasca quadrata SPA (SS181808 / SS302010)
+howto:
+  measure:
+    title: Misurare l'area libera totale
+    text: >-
+      Contrassegnare l'intera area libera e livellata con spago o nastro adesivo: piscina, accesso e spazio per le
+      attrezzature. Non sottrarre tu stesso lo spazio libero: lo spazio richiesto dipende dal modello selezionato, dalla
+      disposizione dell'apparecchiatura e dai requisiti locali applicabili. La superficie deve portare l'acqua: circa 1
+      t per m³.
+  water:
+    title: Piano per acqua ed elettricità
+    text: >-
+      Controlla il tempo di riempimento da un rubinetto da giardino, pianifica un percorso di drenaggio sicuro per la
+      valvola di scarico e mantieni il collegamento della pompa elettrica lontano dal bordo dell'acqua.
+  safety:
+    title: Piano per la sicurezza
+    text: >-
+      Supervisione attiva da parte di un adulto ogni volta che la piscina è in uso, svuotala o coprila tra una sessione
+      e l'altra e controlla le regole locali sulle barriere: di solito si applicano anche alle piscine gonfiabili.
+tipPre: Hai bisogno prima dei numeri esatti? IL
+tipLink: Calcolatore del volume della piscina
+tipPost: calcola i litri, il peso dell'acqua e il tempo di riempimento del tubo per qualsiasi dimensione.
+browseCta: Sfoglia tutti i Felizbay pool
+js:
+  tagText:
+    use-play: nuotare e giocare
+    use-soak: rilassati e immergiti
+    use-entertain: intrattenere gli ospiti
+    use-cold: utilizzo con immersione a freddo e recupero
+    use-fitness: fitness in acqua
+    use-pets: uso di schizzi per animali domestici
+    who-family: per bambini e famiglia
+    who-adults: per adulti
+    who-mixed: per ospiti misti
+  installText:
+    install-ground: installazione a livello del suolo
+    install-raised: 'installazione sollevata: è richiesta l''approvazione del tecnico'
+  whyPrefix: 'Perché si adatta:'
+  or: O
+  footprintRound: Ø {d} m di ingombro
+  footprintRect: '{l} × {w} m di ingombro'
+  fitsLine: '{models} si adatta alla tua area libera di {L} × {W} m'
+  modelLine: '{id} — {size} milioni, FOB ${fob}/pz @ 20 pcs'
+  notices:
+    partial: >-
+      Inserisci sia la lunghezza che la larghezza per verificare la misura esatta: fino ad allora si applicano i secchi
+      per aree ruvide.
+    invalid: >-
+      Inserisci numeri positivi validi: 0, i valori negativi o non numerici non possono essere controllati, quindi non
+      viene fornita alcuna raccomandazione di adattamento esatto.
+    business: >-
+      Progetto aziendale: le famiglie seguenti sono candidate alla revisione: confermiamo modello, attrezzatura e
+      idoneità per progetto. Invia il tuo Paese, sito, utilizzo pianificato e sequenza temporale.
+    businessLink: Avvia una revisione del progetto →
+    personal: >-
+      Percorso personale: mostrare i set venduti online come pezzi singoli. Se hai bisogno di una dimensione che i set
+      al dettaglio non coprono (la gamma di fabbrica spazia da Ø 2 a 10 m giri e fino a 6 × 5 m rettangoli), cambia la
+      prima risposta per recensire le famiglie di fabbrica: quelle sono quotate FOB per 20 pcs, quindi sono adatte a
+      progetti e acquisti di gruppo piuttosto che all'acquisto di un singolo pezzo.
+    personalLink: Guarda la gamma completa di fabbrica →
+    country: >-
+      Prima di ordinare, conferma la consegna a {country}. La disponibilità della consegna e i costi di spedizione sono
+      confermati per ordine: inviaci il tuo indirizzo di consegna e lo confermeremo prima di impegnarti.
+    countryLink: Conferma la consegna →
+  status:
+    unsupportedTitle: Funzionalità non supportata
+    unsupportedMassage: >-
+      Non possiamo confermare una configurazione standard del getto massaggiante per le vostre esigenze. Nessuno dei
+      nostri set include getti massaggianti: se i getti sono essenziali, non siamo la soluzione giusta.
+    unsupportedBubble: >-
+      Nessuno dei nostri set include un sistema di bolle come caratteristica standard verificata. Se è essenziale un
+      sistema a bolle, richiedere consigli sulla compatibilità prima di ordinare.
+    unsupportedCta: Richiedi consulenza sulla compatibilità
+    nofitTitleDims: Non adatto a questo spazio
+    nofitTitleNoDims: Nessuna corrispondenza confermata per le tue risposte
+    nofitTextDims: >-
+      Nessuno dei {which} si adatta a {L} × {W} m. Le nostre impronte più piccole iniziano intorno al giorno 1.5 × 1.5
+      m. Rivedi le tue misure o chiedici informazioni sulle dimensioni OEM personalizzate: non ridurre lo spazio di
+      installazione richiesto per forzare l'adattamento.
+    whichRetail: set di vendita al dettaglio
+    whichSizes: dimensioni consigliate
+    nofitTextNoDims: >-
+      Nessun modello standard corrisponde alle tue risposte. Lo spazio, la sicurezza e le funzionalità richieste non
+      sono allentate per forzare un adattamento: rivedi una risposta o chiedi consigli sul prodotto.
+    nofitCta: Chiedi consigli sul prodotto
+    reviewTitle: È richiesta la revisione dell'installazione
+    reviewText: >-
+      Una piscina piena pesa circa 1 t per m³ di acqua: una terrazza o un balcone rialzato devono essere valutati da un
+      professionista strutturista prima di ordinare qualsiasi cosa. I candidati indicati sono solo a scopo di revisione:
+      l'idoneità dell'installazione non è confermata e il drenaggio deve essere pianificato prima.
+    reviewCta: Vedi i calcoli del peso pieno per dimensione →
+    compatTitle: È richiesta una revisione della compatibilità
+    compatText: >-
+      L'immersione riscaldata richiede un riscaldatore esterno (venduto separatamente): non è stata ancora verificata
+      alcuna configurazione del riscaldatore a livello di modello. I candidati per vasca da bagno mostrati si accoppiano
+      con riscaldatori esterni, ma la compatibilità viene confermata per ordine, non automaticamente.
+    compatCta: Richiedi consulenza sulla compatibilità
+

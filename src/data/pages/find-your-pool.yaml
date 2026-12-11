@@ -1,0 +1,257 @@
+metadata:
+  title: Find Your Pool
+  description: Personal buyers are matched only against the three fixed-size Felizbay retail sets sold online; business projects review candidate factory families from the catalog — with honest no-fit, insufficient-data and review-required states.
+header:
+  eyebrow: Pool Finder
+  title: Find Your Pool
+  subtitle: One questionnaire, two honest paths. Personal buyers are matched only against the three fixed-size retail sets sold online; business projects review candidate factory families from the Felizbay catalog. When nothing fits — or the data is not confirmed yet — we say so instead of forcing a match.
+questions:
+  purpose:
+    label: Is this for personal use or a business project?
+    answers:
+      purpose-personal: Personal / family use
+      purpose-business: Business or rental project
+  install:
+    label: Where will it be installed?
+    answers:
+      install-ground: Ground level (lawn, patio)
+      install-raised: Raised deck or balcony
+  use:
+    label: What will you use it for?
+    answers:
+      use-play: Swim & Play
+      use-soak: Relax & Soak
+      use-entertain: Entertain Guests
+      use-cold: Cold Plunge & Recovery
+      use-fitness: Water Fitness
+      use-pets: Pet Splash
+  features:
+    label: Which features do you require?
+    hint: Select all that apply — picking “Ambient-water use” clears the others.
+    answers:
+      ambient: Ambient-water use
+      heated: Heated soaking
+      bubble: Bubble system
+      massage: Water-jet massage
+  space:
+    label: Roughly how much total clear, level area do you have?
+    hint: Skip this if you enter exact measurements below.
+    answers:
+      space-compact: Compact (under 3 m)
+      space-medium: Medium (3 – 5 m)
+      space-large: Large (over 5 m)
+  who:
+    label: Who is it mainly for?
+    hint: Explanation only — this never filters the results.
+    answers:
+      who-family: Kids & Family
+      who-adults: Adults
+      who-mixed: Guests / Mixed
+dims:
+  label: Total clear, level area available
+  note: (optional — takes priority over the buckets)
+  lengthLabel: Available length in meters
+  widthLabel: Available width in meters
+  lengthPlaceholder: Length m
+  widthPlaceholder: Width m
+  help: Enter the full length and width available for the pool, access and required equipment. Do not subtract clearance yourself — required clearance depends on the selected model, equipment layout and applicable local requirements.
+country:
+  label: Delivery country
+  note: (optional)
+  placeholder: e.g. Germany
+reset: Start over
+retail:
+  eyebrow: Retail Sets
+  title: Shop a Retail Set
+  subtitle: Personal purchases are matched only against these three fixed-size sets, sold online as single pieces and shipped directly to your door. Exact fit is checked against your entered clear area where the dimensions are published — sets without published dimensions stay visible with an honest “insufficient data” note instead of being auto-matched.
+  inBoxLabel: In the box
+  sizeLabel: Size
+  skuLabel: SKU
+  importantLabel: Important
+  viewCta: View This Exact Set
+  available: Available to order
+  sets:
+    round-blue:
+      title: Round Blue Drop Stitch Pool
+      summary: The classic family swim pool — rigid high-pressure drop stitch walls in a bold blue finish.
+      included: 1000W electric air pump, repair kit, storage bag
+      size: One fixed factory size — ask us for the exact dimensions before you order.
+      important: 'Insufficient data: the exact external dimensions of this set are not yet published. Request them and check the fit against your measured area before ordering — we do not substitute factory sizes.'
+    round-grey:
+      title: Round Grey Drop Stitch Pool
+      summary: Premium grey finish for modern backyards — optional fitted cover sold separately.
+      included: 1000W electric air pump, repair kit, storage bag
+      size: One fixed factory size — ask us for the exact dimensions before you order.
+      important: 'Insufficient data: the exact external dimensions of this set are not yet published. Request them and check the fit against your measured area before ordering — we do not substitute factory sizes.'
+    round-soak:
+      title: Round Soaking Tub with Seats
+      summary: Built-in seats and a 5 mm insulated bottom — pairs with an external heater (sold separately).
+      included: Tub shell with built-in seats, 5 mm insulated bottom
+      size: Ø 2 × 0.8 m (factory item RS2018, 10 cm wall).
+      important: No heater is included. External heater compatibility is confirmed per order — request compatibility advice before planning a heated setup.
+  caveats:
+    no-jets:
+      title: No massage jets
+      text: None of our sets include massage jets. Our soaking tub is for still-water soaking — if jets are essential, we are not the right fit.
+    external-heat:
+      title: Heating is external
+      text: No set includes a heater. The soaking tub connects to an external heater, sold separately and installed by a qualified professional.
+    raised:
+      title: Raised installs need sign-off
+      text: A filled pool weighs hundreds of kilograms. Only install on a balcony or raised deck after professional structural sign-off.
+    delivery:
+      title: Delivery confirmed per order
+      text: Shipping cost and availability for your address are confirmed before you pay — no surprise charges at checkout.
+business:
+  eyebrow: Business & Project Planner
+  title: Potential Product Family for Review
+  subtitle: 'Factory series from the Felizbay catalog (quoted FOB Qingdao, price basis 20 pcs per item) — for vacation rentals, glamping sites, hotels, resellers, and events. These are candidate product families, not confirmed recommendations: answer the questions to narrow the list, then request a project review — we confirm model, equipment and suitability per project.'
+  tableNotePre: Each family lists its exact factory items with size, wall and FOB reference price (FOB Qingdao, USD per unit, price basis 20 pcs per item). Packed weight is shown on the
+  tableNoteLink: wholesale price list
+  tableNotePost: where published.
+  typicalSizeLabel: Typical size
+  familyLabel: Product family
+  tableHeaders:
+    item: Item
+    size: Size (m)
+    wall: Wall
+    fob: FOB*
+  fobNote: '*FOB Qingdao, USD per unit — price basis 20 pcs per item. Final pricing and MOQ are confirmed with your project review.'
+  reviewCta: Request a Project Review
+  guideCta: Guide
+  viewLine: View the product line →
+  hintPre: 'Tip: exact measurements give the tightest match, and required clearance depends on the selected model, equipment layout and applicable local requirements. Or browse the full factory size and price matrix on the'
+  hintLink: wholesale price list
+  hintPost: .
+  setups:
+    family-splash:
+      title: Family Splash Pool
+      description: Knee-to-waist-deep play space for kids with rigid drop-stitch walls. Fills fast, heats easily.
+      sizes: Ø 3 – 4 m round, 1 – 1.2 m wall
+      products: Classic Round Pool (S3012 / S4012)
+    compact-plunge:
+      title: Compact Plunge Pool
+      description: The smallest true pool we make — fits a side yard or small patio corner, still rigid and deep enough to cool off in.
+      sizes: Ø 2 × 0.5 m round
+      products: Classic Round Pool (S2005)
+    backyard-swim:
+      title: Backyard Swim Pool
+      description: Real swimming depth with rigid drop-stitch walls. The everyday family pool that packs away in autumn.
+      sizes: Ø 5 – 6 m round or 4 × 3 m rectangular
+      products: Round Pool (S5012 / S6012) & Rectangular (SR341220)
+    patio-soak:
+      title: Patio Soaking Tub
+      description: Built-in seats, a 5 mm insulated thermal bottom, and a footprint that fits the smallest courtyard. Pairs with an external heater (sold separately).
+      sizes: 1.5 × 1.5 m square or Ø 1.8 m round
+      products: Square SPA Tub (SS151508) / Round SPA Tub (RS1808)
+    garden-soak:
+      title: Garden Soaking Tub
+      description: A full soaking spa for the household — insulated, seated, and sized for a normal garden corner.
+      sizes: Ø 2 – 2.3 m round or 3 × 2 m rectangular
+      products: Round SPA Tub (RS2018 / RS2308) & Square SPA Tub (SS302010)
+    gathering:
+      title: Gathering Pool
+      description: The centerpiece for parties and reunions — swim-area sizes with reinforced seams and a pressure-relief valve.
+      sizes: Ø 6 – 10 m round or 6 × 5 m rectangular
+      products: Large Round Pool (S6012 / S7012 / S10012) & Rectangular (SR561250)
+    guest-amenity:
+      title: Guest Amenity Pool
+      description: A low-commitment amenity for vacation rentals — inflates in minutes with a 1000W electric pump, drains at season end, no construction.
+      sizes: Ø 4 – 5 m round typical
+      products: Round Pool (S4012 / S5012)
+    cabin-soak:
+      title: Cabin Soaking Tub
+      description: 'The signature glamping moment: a woodside soaking tub for cabin decks and boutique hospitality sites.'
+      sizes: Ø 1.8 – 2.3 m round
+      products: Round SPA Tub (RS1808 / RS2018 / RS2308)
+    cold-plunge:
+      title: Cold Plunge Tub
+      description: A rigid, insulated tub for cold-water immersion — built-in seats and an insulated base. Confirm your target water temperature and equipment compatibility before ordering.
+      sizes: Ø 1.8 – 2.3 m round or 2 × 2 m square
+      products: Round SPA Tub (RS1808 / RS2018 / RS2308) & Square SPA Tub (SS202008)
+    couples-courtyard:
+      title: Couple's Courtyard Soak
+      description: A design-led two-person retreat for patios and courtyards — low water volume and a compact footprint.
+      sizes: 2.1 × 1.6 m rectangular or Ø 1.8 – 2 m round
+      products: Square SPA Tub (SS211608) / Round SPA Tub (RS1808 / RS2018)
+    water-fitness:
+      title: Water Fitness Pool
+      description: Wide, stable, waist-deep water for water aerobics, stretching, and active family play — no lap-pool footprint.
+      sizes: Ø 4 – 5 m round or 3 × 2 m rectangular
+      products: Round Pool (S4012 / S5012) & Square SPA Tub (SS302010)
+    pet-splash:
+      title: Pet Splash Pool
+      description: Rigid drop-stitch walls built from the same fabric as our family pools — a supervised summer cool-down for dogs.
+      sizes: Ø 2 – 3 m round
+      products: Classic Round Pool (S2005 / S3010)
+    event-rental:
+      title: Event & Rental Pool
+      description: A fleet-ready water feature for festivals, brand activations, and rentals — fast deploy, fast strike, packs flat.
+      sizes: Ø 4 – 6 m round typical
+      products: Large Round Pool (S4012 – S6012)
+    hospitality-plunge:
+      title: Hospitality Plunge
+      description: A suite-terrace or courtyard soak for boutique hotels and estates — non-invasive install; filtration and heating equipment are quoted and confirmed per project.
+      sizes: 1.8 × 1.8 m to 3 × 2 m
+      products: Square SPA Tub (SS181808 / SS302010)
+howto:
+  measure:
+    title: Measure the total clear area
+    text: 'Mark the full clear, level area with string or tape — pool plus access and equipment space. Do not subtract clearance yourself: required clearance depends on the selected model, equipment layout and applicable local requirements. The surface must carry the water: roughly 1 t per m³.'
+  water:
+    title: Plan for water & power
+    text: Check your fill time from a garden tap, plan a safe drainage route for the drain valve, and keep the electric pump connection away from the water edge.
+  safety:
+    title: Plan for safety
+    text: Active adult supervision whenever the pool is in use, empty or cover it between sessions, and check your local barrier rules — they usually apply to inflatable pools too.
+tipPre: Need exact numbers first? The
+tipLink: Pool Volume Calculator
+tipPost: works out liters, water weight, and hose fill time for any size.
+browseCta: Browse All Felizbay Pools
+js:
+  tagText:
+    use-play: swim & play use
+    use-soak: relax & soak use
+    use-entertain: entertaining guests
+    use-cold: cold-plunge & recovery use
+    use-fitness: water fitness
+    use-pets: pet splash use
+    who-family: for kids & family
+    who-adults: for adults
+    who-mixed: for mixed guests
+  installText:
+    install-ground: ground-level install
+    install-raised: raised install — engineer sign-off required
+  whyPrefix: 'Why it fits:'
+  or: or
+  footprintRound: Ø {d} m footprint
+  footprintRect: '{l} × {w} m footprint'
+  fitsLine: '{models} fits your {L} × {W} m clear area'
+  modelLine: '{id} — {size} m, FOB ${fob}/pc @ 20 pcs'
+  notices:
+    partial: Enter both length and width to check the exact fit — until then the rough area buckets apply.
+    invalid: Enter valid positive numbers — 0, negative or non-numeric values cannot be checked, so no exact-fit recommendation is made.
+    business: 'Business project: the families below are candidates for review — we confirm model, equipment and suitability per project. Send your country, site, planned usage and timeline.'
+    businessLink: Start a project review →
+    personal: 'Personal path: showing the retail sets sold online as single pieces. If you need a size the retail sets do not cover (the factory range spans Ø 2–10 m rounds and up to 6 × 5 m rectangles), switch the first answer to review factory families — those are quoted FOB per 20 pcs, so they suit projects and group buying rather than single-piece purchase.'
+    personalLink: See the full factory range →
+    country: Before ordering, confirm delivery to {country}. Delivery availability and shipping cost are confirmed per order — send us your delivery address and we will confirm before you commit.
+    countryLink: Confirm delivery →
+  status:
+    unsupportedTitle: Unsupported feature
+    unsupportedMassage: We cannot confirm a standard massage-jet configuration for your requirements. None of our sets include massage jets — if jets are essential, we are not the right fit.
+    unsupportedBubble: None of our sets include a bubble system as a standard, verified feature. If a bubble system is essential, request compatibility advice before ordering.
+    unsupportedCta: Request Compatibility Advice
+    nofitTitleDims: No fit for this space
+    nofitTitleNoDims: No confirmed match for your answers
+    nofitTextDims: None of the {which} fit {L} × {W} m. Our smallest footprints start around 1.5 × 1.5 m. Revise your measurements or ask us about custom OEM sizes — do not reduce required installation clearance to force a fit.
+    whichRetail: retail sets
+    whichSizes: recommended sizes
+    nofitTextNoDims: No standard model matches your answers. Space, safety and required features are not relaxed to force a fit — revise an answer or ask for product advice.
+    nofitCta: Ask for Product Advice
+    reviewTitle: Installation review required
+    reviewText: 'A filled pool weighs roughly 1 t per m³ of water — a raised deck or balcony must be rated by a structural professional before anything is ordered. The candidates shown are for review only: installation suitability is not confirmed, and drainage must be planned first.'
+    reviewCta: See filled-weight math by size →
+    compatTitle: Compatibility review required
+    compatText: Heated soaking needs an external heater (sold separately) — no model-level heater configuration has been verified yet. The soak-tub candidates shown pair with external heaters, but compatibility is confirmed per order, not automatically.
+    compatCta: Request Compatibility Advice

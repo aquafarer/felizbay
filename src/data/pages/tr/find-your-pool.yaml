@@ -1,0 +1,341 @@
+metadata:
+  title: Havuzunuzu Bulun
+  description: >-
+    Kişisel alıcılar yalnızca çevrimiçi olarak satılan üç sabit boyutlu Felizbay perakende setle eşleştirilir; iş
+    projeleri, katalogdaki aday fabrika ailelerini dürüstçe uygun olmayan, yetersiz veri ve inceleme gerektiren
+    durumlarla inceliyor.
+header:
+  eyebrow: Havuz Bulucu
+  title: Havuzunuzu Bulun
+  subtitle: >-
+    Bir anket, iki dürüst yol. Kişisel alıcılar yalnızca çevrimiçi olarak satılan üç sabit boyutlu perakende setle
+    eşleştirilir; iş projeleri, Felizbay kataloğundaki aday fabrika ailelerini inceler. Hiçbir şey uymadığında veya
+    veriler henüz onaylanmadığında, eşleşmeyi zorlamak yerine bunu söylüyoruz.
+questions:
+  purpose:
+    label: Bu kişisel kullanım için mi yoksa bir iş projesi için mi?
+    answers:
+      purpose-personal: Kişisel / aile kullanımı
+      purpose-business: İş veya kiralık proje
+  install:
+    label: Nereye kurulacak?
+    answers:
+      install-ground: Zemin seviyesi (çim, veranda)
+      install-raised: Yükseltilmiş güverte veya balkon
+  use:
+    label: Ne için kullanacaksın?
+    answers:
+      use-play: Yüzmek ve Oynamak
+      use-soak: Rahatlayın ve Islatın
+      use-entertain: Misafirleri Eğlendirin
+      use-cold: Soğuk Dalma ve Kurtarma
+      use-fitness: Su Sporları
+      use-pets: Evcil Hayvan Sıçraması
+  features:
+    label: Hangi özelliklere ihtiyacınız var?
+    hint: Geçerli olanların tümünü seçin; “Ortam suyu kullanımı” seçeneğinin seçilmesi diğerlerini temizler.
+    answers:
+      ambient: Ortam suyu kullanımı
+      heated: Isıtmalı ıslatma
+      bubble: Kabarcık sistemi
+      massage: Su jeti masajı
+  space:
+    label: Yaklaşık olarak toplam ne kadar açık, düz alanınız var?
+    hint: Aşağıya tam ölçüleri girerseniz bunu atlayın.
+    answers:
+      space-compact: Kompakt (3 m altında)
+      space-medium: Orta (3 – 5 m)
+      space-large: Büyük (5 m'den fazla)
+  who:
+    label: Esas olarak kimin içindir?
+    hint: Yalnızca açıklama — bu hiçbir zaman sonuçları filtrelemez.
+    answers:
+      who-family: Çocuklar ve Aile
+      who-adults: Yetişkinler
+      who-mixed: Misafirler / Karma
+dims:
+  label: Tamamen açık, düz alan mevcut
+  note: (isteğe bağlı — paketlere göre önceliklidir)
+  lengthLabel: Metre cinsinden mevcut uzunluk
+  widthLabel: Metre cinsinden mevcut genişlik
+  lengthPlaceholder: Uzunluk m
+  widthPlaceholder: Genişlik m
+  help: >-
+    Havuz için mevcut olan tam uzunluk ve genişliği, erişimi ve gerekli ekipmanı girin. Açıklığı kendiniz çıkarmayın;
+    gerekli açıklık seçilen modele, ekipman düzenine ve geçerli yerel gereksinimlere bağlıdır.
+country:
+  label: Teslimat ülkesi
+  note: (isteğe bağlı)
+  placeholder: örneğin Almanya
+reset: Yeniden başla
+retail:
+  eyebrow: Perakende Setleri
+  title: Perakende Set Satın Alın
+  subtitle: >-
+    Kişisel satın alımlar yalnızca bu üç sabit boyutlu setle eşleştirilir, çevrimiçi olarak tek parça halinde satılır ve
+    doğrudan kapınıza gönderilir. Tam uyum, boyutların yayınlandığı, girdiğiniz açık alana göre kontrol edilir;
+    yayınlanmış boyutları olmayan kümeler, otomatik eşleştirme yerine dürüst bir "yetersiz veri" notuyla görünür kalır.
+  inBoxLabel: Kutuda
+  sizeLabel: Boyut
+  skuLabel: SKU
+  importantLabel: Önemli
+  viewCta: Bu Seti Tam Olarak Görüntüle
+  available: Sipariş edilebilir
+  sets:
+    round-blue:
+      title: Yuvarlak Mavi Drop Stitch Havuz
+      summary: Klasik aile yüzme havuzu — koyu mavi kaplamalı sert, yüksek basınçlı drop stitch duvarlar.
+      included: 1000W elektrikli hava pompası, tamir takımı, saklama çantası
+      size: Sabit bir fabrika boyutu — sipariş vermeden önce tam boyutları bize sorun.
+      important: >-
+        Yetersiz veri: Bu setin tam dış boyutları henüz yayınlanmamıştır. Sipariş vermeden önce bunları talep edin ve
+        ölçtüğünüz alana uygunluğunu kontrol edin; fabrika ölçülerini değiştirmeyiz.
+    round-grey:
+      title: Yuvarlak Gri Drop Stitch Havuz
+      summary: Modern arka bahçeler için birinci sınıf gri kaplama — isteğe bağlı kapak ayrı satılır.
+      included: 1000W elektrikli hava pompası, tamir takımı, saklama çantası
+      size: Sabit bir fabrika boyutu — sipariş vermeden önce tam boyutları bize sorun.
+      important: >-
+        Yetersiz veri: Bu setin tam dış boyutları henüz yayınlanmamıştır. Sipariş vermeden önce bunları talep edin ve
+        ölçtüğünüz alana uygunluğunu kontrol edin; fabrika ölçülerini değiştirmeyiz.
+    round-soak:
+      title: Oturmalı Yuvarlak Derin Küvet
+      summary: Yerleşik koltuklar ve 5 mm yalıtımlı alt kısım — harici bir ısıtıcıyla eşleşir (ayrıca satılır).
+      included: Yerleşik oturma yerlerine sahip küvet kabuğu, 5 mm yalıtımlı alt kısım
+      size: Ø 2 × 0.8 m (fabrika öğesi RS2018, 10 cm duvar).
+      important: >-
+        Isıtıcı dahil değildir. Harici ısıtıcı uyumluluğu sipariş başına onaylanır; ısıtmalı bir kurulum planlamadan
+        önce uyumluluk tavsiyesi isteyin.
+  caveats:
+    no-jets:
+      title: Masaj jetleri yok
+      text: >-
+        Hiçbir setimizde masaj jetleri bulunmamaktadır. Daldırma küvetimiz durgun su ıslatmak içindir; eğer jetler
+        gerekliyse, biz doğru seçim değiliz.
+    external-heat:
+      title: Isıtma haricidir
+      text: >-
+        Hiçbir set ısıtıcı içermez. Daldırma küveti, ayrı olarak satılan ve kalifiye bir profesyonel tarafından monte
+        edilen harici bir ısıtıcıya bağlanır.
+    raised:
+      title: Yükseltilmiş yüklemelerin imzalanması gerekiyor
+      text: >-
+        Dolu bir havuzun ağırlığı yüzlerce kilogramdır. Yalnızca profesyonel yapısal onay alındıktan sonra balkona veya
+        yükseltilmiş döşemeye monte edin.
+    delivery:
+      title: Sipariş başına teslimat onaylandı
+      text: >-
+        Gönderim maliyeti ve adresinize ait stok durumu, ödeme yapmadan önce onaylanır; ödeme sırasında sürpriz ücretler
+        alınmaz.
+business:
+  eyebrow: İş ve Proje Planlayıcısı
+  title: İncelenecek Potansiyel Ürün Ailesi
+  subtitle: >-
+    Felizbay kataloğundan fabrika serisi (alıntılanan FOB Qingdao, ürün başına fiyat esası 20 pcs) - tatil kiralamaları,
+    glamping siteleri, oteller, bayiler ve etkinlikler için. Bunlar aday ürün aileleridir, onaylanmış öneriler değildir:
+    listeyi daraltmak için soruları yanıtlayın, ardından bir proje incelemesi talep edin; model, ekipman ve proje başına
+    uygunluğu onaylıyoruz.
+  tableNotePre: >-
+    Her aile, tam fabrika ürünlerini boyut, duvar ve FOB referans fiyatıyla (FOB Qingdao, birim başına ABD doları, ürün
+    başına fiyat bazında 20 pcs) listeler. Paketlenmiş ağırlık ekranda gösterilir.
+  tableNoteLink: toptan fiyat listesi
+  tableNotePost: nerede yayınlandı.
+  typicalSizeLabel: Tipik boyut
+  familyLabel: Ürün ailesi
+  tableHeaders:
+    item: Öğe
+    size: Boyut (m)
+    wall: Duvar
+    fob: FOB*
+  fobNote: >-
+    *FOB Qingdao, birim başına USD — ürün başına fiyat esası 20 pcs. Nihai fiyatlandırma ve MOQ, proje incelemenizle
+    onaylanır.
+  reviewCta: Proje İncelemesi Talep Edin
+  guideCta: Rehber
+  viewLine: Ürün serisini görüntüleyin →
+  hintPre: >-
+    İpucu: Kesin ölçümler en sıkı eşleşmeyi sağlar ve gerekli açıklık seçilen modele, ekipman düzenine ve geçerli yerel
+    gereksinimlere bağlıdır. Veya tam fabrika boyutuna ve fiyat matrisine göz atın
+  hintLink: toptan fiyat listesi
+  hintPost: .
+  setups:
+    family-splash:
+      title: Aile Sıçrama Havuzu
+      description: Sert drop-stitch duvarlı çocuklar için dizden bele kadar uzanan oyun alanı. Hızlı doldurur, kolayca ısıtır.
+      sizes: Ø 3 – 4 m yuvarlak, 1 – 1.2 m duvar
+      products: Klasik Yuvarlak Bilardo (S3012 / S4012)
+    compact-plunge:
+      title: Kompakt Dalma Havuzu
+      description: >-
+        Yaptığımız en küçük gerçek havuz — bir yan bahçeye veya küçük veranda köşesine sığar, yine de serinlemek için
+        yeterince sağlam ve derindir.
+      sizes: Ø 2 × 0.5 m tur
+      products: Klasik Yuvarlak Bilardo (S2005)
+    backyard-swim:
+      title: Arka Bahçe Yüzme Havuzu
+      description: Sert drop-stitch duvarlarla gerçek yüzme derinliği. Sonbaharda toplanan günlük aile havuzu.
+      sizes: Ø 5 – 6 m yuvarlak veya 4 × 3 m dikdörtgen
+      products: Yuvarlak Havuz (S5012 / S6012) ve Dikdörtgen (SR341220)
+    patio-soak:
+      title: Veranda Derin Küvet
+      description: >-
+        Yerleşik koltuklar, 5 mm yalıtımlı termal taban ve en küçük avluya bile sığacak kadar yer kaplaması. Harici
+        ısıtıcıyla eşleşir (ayrıca satılır).
+      sizes: 1.5 × 1.5 m kare veya Ø 1.8 m yuvarlak
+      products: Kare SPA Küvet (SS151508) / Yuvarlak SPA Küvet (RS1808)
+    garden-soak:
+      title: Bahçe Derin Küvet
+      description: Ev için tam donanımlı bir spa; yalıtımlı, oturmalı ve normal bir bahçe köşesine uygun boyutta.
+      sizes: Ø 2 – 2.3 m yuvarlak veya 3 × 2 m dikdörtgen
+      products: Yuvarlak SPA Küvet (RS2018 / RS2308) ve Kare SPA Küvet (SS302010)
+    gathering:
+      title: Toplama Havuzu
+      description: >-
+        Partilerin ve toplantıların en önemli unsuru, güçlendirilmiş dikişlere ve basınç tahliye valfine sahip yüzme
+        alanı boyutlarıdır.
+      sizes: Ø 6 – 10 m yuvarlak veya 6 × 5 m dikdörtgen
+      products: Büyük Yuvarlak Havuz (S6012 / S7012 / S10012) ve Dikdörtgen (SR561250)
+    guest-amenity:
+      title: Misafir Havuzu
+      description: >-
+        Tatil kiralamaları için düşük taahhütlü bir olanak — 1000W elektrikli pompayla birkaç dakika içinde şişer, sezon
+        sonunda tahliye edilir, inşaat gerektirmez.
+      sizes: Ø 4 – 5 m yuvarlak tipik
+      products: Yuvarlak Havuz (S4012 / S5012)
+    cabin-soak:
+      title: Kabin Derinlikli Küvet
+      description: >-
+        İmza niteliğindeki göz kamaştırıcı an: kabin güverteleri ve butik konaklama alanları için ahşap kenarlı bir
+        derin küvet.
+      sizes: Ø 1,8 – 2.3 m tur
+      products: Yuvarlak SPA Küvet (RS1808 / RS2018 / RS2308)
+    cold-plunge:
+      title: Soğuk Dalma Küveti
+      description: >-
+        Soğuk suya daldırmak için sert, yalıtımlı bir küvet; yerleşik koltuklar ve yalıtımlı bir taban. Sipariş vermeden
+        önce hedef su sıcaklığınızı ve ekipman uyumluluğunu doğrulayın.
+      sizes: Ø 1,8 – 2.3 m yuvarlak veya 2 × 2 m kare
+      products: Yuvarlak SPA Küvet (RS1808 / RS2018 / RS2308) ve Kare SPA Küvet (SS202008)
+    couples-courtyard:
+      title: Çiftin Avlusu Banyosu
+      description: Teraslar ve avlular için tasarım odaklı iki kişilik bir dinlenme yeri; düşük su hacmi ve kompakt ayak izi.
+      sizes: 2.1 × 1.6 m dikdörtgen veya Ø 1,8 – 2 m yuvarlak
+      products: Kare SPA Küvet (SS211608) / Yuvarlak SPA Küvet (RS1808 / RS2018)
+    water-fitness:
+      title: Su Spor Havuzu
+      description: Su aerobiği, esneme ve aktif aile oyunları için geniş, sağlam, bel derinliğinde su — tur havuzunda yer kaplamaz.
+      sizes: Ø 4 – 5 m yuvarlak veya 3 × 2 m dikdörtgen
+      products: Yuvarlak Havuz (S4012 / S5012) ve Kare SPA Küvet (SS302010)
+    pet-splash:
+      title: Evcil Hayvan Sıçrama Havuzu
+      description: Aile havuzlarımızla aynı kumaştan yapılmış sert drop-stitch duvarlar — köpekler için denetimli yaz serinlemesi.
+      sizes: Ø 2 – 3 m tur
+      products: Klasik Yuvarlak Bilardo (S2005 / S3010)
+    event-rental:
+      title: Etkinlik ve Kiralama Havuzu
+      description: >-
+        Festivaller, marka aktivasyonları ve kiralamalar için filoya hazır bir su özelliği - hızlı konuşlandırma, hızlı
+        saldırı, düz paketler.
+      sizes: Ø 4 – 6 m yuvarlak tipik
+      products: Büyük Yuvarlak Havuz (S4012 – S6012)
+    hospitality-plunge:
+      title: Misafirperverlik Dalışı
+      description: >-
+        Butik oteller ve siteler için süit-teras veya avlu — müdahalesiz kurulum; Filtrasyon ve ısıtma ekipmanları
+        projeye göre fiyatlandırılır ve onaylanır.
+      sizes: 1.8 × 1.8 m - 3 × 2 m
+      products: Kare SPA Küvet (SS181808 / SS302010)
+howto:
+  measure:
+    title: Toplam temiz alanı ölçün
+    text: >-
+      Havuzun yanı sıra erişim ve ekipman alanı da dahil olmak üzere tüm temiz ve düz alanı ip veya bantla işaretleyin.
+      Açıklığı kendiniz çıkarmayın: gerekli açıklık seçilen modele, ekipman düzenine ve geçerli yerel gereksinimlere
+      bağlıdır. Yüzey suyu taşımalıdır: kabaca m³ başına 1 t.
+  water:
+    title: Su ve elektrik planı
+    text: >-
+      Doldurma sürenizi bir bahçe musluğundan kontrol edin, tahliye vanası için güvenli bir drenaj rotası planlayın ve
+      elektrikli pompa bağlantısını su kenarından uzak tutun.
+  safety:
+    title: Güvenlik planı
+    text: >-
+      Havuz kullanımdayken aktif yetişkin denetimi, seanslar arasında havuzu boşaltın veya kapatın ve yerel bariyer
+      kurallarınızı kontrol edin; bunlar genellikle şişme havuzlar için de geçerlidir.
+tipPre: Önce tam sayılara mı ihtiyacınız var?
+tipLink: Havuz Hacmi Hesaplayıcı
+tipPost: her boyut için litreyi, su ağırlığını ve hortum doldurma süresini hesaplar.
+browseCta: Tüm Felizbay Havuzlara Göz Atın
+js:
+  tagText:
+    use-play: Yüzmek ve oynamak
+    use-soak: Rahatlayın ve ıslatın
+    use-entertain: misafirleri eğlendirmek
+    use-cold: soğuk dalma ve kurtarma kullanımı
+    use-fitness: su sporu
+    use-pets: evcil hayvan sıçraması kullanımı
+    who-family: çocuklar ve aile için
+    who-adults: yetişkinler için
+    who-mixed: karma misafirler için
+  installText:
+    install-ground: zemin seviyesinde kurulum
+    install-raised: yükseltilmiş kurulum — mühendisin imzası gerekli
+  whyPrefix: 'Neden uyuyor:'
+  or: veya
+  footprintRound: Ø {d} m kaplama alanı
+  footprintRect: '{l} × {w} m ayak izi'
+  fitsLine: '{models}, {L} × {W} m temiz alanınıza uyar'
+  modelLine: '{id} — {size} m, FOB ${fob}/pc @ 20 pcs'
+  notices:
+    partial: Tam uyumu kontrol etmek için hem uzunluğu hem de genişliği girin; o zamana kadar kaba alan kovaları uygulanır.
+    invalid: >-
+      Geçerli pozitif sayılar girin — 0, negatif veya sayısal olmayan değerler kontrol edilemez, dolayısıyla tam uyum
+      önerisi yapılmaz.
+    business: >-
+      İş projesi: Aşağıdaki aileler incelemeye adaydır; model, ekipman ve proje başına uygunluğu onaylarız. Ülkenizi,
+      sitenizi, planlanan kullanımınızı ve zaman çizelgenizi gönderin.
+    businessLink: Bir proje incelemesi başlatın →
+    personal: >-
+      Kişisel yol: Çevrimiçi olarak satılan perakende setlerini tek parça halinde gösterir. Perakende setlerinin
+      kapsamadığı bir boyuta ihtiyacınız varsa (fabrika aralığı Ø 2–10 m tur ve en fazla 6 × 5 m dikdörtgeni kapsar),
+      ilk cevabı fabrika ailelerini incelemek için değiştirin - bunlar 20 pcs başına FOB olarak fiyatlandırılır, bu
+      nedenle tek parça satın alma yerine projelere ve grup satın almaya uygundurlar.
+    personalLink: Fabrika ürün yelpazesinin tamamını görün →
+    country: >-
+      Sipariş vermeden önce {country} adresine teslimatı onaylayın. Teslimatın kullanılabilirliği ve nakliye maliyeti
+      sipariş başına onaylanır; teslimat adresinizi bize gönderin, biz de taahhütte bulunmadan önce onaylayalım.
+    countryLink: Teslimatı onaylayın →
+  status:
+    unsupportedTitle: Desteklenmeyen özellik
+    unsupportedMassage: >-
+      Gereksinimlerinize uygun standart bir masaj jeti konfigürasyonunu onaylayamıyoruz. Setlerimizin hiçbirinde masaj
+      jetleri bulunmuyor; eğer jetler gerekliyse, biz doğru seçim değiliz.
+    unsupportedBubble: >-
+      Setlerimizin hiçbirinde standart, doğrulanmış bir özellik olarak baloncuk sistemi bulunmamaktadır. Kabarcık
+      sistemi gerekliyse sipariş vermeden önce uyumluluk tavsiyesi isteyin.
+    unsupportedCta: Uyumluluk Tavsiyesi Talep Edin
+    nofitTitleDims: Bu alana uygun değil
+    nofitTitleNoDims: Cevaplarınız için onaylanmış bir eşleşme yok
+    nofitTextDims: >-
+      {which}'dan hiçbiri {L} × {W} m'ye uymuyor. En küçük ayak izlerimiz 1.5 × 1.5 m civarında başlar. Ölçümlerinizi
+      gözden geçirin veya bize özel OEM boyutları hakkında bilgi isteyin; takmaya zorlamak için gerekli kurulum
+      açıklığını azaltmayın.
+    whichRetail: perakende setleri
+    whichSizes: önerilen boyutlar
+    nofitTextNoDims: >-
+      Cevaplarınızla eşleşen standart bir model yok. Alan, güvenlik ve gerekli özellikler, bir uyumu zorlamak için
+      gevşetilmemiştir; bir yanıtı gözden geçirin veya ürün tavsiyesi isteyin.
+    nofitCta: Ürün Tavsiyesi İsteyin
+    reviewTitle: Kurulum incelemesi gerekli
+    reviewText: >-
+      Dolu bir havuzun ağırlığı m³ su başına kabaca 1 t olur; yükseltilmiş bir güverte veya balkon, herhangi bir sipariş
+      verilmeden önce bir inşaat uzmanı tarafından derecelendirilmelidir. Gösterilen adaylar yalnızca inceleme
+      amaçlıdır: kurulumun uygunluğu doğrulanmamıştır ve öncelikle drenajın planlanması gerekir.
+    reviewCta: Boyutuna göre dolu ağırlık matematiğine bakın →
+    compatTitle: Uyumluluk incelemesi gerekli
+    compatText: >-
+      Isıtmalı ıslatma için harici bir ısıtıcı gerekir (ayrıca satılır) — henüz model düzeyinde bir ısıtıcı
+      konfigürasyonu doğrulanmadı. Daldırma küveti adayları harici ısıtıcılarla eşleşerek gösterilmektedir, ancak
+      uyumluluk otomatik olarak değil, siparişe göre onaylanır.
+    compatCta: Uyumluluk Tavsiyesi Talep Edin
+

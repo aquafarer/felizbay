@@ -1,0 +1,340 @@
+metadata:
+  title: Nájdite svoj bazén
+  description: >-
+    Osobní kupujúci sa porovnávajú iba s tromi maloobchodnými súpravami pevnej veľkosti Felizbay predávanými online;
+    obchodné projekty posudzujú kandidátske továrenské rodiny z katalógu – s úprimnými stavmi „nevhodnosť“,
+    nedostatočnými údajmi a požiadavkami na kontrolu.
+header:
+  eyebrow: Pool Finder
+  title: Nájdite svoj bazén
+  subtitle: >-
+    Jeden dotazník, dve poctivé cesty. Osobní kupujúci sa porovnávajú iba s tromi maloobchodnými súpravami pevnej
+    veľkosti predávanými online; obchodné projekty hodnotia kandidátske továrenské rodiny z katalógu Felizbay. Keď nič
+    nesedí – alebo údaje ešte nie sú potvrdené – povieme to namiesto vynútenia zhody.
+questions:
+  purpose:
+    label: Je to pre osobné použitie alebo obchodný projekt?
+    answers:
+      purpose-personal: Osobné / rodinné použitie
+      purpose-business: Obchodný alebo nájomný projekt
+  install:
+    label: Kde sa to nainštaluje?
+    answers:
+      install-ground: Prízemie (trávnik, terasa)
+      install-raised: Vyvýšená terasa alebo balkón
+  use:
+    label: Na čo ho využijete?
+    answers:
+      use-play: Plávať a hrať
+      use-soak: Relax & Soak
+      use-entertain: Zabávať hostí
+      use-cold: Studený ponor a zotavenie
+      use-fitness: Vodné fitness
+      use-pets: Pet Splash
+  features:
+    label: Ktoré funkcie požadujete?
+    hint: Vyberte všetky vyhovujúce možnosti – výberom možnosti „Použitie okolitej vody“ vymažete ostatné.
+    answers:
+      ambient: Použitie okolitej vody
+      heated: Vyhrievané namáčanie
+      bubble: Bublinový systém
+      massage: Masáž vodným lúčom
+  space:
+    label: Koľko máte približne úplne čistej, rovnej plochy?
+    hint: Toto preskočte, ak nižšie zadáte presné miery.
+    answers:
+      space-compact: Kompaktné (do 3 m)
+      space-medium: Stredné (3 – 5 m)
+      space-large: Veľké (viac ako 5 m)
+  who:
+    label: Pre koho je to hlavne?
+    hint: Len vysvetlenie – toto nikdy nefiltruje výsledky.
+    answers:
+      who-family: Deti a rodina
+      who-adults: Dospelí
+      who-mixed: Hostia / Zmiešané
+dims:
+  label: Celkom prehľadná, rovná plocha k dispozícii
+  note: (voliteľné – má prednosť pred vedrami)
+  lengthLabel: Dostupná dĺžka v metroch
+  widthLabel: Dostupná šírka v metroch
+  lengthPlaceholder: Dĺžka m
+  widthPlaceholder: Šírka m
+  help: >-
+    Zadajte celú dĺžku a šírku dostupnú pre bazén, prístup a požadované vybavenie. Neodpočítajte vzdialenosť sami –
+    požadovaná vzdialenosť závisí od zvoleného modelu, usporiadania vybavenia a platných miestnych požiadaviek.
+country:
+  label: Krajina doručenia
+  note: (voliteľné)
+  placeholder: napr. Nemecko
+reset: Začnite odznova
+retail:
+  eyebrow: Maloobchodné súpravy
+  title: Kúpte si maloobchodnú súpravu
+  subtitle: >-
+    Osobné nákupy sa porovnávajú iba s týmito tromi súpravami pevnej veľkosti, ktoré sa predávajú online ako jednotlivé
+    kusy a posielajú sa priamo k vašim dverám. Presné prispôsobenie sa skontroluje oproti vami zadanej jasnej oblasti,
+    kde sú zverejnené rozmery – sady bez zverejnených rozmerov zostanú viditeľné s úprimnou poznámkou „nedostatočné
+    údaje“ namiesto toho, aby sa automaticky priraďovali.
+  inBoxLabel: V krabici
+  sizeLabel: Veľkosť
+  skuLabel: SKU
+  importantLabel: Dôležité
+  viewCta: Zobraziť presnú súpravu
+  available: K dispozícii na objednávku
+  sets:
+    round-blue:
+      title: Okrúhly modrý bazén Drop Stitch
+      summary: Klasický rodinný bazén – pevné vysokotlakové drop stitch steny s výrazným modrým povrchom.
+      included: 1000W elektrické vzduchové čerpadlo, súprava na opravu, úložná taška
+      size: Jedna pevná továrenská veľkosť - pred objednávkou nás požiadajte o presné rozmery.
+      important: >-
+        Nedostatočné údaje: presné vonkajšie rozmery tejto zostavy ešte nie sú zverejnené. Vyžiadajte si ich a pred
+        objednávkou skontrolujte, či sa hodia k vašej nameranej ploche – nenahrádzame výrobné veľkosti.
+    round-grey:
+      title: Okrúhly sivý Drop Stitch bazén
+      summary: Prémiová sivá povrchová úprava pre moderné dvory – voliteľný namontovaný kryt sa predáva samostatne.
+      included: 1000W elektrické vzduchové čerpadlo, súprava na opravu, úložná taška
+      size: Jedna pevná továrenská veľkosť - pred objednávkou nás požiadajte o presné rozmery.
+      important: >-
+        Nedostatočné údaje: presné vonkajšie rozmery tejto zostavy ešte nie sú zverejnené. Vyžiadajte si ich a pred
+        objednávkou skontrolujte, či sa hodia k vašej nameranej ploche – nenahrádzame výrobné veľkosti.
+    round-soak:
+      title: Okrúhla vaňa so sedadlami
+      summary: Vstavané sedadlá a 5 mm izolovaná spodná časť – pár s externým ohrievačom (predáva sa samostatne).
+      included: Škrupina vane so vstavanými sedadlami, 5 mm izolované dno
+      size: Ø 2 × 0.8 m (výrobná položka RS2018, 10 cm stena).
+      important: >-
+        Súčasťou nie je žiadny ohrievač. Kompatibilita externého ohrievača je potvrdená na objednávku – pred plánovaním
+        vykurovania si vyžiadajte radu o kompatibilite.
+  caveats:
+    no-jets:
+      title: Žiadne masážne trysky
+      text: >-
+        Žiadna z našich súprav neobsahuje masážne trysky. Naša namáčacia vaňa je určená na namáčanie v stojatej vode –
+        ak sú trysky nevyhnutné, nie sme tým pravým.
+    external-heat:
+      title: Kúrenie je vonkajšie
+      text: >-
+        Žiadna sada neobsahuje ohrievač. Vaňa sa pripája k externému ohrievaču, ktorý sa predáva samostatne a inštaluje
+        kvalifikovaný odborník.
+    raised:
+      title: Zvýšené inštalácie vyžadujú odhlásenie
+      text: >-
+        Naplnený bazén váži stovky kilogramov. Na balkón alebo vyvýšenú terasu inštalujte iba po profesionálnom
+        odhlásení konštrukcie.
+    delivery:
+      title: Dodanie potvrdené na objednávku
+      text: >-
+        Náklady na dopravu a dostupnosť pre vašu adresu sú potvrdené pred zaplatením – žiadne prekvapivé poplatky pri
+        pokladni.
+business:
+  eyebrow: Business & Project Planner
+  title: Potenciálna skupina produktov na kontrolu
+  subtitle: >-
+    Továrenské série z katalógu Felizbay (uvádzané FOB Qingdao, základ ceny 20 pcs za položku) – pre rekreačné prenájmy,
+    glampingy, hotely, predajcov a podujatia. Toto sú kandidátske produktové rady, nepotvrdené odporúčania: odpovedzte
+    na otázky na zúženie zoznamu, potom požiadajte o preskúmanie projektu – potvrdíme model, vybavenie a vhodnosť na
+    projekt.
+  tableNotePre: >-
+    Každá rodina uvádza presné výrobné položky s veľkosťou, stenou a referenčnou cenou FOB (FOB Qingdao, USD za
+    jednotku, základ ceny 20 pcs za položku). Hmotnosť balenia je uvedená na
+  tableNoteLink: veľkoobchodný cenník
+  tableNotePost: kde boli zverejnené.
+  typicalSizeLabel: Typická veľkosť
+  familyLabel: Rodina produktov
+  tableHeaders:
+    item: Položka
+    size: Veľkosť (m)
+    wall: Stena
+    fob: FOB*
+  fobNote: >-
+    *FOB Qingdao, USD za jednotku – základ ceny 20 pcs za položku. Konečná cena a MOQ sú potvrdené kontrolou vášho
+    projektu.
+  reviewCta: Požiadajte o kontrolu projektu
+  guideCta: Sprievodca
+  viewLine: Pozrite si produktový rad →
+  hintPre: >-
+    Tip: presné rozmery poskytujú najpresnejšiu zhodu a požadovaná vzdialenosť závisí od zvoleného modelu, usporiadania
+    zariadenia a platných miestnych požiadaviek. Alebo si prezrite celú továrenskú veľkosť a cenovú maticu na
+  hintLink: veľkoobchodný cenník
+  hintPost: .
+  setups:
+    family-splash:
+      title: Rodinný bazén
+      description: Hrací priestor pre deti od kolena po pás s pevnými drop-stitch stenami. Rýchlo sa plní, ľahko sa zahrieva.
+      sizes: Ø 3 – 4 m okrúhla, 1 – 1.2 m stena
+      products: Klasický kruhový bazén (S3012 / S4012)
+    compact-plunge:
+      title: Kompaktný ponorný bazén
+      description: >-
+        Najmenší skutočný bazén, ktorý vyrábame – hodí sa na bočný dvor alebo malý nádvorie, stále pevný a dostatočne
+        hlboký, aby sa v ňom mohol ochladiť.
+      sizes: Ø 2 × 0.5 m kolo
+      products: Klasický kruhový bazén (S2005)
+    backyard-swim:
+      title: Bazén na dvore
+      description: Skutočná hĺbka plávania s pevnými drop-stitch stenami. Každodenný rodinný bazén, ktorý sa na jeseň nabaľuje.
+      sizes: Ø 5 – 6 m okrúhle alebo 4 × 3 m obdĺžnikové
+      products: Okrúhly bazén (S5012 / S6012) a obdĺžnikový (SR341220)
+    patio-soak:
+      title: Terasová vaňa
+      description: >-
+        Vstavané sedadlá, 5 mm zateplené dno a pôdorys, ktorý sa hodí aj na ten najmenší dvor. Pár s externým ohrievačom
+        (predáva sa samostatne).
+      sizes: 1.5 × 1.5 m štvorcový alebo Ø 1.8 m okrúhly
+      products: Štvorcová SPA vaňa (SS151508) / okrúhla SPA vaňa (RS1808)
+    garden-soak:
+      title: Záhradná vaňa
+      description: Kompletná vírivka pre domácnosť – izolovaná, sediaca a dimenzovaná na bežný záhradný kútik.
+      sizes: Ø 2 – 2.3 m okrúhle alebo 3 × 2 m obdĺžnikové
+      products: Okrúhla SPA vaňa (RS2018 / RS2308) a štvorcová SPA vaňa (SS302010)
+    gathering:
+      title: Zberný bazén
+      description: Stredobodom na večierky a stretnutia — veľkosti na plávanie so zosilnenými švami a pretlakovým ventilom.
+      sizes: Ø 6 – 10 m okrúhle alebo 6 × 5 m obdĺžnikové
+      products: Veľký kruhový bazén (S6012 / S7012 / S10012) a obdĺžnikový (SR561250)
+    guest-amenity:
+      title: Bazén pre hostí
+      description: >-
+        Nízko viazané vybavenie na dovolenkové prenájmy – nafúkne sa za pár minút pomocou 1000W elektrického čerpadla,
+        na konci sezóny sa vypúšťa, žiadna stavba.
+      sizes: Typické Ø 4 – 5 m
+      products: Okrúhly bazén (S4012 / S5012)
+    cabin-soak:
+      title: Kajutová vaňa
+      description: 'Charakteristický glamping moment: drevená vaňa na paluby kabín a butikové pohostinstvá.'
+      sizes: Ø 1,8 – 2.3 m okrúhle
+      products: Okrúhla SPA vaňa (RS1808 / RS2018 / RS2308)
+    cold-plunge:
+      title: Studená ponorná vaňa
+      description: >-
+        Pevná, izolovaná vaňa na ponorenie do studenej vody – vstavané sedadlá a izolovaná základňa. Pred objednávkou si
+        overte cieľovú teplotu vody a kompatibilitu zariadenia.
+      sizes: Ø 1,8 – 2.3 m okrúhle alebo 2 × 2 m štvorcové
+      products: Okrúhla SPA vaňa (RS1808 / RS2018 / RS2308) a štvorcová SPA vaňa (SS202008)
+    couples-courtyard:
+      title: Namáčanie na nádvorí párov
+      description: Dizajnovo vedené útočisko pre dve osoby na terasy a nádvoria – nízky objem vody a kompaktné rozmery.
+      sizes: 2.1 × 1.6 m obdĺžnikové alebo Ø 1,8 – 2 m okrúhle
+      products: Štvorcová SPA vaňa (SS211608) / okrúhla SPA vaňa (RS1808 / RS2018)
+    water-fitness:
+      title: Vodný fitness bazén
+      description: Široká, stabilná voda po pás na vodný aerobik, strečing a aktívnu rodinnú hru – bez stopy v bazéne.
+      sizes: Ø 4 – 5 m okrúhle alebo 3 × 2 m obdĺžnikové
+      products: Okrúhly bazén (S4012 / S5012) a štvorcová SPA vaňa (SS302010)
+    pet-splash:
+      title: Bazén pre domáce zvieratá
+      description: >-
+        Pevné drop-stitch steny vyrobené z rovnakej látky ako naše rodinné bazény – letné schladenie pre psov pod
+        dohľadom.
+      sizes: Ø 2 – 3 m okrúhle
+      products: Klasický kruhový bazén (S2005 / S3010)
+    event-rental:
+      title: Bazén na podujatia a prenájom
+      description: >-
+        Vodná funkcia pripravená na vozový park pre festivaly, aktiváciu značky a požičovne – rýchle nasadenie, rýchly
+        úder, balenie bez problémov.
+      sizes: Typické Ø 4 – 6 m
+      products: Veľký okrúhly bazén (S4012 – S6012)
+    hospitality-plunge:
+      title: Pobyt v pohostinstve
+      description: >-
+        Suita-terasa alebo nádvorie pre butikové hotely a usadlosti – neinvazívna inštalácia; filtračné a vykurovacie
+        zariadenia sú uvedené a potvrdené podľa projektu.
+      sizes: 1.8 × 1.8 m až 3 × 2 m
+      products: Štvorcová SPA vaňa (SS181808 / SS302010)
+howto:
+  measure:
+    title: Zmerajte celkovú čistú plochu
+    text: >-
+      Označte celú čistú, rovnú oblasť šnúrkou alebo páskou – bazén plus priestor pre prístup a vybavenie. Neodpočítajte
+      vzdialenosť sami: požadovaná vzdialenosť závisí od zvoleného modelu, usporiadania vybavenia a platných miestnych
+      požiadaviek. Povrch musí prenášať vodu: približne 1 t na m³.
+  water:
+    title: Plán pre vodu a energiu
+    text: >-
+      Skontrolujte si čas plnenia zo záhradného kohútika, naplánujte bezpečnú drenážnu cestu pre vypúšťací ventil a
+      prípojku elektrického čerpadla udržujte mimo okraja vody.
+  safety:
+    title: Plánujte bezpečnosť
+    text: >-
+      Aktívny dohľad dospelej osoby vždy, keď sa bazén používa, vyprázdnite alebo zakryte ho medzi jednotlivými
+      reláciami a skontrolujte miestne bariérové ​​pravidlá – zvyčajne sa vzťahujú aj na nafukovacie bazény.
+tipPre: Potrebujete najprv presné čísla? The
+tipLink: Kalkulačka objemu bazéna
+tipPost: vypočíta liter, hmotnosť vody a čas plnenia hadice pre akúkoľvek veľkosť.
+browseCta: Prehľadávať všetky fondy Felizbay
+js:
+  tagText:
+    use-play: plávať a hrať sa
+    use-soak: relax & namočte použitie
+    use-entertain: zabávať hostí
+    use-cold: použitie pri studenom ponore a zotavení
+    use-fitness: vodné fitness
+    use-pets: použitie splash domácich zvierat
+    who-family: pre deti a rodinu
+    who-adults: pre dospelých
+    who-mixed: pre zmiešaných hostí
+  installText:
+    install-ground: inštalácia na úrovni zeme
+    install-raised: zvýšená inštalácia – vyžaduje sa odhlásenie inžiniera
+  whyPrefix: 'Prečo sa to hodí:'
+  or: alebo
+  footprintRound: Ø {d} m pôdorys
+  footprintRect: 'Pôdorys: {l} × {w} m'
+  fitsLine: '{models} sa zmestí na voľnú plochu {L} × {W} m'
+  modelLine: '{id} – {size} m, FOB ${fob}/pc @ 20 pcs'
+  notices:
+    partial: Zadajte dĺžku aj šírku, aby ste skontrolovali presné prispôsobenie – dovtedy sa použijú vedrá s drsnou plochou.
+    invalid: >-
+      Zadajte platné kladné čísla – 0, záporné alebo nečíselné hodnoty nie je možné skontrolovať, takže nie je
+      poskytnuté žiadne presné odporúčanie.
+    business: >-
+      Podnikateľský projekt: rodiny uvedené nižšie sú kandidátmi na posúdenie – potvrdzujeme model, vybavenie a vhodnosť
+      pre každý projekt. Pošlite svoju krajinu, lokalitu, plánované použitie a časovú os.
+    businessLink: Spustiť kontrolu projektu →
+    personal: >-
+      Osobná cesta: zobrazenie maloobchodných súprav predávaných online ako jednotlivé kusy. Ak potrebujete veľkosť,
+      ktorú maloobchodné súpravy nepokrývajú (továrenský sortiment zahŕňa Ø 2–10 m okruhov a až 6 × 5 m obdĺžnikov),
+      prepnite prvú odpoveď na kontrolu výrobných rodín – tie sú uvádzané FOB za 20 pcs, takže sa hodia skôr na projekty
+      a skupinový nákup ako na nákup po jednom kuse.
+    personalLink: Pozrite si celý výrobný sortiment →
+    country: >-
+      Pred objednaním potvrďte doručenie na adresu {country}. Dostupnosť doručenia a náklady na dopravu sú potvrdené na
+      objednávku – pošlite nám vašu dodaciu adresu a my vám potvrdíme, než sa zaviažete.
+    countryLink: Potvrdiť doručenie →
+  status:
+    unsupportedTitle: Nepodporovaná funkcia
+    unsupportedMassage: >-
+      Nemôžeme potvrdiť štandardnú konfiguráciu masážnej trysky pre vaše požiadavky. Žiadna z našich súprav neobsahuje
+      masážne trysky – ak sú trysky nevyhnutné, nie sme tým správnym.
+    unsupportedBubble: >-
+      Žiadna z našich súprav neobsahuje bublinkový systém ako štandardnú overenú funkciu. Ak je bublinový systém
+      nevyhnutný, pred objednávkou si vyžiadajte radu o kompatibilite.
+    unsupportedCta: Požiadajte o radu týkajúcu sa kompatibility
+    nofitTitleDims: Do tohto priestoru sa nehodí
+    nofitTitleNoDims: Žiadna potvrdená zhoda pre vaše odpovede
+    nofitTextDims: >-
+      Žiadna z {which} sa nezhoduje s {L} × {W} m. Naše najmenšie stopy začínajú okolo 1.5 × 1.5 m. Upravte svoje miery
+      alebo sa nás opýtajte na vlastné veľkosti OEM – neznižujte požadovanú vzdialenosť pri inštalácii, aby ste si
+      vynútili prispôsobenie.
+    whichRetail: maloobchodné súpravy
+    whichSizes: odporúčané veľkosti
+    nofitTextNoDims: >-
+      Vašim odpovediam nezodpovedá žiadny štandardný model. Priestor, bezpečnosť a požadované funkcie nie sú uvoľnené,
+      aby si vynútili prispôsobenie – upravte odpoveď alebo požiadajte o radu produktu.
+    nofitCta: Požiadajte o radu produktu
+    reviewTitle: Vyžaduje sa kontrola inštalácie
+    reviewText: >-
+      Naplnený bazén váži približne 1 t na m³ vody – vyvýšenú terasu alebo balkón musí ohodnotiť stavebný odborník
+      predtým, ako si niečo objednáte. Zobrazení kandidáti sú len na kontrolu: vhodnosť inštalácie nie je potvrdená a
+      najskôr je potrebné naplánovať odvodnenie.
+    reviewCta: Pozrite si matematiku naplnenej hmotnosti podľa veľkosti →
+    compatTitle: Vyžaduje sa kontrola kompatibility
+    compatText: >-
+      Vyhrievané namáčanie vyžaduje externý ohrievač (predáva sa samostatne) – zatiaľ nebola overená žiadna konfigurácia
+      ohrievača na úrovni modelu. Kandidáti na namáčacie vane zobrazené v páre s externými ohrievačmi, ale kompatibilita
+      je potvrdená na základe objednávky, nie automaticky.
+    compatCta: Požiadajte o radu týkajúcu sa kompatibility
+

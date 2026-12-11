@@ -1,0 +1,341 @@
+metadata:
+  title: Hitta din pool
+  description: >-
+    Personliga köpare matchas endast mot de tre faststora Felizbay detaljhandelsset som säljs online; affärsprojekt
+    granskar kandidatfabriksfamiljer från katalogen — med ärliga olämpliga, otillräckliga data och granskningskrävda
+    tillstånd.
+header:
+  eyebrow: Pool Finder
+  title: Hitta din pool
+  subtitle: >-
+    Ett frågeformulär, två ärliga vägar. Personliga köpare matchas endast mot de tre detaljhandelsuppsättningarna med
+    fast storlek som säljs online; affärsprojekt granskar kandidatfabriksfamiljer från Felizbay-katalogen. När ingenting
+    passar – eller uppgifterna inte är bekräftade än – säger vi det istället för att tvinga fram en matchning.
+questions:
+  purpose:
+    label: Är detta för personligt bruk eller ett affärsprojekt?
+    answers:
+      purpose-personal: Personligt / familjebruk
+      purpose-business: Affärs- eller hyresprojekt
+  install:
+    label: Var kommer den att installeras?
+    answers:
+      install-ground: Markplan (gräsmatta, uteplats)
+      install-raised: Upphöjt däck eller balkong
+  use:
+    label: Vad ska du använda den till?
+    answers:
+      use-play: Simma & Lek
+      use-soak: Slappna av och blöt
+      use-entertain: Underhålla gäster
+      use-cold: Kalldopp och återhämtning
+      use-fitness: Vatten Fitness
+      use-pets: Pet Splash
+  features:
+    label: Vilka funktioner behöver du?
+    hint: Välj allt som stämmer — om du väljer "Ambient-water use" rensas de andra.
+    answers:
+      ambient: Användning av omgivande vatten
+      heated: Uppvärmd blötläggning
+      bubble: Bubbelsystem
+      massage: Vattenstrålemassage
+  space:
+    label: Ungefär hur mycket fri, jämn yta har du?
+    hint: Hoppa över detta om du anger exakta mått nedan.
+    answers:
+      space-compact: Kompakt (under 3 m)
+      space-medium: Medium (3 – 5 m)
+      space-large: Stor (över 5 m)
+  who:
+    label: Vem är det främst till för?
+    hint: Endast förklaring — detta filtrerar aldrig resultaten.
+    answers:
+      who-family: Barn & Familj
+      who-adults: Vuxna
+      who-mixed: Gäster / Blandat
+dims:
+  label: Helt klart, plant område tillgängligt
+  note: (valfritt – har företräde framför hinkarna)
+  lengthLabel: Tillgänglig längd i meter
+  widthLabel: Tillgänglig bredd i meter
+  lengthPlaceholder: Längd m
+  widthPlaceholder: Bredd m
+  help: >-
+    Ange full längd och bredd som är tillgänglig för poolen, åtkomst och nödvändig utrustning. Subtrahera inte spelrum
+    själv – det nödvändiga spelrummet beror på vald modell, utrustningslayout och tillämpliga lokala krav.
+country:
+  label: Leveransland
+  note: (frivillig)
+  placeholder: till exempel Tyskland
+reset: Börja om från början
+retail:
+  eyebrow: Retail set
+  title: Handla ett detaljhandelsset
+  subtitle: >-
+    Personliga köp matchas endast mot dessa tre uppsättningar av fast storlek, säljs online som styck och skickas direkt
+    till din dörr. Exakt passform kontrolleras mot ditt angivna tydliga område där dimensionerna publiceras -
+    uppsättningar utan publicerade dimensioner förblir synliga med en ärlig "otillräcklig data"-anteckning istället för
+    att automatiskt matchas.
+  inBoxLabel: I lådan
+  sizeLabel: Storlek
+  skuLabel: SKU
+  importantLabel: Viktig
+  viewCta: Se denna exakta uppsättning
+  available: Finns att beställa
+  sets:
+    round-blue:
+      title: Rund blå Drop Stitch pool
+      summary: Den klassiska familjepoolen – styva högtrycksväggar drop stitch i en djärv blå finish.
+      included: 1000W elektrisk luftpump, reparationssats, förvaringsväska
+      size: En fast fabriksstorlek — fråga oss om de exakta måtten innan du beställer.
+      important: >-
+        Otillräcklig data: de exakta externa dimensionerna för denna uppsättning har inte publicerats ännu. Begär dem
+        och kontrollera passformen mot ditt uppmätta område innan du beställer - vi ersätter inte fabriksstorlekar.
+    round-grey:
+      title: Rund grå Drop Stitch pool
+      summary: Premium grå finish för moderna bakgårdar — valfritt monterat lock säljs separat.
+      included: 1000W elektrisk luftpump, reparationssats, förvaringsväska
+      size: En fast fabriksstorlek — fråga oss om de exakta måtten innan du beställer.
+      important: >-
+        Otillräcklig data: de exakta externa dimensionerna för denna uppsättning har inte publicerats ännu. Begär dem
+        och kontrollera passformen mot ditt uppmätta område innan du beställer - vi ersätter inte fabriksstorlekar.
+    round-soak:
+      title: Runt badkar med säten
+      summary: Inbyggda säten och en 5 mm isolerad botten – kombineras med en extern värmare (säljs separat).
+      included: Badkarsskal med inbyggda säten, 5 mm isolerad botten
+      size: Ø 2 × 0.8 m (fabriksartikel RS2018, 10 cm vägg).
+      important: >-
+        Ingen värmare ingår. Extern värmares kompatibilitet bekräftas per beställning - begär kompatibilitetsråd innan
+        du planerar en uppvärmd installation.
+  caveats:
+    no-jets:
+      title: Inga massagestrålar
+      text: >-
+        Inga av våra set inkluderar massagestrålar. Vårt badkar är för blötläggning i stilla vatten - om det är
+        nödvändigt med strålar är vi inte rätt passform.
+    external-heat:
+      title: Uppvärmning är extern
+      text: >-
+        Inget set innehåller en värmare. Badkaret ansluts till en extern värmare, säljs separat och installeras av en
+        kvalificerad fackman.
+    raised:
+      title: Förhöjda installationer behöver sign-off
+      text: >-
+        En fylld pool väger hundratals kilo. Installera endast på en balkong eller upphöjt däck efter professionell
+        strukturell skyltning.
+    delivery:
+      title: Leverans bekräftad per beställning
+      text: Fraktkostnad och tillgänglighet för din adress bekräftas innan du betalar – inga överraskande avgifter i kassan.
+business:
+  eyebrow: Affärs- och projektplanerare
+  title: Potentiell produktfamilj för granskning
+  subtitle: >-
+    Fabriksserier från Felizbay-katalogen (citerad FOB Qingdao, prisbas 20 pcs per artikel) — för semesteruthyrning,
+    glamping-sajter, hotell, återförsäljare och evenemang. Dessa är kandidatproduktfamiljer, inte bekräftade
+    rekommendationer: svara på frågorna för att begränsa listan, begär sedan en projektgranskning – vi bekräftar modell,
+    utrustning och lämplighet per projekt.
+  tableNotePre: >-
+    Varje familj listar sina exakta fabriksartiklar med storlek, vägg och FOB referenspris (FOB Qingdao, USD per enhet,
+    prisbas 20 pcs per artikel). Packad vikt visas på
+  tableNoteLink: grossistprislista
+  tableNotePost: där publiceras.
+  typicalSizeLabel: Typisk storlek
+  familyLabel: Produktfamilj
+  tableHeaders:
+    item: Punkt
+    size: Storlek (m)
+    wall: Vägg
+    fob: FOB*
+  fobNote: >-
+    *FOB Qingdao, USD per enhet — prisbas 20 pcs per artikel. Slutlig prissättning och MOQ bekräftas med din
+    projektgranskning.
+  reviewCta: Begär en projektgranskning
+  guideCta: Guide
+  viewLine: Se produktlinjen →
+  hintPre: >-
+    Tips: exakta mått ger den bästa matchningen, och det nödvändiga utrymmet beror på vald modell, utrustningslayout och
+    tillämpliga lokala krav. Eller bläddra i hela fabriksstorleken och prismatrisen på
+  hintLink: grossistprislista
+  hintPost: .
+  setups:
+    family-splash:
+      title: Familjens plaskbassäng
+      description: Lekutrymme djupt från knä till midja för barn med styva drop-stitch väggar. Fylls snabbt, värmer lätt.
+      sizes: Ø 3 – 4 m rund, 1 – 1.2 m vägg
+      products: Klassisk rund pool (S3012 / S4012)
+    compact-plunge:
+      title: Kompakt avsvalkningspool
+      description: >-
+        Den minsta riktiga poolen vi gör — passar en sidogård eller ett litet uteplatshörn, fortfarande styv och djup
+        nog att svalka sig i.
+      sizes: Ø 2 × 0.5 m runda
+      products: Klassisk rund pool (S2005)
+    backyard-swim:
+      title: Pool på bakgården
+      description: Verkligt simdjup med styva drop-stitch väggar. Den vardagliga familjepoolen som packar ihop på hösten.
+      sizes: Ø 5 – 6 m rund eller 4 × 3 m rektangulär
+      products: Rund pool (S5012 / S6012) och rektangulär (SR341220)
+    patio-soak:
+      title: Uteplats badkar
+      description: >-
+        Inbyggda säten, en 5 mm isolerad termisk botten och ett fotavtryck som passar den minsta innergården. Paras med
+        en extern värmare (säljs separat).
+      sizes: 1.5 × 1.5 m kvadrat eller Ø 1.8 m rund
+      products: Fyrkantigt SPA badkar (SS151508) / Runt SPA badkar (RS1808)
+    garden-soak:
+      title: Trädgårdsbadkar
+      description: Ett fullständigt blötläggningsspa för hushållet - isolerat, sittande och anpassat för en vanlig trädgårdshörna.
+      sizes: Ø 2 – 2.3 m rund eller 3 × 2 m rektangulär
+      products: Runt SPA badkar (RS2018 / RS2308) & fyrkantigt SPA badkar (SS302010)
+    gathering:
+      title: Samlingspool
+      description: >-
+        Mittpunkten för fester och återträffar — storlekar på badplatser med förstärkta sömmar och en
+        tryckavlastningsventil.
+      sizes: Ø 6 – 10 m rund eller 6 × 5 m rektangulär
+      products: Stor rund pool (S6012 / S7012 / S10012) och rektangulär (SR561250)
+    guest-amenity:
+      title: Gästbekvämlighetspool
+      description: >-
+        En bekvämlighet med lågt engagemang för semesterbostäder – blåser upp på några minuter med en 1000W elektrisk
+        pump, dränerar vid säsongens slut, ingen konstruktion.
+      sizes: Ø 4 – 5 m rund typisk
+      products: Runda pool (S4012 / S5012)
+    cabin-soak:
+      title: Soaking badkar
+      description: 'Det kännetecknande glamping-ögonblicket: ett badkar vid trä för kabindäck och boutiquehotell.'
+      sizes: Ø 1,8 – 2.3 m runda
+      products: Runt SPA badkar (RS1808 / RS2018 / RS2308)
+    cold-plunge:
+      title: Kallbadkar
+      description: >-
+        Ett styvt, isolerat badkar för nedsänkning i kallt vatten - inbyggda säten och en isolerad bas. Bekräfta din
+        målvattentemperatur och utrustningskompatibilitet innan du beställer.
+      sizes: Ø 1,8 – 2.3 m rund eller 2 × 2 m kvadrat
+      products: Runt SPA badkar (RS1808 / RS2018 / RS2308) & fyrkantigt SPA badkar (SS202008)
+    couples-courtyard:
+      title: Parets Courtyard Soak
+      description: >-
+        En designledd tillflyktsort för två personer för uteplatser och innergårdar — låg vattenvolym och ett kompakt
+        fotavtryck.
+      sizes: 2.1 × 1.6 m rektangulär eller Ø 1,8 – 2 m rund
+      products: Fyrkantigt SPA badkar (SS211608) / Runt SPA badkar (RS1808 / RS2018)
+    water-fitness:
+      title: Vatten Fitness Pool
+      description: Brett, stabilt, midjedjupt vatten för vattengympa, stretching och aktiv familjelek – inget fotavtryck i poolen.
+      sizes: Ø 4 – 5 m rund eller 3 × 2 m rektangulär
+      products: Rund pool (S4012 / S5012) och fyrkantigt SPA badkar (SS302010)
+    pet-splash:
+      title: Pet Splash Pool
+      description: Styva drop-stitch väggar byggda av samma tyg som våra familjepooler – en övervakad sommarnedkylning för hundar.
+      sizes: Ø 2 – 3 m varv
+      products: Klassisk rund pool (S2005 / S3010)
+    event-rental:
+      title: Event & Uthyrningspool
+      description: >-
+        En flotta-färdig vattenfunktion för festivaler, varumärkesaktiveringar och uthyrningar – snabb implementering,
+        snabb strejk, packar platt.
+      sizes: Ø 4 – 6 m rund typisk
+      products: Stor rund pool (S4012 – S6012)
+    hospitality-plunge:
+      title: Hospitality Plunge
+      description: >-
+        En svit-terrass eller innergårdsbad för boutiquehotell och egendomar — icke-invasiv installation; filtrerings-
+        och värmeutrustning offereras och bekräftas per projekt.
+      sizes: 1.8 × 1.8 m till 3 × 2 m
+      products: Fyrkantigt SPA badkar (SS181808 / SS302010)
+howto:
+  measure:
+    title: Mät den totala fria ytan
+    text: >-
+      Markera hela det fria, planta området med snöre eller tejp — pool plus åtkomst och utrustningsutrymme. Subtrahera
+      inte spelrum själv: det nödvändiga spelrummet beror på vald modell, utrustningslayout och tillämpliga lokala krav.
+      Ytan måste bära vattnet: ungefär 1 t per m³.
+  water:
+    title: Planera för vatten & kraft
+    text: >-
+      Kontrollera din fyllningstid från en trädgårdskran, planera en säker dräneringsväg för dräneringsventilen och håll
+      den elektriska pumpanslutningen borta från vattenkanten.
+  safety:
+    title: Planera för säkerhet
+    text: >-
+      Aktiv övervakning av vuxen närhelst poolen används, töm eller täck över den mellan sessionerna och kontrollera
+      dina lokala barriärregler - de gäller vanligtvis även för uppblåsbara pooler.
+tipPre: Behöver du exakta siffror först? De
+tipLink: Poolvolymberäknare
+tipPost: räknar ut liter, vattenvikt och slangfyllningstid för alla storlekar.
+browseCta: Bläddra bland alla Felizbay pooler
+js:
+  tagText:
+    use-play: simma och leka användning
+    use-soak: slappna av och blöta användning
+    use-entertain: underhållande gäster
+    use-cold: kall-dopp & återhämtning användning
+    use-fitness: vatten fitness
+    use-pets: användning av husdjursstänk
+    who-family: för barn och familj
+    who-adults: för vuxna
+    who-mixed: för blandade gäster
+  installText:
+    install-ground: installation på marknivå
+    install-raised: upphöjd installation — ingenjörssignering krävs
+  whyPrefix: 'Varför det passar:'
+  or: eller
+  footprintRound: Ø {d} m fotavtryck
+  footprintRect: '{l} × {w} m fotavtryck'
+  fitsLine: '{models} passar ditt {L} × {W} m fria område'
+  modelLine: '{id} — {size} m, FOB ${fob}/st @ 20 pcs'
+  notices:
+    partial: >-
+      Ange både längd och bredd för att kontrollera den exakta passformen - tills dess gäller skoporna för grova
+      områden.
+    invalid: >-
+      Ange giltiga positiva tal — 0, negativa eller icke-numeriska värden kan inte kontrolleras, så ingen exakt
+      passningsrekommendation görs.
+    business: >-
+      Affärsprojekt: familjerna nedan är kandidater för granskning – vi bekräftar modell, utrustning och lämplighet per
+      projekt. Skicka ditt land, webbplats, planerad användning och tidslinje.
+    businessLink: Starta en projektgranskning →
+    personal: >-
+      Personlig sökväg: visar detaljhandelsset som säljs online som enstaka stycken. Om du behöver en storlek som
+      återförsäljaruppsättningarna inte täcker (fabrikssortimentet sträcker sig över Ø 2–10 m rundor och upp till 6 × 5
+      m rektanglar), byt det första svaret för att granska fabriksfamiljer – de anges FOB per 20 pcs, så att de passar
+      projekt och gruppköp snarare än köp i ett stycke.
+    personalLink: Se hela fabrikssortimentet →
+    country: >-
+      Innan du beställer, bekräfta leverans till {country}. Leveranstillgänglighet och fraktkostnad bekräftas per
+      beställning – skicka oss din leveransadress så bekräftar vi innan du förbinder dig.
+    countryLink: Bekräfta leverans →
+  status:
+    unsupportedTitle: Funktionen stöds inte
+    unsupportedMassage: >-
+      Vi kan inte bekräfta en standard massagejetkonfiguration för dina krav. Inga av våra set innehåller massagestrålar
+      - om det är nödvändigt med strålar är vi inte rätt passform.
+    unsupportedBubble: >-
+      Ingen av våra uppsättningar har ett bubbelsystem som standard, verifierad funktion. Om ett bubbelsystem är
+      viktigt, begär kompatibilitetsråd innan du beställer.
+    unsupportedCta: Begär kompatibilitetsråd
+    nofitTitleDims: Passar inte för detta utrymme
+    nofitTitleNoDims: Ingen bekräftad matchning för dina svar
+    nofitTextDims: >-
+      None of the {which} fit {L} × {W} m. Våra minsta fotspår börjar runt 1.5 × 1.5 m. Ändra dina mått eller fråga oss
+      om anpassade OEM-storlekar – minska inte nödvändig installationsavstånd för att tvinga fram en passning.
+    whichRetail: detaljhandelsuppsättningar
+    whichSizes: rekommenderade storlekar
+    nofitTextNoDims: >-
+      Ingen standardmodell matchar dina svar. Utrymmet, säkerheten och nödvändiga funktioner är inte avslappnade för att
+      tvinga fram en passform – revidera ett svar eller be om produktråd.
+    nofitCta: Be om produktrådgivning
+    reviewTitle: Installationsgranskning krävs
+    reviewText: >-
+      En fylld pool väger ungefär 1 t per m³ vatten — ett upphöjt däck eller balkong måste betygsättas av en konstruktör
+      innan någonting beställs. De kandidater som visas är endast för granskning: installationens lämplighet är inte
+      bekräftad, och dränering måste planeras först.
+    reviewCta: Se matte med fyllnad vikt efter storlek →
+    compatTitle: Kompatibilitetsgranskning krävs
+    compatText: >-
+      Uppvärmd blötläggning kräver en extern värmare (säljs separat) — ingen värmarkonfiguration på modellnivå har
+      verifierats ännu. De visade badkarskandidaterna parar sig med externa värmare, men kompatibiliteten bekräftas per
+      beställning, inte automatiskt.
+    compatCta: Begär kompatibilitetsråd
+

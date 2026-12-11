@@ -1,0 +1,355 @@
+metadata:
+  title: Cari Kolam Anda
+  description: >-
+    Pembeli peribadi hanya dipadankan dengan tiga set runcit Felizbay saiz tetap yang dijual dalam talian; projek
+    perniagaan menyemak keluarga kilang calon daripada katalog — dengan keadaan jujur ​​tidak muat, data tidak mencukupi
+    dan semakan yang diperlukan.
+header:
+  eyebrow: Pencari Kolam
+  title: Cari Kolam Anda
+  subtitle: >-
+    Satu soal selidik, dua laluan jujur. Pembeli peribadi dipadankan hanya dengan tiga set runcit saiz tetap yang dijual
+    dalam talian; projek perniagaan menyemak keluarga kilang calon daripada katalog Felizbay. Apabila tiada apa yang
+    sesuai — atau data belum disahkan lagi — kami berkata demikian dan bukannya memaksa perlawanan.
+questions:
+  purpose:
+    label: Adakah ini untuk kegunaan peribadi atau projek perniagaan?
+    answers:
+      purpose-personal: Kegunaan peribadi / keluarga
+      purpose-business: Projek perniagaan atau sewa
+  install:
+    label: Di mana ia akan dipasang?
+    answers:
+      install-ground: Aras tanah (rumput, teres)
+      install-raised: Geladak atau balkoni yang dinaikkan
+  use:
+    label: Untuk apa anda akan menggunakannya?
+    answers:
+      use-play: Berenang & Bermain
+      use-soak: Berehat & Rendam
+      use-entertain: Hiburkan Tetamu
+      use-cold: Terjun Sejuk & Pemulihan
+      use-fitness: Kecergasan Air
+      use-pets: Percikan Haiwan Peliharaan
+  features:
+    label: Ciri yang manakah anda perlukan?
+    hint: Pilih semua yang berkenaan — memilih "Penggunaan air ambien" membersihkan yang lain.
+    answers:
+      ambient: Penggunaan air persekitaran
+      heated: Rendaman dipanaskan
+      bubble: Sistem gelembung
+      massage: Urutan jet air
+  space:
+    label: Kira-kira berapa jumlah kawasan jernih dan aras yang anda ada?
+    hint: Langkau ini jika anda memasukkan ukuran tepat di bawah.
+    answers:
+      space-compact: Padat (di bawah 3 m)
+      space-medium: Sederhana (3 – 5 m)
+      space-large: Besar (melebihi 5 m)
+  who:
+    label: Untuk siapa ia terutamanya?
+    hint: Penjelasan sahaja — ini tidak pernah menapis keputusan.
+    answers:
+      who-family: Kanak-kanak & Keluarga
+      who-adults: Dewasa
+      who-mixed: Tetamu / Campur
+dims:
+  label: Jumlah kawasan yang jelas dan rata tersedia
+  note: (pilihan - diutamakan berbanding baldi)
+  lengthLabel: Panjang tersedia dalam meter
+  widthLabel: Lebar tersedia dalam meter
+  lengthPlaceholder: Panjang m
+  widthPlaceholder: Lebar m
+  help: >-
+    Masukkan panjang dan lebar penuh yang tersedia untuk kolam, akses dan peralatan yang diperlukan. Jangan tolak
+    pelepasan sendiri — pelepasan yang diperlukan bergantung pada model yang dipilih, susun atur peralatan dan keperluan
+    tempatan yang berkenaan.
+country:
+  label: Negara penghantaran
+  note: (pilihan)
+  placeholder: cth. Jerman
+reset: Mulakan semula
+retail:
+  eyebrow: Set Runcit
+  title: Beli Set Runcit
+  subtitle: >-
+    Pembelian peribadi hanya dipadankan dengan tiga set bersaiz tetap ini, dijual dalam talian sebagai satu bahagian dan
+    dihantar terus ke pintu anda. Kesesuaian tepat disemak pada kawasan kosong yang anda masukkan di mana dimensi
+    diterbitkan — set tanpa dimensi yang diterbitkan kekal kelihatan dengan nota "data tidak mencukupi" yang jujur ​​dan
+    bukannya dipadankan secara automatik.
+  inBoxLabel: Dalam kotak
+  sizeLabel: Saiz
+  skuLabel: SKU
+  importantLabel: penting
+  viewCta: Lihat Set Tepat Ini
+  available: Tersedia untuk dipesan
+  sets:
+    round-blue:
+      title: Kolam Drop Stitch Biru Bulat
+      summary: Kolam renang keluarga klasik — dinding tekanan tinggi drop stitch tegar dalam kemasan biru berani.
+      included: 1000W pam udara elektrik, kit pembaikan, beg simpanan
+      size: Satu saiz kilang tetap — tanya kami untuk dimensi yang tepat sebelum anda memesan.
+      important: >-
+        Data tidak mencukupi: dimensi luaran yang tepat bagi set ini belum diterbitkan. Minta mereka dan semak
+        kesesuaian dengan kawasan yang diukur sebelum membuat pesanan — kami tidak menggantikan saiz kilang.
+    round-grey:
+      title: Kolam Drop Stitch Kelabu Bulat
+      summary: Kemasan kelabu premium untuk halaman belakang moden — penutup dipasang pilihan dijual berasingan.
+      included: 1000W pam udara elektrik, kit pembaikan, beg simpanan
+      size: Satu saiz kilang tetap — tanya kami untuk dimensi yang tepat sebelum anda memesan.
+      important: >-
+        Data tidak mencukupi: dimensi luaran yang tepat bagi set ini belum diterbitkan. Minta mereka dan semak
+        kesesuaian dengan kawasan yang diukur sebelum membuat pesanan — kami tidak menggantikan saiz kilang.
+    round-soak:
+      title: Tab Rendaman Bulat dengan Tempat Duduk
+      summary: >-
+        Tempat duduk terbina dalam dan bahagian bawah bertebat 5 mm — berpasangan dengan pemanas luaran (dijual
+        berasingan).
+      included: Cangkang tab dengan tempat duduk terbina dalam, 5 mm bahagian bawah berpenebat
+      size: Ø 2 × 0.8 m (item kilang RS2018, 10 cm dinding).
+      important: >-
+        Tiada pemanas disertakan. Keserasian pemanas luaran disahkan setiap pesanan — minta nasihat keserasian sebelum
+        merancang persediaan yang dipanaskan.
+  caveats:
+    no-jets:
+      title: Tiada jet urut
+      text: >-
+        Tiada satu pun daripada set kami termasuk jet urut. Tab rendaman kami adalah untuk rendaman air pegun — jika jet
+        diperlukan, kami tidak sesuai.
+    external-heat:
+      title: Pemanasan adalah luaran
+      text: >-
+        Tiada set termasuk pemanas. Tab rendaman bersambung ke pemanas luaran, dijual secara berasingan dan dipasang
+        oleh profesional yang berkelayakan.
+    raised:
+      title: Pemasangan meningkat memerlukan log keluar
+      text: >-
+        Kolam yang terisi beratnya ratusan kilogram. Hanya pasang di balkoni atau geladak bertingkat selepas tanda
+        keluar struktur profesional.
+    delivery:
+      title: Penghantaran disahkan setiap pesanan
+      text: >-
+        Kos penghantaran dan ketersediaan untuk alamat anda disahkan sebelum anda membayar — tiada caj mengejut semasa
+        mendaftar keluar.
+business:
+  eyebrow: Perancang Perniagaan & Projek
+  title: Keluarga Produk Berpotensi untuk Semakan
+  subtitle: >-
+    Siri kilang daripada katalog Felizbay (dipetik FOB Qingdao, asas harga 20 pcs setiap item) — untuk sewaan percutian,
+    tapak glamping, hotel, penjual semula dan acara. Ini adalah keluarga produk calon, bukan syor yang disahkan: jawab
+    soalan untuk mengecilkan senarai, kemudian minta semakan projek — kami mengesahkan model, peralatan dan kesesuaian
+    bagi setiap projek.
+  tableNotePre: >-
+    Setiap keluarga menyenaraikan item kilang yang tepat dengan saiz, dinding dan harga rujukan FOB (FOB Qingdao, USD
+    seunit, asas harga 20 pcs setiap item). Berat pembungkusan ditunjukkan pada
+  tableNoteLink: senarai harga borong
+  tableNotePost: di mana diterbitkan.
+  typicalSizeLabel: Saiz biasa
+  familyLabel: Keluarga produk
+  tableHeaders:
+    item: item
+    size: Saiz (m)
+    wall: dinding
+    fob: FOB*
+  fobNote: '*FOB Qingdao, USD seunit — asas harga 20 pcs setiap item. Harga akhir dan MOQ disahkan dengan semakan projek anda.'
+  reviewCta: Minta Semakan Projek
+  guideCta: Panduan
+  viewLine: Lihat barisan produk →
+  hintPre: >-
+    Petua: ukuran tepat memberikan padanan yang paling ketat, dan kelegaan yang diperlukan bergantung pada model yang
+    dipilih, susun atur peralatan dan keperluan tempatan yang berkenaan. Atau semak imbas saiz kilang penuh dan matriks
+    harga pada
+  hintLink: senarai harga borong
+  hintPost: .
+  setups:
+    family-splash:
+      title: Kolam Percikan Keluarga
+      description: >-
+        Ruang permainan setinggi lutut ke pinggang untuk kanak-kanak dengan dinding drop-stitch tegar. Cepat penuh,
+        mudah panas.
+      sizes: Ø 3 – 4 m bulat, 1 – 1.2 m dinding
+      products: Kolam Bulat Klasik (S3012 / S4012)
+    compact-plunge:
+      title: Kolam Terjun Padat
+      description: >-
+        Kolam sebenar terkecil yang kami buat — sesuai dengan halaman tepi atau sudut teres kecil, masih tegar dan cukup
+        dalam untuk menyejukkan diri.
+      sizes: Ø 2 × 0.5 m pusingan
+      products: Kolam Bulat Klasik (S2005)
+    backyard-swim:
+      title: Kolam Renang Belakang Rumah
+      description: >-
+        Kedalaman berenang sebenar dengan dinding drop-stitch tegar. Kolam keluarga setiap hari yang penuh pada musim
+        luruh.
+      sizes: Ø 5 – 6 m bulat atau 4 × 3 m segi empat tepat
+      products: Kolam Bulat (S5012 / S6012) & Segiempat (SR341220)
+    patio-soak:
+      title: Tab Rendaman Patio
+      description: >-
+        Tempat duduk terbina dalam, bahagian bawah terma bertebat 5 mm dan tapak kaki yang sesuai dengan halaman
+        terkecil. Pasangkan dengan pemanas luaran (dijual berasingan).
+      sizes: 1.5 × 1.5 m segi empat sama atau Ø 1.8 m bulat
+      products: Tab SPA Persegi (SS151508) / Tab SPA Bulat (RS1808)
+    garden-soak:
+      title: Tab Rendaman Taman
+      description: Spa berendam penuh untuk isi rumah — bertebat, duduk dan bersaiz untuk sudut taman biasa.
+      sizes: Ø 2 – 2.3 m bulat atau 3 × 2 m segi empat tepat
+      products: Tab SPA Bulat (RS2018 / RS2308) & Tab SPA Segiempat (SS302010)
+    gathering:
+      title: Kolam Perhimpunan
+      description: >-
+        Bahagian tengah untuk parti dan perjumpaan - saiz kawasan renang dengan jahitan bertetulang dan injap pelepas
+        tekanan.
+      sizes: Ø 6 – 10 m bulat atau 6 × 5 m segi empat tepat
+      products: Kolam Bulat Besar (S6012 / S7012 / S10012) & Segi Empat (SR561250)
+    guest-amenity:
+      title: Kolam Kemudahan Tetamu
+      description: >-
+        Kemudahan komitmen rendah untuk sewaan percutian — melambung dalam beberapa minit dengan 1000W pam elektrik,
+        longkang pada akhir musim, tiada pembinaan.
+      sizes: Ø 4 – 5 m bulat biasa
+      products: Kolam Bulat (S4012 / S5012)
+    cabin-soak:
+      title: Tab Rendaman Kabin
+      description: 'Detik glamping yang terkenal: tab mandi berendam di tepi hutan untuk geladak kabin dan tapak perhotelan butik.'
+      sizes: Ø 1.8 – 2.3 m bulat
+      products: Tab SPA Bulat (RS1808 / RS2018 / RS2308)
+    cold-plunge:
+      title: Tab Mandi Sejuk
+      description: >-
+        Tab tegar berpenebat untuk rendaman air sejuk — tempat duduk terbina dalam dan tapak terlindung. Sahkan suhu air
+        sasaran anda dan keserasian peralatan sebelum membuat pesanan.
+      sizes: Ø 1.8 – 2.3 m bulat atau 2 × 2 m segi empat sama
+      products: Tab SPA Bulat (RS1808 / RS2018 / RS2308) & Tab SPA Segiempat (SS202008)
+    couples-courtyard:
+      title: Rendaman Halaman Pasangan
+      description: >-
+        Tempat berundur dua orang yang diterajui reka bentuk untuk laman dalam dan halaman - isipadu air yang rendah dan
+        tapak yang padat.
+      sizes: 2.1 × 1.6 m segi empat tepat atau Ø 1.8 – 2 m bulat
+      products: Tab SPA Persegi (SS211608) / Tab SPA Bulat (RS1808 / RS2018)
+    water-fitness:
+      title: Kolam Kecergasan Air
+      description: >-
+        Air yang luas, stabil, separas pinggang untuk aerobik air, regangan dan permainan keluarga yang aktif — tiada
+        jejak kolam pusingan.
+      sizes: Ø 4 – 5 m bulat atau 3 × 2 m segi empat tepat
+      products: Kolam Bulat (S4012 / S5012) & Tab SPA Persegi (SS302010)
+    pet-splash:
+      title: Kolam Percikan Haiwan Kesayangan
+      description: >-
+        Dinding tegar drop-stitch dibina daripada fabrik yang sama dengan kolam keluarga kami — penyejukan musim panas
+        yang diawasi untuk anjing.
+      sizes: Ø 2 – 3 m bulat
+      products: Kolam Bulat Klasik (S2005 / S3010)
+    event-rental:
+      title: Kolam Acara & Sewaan
+      description: >-
+        Ciri air sedia armada untuk perayaan, pengaktifan jenama dan penyewaan — penggunaan pantas, mogok pantas,
+        dibungkus rata.
+      sizes: Ø 4 – 6 m bulat biasa
+      products: Kolam Bulat Besar (S4012 – S6012)
+    hospitality-plunge:
+      title: Hospitaliti Terjun
+      description: >-
+        Suite-teres atau berendam halaman untuk hotel butik dan estet — pemasangan tidak invasif; penapisan dan
+        peralatan pemanasan disebut harga dan disahkan setiap projek.
+      sizes: 1.8 × 1.8 m hingga 3 × 2 m
+      products: Tab SPA Persegi (SS181808 / SS302010)
+howto:
+  measure:
+    title: Ukur jumlah kawasan yang jelas
+    text: >-
+      Tandai kawasan yang jelas dan rata dengan tali atau pita — kolam serta ruang akses dan peralatan. Jangan tolak
+      sendiri pelepasan: pelepasan yang diperlukan bergantung pada model yang dipilih, susun atur peralatan dan
+      keperluan tempatan yang berkenaan. Permukaan mesti membawa air: kira-kira 1 t per m³.
+  water:
+    title: Rancang untuk air & kuasa
+    text: >-
+      Periksa masa pengisian anda dari paip taman, rancang laluan saliran selamat untuk injap longkang, dan jauhkan
+      sambungan pam elektrik dari tepi air.
+  safety:
+    title: Rancang untuk keselamatan
+    text: >-
+      Pengawasan orang dewasa yang aktif setiap kali kolam sedang digunakan, kosongkan atau tutupnya antara sesi dan
+      semak peraturan penghalang setempat anda — ia biasanya digunakan untuk kolam kembung juga.
+tipPre: Perlukan nombor tepat dahulu? The
+tipLink: Kalkulator Isipadu Kolam
+tipPost: menggunakan liter, berat air, dan masa mengisi hos untuk sebarang saiz.
+browseCta: Semak imbas Semua Felizbay Pool
+js:
+  tagText:
+    use-play: kegunaan berenang & bermain
+    use-soak: relax & rendam guna
+    use-entertain: melayan tetamu
+    use-cold: penggunaan sejuk & pemulihan
+    use-fitness: kecergasan air
+    use-pets: penggunaan percikan haiwan peliharaan
+    who-family: untuk anak & keluarga
+    who-adults: untuk orang dewasa
+    who-mixed: untuk tetamu campuran
+  installText:
+    install-ground: pemasangan aras tanah
+    install-raised: pemasangan dinaikkan — tandatangan jurutera diperlukan
+  whyPrefix: 'Mengapa ia sesuai:'
+  or: atau
+  footprintRound: Ø {d} m jejak
+  footprintRect: '{l} × {w} m jejak'
+  fitsLine: '{models} sesuai dengan {L} × {W} m kawasan jernih anda'
+  modelLine: '{id} — {size} m, FOB ${fob}/pc @ 20 pcs'
+  notices:
+    partial: >-
+      Masukkan kedua-dua panjang dan lebar untuk menyemak kesesuaian yang tepat — sehingga baldi kawasan kasar
+      digunakan.
+    invalid: >-
+      Masukkan nombor positif yang sah — 0, nilai negatif atau bukan angka tidak boleh disemak, jadi tiada pengesyoran
+      padanan tepat dibuat.
+    business: >-
+      Projek perniagaan: keluarga di bawah adalah calon untuk semakan — kami mengesahkan model, peralatan dan kesesuaian
+      bagi setiap projek. Hantar negara, tapak, penggunaan yang dirancang dan garis masa anda.
+    businessLink: Mulakan semakan projek →
+    personal: >-
+      Laluan peribadi: menunjukkan set runcit yang dijual dalam talian sebagai satu bahagian. Jika anda memerlukan saiz
+      yang tidak meliputi set runcit (julat kilang menjangkau Ø 2–10 m pusingan dan sehingga 6 × 5 m segi empat tepat),
+      tukar jawapan pertama untuk menyemak keluarga kilang — yang disebut harga FOB setiap 20 pcs, supaya ia sesuai
+      dengan projek dan pembelian berkumpulan dan bukannya pembelian sekeping.
+    personalLink: Lihat rangkaian kilang penuh →
+    country: >-
+      Sebelum membuat pesanan, sahkan penghantaran ke {country}. Ketersediaan penghantaran dan kos penghantaran disahkan
+      setiap pesanan — hantarkan alamat penghantaran anda kepada kami dan kami akan mengesahkan sebelum anda membuat
+      komitmen.
+    countryLink: Sahkan penghantaran →
+  status:
+    unsupportedTitle: Ciri tidak disokong
+    unsupportedMassage: >-
+      Kami tidak dapat mengesahkan konfigurasi jet urut yang standard untuk keperluan anda. Tiada satu pun daripada set
+      kami termasuk jet urut — jika jet adalah penting, kami tidak sesuai.
+    unsupportedBubble: >-
+      Tiada satu pun daripada set kami termasuk sistem gelembung sebagai ciri standard yang disahkan. Jika sistem
+      gelembung adalah penting, minta nasihat keserasian sebelum membuat pesanan.
+    unsupportedCta: Minta Nasihat Keserasian
+    nofitTitleDims: Tidak sesuai untuk ruang ini
+    nofitTitleNoDims: Tiada padanan yang disahkan untuk jawapan anda
+    nofitTextDims: >-
+      Tiada satu pun daripada {which} muat {L} × {W} m. Jejak kaki terkecil kami bermula sekitar 1.5 × 1.5 m. Semak
+      semula ukuran anda atau tanya kami tentang saiz OEM tersuai — jangan kurangkan kelegaan pemasangan yang diperlukan
+      untuk memaksa muat.
+    whichRetail: set runcit
+    whichSizes: saiz yang disyorkan
+    nofitTextNoDims: >-
+      Tiada model standard yang sepadan dengan jawapan anda. Ruang, keselamatan dan ciri yang diperlukan tidak
+      dilonggarkan untuk memaksa kesesuaian — semak semula jawapan atau minta nasihat produk.
+    nofitCta: Minta Nasihat Produk
+    reviewTitle: Semakan pemasangan diperlukan
+    reviewText: >-
+      Kolam yang diisi mempunyai berat kira-kira 1 t per m³ air — geladak atau balkoni yang dinaikkan mesti dinilai oleh
+      profesional struktur sebelum apa-apa dipesan. Calon yang ditunjukkan adalah untuk semakan sahaja: kesesuaian
+      pemasangan tidak disahkan, dan saliran mesti dirancang terlebih dahulu.
+    reviewCta: Lihat matematik berat isi mengikut saiz →
+    compatTitle: Semakan keserasian diperlukan
+    compatText: >-
+      Rendaman yang dipanaskan memerlukan pemanas luaran (dijual berasingan) — tiada konfigurasi pemanas peringkat model
+      telah disahkan lagi. Calon tab rendam ditunjukkan berpasangan dengan pemanas luaran, tetapi keserasian disahkan
+      setiap pesanan, bukan secara automatik.
+    compatCta: Minta Nasihat Keserasian
+

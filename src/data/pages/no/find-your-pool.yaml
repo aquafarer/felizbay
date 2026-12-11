@@ -1,0 +1,342 @@
+metadata:
+  title: Finn bassenget ditt
+  description: >-
+    Personlige kjøpere matches kun mot de tre detaljhandelssettene med fast størrelse Felizbay som selges på nettet.
+    forretningsprosjekter vurderer kandidatfabrikkfamilier fra katalogen – med ærlige, upassende, utilstrekkelige data
+    og vurderingskrevende tilstander.
+header:
+  eyebrow: Pool Finder
+  title: Finn bassenget ditt
+  subtitle: >-
+    Ett spørreskjema, to ærlige veier. Personlige kjøpere matches kun mot de tre detaljhandelssettene med fast størrelse
+    som selges online; forretningsprosjekter gjennomgår kandidatfabrikkfamilier fra Felizbay-katalogen. Når ingenting
+    passer - eller dataene ikke er bekreftet ennå - sier vi det i stedet for å tvinge en kamp.
+questions:
+  purpose:
+    label: Er dette for personlig bruk eller et forretningsprosjekt?
+    answers:
+      purpose-personal: Personlig/familiebruk
+      purpose-business: Forretnings- eller utleieprosjekt
+  install:
+    label: Hvor skal den installeres?
+    answers:
+      install-ground: Bakkenivå (plen, uteplass)
+      install-raised: Hevet dekk eller balkong
+  use:
+    label: Hva skal du bruke den til?
+    answers:
+      use-play: Svøm og lek
+      use-soak: Slapp av og bløt
+      use-entertain: Underholde gjester
+      use-cold: Cold Plunge & Recovery
+      use-fitness: Vann Fitness
+      use-pets: Pet Splash
+  features:
+    label: Hvilke funksjoner trenger du?
+    hint: Velg alt som passer – ved å velge «Ambient-water use» fjernes de andre.
+    answers:
+      ambient: Bruk av omgivende vann
+      heated: Oppvarmet bløtlegging
+      bubble: Boblesystem
+      massage: Vannstrålemassasje
+  space:
+    label: Omtrent hvor mye totalt klart, jevnt areal har du?
+    hint: Hopp over dette hvis du legger inn nøyaktige mål nedenfor.
+    answers:
+      space-compact: Kompakt (under 3 m)
+      space-medium: Middels (3 – 5 m)
+      space-large: Stor (over 5 m)
+  who:
+    label: Hvem er det hovedsakelig for?
+    hint: Bare forklaring - dette filtrerer aldri resultatene.
+    answers:
+      who-family: Barn og familie
+      who-adults: Voksne
+      who-mixed: Gjester / Blandet
+dims:
+  label: Totalt klart, plant område tilgjengelig
+  note: (valgfritt – har prioritet over bøttene)
+  lengthLabel: Tilgjengelig lengde i meter
+  widthLabel: Tilgjengelig bredde i meter
+  lengthPlaceholder: Lengde m
+  widthPlaceholder: Bredde m
+  help: >-
+    Angi full lengde og bredde tilgjengelig for bassenget, tilgang og nødvendig utstyr. Ikke trekk fra klaring selv –
+    nødvendig klaring avhenger av valgt modell, utstyrsoppsett og gjeldende lokale krav.
+country:
+  label: Leveringsland
+  note: (valgfri)
+  placeholder: f.eks. Tyskland
+reset: Start på nytt
+retail:
+  eyebrow: Detaljhandel sett
+  title: Kjøp et detaljhandelssett
+  subtitle: >-
+    Personlige kjøp matches kun mot disse tre settene med fast størrelse, selges online som enkeltdeler og sendes
+    direkte på døren. Nøyaktig tilpasning kontrolleres mot det angitte klare området der dimensjonene er publisert –
+    sett uten publiserte dimensjoner forblir synlige med en ærlig "utilstrekkelig data"-notat i stedet for å bli
+    automatisk matchet.
+  inBoxLabel: I boksen
+  sizeLabel: Størrelse
+  skuLabel: SKU
+  importantLabel: Viktig
+  viewCta: Se dette eksakte settet
+  available: Tilgjengelig for bestilling
+  sets:
+    round-blue:
+      title: Runde blå Drop Stitch basseng
+      summary: Det klassiske familiebassenget – stive drop stitch høytrykksvegger i en dristig blå finish.
+      included: 1000W elektrisk luftpumpe, reparasjonssett, oppbevaringspose
+      size: En fast fabrikkstørrelse - spør oss om de nøyaktige dimensjonene før du bestiller.
+      important: >-
+        Utilstrekkelig data: De eksakte eksterne dimensjonene til dette settet er ennå ikke publisert. Be om dem og
+        kontroller passformen mot ditt målte område før du bestiller - vi erstatter ikke fabrikkstørrelser.
+    round-grey:
+      title: Rund grå Drop Stitch basseng
+      summary: Førsteklasses grå finish for moderne bakgårder — valgfritt montert deksel selges separat.
+      included: 1000W elektrisk luftpumpe, reparasjonssett, oppbevaringspose
+      size: En fast fabrikkstørrelse - spør oss om de nøyaktige dimensjonene før du bestiller.
+      important: >-
+        Utilstrekkelig data: De eksakte eksterne dimensjonene til dette settet er ennå ikke publisert. Be om dem og
+        kontroller passformen mot ditt målte område før du bestiller - vi erstatter ikke fabrikkstørrelser.
+    round-soak:
+      title: Rundt badekar med seter
+      summary: Innebygde seter og en 5 mm isolert bunn – sammen med en ekstern varmeovn (selges separat).
+      included: Karskall med innebygde seter, 5 mm isolert bunn
+      size: Ø 2 × 0.8 m (fabrikkvare RS2018, 10 cm vegg).
+      important: >-
+        Ingen varmeovn er inkludert. Ekstern varmeovnskompatibilitet bekreftes per bestilling – be om kompatibilitetsråd
+        før du planlegger et oppvarmet oppsett.
+  caveats:
+    no-jets:
+      title: Ingen massasjedyser
+      text: >-
+        Ingen av våre sett inkluderer massasjedyser. Soaking-badekaret vårt er for bløtlegging i stille vann - hvis
+        dyser er avgjørende, er vi ikke den rette passformen.
+    external-heat:
+      title: Oppvarming er ekstern
+      text: >-
+        Ingen sett inkluderer en varmeovn. Soaking-karet kobles til en ekstern varmeovn, selges separat og installeres
+        av en kvalifisert fagperson.
+    raised:
+      title: Forhøyede installasjoner må avskrives
+      text: >-
+        Et fylt basseng veier hundrevis av kilo. Installer kun på en balkong eller hevet dekk etter profesjonell
+        konstruksjonsskilting.
+    delivery:
+      title: Levering bekreftet per bestilling
+      text: >-
+        Fraktkostnader og tilgjengelighet for adressen din bekreftes før du betaler – ingen overraskelseskostnader i
+        kassen.
+business:
+  eyebrow: Forretnings- og prosjektplanlegger
+  title: Potensiell produktfamilie for vurdering
+  subtitle: >-
+    Fabrikkserier fra Felizbay-katalogen (notert FOB Qingdao, prisgrunnlag 20 pcs per vare) – for ferieutleie,
+    glampingsteder, hoteller, forhandlere og arrangementer. Dette er kandidatproduktfamilier, ikke bekreftede
+    anbefalinger: svar på spørsmålene for å begrense listen, og be om en prosjektgjennomgang – vi bekrefter modell,
+    utstyr og egnethet per prosjekt.
+  tableNotePre: >-
+    Hver familie viser sine eksakte fabrikkvarer med størrelse, vegg og FOB referansepris (FOB Qingdao, USD per enhet,
+    prisbasis 20 pcs per vare). Pakket vekt vises på
+  tableNoteLink: engrosprisliste
+  tableNotePost: hvor publisert.
+  typicalSizeLabel: Typisk størrelse
+  familyLabel: Produktfamilie
+  tableHeaders:
+    item: Punkt
+    size: Størrelse (m)
+    wall: Vegg
+    fob: FOB*
+  fobNote: >-
+    *FOB Qingdao, USD per enhet — prisbasis 20 pcs per vare. Endelig pris og MOQ bekreftes med prosjektgjennomgangen
+    din.
+  reviewCta: Be om en prosjektgjennomgang
+  guideCta: Guide
+  viewLine: Se produktlinjen →
+  hintPre: >-
+    Tips: eksakte mål gir den strammeste matchen, og nødvendig klaring avhenger av valgt modell, utstyrslayout og
+    gjeldende lokale krav. Eller bla gjennom hele fabrikkstørrelsen og prismatrisen på
+  hintLink: engrosprisliste
+  hintPost: .
+  setups:
+    family-splash:
+      title: Familie plaskebasseng
+      description: Lekeplass dypt fra kne til midje for barn med stive drop-stitch vegger. Fylles raskt, varmer lett.
+      sizes: Ø 3 – 4 m rund, 1 – 1.2 m vegg
+      products: Klassisk rund pool (S3012 / S4012)
+    compact-plunge:
+      title: Kompakt stupebasseng
+      description: >-
+        Det minste ekte bassenget vi lager – passer til en sidegård eller et lite terrassehjørne, fortsatt stivt og dypt
+        nok til å kjøle seg ned i.
+      sizes: Ø 2 × 0.5 m runde
+      products: Klassisk rund basseng (S2005)
+    backyard-swim:
+      title: Svømmebasseng i bakgården
+      description: Ekte svømmedybde med stive drop-stitch vegger. Det hverdagslige familiebassenget som pakker sammen om høsten.
+      sizes: Ø 5 – 6 m rund eller 4 × 3 m rektangulær
+      products: Rund basseng (S5012 / S6012) og rektangulær (SR341220)
+    patio-soak:
+      title: Utebadekar
+      description: >-
+        Innebygde seter, en 5 mm isolert termisk bunn og et fotavtrykk som passer til den minste gårdsplassen. Sammen
+        med en ekstern varmeovn (selges separat).
+      sizes: 1.5 × 1.5 m kvadrat eller Ø 1.8 m rundt
+      products: Firkantet SPA badekar (SS151508) / Rundt SPA badekar (RS1808)
+    garden-soak:
+      title: Hage badekar
+      description: Et fullt soaking spa for husholdningen - isolert, sittende og dimensjonert for et vanlig hagehjørne.
+      sizes: Ø 2 – 2.3 m rund eller 3 × 2 m rektangulær
+      products: Rundt SPA badekar (RS2018 / RS2308) og kvadratisk SPA badekar (SS302010)
+    gathering:
+      title: Samlingsbasseng
+      description: >-
+        Midtpunktet for fester og gjenforeninger - størrelser på svømmeområder med forsterkede sømmer og en
+        trykkavlastningsventil.
+      sizes: Ø 6 – 10 m rund eller 6 × 5 m rektangulær
+      products: Stort rundt basseng (S6012 / S7012 / S10012) og rektangulært (SR561250)
+    guest-amenity:
+      title: Gjestefasiliteter Basseng
+      description: >-
+        Et tilbud med lavt engasjement for ferieboliger – blåses opp på minutter med en 1000W elektrisk pumpe, drenerer
+        ved sesongslutt, ingen konstruksjon.
+      sizes: Ø 4 – 5 m rund typisk
+      products: Rund basseng (S4012 / S5012)
+    cabin-soak:
+      title: Soaking badekar
+      description: 'Det karakteristiske glamping-øyeblikket: et trebadekar for hyttedekk og boutiquehoteller.'
+      sizes: Ø 1,8 – 2.3 m runde
+      products: Rundt SPA badekar (RS1808 / RS2018 / RS2308)
+    cold-plunge:
+      title: Kaldt stupebadekar
+      description: >-
+        Et stivt, isolert badekar for nedsenking i kaldt vann - innebygde seter og en isolert base. Bekreft
+        målvanntemperaturen og utstyrets kompatibilitet før du bestiller.
+      sizes: Ø 1,8 – 2.3 m rund eller 2 × 2 m kvadrat
+      products: Rundt SPA badekar (RS1808 / RS2018 / RS2308) og kvadratisk SPA badekar (SS202008)
+    couples-courtyard:
+      title: Parets Courtyard Soak
+      description: Et designledet tomannssted for uteplasser og gårdsplasser – lavt vannvolum og et kompakt fotavtrykk.
+      sizes: 2.1 × 1.6 m rektangulær eller Ø 1,8 – 2 m rund
+      products: Firkantet SPA badekar (SS211608) / Rundt SPA badekar (RS1808 / RS2018)
+    water-fitness:
+      title: Vanntreningsbasseng
+      description: Bredt, stabilt, midjedypt vann for vannaerobic, tøying og aktiv familielek – ingen fotavtrykk i bassenget.
+      sizes: Ø 4 – 5 m rund eller 3 × 2 m rektangulær
+      products: Rundt basseng (S4012 / S5012) og kvadratisk SPA badekar (SS302010)
+    pet-splash:
+      title: Pet Splash Pool
+      description: >-
+        Stive drop-stitch vegger bygget av samme stoff som familiebassengene våre – en overvåket sommeravkjøling for
+        hunder.
+      sizes: Ø 2 – 3 m runde
+      products: Klassisk rund pool (S2005 / S3010)
+    event-rental:
+      title: Event- og utleiebasseng
+      description: >-
+        En flåteklar vannfunksjon for festivaler, merkeaktiveringer og utleie – rask utplassering, rask angrep, pakker
+        flatt.
+      sizes: Ø 4 – 6 m rund typisk
+      products: Stort rundt basseng (S4012 – S6012)
+    hospitality-plunge:
+      title: Hospitality Plunge
+      description: >-
+        En suite-terrasse eller gårdsplass for boutiquehoteller og eiendommer - ikke-invasiv installasjon; filtrerings-
+        og varmeutstyr er tilbudt og bekreftet per prosjekt.
+      sizes: 1.8 × 1.8 m til 3 × 2 m
+      products: Firkantet SPA badekar (SS181808 / SS302010)
+howto:
+  measure:
+    title: Mål det totale klare området
+    text: >-
+      Merk hele det klare, jevne området med snor eller tape – basseng pluss tilgang og utstyrsplass. Ikke trekk fra
+      klaring selv: nødvendig klaring avhenger av valgt modell, utstyrsoppsett og gjeldende lokale krav. Overflaten må
+      bære vannet: omtrent 1 t per m³.
+  water:
+    title: Plan for vann og kraft
+    text: >-
+      Sjekk påfyllingstiden fra en hagekran, planlegg en sikker dreneringsvei for avløpsventilen, og hold den elektriske
+      pumpetilkoblingen unna vannkanten.
+  safety:
+    title: Plan for sikkerhet
+    text: >-
+      Aktiv tilsyn av voksne når bassenget er i bruk, tøm eller dekk det til mellom øktene, og sjekk lokale
+      barriereregler – de gjelder vanligvis også for oppblåsbare bassenger.
+tipPre: Trenger du nøyaktige tall først? De
+tipLink: Bassengvolumkalkulator
+tipPost: beregner liter, vannvekt og slangefyllingstid for alle størrelser.
+browseCta: Bla gjennom alle Felizbay bassenger
+js:
+  tagText:
+    use-play: svømme og leke bruk
+    use-soak: slappe av og suge bruk
+    use-entertain: underholde gjester
+    use-cold: kald stupe og restitusjonsbruk
+    use-fitness: vann fitness
+    use-pets: bruk av kjæledyrsprut
+    who-family: for barn og familie
+    who-adults: for voksne
+    who-mixed: for blandede gjester
+  installText:
+    install-ground: installasjon på bakkenivå
+    install-raised: forhøyet installasjon – avmelding av ingeniør kreves
+  whyPrefix: 'Hvorfor det passer:'
+  or: eller
+  footprintRound: Ø {d} m fotavtrykk
+  footprintRect: '{l} × {w} m fotavtrykk'
+  fitsLine: '{models} passer til ditt {L} × {W} m frie område'
+  modelLine: '{id} — {size} m, FOB ${fob}/stk @ 20 pcs'
+  notices:
+    partial: Angi både lengde og bredde for å sjekke den nøyaktige passformen - inntil da gjelder bøttene med grove områder.
+    invalid: >-
+      Skriv inn gyldige positive tall — 0, negative eller ikke-numeriske verdier kan ikke kontrolleres, så det gis ingen
+      anbefaling om nøyaktig tilpasning.
+    business: >-
+      Forretningsprosjekt: familiene nedenfor er kandidater for vurdering – vi bekrefter modell, utstyr og egnethet per
+      prosjekt. Send ditt land, nettsted, planlagt bruk og tidslinje.
+    businessLink: Start en prosjektgjennomgang →
+    personal: >-
+      Personlig bane: viser detaljhandelssettene som selges online som enkeltdeler. Hvis du trenger en størrelse som
+      forhandlersettene ikke dekker (fabrikkutvalget spenner over Ø 2–10 m runder og opptil 6 × 5 m rektangler), bytt
+      det første svaret til å anmelde fabrikkfamilier – disse er oppgitt FOB per 20 pcs, slik at de passer til
+      prosjekter og gruppekjøp i stedet for kjøp i ett stykke.
+    personalLink: Se hele fabrikkutvalget →
+    country: >-
+      Bekreft levering til {country} før du bestiller. Leveringstilgjengelighet og fraktkostnader bekreftes per
+      bestilling – send oss ​​leveringsadressen din, så bekrefter vi før du forplikter deg.
+    countryLink: Bekreft levering →
+  status:
+    unsupportedTitle: Ikke støttet funksjon
+    unsupportedMassage: >-
+      Vi kan ikke bekrefte en standard massasje-jet-konfigurasjon for dine behov. Ingen av settene våre inkluderer
+      massasjedyser - hvis dyser er avgjørende, er vi ikke den rette passformen.
+    unsupportedBubble: >-
+      Ingen av våre sett inkluderer et boblesystem som en standard, verifisert funksjon. Hvis et boblesystem er viktig,
+      be om kompatibilitetsråd før du bestiller.
+    unsupportedCta: Be om kompatibilitetsråd
+    nofitTitleDims: Passer ikke for denne plassen
+    nofitTitleNoDims: Ingen bekreftet samsvar for svarene dine
+    nofitTextDims: >-
+      Ingen av {which} passer til {L} × {W} m. Våre minste fotavtrykk starter rundt 1.5 × 1.5 m. Revider målene dine
+      eller spør oss om tilpassede OEM-størrelser – ikke reduser nødvendig installasjonsavstand for å tvinge en
+      passform.
+    whichRetail: detaljhandel sett
+    whichSizes: anbefalte størrelser
+    nofitTextNoDims: >-
+      Ingen standardmodell samsvarer med svarene dine. Plass, sikkerhet og nødvendige funksjoner er ikke avslappet for å
+      tvinge en passform – revider et svar eller be om produktråd.
+    nofitCta: Be om produktråd
+    reviewTitle: Installasjonsgjennomgang kreves
+    reviewText: >-
+      Et fylt basseng veier omtrent 1 t per m³ vann – et forhøyet dekk eller balkong må vurderes av en bygningsekspert
+      før noe bestilles. De viste kandidatene er kun for vurdering: installasjonsegnethet er ikke bekreftet, og
+      drenering må planlegges først.
+    reviewCta: Se matematikk etter størrelse →
+    compatTitle: Kompatibilitetsgjennomgang kreves
+    compatText: >-
+      Oppvarmet bløtlegging trenger en ekstern varmeovn (selges separat) — ingen varmeapparatkonfigurasjon på modellnivå
+      er bekreftet ennå. De viste badekarkandidatene pares med eksterne varmeovner, men kompatibiliteten bekreftes per
+      bestilling, ikke automatisk.
+    compatCta: Be om kompatibilitetsråd
+

@@ -9,6 +9,7 @@ export const LOCALIZED_ROUTES = new Set([
   '/faq',
   '/about',
   '/contact',
+  '/find-your-pool',
   '/request-quotation',
   '/pool-ideas',
   '/search',

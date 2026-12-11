@@ -1,0 +1,367 @@
+metadata:
+  title: Hanapin ang Iyong Pool
+  description: >-
+    Ang mga personal na mamimili ay itinutugma lamang laban sa tatlong fixed-size na Felizbay retail set na ibinebenta
+    online; sinusuri ng mga proyektong pangnegosyo ang mga pamilya ng pabrika ng kandidato mula sa catalog — na may
+    tapat na hindi akma, hindi sapat na data at mga estadong kinakailangan ng pagsusuri.
+header:
+  eyebrow: Tagahanap ng Pool
+  title: Hanapin ang Iyong Pool
+  subtitle: >-
+    Isang talatanungan, dalawang matapat na landas. Ang mga personal na mamimili ay itinutugma lamang laban sa tatlong
+    fixed-size na retail set na ibinebenta online; sinusuri ng mga proyekto ng negosyo ang mga pamilya ng pabrika ng
+    kandidato mula sa katalogo ng Felizbay. Kapag walang magkasya — o hindi pa nakumpirma ang data — sinasabi namin ito
+    sa halip na pilitin ang isang laban.
+questions:
+  purpose:
+    label: Ito ba ay para sa personal na paggamit o isang proyekto sa negosyo?
+    answers:
+      purpose-personal: Personal / pampamilyang gamit
+      purpose-business: Proyekto sa negosyo o pag-upa
+  install:
+    label: Saan ito ilalagay?
+    answers:
+      install-ground: Antas ng lupa (damuhan, patio)
+      install-raised: Nakataas na deck o balkonahe
+  use:
+    label: Para saan mo ito gagamitin?
+    answers:
+      use-play: Lumangoy at Maglaro
+      use-soak: Mag-relax at magbabad
+      use-entertain: Aliwin ang mga Panauhin
+      use-cold: Cold Plunge at Pagbawi
+      use-fitness: Water Fitness
+      use-pets: Splash ng Alagang Hayop
+  features:
+    label: Aling mga tampok ang kailangan mo?
+    hint: Piliin ang lahat ng naaangkop — ang pagpili sa “Ambient-water use” ay malilinis ang iba.
+    answers:
+      ambient: Paggamit ng tubig sa paligid
+      heated: Pinainit na pagbababad
+      bubble: Bubble system
+      massage: Water-jet massage
+  space:
+    label: Humigit-kumulang gaano karaming malinaw, antas na lugar ang mayroon ka?
+    hint: Laktawan ito kung maglalagay ka ng eksaktong mga sukat sa ibaba.
+    answers:
+      space-compact: Compact (sa ilalim ng 3 m)
+      space-medium: Katamtaman (3 – 5 m)
+      space-large: Malaki (mahigit sa 5 m)
+  who:
+    label: Para kanino ito higit sa lahat?
+    hint: Paliwanag lang — hindi nito sinasala ang mga resulta.
+    answers:
+      who-family: Mga Bata at Pamilya
+      who-adults: Mga matatanda
+      who-mixed: Panauhin / Mixed
+dims:
+  label: Kabuuang malinaw, antas na lugar na magagamit
+  note: (opsyonal — inuuna ang mga bucket)
+  lengthLabel: Magagamit na haba sa metro
+  widthLabel: Magagamit na lapad sa metro
+  lengthPlaceholder: Haba m
+  widthPlaceholder: Lapad m
+  help: >-
+    Ilagay ang buong haba at lapad na magagamit para sa pool, access at kinakailangang kagamitan. Huwag mong bawasan ang
+    clearance — ang kinakailangang clearance ay depende sa napiling modelo, layout ng kagamitan at mga naaangkop na
+    lokal na kinakailangan.
+country:
+  label: Bansa ng paghahatid
+  note: (opsyonal)
+  placeholder: hal. Alemanya
+reset: Magsimula muli
+retail:
+  eyebrow: Mga Retail Set
+  title: Mamili ng Retail Set
+  subtitle: >-
+    Itinutugma lang ang mga personal na pagbili sa tatlong set na ito na may fixed-size, na ibinebenta online bilang mga
+    solong piraso at direktang ipinadala sa iyong pinto. Sinusuri ang eksaktong akma laban sa iyong ipinasok na malinaw
+    na lugar kung saan na-publish ang mga dimensyon — ang mga hanay na walang naka-publish na mga dimensyon ay
+    mananatiling nakikita gamit ang isang tapat na talang "hindi sapat na data" sa halip na awtomatikong itugma.
+  inBoxLabel: Sa kahon
+  sizeLabel: Sukat
+  skuLabel: SKU
+  importantLabel: Mahalaga
+  viewCta: Tingnan ang Eksaktong Set na ito
+  available: Available para mag-order
+  sets:
+    round-blue:
+      title: Round Blue Drop Stitch Pool
+      summary: >-
+        Ang klasikong pampamilyang swimming pool — mga matibay na high-pressure drop stitch na pader sa isang naka-bold
+        na asul na finish.
+      included: 1000W na de-kuryenteng air pump, repair kit, at storage bag
+      size: Isang nakapirming laki ng pabrika — hilingin sa amin ang eksaktong mga sukat bago ka mag-order.
+      important: >-
+        Hindi sapat na data: ang eksaktong mga panlabas na dimensyon ng hanay na ito ay hindi pa nai-publish. Hilingin
+        ang mga ito at suriin ang akma laban sa iyong sinusukat na lugar bago mag-order — hindi namin pinapalitan ang
+        mga laki ng pabrika.
+    round-grey:
+      title: Round Grey Drop Stitch Pool
+      summary: Premium gray finish para sa mga modernong backyard — opsyonal na fitted cover na ibinebenta nang hiwalay.
+      included: 1000W na de-kuryenteng air pump, repair kit, at storage bag
+      size: Isang nakapirming laki ng pabrika — hilingin sa amin ang eksaktong mga sukat bago ka mag-order.
+      important: >-
+        Hindi sapat na data: ang eksaktong mga panlabas na dimensyon ng hanay na ito ay hindi pa nai-publish. Hilingin
+        ang mga ito at suriin ang akma laban sa iyong sinusukat na lugar bago mag-order — hindi namin pinapalitan ang
+        mga laki ng pabrika.
+    round-soak:
+      title: Round Soaking Tub na may mga Upuan
+      summary: >-
+        Mga built-in na upuan at isang 5 mm insulated na ilalim — mga pares na may panlabas na heater (ibinebenta nang
+        hiwalay).
+      included: Tub shell na may mga built-in na upuan, 5 mm insulated sa ibaba
+      size: Ø 2 × 0.8 m (factory item RS2018, 10 cm wall).
+      important: >-
+        Walang heater na kasama. Ang panlabas na heater compatibility ay nakumpirma sa bawat order — humiling ng payo sa
+        compatibility bago magplano ng heated setup.
+  caveats:
+    no-jets:
+      title: Walang mga massage jet
+      text: >-
+        Wala sa aming mga set ang may kasamang mga massage jet. Ang aming soaking tub ay para sa still-water soaking —
+        kung ang jet ay mahalaga, hindi kami ang tamang fit.
+    external-heat:
+      title: Ang pag-init ay panlabas
+      text: >-
+        Walang set na may kasamang heater. Ang soaking tub ay kumokonekta sa isang panlabas na pampainit, na ibinebenta
+        nang hiwalay at na-install ng isang kwalipikadong propesyonal.
+    raised:
+      title: Ang mga nakataas na pag-install ay nangangailangan ng pag-sign-off
+      text: >-
+        Ang isang punong pool ay tumitimbang ng daan-daang kilo. I-install lamang sa isang balkonahe o nakataas na
+        kubyerta pagkatapos ng pag-sign-off ng propesyonal na istruktura.
+    delivery:
+      title: Nakumpirma ang paghahatid sa bawat order
+      text: >-
+        Ang gastos sa pagpapadala at availability para sa iyong address ay nakumpirma bago ka magbayad — walang
+        sorpresang singil sa pag-checkout.
+business:
+  eyebrow: Business & Project Planner
+  title: Potensyal na Pamilya ng Produkto para sa Pagsusuri
+  subtitle: >-
+    Factory series mula sa Felizbay catalog (sinipi FOB Qingdao, price basis 20 pcs per item) — para sa mga vacation
+    rental, glamping site, hotel, reseller, at event. Ito ay mga pamilya ng produkto ng kandidato, hindi nakumpirma na
+    mga rekomendasyon: sagutin ang mga tanong upang paliitin ang listahan, pagkatapos ay humiling ng pagsusuri sa
+    proyekto — kinukumpirma namin ang modelo, kagamitan at pagiging angkop sa bawat proyekto.
+  tableNotePre: >-
+    Inilista ng bawat pamilya ang eksaktong mga factory na item nito na may sukat, pader at FOB reference na presyo (FOB
+    Qingdao, USD bawat unit, price basis 20 pcs bawat item). Ang naka-pack na timbang ay ipinapakita sa
+  tableNoteLink: listahan ng presyo ng pakyawan
+  tableNotePost: kung saan nai-publish.
+  typicalSizeLabel: Karaniwang laki
+  familyLabel: Pamilya ng produkto
+  tableHeaders:
+    item: item
+    size: Sukat (m)
+    wall: Pader
+    fob: FOB*
+  fobNote: >-
+    *FOB Qingdao, USD bawat yunit — batayan ng presyo 20 pcs bawat item. Ang panghuling pagpepresyo at MOQ ay nakumpirma
+    sa iyong pagsusuri sa proyekto.
+  reviewCta: Humiling ng Pagsusuri ng Proyekto
+  guideCta: Patnubay
+  viewLine: Tingnan ang linya ng produkto →
+  hintPre: >-
+    Tip: ang mga eksaktong sukat ay nagbibigay ng pinakamahigpit na tugma, at ang kinakailangang clearance ay depende sa
+    napiling modelo, layout ng kagamitan at mga naaangkop na lokal na kinakailangan. O i-browse ang buong laki ng
+    pabrika at matrix ng presyo sa
+  hintLink: listahan ng presyo ng pakyawan
+  hintPost: .
+  setups:
+    family-splash:
+      title: Pampamilyang Splash Pool
+      description: >-
+        Hanggang tuhod hanggang baywang ang lawak ng paglalaro para sa mga batang may matibay na drop-stitch na pader.
+        Mabilis mapuno, madaling uminit.
+      sizes: Ø 3 – 4 m bilog, 1 – 1.2 m dingding
+      products: Classic Round Pool (S3012 / S4012)
+    compact-plunge:
+      title: Compact Plunge Pool
+      description: >-
+        Ang pinakamaliit na totoong pool na ginagawa namin — umaangkop sa isang gilid na bakuran o maliit na sulok ng
+        patio, matigas pa rin at sapat na malalim para lumamig.
+      sizes: Ø 2 × 0.5 m round
+      products: Classic Round Pool (S2005)
+    backyard-swim:
+      title: Backyard Swim Pool
+      description: >-
+        Tunay na lalim ng paglangoy na may matibay na drop-stitch na pader. Ang pang-araw-araw na pool ng pamilya na
+        nag-iimpake sa taglagas.
+      sizes: Ø 5 – 6 m bilog o 4 × 3 m hugis-parihaba
+      products: Round Pool (S5012 / S6012) at Parihaba (SR341220)
+    patio-soak:
+      title: Patio Soaking Tub
+      description: >-
+        Mga built-in na upuan, isang 5 mm insulated thermal bottom, at isang footprint na akma sa pinakamaliit na
+        courtyard. Mga pares sa isang panlabas na pampainit (ibinebenta nang hiwalay).
+      sizes: 1.5 × 1.5 m parisukat o Ø 1.8 m bilog
+      products: Square SPA Tub (SS151508) / Round SPA Tub (RS1808)
+    garden-soak:
+      title: Batya sa Pagbabad sa Hardin
+      description: Isang full soaking spa para sa sambahayan - insulated, nakaupo, at laki para sa isang normal na sulok ng hardin.
+      sizes: Ø 2 – 2.3 m bilog o 3 × 2 m hugis-parihaba
+      products: Round SPA Tub (RS2018 / RS2308) at Square SPA Tub (SS302010)
+    gathering:
+      title: Gathering Pool
+      description: >-
+        Ang centerpiece para sa mga party at reunion — mga sukat ng swim-area na may reinforced seams at pressure-relief
+        valve.
+      sizes: Ø 6 – 10 m bilog o 6 × 5 m hugis-parihaba
+      products: Malaking Round Pool (S6012 / S7012 / S10012) at Parihaba (SR561250)
+    guest-amenity:
+      title: Guest Amenity Pool
+      description: >-
+        Isang low-commitment na amenity para sa mga pag-arkila sa bakasyon — pumuputok sa ilang minuto gamit ang 1000W
+        electric pump, umaagos sa pagtatapos ng season, walang konstruksyon.
+      sizes: Ø 4 – 5 m bilog na tipikal
+      products: Round Pool (S4012 / S5012)
+    cabin-soak:
+      title: Cabin Soaking Tub
+      description: 'Ang signature glamping moment: isang woodside soaking tub para sa mga cabin deck at boutique hospitality site.'
+      sizes: Ø 1.8 – 2.3 m bilog
+      products: Round SPA Tub (RS1808 / RS2018 / RS2308)
+    cold-plunge:
+      title: Cold Plunge Tub
+      description: >-
+        Isang matibay, insulated na batya para sa paglulubog ng malamig na tubig — mga built-in na upuan at isang
+        insulated na base. Kumpirmahin ang iyong target na temperatura ng tubig at compatibility ng kagamitan bago
+        mag-order.
+      sizes: Ø 1.8 – 2.3 m bilog o 2 × 2 m parisukat
+      products: Round SPA Tub (RS1808 / RS2018 / RS2308) at Square SPA Tub (SS202008)
+    couples-courtyard:
+      title: Magbabad sa Courtyard ng Mag-asawa
+      description: >-
+        Isang dalawang-taong retreat na pinamunuan ng disenyo para sa mga patio at courtyard — mababang dami ng tubig at
+        isang compact footprint.
+      sizes: 2.1 × 1.6 m hugis-parihaba o Ø 1.8 – 2 m bilog
+      products: Square SPA Tub (SS211608) / Round SPA Tub (RS1808 / RS2018)
+    water-fitness:
+      title: Water Fitness Pool
+      description: >-
+        Malapad, matatag, hanggang baywang ang tubig para sa water aerobics, stretching, at aktibong paglalaro ng
+        pamilya — walang lap-pool footprint.
+      sizes: Ø 4 – 5 m bilog o 3 × 2 m hugis-parihaba
+      products: Round Pool (S4012 / S5012) at Square SPA Tub (SS302010)
+    pet-splash:
+      title: Pet Splash Pool
+      description: >-
+        Matigas na drop-stitch na pader na ginawa mula sa parehong tela ng aming mga pool ng pamilya — isang
+        pinangangasiwaang cool-down sa tag-araw para sa mga aso.
+      sizes: Ø 2 – 3 m bilog
+      products: Classic Round Pool (S2005 / S3010)
+    event-rental:
+      title: Kaganapan at Rental Pool
+      description: >-
+        Isang fleet-ready na feature ng tubig para sa mga festival, pag-activate ng brand, at pagrenta — mabilis na
+        pag-deploy, mabilis na strike, pack nang patag.
+      sizes: Ø 4 – 6 m bilog na tipikal
+      products: Malaking Round Pool (S4012 – S6012)
+    hospitality-plunge:
+      title: Hospitality Plunge
+      description: >-
+        Isang suite-terrace o courtyard na magbabad para sa mga boutique na hotel at estate — non-invasive install; ang
+        mga kagamitan sa pagsasala at pagpainit ay sinipi at nakumpirma sa bawat proyekto.
+      sizes: 1.8 × 1.8 m hanggang 3 × 2 m
+      products: Square SPA Tub (SS181808 / SS302010)
+howto:
+  measure:
+    title: Sukatin ang kabuuang malinaw na lugar
+    text: >-
+      Markahan ang buong malinaw at patag na lugar gamit ang string o tape — pool kasama ang access at espasyo ng
+      kagamitan. Huwag mong bawasan ang clearance: ang kinakailangang clearance ay depende sa napiling modelo, layout ng
+      kagamitan at mga naaangkop na lokal na kinakailangan. Dapat dalhin ng ibabaw ang tubig: humigit-kumulang 1 t bawat
+      m³.
+  water:
+    title: Magplano para sa tubig at kuryente
+    text: >-
+      Suriin ang iyong oras ng pagpuno mula sa isang gripo sa hardin, magplano ng isang ligtas na ruta ng drainage para
+      sa balbula ng kanal, at ilayo ang koneksyon ng electric pump mula sa gilid ng tubig.
+  safety:
+    title: Magplano para sa kaligtasan
+    text: >-
+      Aktibong pangangasiwa ng nasa hustong gulang sa tuwing ginagamit ang pool, walang laman o takpan ito sa pagitan ng
+      mga session, at suriin ang iyong mga lokal na panuntunan sa hadlang — kadalasang nalalapat din ang mga ito sa mga
+      inflatable na pool.
+tipPre: Kailangan mo muna ng mga eksaktong numero? Ang
+tipLink: Calculator ng Dami ng Pool
+tipPost: gumagana ang mga litro, timbang ng tubig, at oras ng pagpuno ng hose para sa anumang laki.
+browseCta: I-browse ang Lahat ng Felizbay Pool
+js:
+  tagText:
+    use-play: lumangoy at maglaro
+    use-soak: magpahinga at magbabad gamitin
+    use-entertain: nakakaaliw na mga bisita
+    use-cold: paggamit ng cold-plunge at pagbawi
+    use-fitness: fitness sa tubig
+    use-pets: paggamit ng splash ng alagang hayop
+    who-family: para sa mga bata at pamilya
+    who-adults: para sa mga matatanda
+    who-mixed: para sa mga halo-halong bisita
+  installText:
+    install-ground: pag-install sa antas ng lupa
+    install-raised: nakataas na pag-install — kailangan ng engineer sign-off
+  whyPrefix: 'Bakit ito magkasya:'
+  or: o
+  footprintRound: Ø {d} m footprint
+  footprintRect: '{l} × {w} m footprint'
+  fitsLine: Ang {models} ay umaangkop sa iyong {L} × {W} m na malinaw na lugar
+  modelLine: '{id} — {size} m, FOB ${fob}/pc @ 20 pcs'
+  notices:
+    partial: >-
+      Ilagay ang parehong haba at lapad upang suriin ang eksaktong akma — hanggang sa maglapat ang mga magaspang na
+      bucket sa lugar.
+    invalid: >-
+      Maglagay ng mga wastong positibong numero — 0, hindi masusuri ang negatibo o hindi numeric na mga halaga, kaya
+      walang eksaktong-akma na rekomendasyon ang ginawa.
+    business: >-
+      Proyekto sa negosyo: ang mga pamilya sa ibaba ay mga kandidato para sa pagsusuri — kinukumpirma namin ang modelo,
+      kagamitan at pagiging angkop sa bawat proyekto. Ipadala ang iyong bansa, site, nakaplanong paggamit at timeline.
+    businessLink: Magsimula ng pagsusuri ng proyekto →
+    personal: >-
+      Personal na landas: ipinapakita ang mga retail set na ibinebenta online bilang mga solong piraso. Kung kailangan
+      mo ng laki na hindi sinasaklaw ng mga retail set (ang hanay ng pabrika ay sumasaklaw sa Ø 2–10 m na mga round at
+      hanggang 6 × 5 m na mga parihaba), ilipat ang unang sagot upang suriin ang mga pamilya ng pabrika — ang mga iyon
+      ay sinipi FOB bawat 20 pcs, kaya nababagay ang mga ito sa mga proyekto at pagbili ng grupo sa halip na isang
+      pirasong pagbili.
+    personalLink: Tingnan ang buong hanay ng pabrika →
+    country: >-
+      Bago mag-order, kumpirmahin ang paghahatid sa {country}. Ang availability ng paghahatid at gastos sa pagpapadala
+      ay nakumpirma sa bawat order — ipadala sa amin ang iyong address sa paghahatid at kukumpirmahin namin bago ka
+      gumawa.
+    countryLink: Kumpirmahin ang paghahatid →
+  status:
+    unsupportedTitle: Hindi sinusuportahang feature
+    unsupportedMassage: >-
+      Hindi namin makumpirma ang isang karaniwang pagsasaayos ng masahe-jet para sa iyong mga kinakailangan. Wala sa
+      aming mga hanay ang may kasamang mga massage jet — kung mahalaga ang mga jet, hindi kami ang tamang angkop.
+    unsupportedBubble: >-
+      Wala sa aming mga hanay ang may kasamang bubble system bilang isang standard, na-verify na feature. Kung mahalaga
+      ang bubble system, humiling ng payo sa compatibility bago mag-order.
+    unsupportedCta: Humiling ng Payo sa Pagkakatugma
+    nofitTitleDims: Hindi akma para sa espasyong ito
+    nofitTitleNoDims: Walang kumpirmadong tugma para sa iyong mga sagot
+    nofitTextDims: >-
+      Wala sa {which} ang magkasya {L} × {W} m. Ang aming pinakamaliit na footprint ay nagsisimula sa paligid ng 1.5 ×
+      1.5 m. Baguhin ang iyong mga sukat o tanungin kami tungkol sa mga custom na laki ng OEM — huwag bawasan ang
+      kinakailangang clearance sa pag-install upang mapilitan ang pagkakatugma.
+    whichRetail: tingian set
+    whichSizes: inirerekomendang laki
+    nofitTextNoDims: >-
+      Walang karaniwang modelo ang tumutugma sa iyong mga sagot. Ang espasyo, kaligtasan at mga kinakailangang feature
+      ay hindi nakakarelaks upang pilitin ang isang bagay — baguhin ang isang sagot o humingi ng payo sa produkto.
+    nofitCta: Humingi ng Payo sa Produkto
+    reviewTitle: Kinakailangan ang pagsusuri sa pag-install
+    reviewText: >-
+      Ang isang punong pool ay tumitimbang ng humigit-kumulang 1 t bawat m³ ng tubig — ang nakataas na deck o balkonahe
+      ay dapat na i-rate ng isang propesyonal sa istruktura bago mag-order ng anuman. Ang mga ipinakitang kandidato ay
+      para lamang sa pagsusuri: hindi nakumpirma ang pagiging angkop sa pag-install, at dapat munang planuhin ang
+      drainage.
+    reviewCta: Tingnan ang filled-weight math ayon sa laki →
+    compatTitle: Kinakailangan ang pagsusuri sa pagiging tugma
+    compatText: >-
+      Ang pinainit na pagbabad ay nangangailangan ng panlabas na pampainit (ibinebenta nang hiwalay) — wala pang
+      modelong antas ng pagsasaayos ng pampainit na na-verify. Ang mga kandidato ng soak-tub na ipinakita ay pares sa
+      mga panlabas na heater, ngunit ang pagiging tugma ay nakumpirma sa bawat order, hindi awtomatiko.
+    compatCta: Humiling ng Payo sa Pagkakatugma
+

@@ -1,0 +1,358 @@
+metadata:
+  title: Găsește-ți piscina
+  description: >-
+    Cumpărătorii personali sunt comparați numai cu cele trei seturi de vânzare cu amănuntul de dimensiuni fixe Felizbay
+    vândute online; proiectele de afaceri analizează familiile de fabrici candidate din catalog - cu stări sincere de
+    nepotrivire, date insuficiente și revizuire necesară.
+header:
+  eyebrow: Găsitorul piscinei
+  title: Găsește-ți piscina
+  subtitle: >-
+    Un chestionar, două căi sincere. Cumpărătorii personali sunt comparați numai cu cele trei seturi de vânzare cu
+    amănuntul de dimensiuni fixe vândute online; proiectele de afaceri analizează familiile de fabrici candidate din
+    catalogul Felizbay. Când nimic nu se potrivește - sau datele nu sunt încă confirmate - spunem acest lucru în loc să
+    forțăm o potrivire.
+questions:
+  purpose:
+    label: Este pentru uz personal sau pentru un proiect de afaceri?
+    answers:
+      purpose-personal: Utilizare personală/familială
+      purpose-business: Proiect de afaceri sau de închiriere
+  install:
+    label: Unde va fi instalat?
+    answers:
+      install-ground: Parter (gazon, terasă)
+      install-raised: Terasă înălțată sau balcon
+  use:
+    label: La ce o vei folosi?
+    answers:
+      use-play: Înot și joacă
+      use-soak: Relaxați-vă și înmuiați
+      use-entertain: Distrați oaspeții
+      use-cold: Plonje la rece și recuperare
+      use-fitness: Fitness în apă
+      use-pets: Pet Splash
+  features:
+    label: De ce caracteristici ai nevoie?
+    hint: Selectați toate cele care se aplică - alegerea „Utilizarea apei ambientale” le șterge pe celelalte.
+    answers:
+      ambient: Utilizarea apei ambientale
+      heated: Înmuiere încălzită
+      bubble: Sistem cu bule
+      massage: Masaj cu jet de apă
+  space:
+    label: Aproximativ câtă zonă totală clară, nivelată aveți?
+    hint: Omiteți acest lucru dacă introduceți măsurători exacte mai jos.
+    answers:
+      space-compact: Compact (sub 3 m)
+      space-medium: Medie (3 – 5 m)
+      space-large: Mare (peste 5 m)
+  who:
+    label: Pentru cine este în principal?
+    hint: Doar explicație — aceasta nu filtrează niciodată rezultatele.
+    answers:
+      who-family: Copii și familie
+      who-adults: Adulti
+      who-mixed: Invitați / Mixt
+dims:
+  label: Suprafață totală clară disponibilă
+  note: (opțional – are prioritate față de găleți)
+  lengthLabel: Lungime disponibila in metri
+  widthLabel: Lățimea disponibilă în metri
+  lengthPlaceholder: Lungime m
+  widthPlaceholder: Latime m
+  help: >-
+    Introduceți lungimea și lățimea completă disponibile pentru piscină, acces și echipamentul necesar. Nu scădeți
+    singur spațiul liber – spațiul liber necesar depinde de modelul selectat, de aspectul echipamentului și de cerințele
+    locale aplicabile.
+country:
+  label: Țara de livrare
+  note: (optional)
+  placeholder: de ex. Germania
+reset: Începe de la capăt
+retail:
+  eyebrow: Seturi de vânzare cu amănuntul
+  title: Cumpărați un set de vânzare cu amănuntul
+  subtitle: >-
+    Achizițiile personale sunt comparate numai cu aceste trei seturi de dimensiuni fixe, vândute online ca piese unice
+    și expediate direct la ușa dumneavoastră. Potrivirea exactă este verificată în raport cu zona clară introdusă de
+    dvs. în care sunt publicate dimensiunile — seturile fără dimensiuni publicate rămân vizibile cu o notă sinceră de
+    „date insuficiente” în loc să fie potrivite automat.
+  inBoxLabel: În cutie
+  sizeLabel: Dimensiune
+  skuLabel: SKU
+  importantLabel: Important
+  viewCta: Vizualizați acest set exact
+  available: Disponibil la comanda
+  sets:
+    round-blue:
+      title: Bazinul rotund albastru Drop Stitch
+      summary: Piscina clasică pentru familie — pereți drop stitch rigizi de înaltă presiune, cu un finisaj albastru îndrăzneț.
+      included: 1000W pompă electrică de aer, kit de reparații, geantă de depozitare
+      size: O dimensiune fixă ​​din fabrică - cereți-ne dimensiunile exacte înainte de a comanda.
+      important: >-
+        Date insuficiente: dimensiunile externe exacte ale acestui set nu sunt încă publicate. Solicitați-le și
+        verificați potrivirea față de zona dvs. măsurată înainte de a comanda - nu înlocuim dimensiunile din fabrică.
+    round-grey:
+      title: Pool Drop Stitch rotund gri
+      summary: Finisaj gri premium pentru curțile moderne — capac opțional montat, vândut separat.
+      included: 1000W pompă electrică de aer, kit de reparații, geantă de depozitare
+      size: O dimensiune fixă ​​din fabrică - cereți-ne dimensiunile exacte înainte de a comanda.
+      important: >-
+        Date insuficiente: dimensiunile externe exacte ale acestui set nu sunt încă publicate. Solicitați-le și
+        verificați potrivirea față de zona dvs. măsurată înainte de a comanda - nu înlocuim dimensiunile din fabrică.
+    round-soak:
+      title: Cadă rotundă cu scaune
+      summary: Scaune încorporate și un fund izolat 5 mm — se asociază cu un încălzitor extern (se vinde separat).
+      included: Carcasă pentru cadă cu scaune încorporate, fund izolat 5 mm
+      size: Ø 2 × 0.8 m (articol din fabrică RS2018, 10 cm perete).
+      important: >-
+        Nu este inclus niciun încălzitor. Compatibilitatea încălzitorului extern este confirmată pe comandă - solicitați
+        sfaturi de compatibilitate înainte de a planifica o instalare încălzită.
+  caveats:
+    no-jets:
+      title: Fără jeturi de masaj
+      text: >-
+        Niciunul dintre seturile noastre nu include jeturi de masaj. Cada noastră de înmuiere este pentru înmuierea cu
+        apă plată - dacă jeturile sunt esențiale, nu suntem potriviti.
+    external-heat:
+      title: Incalzirea este exterioara
+      text: >-
+        Niciun set nu include încălzitor. Cada de înmuiere se conectează la un încălzitor extern, vândut separat și
+        instalat de un profesionist calificat.
+    raised:
+      title: Instalările crescute necesită aprobare
+      text: >-
+        O piscină plină cântărește sute de kilograme. Instalați numai pe un balcon sau pe o punte înălțată, după
+        semnarea profesională a structurii.
+    delivery:
+      title: Livrare confirmata pe comanda
+      text: >-
+        Costul de expediere și disponibilitatea pentru adresa dvs. sunt confirmate înainte de a plăti - fără taxe
+        surprize la finalizare.
+business:
+  eyebrow: Planificator de afaceri și proiecte
+  title: Familie de produse potențiale pentru revizuire
+  subtitle: >-
+    Seria fabrică din catalogul Felizbay (cotat FOB Qingdao, baza de preț 20 pcs per articol) — pentru închirieri de
+    vacanță, site-uri de lux, hoteluri, revânzători și evenimente. Acestea sunt familii de produse candidate,
+    recomandări neconfirmate: răspundeți la întrebări pentru a restrânge lista, apoi solicitați o revizuire a
+    proiectului — confirmăm modelul, echipamentul și adecvarea pe proiect.
+  tableNotePre: >-
+    Fiecare familie își listează exact articolele din fabrică cu dimensiunea, peretele și FOB preț de referință (FOB
+    Qingdao, USD pe unitate, baza de preț 20 pcs pe articol). Greutatea ambalată este afișată pe
+  tableNoteLink: lista de preturi cu ridicata
+  tableNotePost: unde publicat.
+  typicalSizeLabel: Dimensiune tipică
+  familyLabel: Familie de produse
+  tableHeaders:
+    item: Articol
+    size: Dimensiune (m)
+    wall: Perete
+    fob: FOB*
+  fobNote: >-
+    *FOB Qingdao, USD per unitate — baza de preț 20 pcs per articol. Prețul final și MOQ sunt confirmate odată cu
+    examinarea proiectului dvs.
+  reviewCta: Solicitați o revizuire a proiectului
+  guideCta: Ghid
+  viewLine: Vizualizați linia de produse →
+  hintPre: >-
+    Sfat: măsurătorile exacte oferă cea mai strânsă potrivire, iar spațiul liber necesar depinde de modelul selectat, de
+    aspectul echipamentului și de cerințele locale aplicabile. Sau răsfoiți dimensiunea completă a fabricii și matricea
+    prețurilor pe
+  hintLink: lista de preturi cu ridicata
+  hintPost: .
+  setups:
+    family-splash:
+      title: Piscină pentru familie
+      description: >-
+        Spațiu de joacă până la genunchi până la talie pentru copii cu pereți drop-stitch rigizi. Se umple rapid, se
+        încălzește ușor.
+      sizes: Ø 3 – 4 m rotund, 1 – 1.2 m perete
+      products: Pool rotund clasic (S3012 / S4012)
+    compact-plunge:
+      title: Piscina compacta
+      description: >-
+        Cea mai mică piscină adevărată pe care o facem - se potrivește unei curți laterale sau unui colț de terasă mică,
+        încă rigidă și suficient de adâncă pentru a se răcori.
+      sizes: Ø 2 × 0.5 m rundă
+      products: Piscina clasică rotundă (S2005)
+    backyard-swim:
+      title: Piscina din curte
+      description: >-
+        Adâncime reală de înot cu pereți drop-stitch rigizi. Piscina de zi cu zi pentru familie care se împachetează
+        toamna.
+      sizes: Ø 5 – 6 m rotund sau 4 × 3 m dreptunghiular
+      products: Bazin rotund (S5012 / S6012) și dreptunghiular (SR341220)
+    patio-soak:
+      title: Cadă de înmuiere pentru terasă
+      description: >-
+        Scaune încorporate, un 5 mm fund izolat termic și o amprentă care se potrivește cu cea mai mică curte. Perechi
+        cu un încălzitor extern (se vinde separat).
+      sizes: 1.5 × 1.5 m pătrat sau Ø 1.8 m rotund
+      products: Cadă pătrată SPA (SS151508) / Cadă rotundă SPA (RS1808)
+    garden-soak:
+      title: Cadă de grădină
+      description: Un spa complet de înmuiere pentru gospodărie - izolat, așezat și dimensionat pentru un colț de grădină normal.
+      sizes: Ø 2 – 2.3 m rotund sau 3 × 2 m dreptunghiular
+      products: Cadă rotundă SPA (RS2018 / RS2308) și Cudă SPA pătrată (SS302010)
+    gathering:
+      title: Bazin de adunare
+      description: >-
+        Piesa centrală pentru petreceri și reuniuni - dimensiunile zonei de înot cu cusături întărite și o supapă de
+        eliberare a presiunii.
+      sizes: Ø 6 – 10 m rotund sau 6 × 5 m dreptunghiular
+      products: Piscina mare rotundă (S6012 / S7012 / S10012) și dreptunghiulară (SR561250)
+    guest-amenity:
+      title: Piscina pentru oaspeți
+      description: >-
+        O facilități cu angajament redus pentru închirieri de vacanță — se umflă în câteva minute cu o pompă electrică
+        1000W, scurgeri la sfârșitul sezonului, fără construcție.
+      sizes: Ø 4 – 5 m rotund tipic
+      products: Pool rotund (S4012 / S5012)
+    cabin-soak:
+      title: Cadă de înmuiere pentru cabină
+      description: >-
+        Momentul de glamping semnătură: o cadă de înmuiere pe marginea lemnului pentru punțile cabinelor și locurile de
+        ospitalitate de tip boutique.
+      sizes: Ø 1,8 – 2.3 m rotund
+      products: Cadă rotundă SPA (RS1808 / RS2018 / RS2308)
+    cold-plunge:
+      title: Cadă cu adâncime rece
+      description: >-
+        O cadă rigidă, izolată, pentru scufundarea în apă rece - scaune încorporate și o bază izolată. Confirmați
+        temperatura țintă a apei și compatibilitatea echipamentelor înainte de a comanda.
+      sizes: Ø 1,8 – 2.3 m rotund sau 2 × 2 m pătrat
+      products: Cadă rotundă SPA (RS1808 / RS2018 / RS2308) și Cudă SPA pătrată (SS202008)
+    couples-courtyard:
+      title: Curtea cuplului Soak
+      description: >-
+        Un refugiu pentru două persoane condus de design pentru terase și curți - volum redus de apă și o amprentă
+        compactă.
+      sizes: 2.1 × 1.6 m dreptunghiular sau Ø 1,8 – 2 m rotund
+      products: Cadă pătrată SPA (SS211608) / Cadă SPA rotundă (RS1808 / RS2018)
+    water-fitness:
+      title: Piscina de apă fitness
+      description: >-
+        Apă largă, stabilă, până la talie, pentru aerobic în apă, întindere și joacă activă în familie - fără amprenta
+        la piscină.
+      sizes: Ø 4 – 5 m rotund sau 3 × 2 m dreptunghiular
+      products: Piscina rotundă (S4012 / S5012) și cadă pătrată SPA (SS302010)
+    pet-splash:
+      title: Piscina cu splash pentru animale de companie
+      description: >-
+        drop-stitch pereți rigizi construiți din aceeași țesătură ca și piscinele familiei noastre — o răcire de vară
+        supravegheată pentru câini.
+      sizes: Ø 2 – 3 m rotund
+      products: Pool rotund clasic (S2005 / S3010)
+    event-rental:
+      title: Bazin de închiriere și evenimente
+      description: >-
+        O funcție de apă pregătită pentru flotă pentru festivaluri, activări de mărci și închirieri — implementare
+        rapidă, grevă rapidă, ambalaj complet.
+      sizes: Ø 4 – 6 m rotund tipic
+      products: Piscina mare rotundă (S4012 – S6012)
+    hospitality-plunge:
+      title: Plonjarea ospitalității
+      description: >-
+        O suită-terasă sau curte imbiberă pentru hoteluri de tip boutique și proprietăți — instalare non-invazivă;
+        echipamentele de filtrare și încălzire sunt cotate și confirmate pe proiect.
+      sizes: 1.8 × 1.8 m la 3 × 2 m
+      products: Cadă pătrată SPA (SS181808 / SS302010)
+howto:
+  measure:
+    title: Măsurați suprafața totală liberă
+    text: >-
+      Marcați zona complet clară și nivelată cu sfoară sau bandă — piscină plus spațiu de acces și echipament. Nu
+      scădeți singur spațiul liber: spațiul liber necesar depinde de modelul selectat, de aspectul echipamentului și de
+      cerințele locale aplicabile. Suprafața trebuie să transporte apa: aproximativ 1 t pe m³.
+  water:
+    title: Planificați pentru apă și energie
+    text: >-
+      Verificați timpul de umplere de la un robinet de grădină, planificați o rută sigură de drenaj pentru supapa de
+      scurgere și păstrați conexiunea pompei electrice departe de marginea apei.
+  safety:
+    title: Planificați pentru siguranță
+    text: >-
+      Supraveghere activă a adulților ori de câte ori piscina este în uz, goliți-o sau acoperiți-o între sesiuni și
+      verificați regulile locale de barieră - de obicei se aplică și piscinelor gonflabile.
+tipPre: Mai întâi aveți nevoie de numere exacte? The
+tipLink: Calculator de volum al piscinei
+tipPost: calculează litri, greutatea apei și timpul de umplere a furtunului pentru orice dimensiune.
+browseCta: Răsfoiți toate Felizbay piscine
+js:
+  tagText:
+    use-play: utilizare înot și joacă
+    use-soak: relaxați-vă și absorbiți utilizarea
+    use-entertain: distrând oaspeții
+    use-cold: utilizare la rece și recuperare
+    use-fitness: fitness în apă
+    use-pets: utilizarea stropirii animalelor de companie
+    who-family: pentru copii și familie
+    who-adults: pentru adulti
+    who-mixed: pentru musafiri mixti
+  installText:
+    install-ground: instalare la nivelul solului
+    install-raised: instalare ridicată — este necesară aprobarea inginerului
+  whyPrefix: 'De ce se potrivește:'
+  or: sau
+  footprintRound: Amprenta la sol de Ø {d} m
+  footprintRect: '{l} × {w} m amprentă'
+  fitsLine: '{models} se potrivește cu zona liberă de {L} × {W} m'
+  modelLine: '{id} — {size} m, FOB ${fob}/buc @ 20 pcs'
+  notices:
+    partial: >-
+      Introduceți atât lungimea, cât și lățimea pentru a verifica potrivirea exactă - până atunci se aplică gălețile
+      pentru zonele aspre.
+    invalid: >-
+      Introduceți numere pozitive valide — 0, valorile negative sau nenumerice nu pot fi verificate, deci nu se face
+      nicio recomandare de potrivire exactă.
+    business: >-
+      Proiect de afaceri: familiile de mai jos sunt candidate pentru revizuire — confirmăm modelul, echipamentul și
+      adecvarea pe proiect. Trimiteți țara, site-ul, utilizarea planificată și cronologia.
+    businessLink: Începeți o revizuire a proiectului →
+    personal: >-
+      Calea personală: afișând seturile de vânzare cu amănuntul vândute online ca piese unice. Dacă aveți nevoie de o
+      dimensiune pe care seturile de vânzare cu amănuntul nu o acoperă (gama din fabrică se întinde pe Ø 2–10 m rotunde
+      și până la 6 × 5 m dreptunghiuri), schimbați primul răspuns pentru a examina familiile de fabrici - acestea sunt
+      cotate FOB pe 20 pcs, astfel încât să se potrivească proiectelor și cumpărăturilor în grup, mai degrabă decât
+      achiziției dintr-o singură bucată.
+    personalLink: Vedeți gama completă din fabrică →
+    country: >-
+      Înainte de a comanda, confirmați livrarea la {country}. Disponibilitatea livrării și costul de transport sunt
+      confirmate pentru fiecare comandă - trimiteți-ne adresa dvs. de livrare și vă vom confirma înainte de a vă angaja.
+    countryLink: Confirmați livrarea →
+  status:
+    unsupportedTitle: Funcție neacceptată
+    unsupportedMassage: >-
+      Nu putem confirma o configurație standard a jetului de masaj pentru cerințele dumneavoastră. Niciunul dintre
+      seturile noastre nu include jeturi de masaj - dacă jeturile sunt esențiale, nu suntem potriviti.
+    unsupportedBubble: >-
+      Niciunul dintre seturile noastre nu include un sistem cu bule ca caracteristică standard, verificată. Dacă un
+      sistem cu bule este esențial, solicitați sfaturi de compatibilitate înainte de a comanda.
+    unsupportedCta: Solicitați sfaturi de compatibilitate
+    nofitTitleDims: Nu se potrivește pentru acest spațiu
+    nofitTitleNoDims: Nicio potrivire confirmată pentru răspunsurile dvs
+    nofitTextDims: >-
+      Niciunul dintre {which} se potrivește {L} × {W} m. Cele mai mici urme ale noastre încep în jurul 1.5 × 1.5 m.
+      Revizuiți-vă măsurătorile sau întrebați-ne despre dimensiunile personalizate OEM — nu reduceți spațiul de
+      instalare necesar pentru a forța o potrivire.
+    whichRetail: seturi de vânzare cu amănuntul
+    whichSizes: dimensiuni recomandate
+    nofitTextNoDims: >-
+      Niciun model standard nu se potrivește cu răspunsurile dvs. Spațiul, siguranța și caracteristicile necesare nu
+      sunt relaxate pentru a forța o potrivire - revizuiți un răspuns sau cereți sfaturi despre produs.
+    nofitCta: Solicitați sfaturi despre produse
+    reviewTitle: Este necesară revizuirea instalării
+    reviewText: >-
+      O piscină umplută cântărește aproximativ 1 t pe m³ de apă — o punte sau un balcon înălțat trebuie evaluat de un
+      profesionist în structuri înainte de a comanda ceva. Candidații afișați sunt doar pentru revizuire: adecvarea
+      instalării nu este confirmată și drenajul trebuie planificat mai întâi.
+    reviewCta: Vedeți matematica cu greutatea umplută după dimensiune →
+    compatTitle: Este necesară examinarea compatibilității
+    compatText: >-
+      Înmuierea încălzită necesită un încălzitor extern (vândut separat) — nicio configurație de încălzire la nivel de
+      model nu a fost încă verificată. Candidații pentru cadă de înmuiere afișați se asociază cu încălzitoare externe,
+      dar compatibilitatea este confirmată la comandă, nu automat.
+    compatCta: Solicitați sfaturi de compatibilitate
+
