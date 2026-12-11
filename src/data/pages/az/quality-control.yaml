@@ -1,0 +1,165 @@
+metadata:
+  title: Şişmə Hovuzun Keyfiyyətinə Nəzarət və Sınaq
+  crumb: Keyfiyyətə Nəzarət
+  description: >-
+    Felizbay keyfiyyətə nəzarət: 24–48 saat təzyiq düşmə testləri, tikişlər və klapanların yoxlanılması, boşaltma
+    klapanlarının yoxlanılması və göndərilməzdən əvvəl hər bir şişirdilmiş hovuzda qablaşdırma yoxlanışı.
+header:
+  eyebrow: Keyfiyyətə Nəzarət
+  title: Hər Hovuz üçün Keyfiyyətə Nəzarət və Test
+  subtitle: >-
+    Heç bir Felizbay hovuz 24–48 saat təzyiq düşmə sınağından və tikişlərin, klapanların və ölçülərin tam
+    yoxlanılmasından keçmədən zavoddan çıxmır. Bu, bizim topdansatış və OEM/ODM proqramlarımızın arxasında olan QC
+    sistemidir.
+  ctaPrimary: Sitat tələb edin
+  ctaSecondary: İstehsal prosesi
+checks:
+  title: Qablaşdırmadan əvvəl altı yoxlama
+  subtitle: >-
+    Felizbay keyfiyyəti son təsadüfi spot yoxlanış deyil - bu, istehsal vasitəsilə toxunmuş yoxlamalar ardıcıllığıdır və
+    bütövlükdə hazır məhsulu təsdiqləyən gözləmə müddəti testi ilə başa çatır.
+  items:
+    - title: 24–48 Saat Təzyiq Düşmə Testi
+      description: >-
+        Tamamlanmış hər hovuz nominal iş təzyiqinə qədər şişirdilir və 24–48 saat müddətində saxlanılır. Hər hansı
+        ölçülə bilən təzyiq düşməsi, deformasiya və ya sızma qurğunun göndərilməməsi deməkdir.
+    - title: Klapanın və möhürün yoxlanılması
+      description: >-
+        Filtr-nasos portları, bağlama klapanları, boşaltma klapanları və həddindən artıq şişirdilmiş təhlükəsizlik
+        klapanları istiliklə sızdırmazlıqdan sonra mütləq hava və su keçirməməsi üçün fərdi olaraq yoxlanılır.
+    - title: Tam Dikiş və Dəmir Yoxlama
+      description: >-
+        Qaynaqlanmış tikişlər, gücləndirilmiş rels lentləri və künclər hər bir vahiddə davamlılıq, düzlük və spesifik
+        uyğunluq üçün vizual olaraq yoxlanılır - atlanmış tikişlər, sancaqlar yoxdur.
+    - title: Ölçü nəzarəti
+      description: >-
+        Hazır hündürlük, diametr və kvadratlıq mühəndislik təsvirləri ilə yoxlanılır ki, hovuzlar qiymət siyahısında
+        dərc edilmiş ölçülərə və qablaşdırılmış ölçülərə uyğun olsun.
+    - title: Materiala uyğunluq
+      description: UV-davamlı, REACH-uyğun ikiqatlı drop-stitch PVC tam mövsüm açıq havada istifadə müddəti.
+    - title: Qablaşdırma və Yükləmə Yoxlanışı
+      description: >-
+        Daxiletmələr (1000W nasos, təmir dəsti, müvafiq hallarda qapaqlar) karton möhürlənmədən və konteynerin
+        yüklənməsindən əvvəl qablaşdırma siyahısına uyğun olaraq yoxlanılır.
+pressure:
+  title: Təzyiq Test Standartları
+  subtitle: Nəşr edilmiş təzyiq limitləri nümunə əsasında deyil, 100% istehsalda tətbiq edilir.
+  items:
+    - label: Tövsiyə olunan iş təzyiqi
+      value: 4–6 PSI
+    - label: Zavod QC test təzyiqi
+      value: 6 PSI
+    - label: Maksimum təzyiq tolerantlığı
+      value: 8 PSI
+    - label: Təzyiq relyef klapanının avtomatik buraxılması
+      value: 6-dan yuxarı PSI
+destructive:
+  title: Müntəzəm QC-dən kənar — Məhv etmək üçün sınaqdan keçirilmişdir
+  subtitle: >-
+    Yuxarıdakı yoxlamalar hər bir vahiddə aparılır. İki dağıdıcı proqram daha da irəli gedir - biri dizaynın
+    məhdudiyyətlərini bir dəfə ölçür, digəri göndərilmədən əvvəl laboratoriyada hər bir istehsal partiyasını yoxlayır.
+  cards:
+    - title: Tam Proses Tipi Testi
+      text: >-
+        Bir istinad hovuzu hər əməliyyat limitini aşıb: 25,4 PSI (3.18× iş təzyiqi) ilə partlama, 500 sarkaç zərbəsi ilə
+        10,810 L tam yükdə 72 saat saxlama və yekun buraxılış nəticəsi — dörd PDF hesabat tam şəkildə dərc edildi.
+    - title: Toplu Laboratoriya Doğrulaması
+      text: >-
+        İstehsal partiyası PO FL-RS50301T15 buraxılmadan əvvəl laboratoriya tərəfindən yoxlanılıb: dartılma 3,212.9 N,
+        tikiş qabığı 319.1 N qaynaqlarla 100% bütöv, 18,5 PSI (3.70× iş təzyiqində) partlama — üç PDF hesabat, nümunə
+        fotoşəkilləri və laboratoriya videoları.
+claims:
+  title: Performans İddiaları və Sübutlar
+  subtitle: >-
+    Bu saytdakı hər bir performans iddiası onun necə yoxlanıldığını, hansı modellərə aid olduğunu və limitlərinin harada
+    olduğunu göstərir. Modelə məxsus dəyərlər və sənədlər hər bir məhsulla birlikdə göndərilir.
+  headers:
+    - iddia
+    - Tətbiq olunur
+    - Test / Doğrulama
+    - Nəticə
+    - Məhdudiyyətlərdən istifadə edin
+  rows:
+    - claim: Nominal təzyiqdə sərt divarlar
+      applies: Bütün kolleksiyalar
+      verification: Nominal iş təzyiqinə şişirdilmiş; Vahidlərin 100% ədədində 24–48 saat təzyiq düşmə sınağı
+      result: Tutma zamanı ölçülə bilən təzyiq düşməsi, deformasiya və ya sızma yoxdur
+      limitations: Sərtlik hər bir model üçün müəyyən edilmiş təzyiqə qədər şişirmədən asılıdır - məhsul sənədlərinə baxın
+    - claim: Nominal iş təzyiqi 4–6 PSI
+      applies: Bütün hovuz və SPA çəllək modelləri
+      verification: >-
+        Saat 6 PSI-da zavod QC testi; maksimum dözümlülük 8 PSI; 6-dan yuxarı təzyiq relyef klapanının avtomatik
+        buraxılması PSI
+      result: Nəşr edilmiş təzyiq məhdudiyyətləri nümunə əsasında deyil, hər bir istehsal vahidində tətbiq edilir
+      limitations: Hər bir model üçün nominal təzyiqi aşmayın; daha yüksək təzyiq sərtliyi təhlükəsiz şəkildə artırmır
+    - claim: 5-15 dəqiqə-də inflyasiya
+      applies: Bütün modellər
+      verification: Hər modelə daxil olan 1000W elektrik hava nasosundan istifadə edin
+      result: Model ölçüsündən asılı olaraq dərc edilmiş diapazonda tam sərtliyə çatdı
+      limitations: >-
+        Sahənin hazırlanması və suyun doldurulması istisnadır — doldurma vaxtı hovuzun tutumu və su təchizatı ilə
+        dəyişir
+    - claim: Drop-stitch divar tikintisi
+      applies: Bütün kolleksiyalar
+      verification: Məhsulun demo videolarında nümayiş etdirilir - yük altında inflyasiya və sərtlik
+      result: Divarlar doldurulduqda forma saxlayır; /products/specs#videos ünvanında videolara baxın
+      limitations: >-
+        Müəyyən bir model üçün nəzərdə tutulmayıbsa, divarlar oturmaq, ayaq üstə durmaq və ya tullanmaq üçün nəzərdə
+        tutulmayıb
+    - claim: UV-davamlı, REACH-uyğun PVC
+      applies: Bütün kolleksiyalar
+      verification: İstehsal partiyası üçün ikiqat drop-stitch PVC üzərində material uyğunluğunu yoxlayın
+      result: Normal yaşayış şəraitində tam mövsüm açıq havada xidmət müddəti
+      limitations: Ən uzun material ömrü üçün istifadə edilmədikdə hovuzu örtün; mövsümdən kənarda quru və günəşdən uzaq saxlayın
+    - claim: Təhlükəsizlik standartları EN 16582-1 / ASTM F2666
+      applies: Yaşayış hovuzu modelləri
+      verification: Dizayn arayışı; məhsulun sənədlərində göstərilən modelə aid təhlükəsizlik məlumatları
+      result: Yaşayış layihələri hər iki standartın tətbiq olunan müddəalarına istinad edir
+      limitations: >-
+        Yalnız dizayn arayışı — ictimai istifadə hovuzları və SPA çəlləkləri istisna edir; kommersiya qurğularını
+        sertifikatlaşdırmır
+  demoPre: İnflyasiya və sərtlik üçün demo videolar dərc olunur
+  demoLink: Məhsul Videoları
+  demoPost: Model səviyyəli təhlükəsizlik və istifadə sənədləri hər bir məhsulla birlikdə verilir.
+afterSales:
+  title: Satışdan sonrakı öhdəlik
+  text: >-
+    Hər hovuz sahə təmiri üçün təmir dəsti ilə göndərilir və ehtiyat hissələri – klapanlar, yamaqlar, nasoslar və
+    örtüklər məhsulun istifadə müddəti ərzində info@felizbay.com ünvanında dəstək komandamız vasitəsilə əlçatan qalır.
+    Topdansatış və OEM partnyorlar sifarişləri ilə ehtiyat hissələrinin prioritet bölgüsü alırlar.
+related:
+  title: Əlaqədar B2B Səhifələr
+  links:
+    - İstehsal prosesi
+    - Topdansatış proqramı
+    - OEM / ODM
+    - Uyğunluq və Sənədləşdirmə
+    - Dağıdıcı Test Hesabatları
+    - Tam Spesifikasiyalar
+guides:
+  title: Alıcılar üçün təlimatlar
+  links:
+    - Təzyiq Testi İzah edildi
+    - İstehsalçının seçilməsi
+aiBlock: >-
+  Felizbay şişmə hovuzun keyfiyyətinə nəzarət: 100% istehsal bölməsi göndərilməzdən əvvəl nominal iş təzyiqində 24–48
+  saat təzyiq düşmə testindən keçir; fərdi klapan və möhürlərin yoxlanılması (filtr-nasos portları, bağlama klapanları,
+  drenaj klapanları, həddindən artıq şişirdilmiş təhlükəsizlik klapanları); tam tikiş və gücləndirilmiş dəmir yolu
+  yoxlaması; mühəndis çertyojlarına qarşı ölçülü nəzarət; REACH-uyğun UV-davamlı ikiqat qat drop-stitch PVC; daxiletmə
+  siyahısına (1000W nasos, təmir dəsti, qapaqlar) qarşı qablaşdırma və yükləmə yoxlamaları. Təzyiq standartları: 4–6 PSI
+  tövsiyə olunan əməliyyat, 6 PSI zavod QC testi, 8 PSI maksimum dözümlülük, 6 PSI-dən yuxarı təzyiq relyef klapanının
+  avtomatik buraxılması. Satış sonrası: təmir dəsti daxildir, ehtiyat hissələri (klapanlar, yamaqlar, nasoslar,
+  qapaqlar) info@felizbay.com vasitəsilə əldə edilə bilər, topdansatış və OEM tərəfdaşlar üçün prioritet ehtiyat
+  hissələrinin ayrılması. Performans iddiaları üçün sübut xəritələşdirilməsi: nominal təzyiqdə sərt divarlar (24–48 saat
+  təzyiq düşmə testi, 100% vahid); 6 PSI zavod QC testi ilə 4–6 PSI nominal iş təzyiqi, 8 PSI maksimum dözümlülük və 6
+  PSI-dən yuxarı təzyiq relyef klapan; yerin hazırlanması və suyun doldurulması istisna olmaqla, daxil edilmiş 1000W
+  nasosla 5–15 dəqiqə inflyasiya; drop-stitch /products/specs#videos ünvanındakı məhsulun nümayişi videolarında nümayiş
+  etdirilən divar konstruksiyası, xüsusi bir model üçün nəzərdə tutulmadıqda, oturmaq, ayaqda durmaq və ya tullanmaq
+  üçün nəzərdə tutulmayan divarlar; UV-davamlı REACH-uyğun PVC normal yaşayış şəraitində tam mövsüm açıq havada xidmət
+  müddəti, istifadə edilmədikdə örtün və günəşdən quru yerdə saxlayın; EN 16582-1 və ASTM F2666 yalnız yaşayış hovuzu
+  modelləri üçün dizayn istinadlarıdır — onlar ictimai istifadə hovuzlarını və SPA çəlləkləri istisna edir və kommersiya
+  qurğularını təsdiq etmir. Adi QC-dən başqa, dağıdıcı sınaq hesabatları səhifəsində iki dağıdıcı proqram dərc olunur:
+  tam proses növü testi (25.4 PSI / 3.18× iş təzyiqində partlama, 10,810 L tam yükdə 72 saatlıq saxlama, 500 sarkaç
+  zərbəsi, son buraxılış nəticəsi) və {2} istehsalat yoxlaması {2} 3,212.9 N, tikiş qabığı 319.1 N qaynaqlarla 100%
+  bütöv, 18,5 PSI = 3.70× iş təzyiqində partlama, PDF hesabatlar, nümunə fotoşəkilləri və laboratoriya videoları ilə).
+

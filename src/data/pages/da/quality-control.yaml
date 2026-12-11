@@ -1,0 +1,163 @@
+metadata:
+  title: Kvalitetskontrol og test af oppustelig pool
+  crumb: Kvalitetskontrol
+  description: >-
+    Felizbay kvalitetskontrol: 24–48 timer trykfaldstest, søm- og ventilinspektion, aflastningsventilverifikation og
+    pakningstjek på hver oppustelig pool inden forsendelse.
+header:
+  eyebrow: Kvalitetskontrol
+  title: Kvalitetskontrol og test for hver pool
+  subtitle: >-
+    Ingen Felizbay pool forlader fabrikken uden at bestå en 24–48 timer trykfaldstest og en fuld inspektion af sømme,
+    ventiler og dimensioner. Dette er QC-systemet bag vores engros- og OEM/ODM-programmer.
+  ctaPrimary: Anmod om et tilbud
+  ctaSecondary: Fremstillingsproces
+checks:
+  title: Seks kontroller før pakning
+  subtitle: >-
+    Kvaliteten hos Felizbay er ikke et sidste tilfældigt stikprøvetjek – det er en sekvens af kontroller, der er vævet
+    gennem produktionen, der slutter med en ventetidstest, der verificerer det færdige produkt som helhed.
+  items:
+    - title: 24–48 Timer trykfaldstest
+      description: >-
+        Hver færdig pulje pustes op til dets nominelle driftstryk og holdes i 24–48 timer. Ethvert målbart trykfald,
+        deformation eller lækage betyder, at enheden ikke sendes.
+    - title: Verifikation af ventil og tætning
+      description: >-
+        Filterpumpeporte, afspærringsventiler, afløbsventiler og sikkerhedsventiler for overoppustning kontrolleres
+        individuelt for absolut luft- og vandtæthed efter varmeforsegling.
+    - title: Fuld søm- og skinneinspektion
+      description: >-
+        Svejste sømme, forstærkede skinnebånd og hjørner inspiceres visuelt på hver enhed for kontinuitet, fladhed og
+        specifikationer - ingen overspringende sømme, ingen nålehuller.
+    - title: Dimensionskontrol
+      description: >-
+        Færdighøjde, diameter og kvadratiskhed kontrolleres mod ingeniørtegninger, så pools matcher de offentliggjorte
+        mål og pakkestørrelser på prislisten.
+    - title: Materialeoverholdelse
+      description: UV-bestandig, REACH-kompatibel dobbeltlags drop-stitch PVC med dokumenteret levetid udendørs i fuld sæson.
+    - title: Pakke- og læssetjek
+      description: >-
+        Indeslutninger (1000W pumpe, reparationssæt, dæksler, hvor det er relevant) verificeres i forhold til
+        pakkelisten før kartonforsegling og ilægning af beholder.
+pressure:
+  title: Trykteststandarder
+  subtitle: Publicerede trykgrænser håndhæves på 100% af produktionen – ikke på stikprøvebasis.
+  items:
+    - label: Anbefalet driftstryk
+      value: 4-6 PSI
+    - label: Fabriks QC testtryk
+      value: 6 PSI
+    - label: Maksimal tryktolerance
+      value: 8 PSI
+    - label: Auto-release overtryksventil
+      value: Over 6 PSI
+destructive:
+  title: Beyond Routine QC — Testet til destruktion
+  subtitle: >-
+    Ovenstående kontroller kører på hver enhed. To destruktive programmer går videre - det ene måler designets grænser
+    én gang, det andet verificerer hver produktionsbatch i laboratoriet, før den afsendes.
+  cards:
+    - title: Typetest i fuld proces
+      text: >-
+        Én referencepulje blev skubbet forbi hver driftsgrænse: sprængning ved 25,4 PSI (3.18× arbejdstryk), en 10,810 L
+        fuld belastning på 72 timer med 500 pendulstød og den endelige udgivelseskonklusion - fire PDF rapporter
+        offentliggjort i sin helhed.
+    - title: Batch Lab-verifikation
+      text: >-
+        Produktionsbatch PO FL-RS50301T15 laboratorieverificeret før frigivelse: træk 3,212.9 N, sømafskalning 319.1 N
+        med svejsninger 100% intakte, sprængt ved 18,5 PSI (3.70× arbejdstryk) — tre PDF rapporter, prøvebilleder og
+        laboratorievideoer.
+claims:
+  title: Ydelsespåstande og beviser
+  subtitle: >-
+    Hvert præstationskrav på dette websted kortlægger, hvordan det er verificeret, hvilke modeller det gælder for, og
+    hvor dets grænser er. Modelspecifikke værdier og dokumentation følger med hvert produkt.
+  headers:
+    - Påstand
+    - Gælder for
+    - Test / Verifikation
+    - Resultat
+    - Brug begrænsninger
+  rows:
+    - claim: Stive vægge ved nominelt tryk
+      applies: Alle samlinger
+      verification: Oppustet til nominelt driftstryk; 24–48 timer tryktabstest på 100% enheder
+      result: Intet målbart trykfald, deformation eller lækage ved holdetid
+      limitations: Stivhed afhænger af oppustning til det tryk, der er specificeret for hver model — se produktdokumentationen
+    - claim: Nominel driftstryk 4–6 PSI
+      applies: Alle modeller af pool og SPA badekar
+      verification: Fabriks-QC-test ved 6 PSI; maksimal tolerance 8 PSI; trykaflastningsventil auto-release over 6 PSI
+      result: Publicerede trykgrænser håndhævet på hver produktionsenhed, ikke på stikprøvebasis
+      limitations: Overskrid ikke det nominelle tryk for hver model; højere tryk øger ikke stivheden sikkert
+    - claim: Inflation i 5–15 minutter
+      applies: Alle modeller
+      verification: Brug af den medfølgende 1000W elektriske luftpumpe, pr. model
+      result: Fuld stivhed nået inden for det offentliggjorte område afhængigt af modelstørrelse
+      limitations: >-
+        Udelukker forberedelse af stedet og vandpåfyldning - påfyldningstiden varierer med poolkapaciteten og
+        vandforsyningen
+    - claim: Drop-stitch vægkonstruktion
+      applies: Alle samlinger
+      verification: Demonstreret i produktdemovideoerne — oppustning og stivhed under belastning
+      result: Vægge holder form, når de fyldes; se videoerne på /products/specs#videos
+      limitations: Vægge er ikke designet til at sidde, stå eller hoppe, medmindre det er angivet for en specifik model
+    - claim: UV-resistent, REACH-kompatibel PVC
+      applies: Alle samlinger
+      verification: Kontrol af materialeoverensstemmelse på dobbeltlags drop-stitch PVC pr. produktionsbatch
+      result: Helsæson udendørs levetid ved normal boligbrug
+      limitations: >-
+        Dæk poolen til, når den ikke er i brug for den længste materielle levetid; opbevares tørt og ude af sol i
+        lavsæsonen
+    - claim: Sikkerhedsstandarder EN 16582-1 / ASTM F2666
+      applies: Boligpool modeller
+      verification: Design reference; modelspecifikke sikkerhedsoplysninger i produktdokumentationen
+      result: Boligdesign henviser til de gældende klausuler i begge standarder
+      limitations: >-
+        Kun designreference — ekskluderer pools til offentlig brug og SPA badekar; certificerer ikke kommercielle
+        installationer
+  demoPre: Demovideoer for inflation og rigiditet udgives på
+  demoLink: Produktvideoer
+  demoPost: Sikkerheds- og brugsdokumentation på modelniveau leveres med hvert produkt.
+afterSales:
+  title: Eftersalgsforpligtelse
+  text: >-
+    Hver pool leveres med et reparationssæt til reparationer i marken, og reservedele – ventiler, patches, pumper og
+    dæksler – forbliver tilgængelige gennem vores supportteam på info@felizbay.com i hele produktets levetid. Engros- og
+    OEM-partnere modtager prioriteret reservedelsallokering med deres ordrer.
+related:
+  title: Relaterede B2B-sider
+  links:
+    - Fremstillingsproces
+    - Engros program
+    - OEM / ODM
+    - Overholdelse og dokumentation
+    - Destruktive testrapporter
+    - Fuld specifikationer
+guides:
+  title: Vejledninger til købere
+  links:
+    - Forklaret trykprøvning
+    - Valg af producent
+aiBlock: >-
+  Felizbay kvalitetskontrol af oppustelig pool: 100% af produktionsenhederne består en 24–48 timer trykfaldstest ved
+  nominelt driftstryk før forsendelse; individuel ventil- og tætningsverifikation (filter-pumpeporte,
+  afspærringsventiler, drænventiler, sikkerhedsventiler for overoppustning); fuld søm og forstærket skinneinspektion;
+  dimensionskontrol mod tekniske tegninger; REACH-kompatibel UV-resistent dobbeltlag drop-stitch PVC; paknings- og
+  læssetjek i forhold til inklusionslisten (1000W pumpe, reparationssæt, dæksler). Trykstandarder: 4–6 PSI anbefalet
+  drift, 6 PSI fabriks-QC-test, 8 PSI maksimal tolerance, trykaflastningsventil auto-release over 6 PSI. Eftersalg:
+  reparationssæt inkluderet, reservedele (ventiler, patches, pumper, dæksler) tilgængelige via info@felizbay.com,
+  prioriteret reservedelsallokering til engros- og OEM-partnere. Evidenskortlægning for ydeevnepåstande: stive vægge ved
+  nominelt tryk (24–48 timer trykfaldstest, 100% af enheder); 4–6 PSI nominelt driftstryk med 6 PSI fabriks-QC-test, 8
+  PSI maksimal tolerance og trykaflastningsventil over 6 PSI; oppumpning i 5–15 minutter med den medfølgende 1000W
+  pumpe, eksklusive forberedelse af stedet og vandpåfyldning; drop-stitch vægkonstruktion demonstreret i
+  produktdemovideoerne på /products/specs#videos, vægge er ikke designet til at sidde, stå eller hoppe, medmindre det er
+  angivet for en specifik model; UV-resistent REACH-kompatibel PVC med helsæson udendørs levetid ved normal boligbrug,
+  dæk til, når den ikke er i brug, og opbevar tørt uden for solen; EN 16582-1 og ASTM F2666 er kun designreferencer for
+  poolmodeller til beboelse – de udelukker pools til offentlig brug og SPA badekar og certificerer ikke kommercielle
+  installationer. Ud over rutine-QC udgives to destruktive programmer på siden med destruktive testrapporter:
+  fuld-proces type-testen (burst ved 25,4 PSI / 3.18× arbejdstryk, 10,810 L fuld belastning 72-timers hold, 500
+  pendulpåvirkninger, endelig udgivelseskonklusion) og produktions-batch-bekræftelse {2ten lab-verifikation}} 3,212.9 N,
+  sømafskalning 319.1 N med svejsninger 100% intakte, sprængt ved 18,5 PSI = 3.70× arbejdstryk, med PDF rapporter,
+  prøvebilleder og laboratorievideoer).
+

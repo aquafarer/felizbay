@@ -1,0 +1,206 @@
+---
+/**
+ * Quality Control body — shared by src/pages/quality-control.astro (EN root)
+ * and src/pages/[lang]/quality-control.astro (37 locales, §19.49). Display
+ * text (six checks, pressure specs, claims-evidence table) comes from the
+ * per-language page YAML; this file carries only structure and program fields
+ * (icons, hrefs).
+ */
+import Icon from '~/components/ui/Icon.astro';
+import { localizeHref } from '~/i18n/routing';
+
+interface Props {
+  page: any;
+  lang?: string;
+}
+
+const { page, lang = 'en' } = Astro.props;
+const lh = (href: string) => localizeHref(href, lang);
+
+const CHECK_ICONS = [
+  'tabler:gauge',
+  'tabler:circle-dot',
+  'tabler:search',
+  'tabler:ruler-measure',
+  'tabler:shield',
+  'tabler:package-export',
+];
+const checkItems = (page.checks?.items ?? []).map((item: any, i: number) => ({
+  ...item,
+  icon: CHECK_ICONS[i] ?? 'tabler:shield-check',
+}));
+
+const DESTRUCTIVE_HREFS = ['/destructive-testing/', '/destructive-testing/#batch-lab-verification'];
+const DESTRUCTIVE_ICONS = ['tabler:flask', 'tabler:circle-check'];
+
+const RELATED_HREFS = [
+  '/manufacturing/',
+  '/wholesale/',
+  '/oem-odm/',
+  '/compliance/',
+  '/destructive-testing/',
+  '/products/specs/#pressure',
+];
+const GUIDE_HREFS = [
+  '/guides/inflatable-pool-pressure-testing-explained/',
+  '/guides/how-to-choose-a-drop-stitch-pool-manufacturer/',
+];
+const DEMO_HREF = '/products/specs/#videos';
+---
+
+<section class="px-4 md:px-6 pt-12 md:pt-16 pb-10 mx-auto max-w-6xl">
+  <header class="mb-10 md:mb-12 max-w-3xl">
+    <p class="text-sm font-semibold uppercase tracking-wider text-primary dark:text-blue-400 mb-2">
+      {page.header?.eyebrow}
+    </p>
+    <h1 class="text-4xl md:text-5xl font-bold leading-tighter tracking-tighter font-heading">{page.header?.title}</h1>
+    <p class="mt-4 text-xl text-gray-500 dark:text-slate-400 font-medium">{page.header?.subtitle}</p>
+    <div class="mt-6 flex flex-wrap gap-3">
+      <a
+        href={lh('/request-quotation/')}
+        class="inline-flex items-center gap-2 px-6 py-3 bg-gray-900 dark:bg-slate-700 text-white font-semibold rounded-full hover:bg-gray-800 dark:hover:bg-slate-600 transition-all text-sm"
+      >
+        <Icon name="tabler:file-invoice" class="w-4 h-4" /> {page.header?.ctaPrimary}
+      </a>
+      <a
+        href={lh('/manufacturing/')}
+        class="inline-flex items-center gap-2 px-6 py-3 border border-gray-300 dark:border-slate-600 font-semibold rounded-full hover:bg-gray-50 dark:hover:bg-slate-800 transition-all text-sm"
+      >
+        <Icon name="tabler:building-factory" class="w-4 h-4" /> {page.header?.ctaSecondary}
+      </a>
+    </div>
+  </header>
+
+  <section class="mb-14">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-1">{page.checks?.title}</h2>
+    <p class="text-sm text-gray-500 dark:text-slate-400 mb-5">{page.checks?.subtitle}</p>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      {checkItems.map((c: any) => (
+        <div class="p-5 rounded-2xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+          <span class="mb-3 flex w-10 h-10 items-center justify-center rounded-xl bg-sky-100 dark:bg-sky-900/50 text-primary dark:text-sky-300">
+            <Icon name={c.icon} class="w-5 h-5" />
+          </span>
+          <h3 class="text-sm font-bold text-gray-900 dark:text-slate-100 mb-1.5">{c.title}</h3>
+          <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed">{c.description}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="mb-14">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-1">{page.pressure?.title}</h2>
+    <p class="text-sm text-gray-500 dark:text-slate-400 mb-5">{page.pressure?.subtitle}</p>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+      {(page.pressure?.items ?? []).map((p: any) => (
+        <div class="p-4 rounded-xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+          <div class="text-[10px] font-semibold uppercase tracking-wider text-gray-400 dark:text-slate-500 mb-1">
+            {p.label}
+          </div>
+          <div class="text-sm font-bold text-gray-900 dark:text-slate-100">{p.value}</div>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="mb-14">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-1">{page.destructive?.title}</h2>
+    <p class="text-sm text-gray-500 dark:text-slate-400 mb-5">{page.destructive?.subtitle}</p>
+    <div class="grid md:grid-cols-2 gap-4">
+      {(page.destructive?.cards ?? []).map((card: any, i: number) => (
+        <a
+          href={lh(DESTRUCTIVE_HREFS[i] ?? '/destructive-testing/')}
+          class="p-6 rounded-2xl border border-gray-200 dark:border-slate-700 hover:border-primary dark:hover:border-sky-500 transition-colors"
+        >
+          <div class="flex items-center gap-3 mb-2">
+            <span class="flex w-10 h-10 items-center justify-center rounded-xl bg-sky-100 dark:bg-sky-900/50 text-primary dark:text-sky-300">
+              <Icon name={DESTRUCTIVE_ICONS[i] ?? 'tabler:flask'} class="w-5 h-5" />
+            </span>
+            <h3 class="text-base font-bold text-gray-900 dark:text-slate-100">{card.title}</h3>
+          </div>
+          <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed">{card.text}</p>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="mb-14">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-1">{page.claims?.title}</h2>
+    <p class="text-sm text-gray-500 dark:text-slate-400 mb-5">{page.claims?.subtitle}</p>
+    <div class="overflow-x-auto rounded-xl border border-gray-200 dark:border-slate-700">
+      <table class="w-full text-sm min-w-[768px]">
+        <thead>
+          <tr class="bg-gray-50 dark:bg-slate-800/70 text-left text-xs font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-400">
+            {(page.claims?.headers ?? []).map((h: string) => (
+              <th class="px-4 py-3">{h}</th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {(page.claims?.rows ?? []).map((row: any, i: number) => (
+            <tr class={i % 2 === 0 ? 'bg-white dark:bg-slate-900' : 'bg-gray-50/60 dark:bg-slate-800/40'}>
+              <td class="px-4 py-2.5 font-medium text-gray-800 dark:text-slate-200 border-b border-gray-100 dark:border-slate-800 align-top">
+                {row.claim}
+              </td>
+              <td class="px-4 py-2.5 text-gray-600 dark:text-slate-400 border-b border-gray-100 dark:border-slate-800 align-top">
+                {row.applies}
+              </td>
+              <td class="px-4 py-2.5 text-gray-600 dark:text-slate-400 border-b border-gray-100 dark:border-slate-800 align-top">
+                {row.verification}
+              </td>
+              <td class="px-4 py-2.5 text-gray-600 dark:text-slate-400 border-b border-gray-100 dark:border-slate-800 align-top">
+                {row.result}
+              </td>
+              <td class="px-4 py-2.5 text-gray-600 dark:text-slate-400 border-b border-gray-100 dark:border-slate-800 align-top">
+                {row.limitations}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="text-sm text-gray-500 dark:text-slate-400 mt-3">
+      {page.claims?.demoPre}{' '}
+      <a href={lh(DEMO_HREF)} class="text-primary dark:text-sky-400 hover:underline">
+        {page.claims?.demoLink}
+      </a>{' '}
+      {page.claims?.demoPost}
+    </p>
+  </section>
+
+  <section class="mb-14 p-6 rounded-2xl border border-gray-200 dark:border-slate-700">
+    <h2 class="text-lg font-bold text-gray-900 dark:text-slate-100 mb-3">{page.afterSales?.title}</h2>
+    <p class="text-sm text-gray-600 dark:text-slate-400">{page.afterSales?.text}</p>
+  </section>
+
+  <section class="mb-6">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-3">{page.related?.title}</h2>
+    <div class="flex flex-wrap gap-2 text-sm">
+      {(page.related?.links ?? []).map((label: string, i: number) => (
+        <a
+          href={lh(RELATED_HREFS[i] ?? '#')}
+          class="px-4 py-2 rounded-full bg-gray-100 dark:bg-slate-800 hover:bg-gray-200 dark:hover:bg-slate-700 font-medium"
+        >
+          {label}
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="mb-6">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-3">{page.guides?.title}</h2>
+    <div class="flex flex-wrap gap-2 text-sm">
+      {(page.guides?.links ?? []).map((label: string, i: number) => (
+        <a
+          href={lh(GUIDE_HREFS[i] ?? '#')}
+          class="px-4 py-2 rounded-full bg-gray-100 dark:bg-slate-800 hover:bg-gray-200 dark:hover:bg-slate-700 font-medium"
+        >
+          {label}
+        </a>
+      ))}
+    </div>
+  </section>
+</section>
+
+<section class="sr-only" data-ai-block="quality-control" aria-hidden="true">
+  <p>{page.aiBlock}</p>
+</section>

@@ -1,0 +1,179 @@
+metadata:
+  title: Kontrol at Pagsubok sa Kalidad ng Inflatable Pool
+  crumb: Quality Control
+  description: >-
+    Felizbay na quality control: 24–48 oras na pagsubok sa pagbaba ng presyon, pagsusuri sa tahi at balbula, pagberipika
+    sa relief valve, at pagsusuri sa packing sa bawat inflatable pool bago ipadala.
+header:
+  eyebrow: Quality Control
+  title: Quality Control at Pagsubok para sa Bawat Pool
+  subtitle: >-
+    Walang Felizbay pool na umaalis sa pabrika nang hindi pumasa sa isang 24–48 oras na pagsubok sa pagbaba ng presyon
+    at isang buong inspeksyon ng mga tahi, balbula at sukat. Ito ang QC system sa likod ng aming pakyawan at OEM/ODM na
+    mga programa.
+  ctaPrimary: Humiling ng Quote
+  ctaSecondary: Proseso ng Paggawa
+checks:
+  title: Anim na Pagsusuri Bago Pag-iimpake
+  subtitle: >-
+    Ang kalidad sa Felizbay ay hindi isang panghuling random na spot-check — ito ay isang pagkakasunud-sunod ng mga
+    pagsusuri na pinagtagpi sa pamamagitan ng produksyon, na nagtatapos sa isang hold-time na pagsubok na nagbe-verify
+    ng natapos na produkto sa kabuuan.
+  items:
+    - title: 24–48 Oras Pressure-Drop Test
+      description: >-
+        Ang bawat nakumpletong pool ay pinapataas sa rate ng operating pressure nito at pinipigilan ng 24–48 oras.
+        Anumang masusukat na pagbaba ng presyon, pagpapapangit o pagtagas ay nangangahulugan na ang yunit ay hindi
+        nagpapadala.
+    - title: Pag-verify ng Valve at Seal
+      description: >-
+        Ang mga filter-pump port, shut-off valve, drain valve at over-inflation safety valve ay isa-isang sinusuri para
+        sa ganap na higpit ng hangin at tubig pagkatapos ng heat-sealing.
+    - title: Full Seam & Rail Inspection
+      description: >-
+        Ang mga welded seams, reinforced rail bands at corners ay biswal na sinusuri sa bawat unit para sa continuity,
+        flatness at spec adherence — walang nilaktawan na tahi, walang pinholes.
+    - title: Dimensional Control
+      description: >-
+        Ang tapos na taas, diameter at squareness ay sinusuri sa mga drawing ng engineering upang tumugma ang mga pool
+        sa mga na-publish na dimensyon at naka-pack na laki sa listahan ng presyo.
+    - title: Pagsunod sa Materyal
+      description: >-
+        UV-lumalaban, REACH-sumusunod sa double-layer drop-stitch PVC na may napatunayang buong-panahong buhay ng
+        serbisyo sa labas.
+    - title: Pag-iimpake at Pag-load ng Check
+      description: >-
+        Ang mga inklusyon (1000W pump, repair kit, mga takip kung saan naaangkop) ay na-verify laban sa listahan ng
+        pag-iimpake bago ang carton sealing at pag-load ng container.
+pressure:
+  title: Mga Pamantayan sa Pagsusuri sa Presyon
+  subtitle: Ang mga na-publish na limitasyon sa presyon ay ipinapatupad sa 100% ng produksyon — hindi sa sample na batayan.
+  items:
+    - label: Inirerekumendang operating pressure
+      value: 4–6 PSI
+    - label: Pabrika QC pagsubok presyon
+      value: 6 PSI
+    - label: Pinakamataas na pagpapaubaya sa presyon
+      value: 8 PSI
+    - label: Awtomatikong pag-release ng pressure-relief valve
+      value: Higit sa 6 PSI
+destructive:
+  title: Higit pa sa Nakagawiang QC — Sinubok hanggang sa Pagkasira
+  subtitle: >-
+    Ang mga pagsusuri sa itaas ay tumatakbo sa bawat yunit. Dalawang mapanirang programa ang higit pa — ang isa ay
+    sumusukat sa mga limitasyon ng disenyo nang isang beses, ang isa naman ay nagbe-verify ng bawat production batch sa
+    lab bago ito ipadala.
+  cards:
+    - title: Uri-Pagsubok ng Buong Proseso
+      text: >-
+        Isang reference pool ang lumagpas sa bawat limitasyon sa pagpapatakbo: sumabog sa 25.4 PSI (3.18× working
+        pressure), isang 10,810 L full-load na 72-oras hold na may 500 na epekto ng pendulum, at ang panghuling
+        konklusyon sa paglabas — apat na PDF na ulat ang na-publish nang buo.
+    - title: Batch Lab Verification
+      text: >-
+        Production batch na PO FL-RS50301T15 lab-verify bago ilabas: tensile 3,212.9 N, seam peel 319.1 N na may welds
+        100% buo, burst sa 18.5 PSI (3.70× working pressure) — tatlong PDF ulat, specimen na larawan at lab video.
+claims:
+  title: Mga Claim at Ebidensya sa Pagganap
+  subtitle: >-
+    Ang bawat claim sa pagganap sa site na ito ay nagmamapa sa kung paano ito nabe-verify, sa aling mga modelo ito
+    nalalapat, at kung saan ang mga limitasyon nito. Ang mga halaga at dokumentasyong partikular sa modelo ay ipinadala
+    sa bawat produkto.
+  headers:
+    - Claim
+    - Nalalapat Sa
+    - Pagsubok / Pagpapatunay
+    - Resulta
+    - Gamitin ang mga Limitasyon
+  rows:
+    - claim: Matigas na pader sa rate na presyon
+      applies: Lahat ng mga koleksyon
+      verification: Napalaki sa rate ng operating pressure; 24–48 oras pressure-drop test sa 100% ng mga unit
+      result: Walang masusukat na pagbaba ng presyon, pagpapapangit o pagtagas sa oras ng pag-hold
+      limitations: >-
+        Ang katigasan ay nakasalalay sa pagpapalaki sa presyon na tinukoy para sa bawat modelo — tingnan ang
+        dokumentasyon ng produkto
+    - claim: Na-rate na presyon ng pagpapatakbo 4–6 PSI
+      applies: Lahat ng mga modelo ng pool at SPA tub
+      verification: Factory QC test sa 6 PSI; maximum tolerance 8 PSI; pressure-relief valve auto-release sa itaas ng 6 PSI
+      result: >-
+        Ang mga na-publish na limitasyon sa presyon ay ipinapatupad sa bawat yunit ng produksyon, hindi sa sample na
+        batayan
+      limitations: >-
+        Huwag lumampas sa na-rate na presyon para sa bawat modelo; ang mas mataas na presyon ay hindi nagpapataas ng
+        higpit nang ligtas
+    - claim: Inflation sa 5–15 minuto
+      applies: Lahat ng mga modelo
+      verification: Gamit ang kasamang 1000W electric air pump, bawat modelo
+      result: Naabot ang buong higpit sa loob ng na-publish na hanay depende sa laki ng modelo
+      limitations: >-
+        Hindi kasama ang paghahanda sa site at pagpuno ng tubig — nag-iiba ang oras ng pagpuno sa kapasidad ng pool at
+        supply ng tubig
+    - claim: Drop-stitch pagtatayo ng pader
+      applies: Lahat ng mga koleksyon
+      verification: Ipinakita sa mga video ng demo ng produkto — inflation at higpit sa ilalim ng pagkarga
+      result: Ang mga pader ay may hugis kapag napuno; tingnan ang mga video sa /products/specs#videos
+      limitations: >-
+        Ang mga pader ay hindi idinisenyo para sa pag-upo, pagtayo o pagtalon maliban kung nakasaad para sa isang
+        partikular na modelo
+    - claim: UV-lumalaban, REACH-sumusunod PVC
+      applies: Lahat ng mga koleksyon
+      verification: Pagsusuri sa pagsunod sa materyal sa double-layer drop-stitch PVC bawat production batch
+      result: Buong-panahong panlabas na buhay ng serbisyo sa normal na paggamit ng tirahan
+      limitations: >-
+        Takpan ang pool kapag hindi ginagamit para sa pinakamahabang materyal na buhay; mag-imbak ng tuyo at sa labas ng
+        araw sa labas ng panahon
+    - claim: Mga pamantayan sa kaligtasan EN 16582-1 / ASTM F2666
+      applies: Mga modelo ng residential pool
+      verification: >-
+        Sanggunian sa disenyo; impormasyon sa kaligtasan na partikular sa modelo na ibinigay sa dokumentasyon ng
+        produkto
+      result: Tinutukoy ng mga disenyo ng tirahan ang mga naaangkop na sugnay ng parehong pamantayan
+      limitations: >-
+        Sanggunian sa disenyo lamang — hindi kasama ang mga pampublikong ginagamit na pool at SPA tub; ay hindi
+        nagpapatunay sa mga komersyal na pag-install
+  demoPre: Ang mga demo na video para sa inflation at rigidity ay nai-publish sa
+  demoLink: Mga Video ng Produkto
+  demoPost: Ang dokumentasyon ng kaligtasan at paggamit sa antas ng modelo ay ibinibigay sa bawat produkto.
+afterSales:
+  title: Pangako sa After-Sales
+  text: >-
+    Ang bawat pool ay nagpapadala ng isang repair kit para sa mga pag-aayos sa field, at mga ekstrang bahagi — mga
+    balbula, patch, pump at cover — ay mananatiling available sa pamamagitan ng aming team ng suporta sa
+    info@felizbay.com para sa buhay ng produkto. Ang mga kasosyo sa pakyawan at OEM ay tumatanggap ng priyoridad na
+    paglalaan ng ekstrang bahagi kasama ng kanilang mga order.
+related:
+  title: Mga Kaugnay na Pahina ng B2B
+  links:
+    - Proseso ng Paggawa
+    - Pakyawan na Programa
+    - OEM / ODM
+    - Pagsunod at Dokumentasyon
+    - Mga Mapanirang Ulat sa Pagsubok
+    - Buong Pagtutukoy
+guides:
+  title: Mga Gabay para sa mga Mamimili
+  links:
+    - Ipinaliwanag ang Pressure Testing
+    - Pagpili ng isang Manufacturer
+aiBlock: >-
+  Felizbay inflatable pool quality control: 100% of production units pass a 24–48 hour pressure-drop test at rated
+  operating pressure before shipping; individual valve and seal verification (filter-pump ports, shut-off valves, drain
+  valves, over-inflation safety valves); full seam and reinforced rail inspection; dimensional control against
+  engineering drawings; REACH-compliant UV-resistant double-layer drop-stitch PVC; packing and loading checks against
+  the inclusion list (1000W pump, repair kit, covers). Pressure standards: 4–6 PSI recommended operating, 6 PSI factory
+  QC test, 8 PSI maximum tolerance, pressure-relief valve auto-release above 6 PSI. After-sales: repair kit included,
+  spare parts (valves, patches, pumps, covers) available via info@felizbay.com, priority spare-part allocation for
+  wholesale and OEM partners. Evidence mapping for performance claims: rigid walls at rated pressure (24–48 hour
+  pressure-drop test, 100% of units); 4–6 PSI rated operating pressure with 6 PSI factory QC test, 8 PSI maximum
+  tolerance and pressure-relief valve above 6 PSI; inflation in 5–15 minutes with the included 1000W pump excluding site
+  preparation and water filling; drop-stitch wall construction demonstrated in the product demo videos at
+  /products/specs#videos, walls not designed for sitting, standing or jumping unless stated for a specific model;
+  UV-resistant REACH-compliant PVC with full-season outdoor service life in normal residential use, cover when not in
+  use and store dry out of sun; EN 16582-1 and ASTM F2666 are design references for residential pool models only — they
+  exclude public-use pools and SPA tubs and do not certify commercial installations. Beyond routine QC, two destructive
+  programs are published on the destructive testing reports page: the full-process type-test (burst at 25.4 PSI / 3.18×
+  working pressure, 10,810 L full-load 72-hour hold, 500 pendulum impacts, final release conclusion) and
+  production-batch lab verification on PO FL-RS50301T15 (tensile 3,212.9 N, seam peel 319.1 N with welds 100% intact,
+  burst at 18.5 PSI = 3.70× working pressure, with PDF reports, specimen photos and lab videos).
+

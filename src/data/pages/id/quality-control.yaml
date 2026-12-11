@@ -1,0 +1,169 @@
+metadata:
+  title: Kontrol & Pengujian Kualitas Kolam Tiup
+  crumb: Kontrol Kualitas
+  description: >-
+    Felizbay kontrol kualitas: 24–48 jam uji penurunan tekanan, inspeksi jahitan dan katup, verifikasi katup pelepas,
+    dan pemeriksaan pengepakan pada setiap kolam tiup sebelum pengiriman.
+header:
+  eyebrow: Kontrol Kualitas
+  title: Kontrol Kualitas & Pengujian untuk Setiap Kolam
+  subtitle: >-
+    Tidak ada Felizbay kolam yang keluar dari pabrik tanpa lulus uji penurunan tekanan selama 24–48 jam dan pemeriksaan
+    menyeluruh terhadap lapisan, katup, dan dimensi. Ini adalah sistem QC di balik program grosir dan OEM/ODM kami.
+  ctaPrimary: Permintaan Penawaran
+  ctaSecondary: Proses Manufaktur
+checks:
+  title: Enam Pemeriksaan Sebelum Pengepakan
+  subtitle: >-
+    Kualitas di Felizbay bukanlah pemeriksaan akhir yang acak — ini adalah serangkaian pemeriksaan yang dilakukan
+    melalui produksi, diakhiri dengan pengujian waktu tunggu yang memverifikasi produk jadi secara keseluruhan.
+  items:
+    - title: 24–48 Jam Uji Penurunan Tekanan
+      description: >-
+        Setiap kolam yang telah selesai dipompa hingga mencapai tekanan operasi terukurnya dan ditahan selama 24–48 jam.
+        Penurunan tekanan, perubahan bentuk, atau kebocoran yang dapat diukur berarti unit tidak dapat dikirim.
+    - title: Verifikasi Katup & Segel
+      description: >-
+        Port pompa filter, katup penutup, katup pembuangan, dan katup pengaman inflasi berlebih diperiksa satu per satu
+        untuk mengetahui kekencangan udara dan air mutlak setelah penyegelan panas.
+    - title: Inspeksi Jahitan & Rel Penuh
+      description: >-
+        Jahitan yang dilas, pita rel yang diperkuat, dan sudut diperiksa secara visual pada setiap unit untuk mengetahui
+        kontinuitas, kerataan, dan kesesuaian spesifikasi — tidak ada jahitan yang dilewati, tidak ada lubang kecil.
+    - title: Kontrol Dimensi
+      description: >-
+        Tinggi, diameter, dan bentuk persegi yang telah selesai diperiksa berdasarkan gambar teknik sehingga kolam
+        sesuai dengan dimensi yang dipublikasikan dan ukuran kemasan pada daftar harga.
+    - title: Kepatuhan Materi
+      description: >-
+        Lapisan ganda yang tahan UV dan sesuai dengan REACH drop-stitch PVC dengan masa pakai luar ruangan yang terbukti
+        sepanjang musim.
+    - title: Pemeriksaan Pengepakan & Pemuatan
+      description: >-
+        Penyertaan (1000W pompa, kit perbaikan, penutup jika ada) diverifikasi berdasarkan daftar pengepakan sebelum
+        penyegelan karton dan pemuatan kontainer.
+pressure:
+  title: Standar Uji Tekanan
+  subtitle: Batas tekanan yang dipublikasikan diberlakukan pada 100% produksi — bukan berdasarkan sampel.
+  items:
+    - label: Tekanan pengoperasian yang direkomendasikan
+      value: 4–6 PSI
+    - label: Tekanan uji QC pabrik
+      value: 6 PSI
+    - label: Toleransi tekanan maksimum
+      value: 8 PSI
+    - label: Pelepasan otomatis katup pelepas tekanan
+      value: Di atas 6 PSI
+destructive:
+  title: Melampaui QC Rutin — Diuji hingga Kehancuran
+  subtitle: >-
+    Pemeriksaan di atas dijalankan pada setiap unit. Dua program destruktif melangkah lebih jauh – satu mengukur batas
+    desain satu kali, yang lain memverifikasi setiap batch produksi di laboratorium sebelum dikirimkan.
+  cards:
+    - title: Uji Tipe Proses Penuh
+      text: >-
+        Satu kumpulan referensi melampaui setiap batas pengoperasian: meledak pada 25,4 PSI (3.18× tekanan kerja),
+        10,810 L beban penuh selama 72 jam dengan 500 dampak pendulum, dan kesimpulan pelepasan akhir — empat laporan
+        PDF diterbitkan secara penuh.
+    - title: Verifikasi Lab Batch
+      text: >-
+        Batch produksi PO FL-RS50301T15 diverifikasi laboratorium sebelum pelepasan: tarik 3,212.9 N, kulit jahitan
+        319.1 N dengan las 100% utuh, pecah pada 18,5 PSI (3.70× tekanan kerja) — tiga laporan PDF, foto spesimen, dan
+        video lab.
+claims:
+  title: Klaim & Bukti Kinerja
+  subtitle: >-
+    Setiap klaim kinerja di situs ini memetakan cara verifikasinya, model apa yang diterapkan, dan batasannya. Nilai dan
+    dokumentasi khusus model dikirimkan bersama setiap produk.
+  headers:
+    - Mengeklaim
+    - Berlaku Untuk
+    - Tes / Verifikasi
+    - Hasil
+    - Gunakan Batasan
+  rows:
+    - claim: Dinding kaku pada tekanan terukur
+      applies: Semua koleksi
+      verification: Meningkat ke tekanan operasi terukur; 24–48 jam uji penurunan tekanan pada 100% unit
+      result: Tidak ada penurunan tekanan, deformasi, atau kebocoran yang dapat diukur pada waktu penahanan
+      limitations: >-
+        Kekakuan bergantung pada penggembungan hingga tekanan yang ditentukan untuk setiap model — lihat dokumentasi
+        produk
+    - claim: Nilai tekanan pengoperasian 4–6 PSI
+      applies: Semua model kolam renang dan SPA bak mandi
+      verification: Uji QC Pabrik pada pukul 6 PSI; toleransi maksimum 8 PSI; katup pelepas tekanan otomatis di atas 6 PSI
+      result: Batas tekanan yang dipublikasikan diberlakukan pada setiap unit produksi, bukan berdasarkan sampel
+      limitations: >-
+        Jangan melebihi tekanan terukur untuk setiap model; tekanan yang lebih tinggi tidak meningkatkan kekakuan dengan
+        aman
+    - claim: Inflasi dalam 5–15 menit
+      applies: Semua model
+      verification: Menggunakan pompa udara listrik 1000W yang disertakan, per model
+      result: Kekakuan penuh dicapai dalam kisaran yang dipublikasikan tergantung pada ukuran model
+      limitations: >-
+        Tidak termasuk persiapan lokasi dan pengisian air — waktu pengisian bervariasi tergantung kapasitas kolam dan
+        pasokan air
+    - claim: Drop-stitch konstruksi dinding
+      applies: Semua koleksi
+      verification: Ditunjukkan dalam video demo produk — inflasi dan kekakuan di bawah beban
+      result: Dinding tetap berbentuk saat diisi; lihat videonya di /products/specs#videos
+      limitations: Dinding tidak dirancang untuk duduk, berdiri atau melompat kecuali dinyatakan untuk model tertentu
+    - claim: UVtahan, REACHsesuai PVC
+      applies: Semua koleksi
+      verification: Pemeriksaan kepatuhan material pada lapisan ganda drop-stitch PVC per batch produksi
+      result: Masa pakai luar ruangan sepanjang musim dalam penggunaan perumahan normal
+      limitations: >-
+        Tutupi kolam jika tidak digunakan untuk umur material yang paling lama; simpan di tempat kering dan terhindar
+        dari sinar matahari di luar musim
+    - claim: Standar keselamatan EN 16582-1 / ASTM F2666
+      applies: Model kolam perumahan
+      verification: Referensi desain; informasi keselamatan khusus model yang disediakan dalam dokumentasi produk
+      result: Desain hunian mengacu pada klausul yang berlaku dari kedua standar tersebut
+      limitations: >-
+        Hanya referensi desain — tidak termasuk kolam penggunaan umum dan SPA bak; tidak mensertifikasi instalasi
+        komersial
+  demoPre: Video demo untuk inflasi dan kekakuan dipublikasikan di
+  demoLink: Video Produk
+  demoPost: Dokumentasi keselamatan dan penggunaan tingkat model disediakan bersama setiap produk.
+afterSales:
+  title: Komitmen Purna Jual
+  text: >-
+    Setiap kolam dilengkapi dengan kit perbaikan untuk perbaikan di lapangan, dan suku cadang — katup, tambalan, pompa,
+    dan penutup — tetap tersedia melalui tim dukungan kami di info@felizbay.com selama masa pakai produk. Mitra grosir
+    dan OEM menerima alokasi suku cadang prioritas pada pesanan mereka.
+related:
+  title: Halaman B2B Terkait
+  links:
+    - Proses Manufaktur
+    - Program Grosir
+    - OEM / ODM
+    - Kepatuhan & Dokumentasi
+    - Laporan Pengujian Merusak
+    - Spesifikasi Lengkap
+guides:
+  title: Panduan untuk Pembeli
+  links:
+    - Pengujian Tekanan Dijelaskan
+    - Memilih Produsen
+aiBlock: >-
+  Felizbay kontrol kualitas kolam tiup: 100% unit produksi lulus uji penurunan tekanan 24–48 jam pada tekanan
+  pengoperasian terukur sebelum pengiriman; verifikasi katup dan segel individual (port pompa filter, katup penutup,
+  katup pembuangan, katup pengaman inflasi berlebih); pemeriksaan jahitan penuh dan rel yang diperkuat; pengendalian
+  dimensi terhadap gambar teknik; REACH-sesuai UVlapisan ganda tahan drop-stitch PVC; pemeriksaan pengepakan dan
+  pemuatan terhadap daftar penyertaan ({29}} pompa, kit perbaikan, penutup). Standar tekanan: 4–6 PSI pengoperasian yang
+  direkomendasikan, 6 PSI uji QC pabrik, 8 PSI toleransi maksimum, pelepasan otomatis katup pelepas tekanan di atas 6
+  PSI. Purna Jual: termasuk kit perbaikan, suku cadang (katup, tambalan, pompa, penutup) tersedia melalui
+  info@felizbay.com, alokasi suku cadang prioritas untuk grosir dan mitra OEM. Pemetaan bukti untuk klaim kinerja:
+  dinding kaku pada tekanan tetapan (uji penurunan tekanan 24–48 jam, 100% unit); 4–6 PSI tekanan operasi terukur dengan
+  6 PSI uji QC pabrik, 8 PSI toleransi maksimum dan katup pelepas tekanan di atas 6 PSI; inflasi di 5–15 menit dengan
+  pompa 1000W yang disertakan tidak termasuk persiapan lokasi dan pengisian air; drop-stitch konstruksi dinding
+  ditunjukkan dalam video demo produk di /products/specs#videos, dinding tidak dirancang untuk duduk, berdiri atau
+  melompat kecuali dinyatakan untuk model tertentu; UVtahan REACH-sesuai PVC dengan masa pakai luar ruangan sepanjang
+  musim dalam penggunaan perumahan normal, tutupi saat tidak digunakan dan simpan di tempat kering dan jauh dari sinar
+  matahari; EN 16582-1 dan ASTM F2666 merupakan referensi desain untuk model kolam perumahan saja — tidak termasuk kolam
+  penggunaan umum dan bak mandi SPA dan tidak mensertifikasi instalasi komersial. Di luar QC rutin, dua program
+  destruktif dipublikasikan di halaman laporan pengujian destruktif: pengujian tipe proses penuh (meledak pada tekanan
+  kerja 25,4 PSI / 3.18×, 10,810 L beban penuh tahan 72 jam, 500 dampak pendulum, kesimpulan pelepasan akhir) dan
+  verifikasi lab batch produksi pada PO FL-RS50301T15 (tarik 3,212.9 N, pengelupasan jahitan 319.1 N dengan lasan 100%
+  utuh, pecah pada tekanan kerja 18,5 PSI = 3.70×, dengan laporan PDF, foto spesimen, dan video lab).
+

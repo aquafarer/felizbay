@@ -1,0 +1,124 @@
+---
+/**
+ * Commercial Pools body — shared by src/pages/commercial-pools.astro (EN root)
+ * and src/pages/[lang]/commercial-pools.astro (37 locales, §19.49).
+ * Display text comes from the per-language page YAML; this file carries only
+ * structure and program fields (icons, hrefs, spec values).
+ */
+import Icon from '~/components/ui/Icon.astro';
+import { localizeHref } from '~/i18n/routing';
+
+interface Props {
+  page: any;
+  lang?: string;
+}
+
+const { page, lang = 'en' } = Astro.props;
+const lh = (href: string) => localizeHref(href, lang);
+
+const USE_CASE_ICONS = ['tabler:building', 'tabler:tent', 'tabler:ripple', 'tabler:flag'];
+const useCaseItems = (page.useCases?.items ?? []).map((item: any, i: number) => ({
+  ...item,
+  icon: USE_CASE_ICONS[i] ?? 'tabler:building',
+}));
+
+const RELATED_HREFS = ['/wholesale/', '/oem-odm/', '/quality-control/', '/products/'];
+const GUIDE_HREFS = [
+  '/guides/how-to-choose-a-drop-stitch-pool-manufacturer/',
+  '/guides/inflatable-pool-container-loading-guide/',
+];
+---
+
+<section class="px-4 md:px-6 pt-12 md:pt-16 pb-10 mx-auto max-w-6xl">
+  <header class="mb-10 md:mb-12 max-w-3xl">
+    <p class="text-sm font-semibold uppercase tracking-wider text-primary dark:text-blue-400 mb-2">
+      {page.header?.eyebrow}
+    </p>
+    <h1 class="text-4xl md:text-5xl font-bold leading-tighter tracking-tighter font-heading">{page.header?.title}</h1>
+    <p class="mt-4 text-xl text-gray-500 dark:text-slate-400 font-medium">{page.header?.subtitle}</p>
+    <div class="mt-6 flex flex-wrap gap-3">
+      <a
+        href={lh('/request-quotation/')}
+        class="inline-flex items-center gap-2 px-6 py-3 bg-gray-900 dark:bg-slate-700 text-white font-semibold rounded-full hover:bg-gray-800 dark:hover:bg-slate-600 transition-all text-sm"
+      >
+        <Icon name="tabler:file-invoice" class="w-4 h-4" /> {page.header?.ctaPrimary}
+      </a>
+      <a
+        href={lh('/products/specs/')}
+        class="inline-flex items-center gap-2 px-6 py-3 border border-gray-300 dark:border-slate-600 font-semibold rounded-full hover:bg-gray-50 dark:hover:bg-slate-800 transition-all text-sm"
+      >
+        <Icon name="tabler:table" class="w-4 h-4" /> {page.header?.ctaSecondary}
+      </a>
+    </div>
+  </header>
+
+  <section class="mb-14">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-5">{page.useCases?.title}</h2>
+    <div class="grid sm:grid-cols-2 gap-4">
+      {useCaseItems.map((u: any) => (
+        <div class="flex gap-4 p-5 rounded-2xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+          <span class="flex-shrink-0 w-10 h-10 flex items-center justify-center rounded-xl bg-sky-100 dark:bg-sky-900/50 text-primary dark:text-sky-300">
+            <Icon name={u.icon} class="w-5 h-5" />
+          </span>
+          <div>
+            <h3 class="text-sm font-bold text-gray-900 dark:text-slate-100 mb-1">{u.title}</h3>
+            <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed">{u.description}</p>
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="mb-14">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-1">{page.specs?.title}</h2>
+    <p class="text-sm text-gray-500 dark:text-slate-400 mb-5">{page.specs?.subtitle}</p>
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
+      {(page.specs?.items ?? []).map((s: any) => (
+        <div class="p-4 rounded-xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+          <div class="text-[10px] font-semibold uppercase tracking-wider text-gray-400 dark:text-slate-500 mb-1">
+            {s.label}
+          </div>
+          <div class="text-sm font-bold text-gray-900 dark:text-slate-100">{s.value}</div>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="mb-14 p-6 rounded-2xl border border-gray-200 dark:border-slate-700">
+    <h2 class="text-lg font-bold text-gray-900 dark:text-slate-100 mb-3">{page.package?.title}</h2>
+    <p class="text-sm text-gray-600 dark:text-slate-400 mb-3">{page.package?.p1}</p>
+    <p class="text-sm text-gray-600 dark:text-slate-400">{page.package?.p2}</p>
+  </section>
+
+  <section class="mb-6">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-3">{page.related?.title}</h2>
+    <div class="flex flex-wrap gap-2 text-sm">
+      {(page.related?.links ?? []).map((label: string, i: number) => (
+        <a
+          href={lh(RELATED_HREFS[i] ?? '#')}
+          class="px-4 py-2 rounded-full bg-gray-100 dark:bg-slate-800 hover:bg-gray-200 dark:hover:bg-slate-700 font-medium"
+        >
+          {label}
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="mb-6">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-3">{page.guides?.title}</h2>
+    <div class="flex flex-wrap gap-2 text-sm">
+      {(page.guides?.links ?? []).map((label: string, i: number) => (
+        <a
+          href={lh(GUIDE_HREFS[i] ?? '#')}
+          class="px-4 py-2 rounded-full bg-gray-100 dark:bg-slate-800 hover:bg-gray-200 dark:hover:bg-slate-700 font-medium"
+        >
+          {label}
+        </a>
+      ))}
+    </div>
+  </section>
+</section>
+
+<section class="sr-only" data-ai-block="commercial-pools" aria-hidden="true">
+  <p>{page.aiBlock}</p>
+</section>

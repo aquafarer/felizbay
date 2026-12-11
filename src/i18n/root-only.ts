@@ -13,14 +13,21 @@
 
 const LOCALIZED_ROUTE_STEMS = new Set([
   '/about',
+  '/commercial-pools',
   '/contact',
   '/disclaimer',
   '/faq',
   '/find-your-pool',
+  '/for-businesses',
+  '/manufacturing',
+  '/oem-odm',
   '/privacy',
+  '/private-label',
+  '/quality-control',
   '/request-quotation',
   '/search',
   '/terms',
+  '/wholesale',
 ]);
 
 export function isLocalizedRoute(pathWithoutLang: string): boolean {

@@ -1,0 +1,170 @@
+metadata:
+  title: Puflanadigan hovuz sifatini nazorat qilish va sinovdan o'tkazish
+  crumb: Sifat nazorati
+  description: >-
+    Felizbay sifat nazorati: jo‘natishdan oldin 24–48 soat bosim pasayish sinovlari, tikuv va klapanlarni tekshirish,
+    relyef klapanlarni tekshirish va har bir shishiriladigan hovuzda qadoqlash tekshiruvlari.
+header:
+  eyebrow: Sifat nazorati
+  title: Har bir hovuz uchun sifat nazorati va sinovi
+  subtitle: >-
+    24–48 soat bosim pasayish sinovidan va tikuvlar, klapanlar va oʻlchamlarni toʻliq tekshirishdan oʻtmasdan, hech
+    qanday Felizbay hovuz zavoddan chiqmaydi. Bu bizning ulgurji va OEM/ODM dasturlarimiz ortidagi QC tizimi.
+  ctaPrimary: Narx so'rash
+  ctaSecondary: Ishlab chiqarish jarayoni
+checks:
+  title: Qadoqlashdan oldin oltita tekshiruv
+  subtitle: >-
+    Felizbay dagi sifat yakuniy tasodifiy spot-chek emas — bu ishlab chiqarish orqali toʻqilgan tekshirishlar
+    ketma-ketligi boʻlib, butun tayyor mahsulotni tasdiqlovchi ushlab turish vaqti bilan yakunlanadi.
+  items:
+    - title: 24–48 Soat Bosim tushishi testi
+      description: >-
+        Har bir tugallangan hovuz nominal ish bosimiga qadar shishiriladi va 24–48 soat davomida saqlanadi. Har qanday
+        o'lchash mumkin bo'lgan bosimning pasayishi, deformatsiya yoki oqish jihozning jo'natilmasligini anglatadi.
+    - title: Valf va muhrni tekshirish
+      description: >-
+        Filtr-nasos portlari, o'chirish klapanlari, drenaj klapanlari va haddan tashqari inflyatsiya xavfsizlik
+        klapanlari issiqlik bilan muhrlanganidan keyin mutlaq havo va suv o'tkazmasligi uchun alohida tekshiriladi.
+    - title: To'liq tikuv va temir yo'l tekshiruvi
+      description: >-
+        Payvandlangan tikuvlar, mustahkamlangan rels tasmalar va burchaklar har bir qurilmada uzluksizligi, tekisligi va
+        o'ziga xosligi uchun vizual tarzda tekshiriladi - o'tkazib yuborilgan tikuvlar va teshiklar yo'q.
+    - title: O'lchovli nazorat
+      description: >-
+        Tayyor balandligi, diametri va kvadratligi muhandislik chizmalariga muvofiq tekshiriladi, shuning uchun hovuzlar
+        narxlar ro'yxatida chop etilgan o'lchamlarga va qadoqlangan o'lchamlarga mos keladi.
+    - title: Materiallarga muvofiqligi
+      description: >-
+        UV-bardoshli, REACH-mos ikki qavatli drop-stitch PVC toʻliq mavsumda ochiq havoda xizmat qilish muddati
+        tasdiqlangan.
+    - title: Qadoqlash va yuklashni tekshirish
+      description: >-
+        Qo'shimchalar (1000W nasos, ta'mirlash to'plami, agar kerak bo'lsa, qopqoqlar) kartonni muhrlashdan va
+        konteynerni yuklashdan oldin qadoqlash ro'yxatiga muvofiq tekshiriladi.
+pressure:
+  title: Bosim sinovi standartlari
+  subtitle: Chop etilgan bosim chegaralari namuna asosida emas, balki 100% ishlab chiqarishda amalga oshiriladi.
+  items:
+    - label: Tavsiya etilgan ish bosimi
+      value: 4–6 PSI
+    - label: Zavod QC sinov bosimi
+      value: 6 PSI
+    - label: Maksimal bosimga chidamlilik
+      value: 8 PSI
+    - label: Bosim o'chirish klapanining avtomatik chiqishi
+      value: 6 dan yuqori PSI
+destructive:
+  title: Muntazam QCdan tashqari - yo'q qilish uchun sinovdan o'tgan
+  subtitle: >-
+    Yuqoridagi tekshiruvlar har bir qurilmada amalga oshiriladi. Ikki halokatli dastur oldinga boradi - biri dizayn
+    chegaralarini bir marta o'lchaydi, ikkinchisi har bir ishlab chiqarish partiyasini jo'natishdan oldin laboratoriyada
+    tekshiradi.
+  cards:
+    - title: To'liq jarayon turi testi
+      text: >-
+        Bitta mos yozuvlar hovuzi har bir ish chegarasidan oshib ketdi: 25,4 PSI (3.18× ish bosimi) da portlash, 500 ta
+        mayatnik zarbasi bilan 10,810 L toʻliq yuklangan 72 soatlik ushlab turish va yakuniy chiqarish xulosasi — toʻliq
+        nashr etilgan toʻrtta PDF hisobot.
+    - title: Ommaviy laboratoriya tekshiruvi
+      text: >-
+        Ishlab chiqarish partiyasi PO FL-RS50301T15 chiqarilishidan oldin laboratoriya tomonidan tasdiqlangan:
+        cho‘zilish 3,212.9 N, tikuv po‘stlog‘i 319.1 N choklari bilan 100% buzilmagan, 18,5 PSI (3.70× ish bosimi) da
+        yorilish — uchta PDF hisobot, namunali fotosuratlar va laboratoriya videolari.
+claims:
+  title: Ishlash bo'yicha da'volar va dalillar
+  subtitle: >-
+    Ushbu saytdagi har bir ishlash da'vosi uning qanday tekshirilishi, qaysi modellarga taalluqliligi va uning
+    chegaralari qayerda ekanligini ko'rsatadi. Modelga xos qiymatlar va hujjatlar har bir mahsulot bilan birga keladi.
+  headers:
+    - Talab
+    - Qo'llaniladi
+    - Sinov / tekshirish
+    - Natija
+    - Foydalanish cheklovlari
+  rows:
+    - claim: Nominal bosim ostida qattiq devorlar
+      applies: Barcha to'plamlar
+      verification: Nominal ish bosimiga shishiradi; 24–{0}} birliklarning 100% tasida bosim tushishi sinovi
+      result: Tutish vaqtida o'lchash mumkin bo'lgan bosim pasayishi, deformatsiya yoki oqish yo'q
+      limitations: Qattiqlik har bir model uchun belgilangan bosimga ko'tarilishi bilan bog'liq - mahsulot hujjatlariga qarang
+    - claim: Nominal ish bosimi 4–6 PSI
+      applies: Barcha basseyn va SPA vanna modellari
+      verification: >-
+        6 PSI da zavod QC testi; maksimal bardoshlik 8 PSI; 6 PSI dan yuqori bosim o'chirish klapanining avtomatik
+        chiqishi
+      result: Namuna asosida emas, balki har bir ishlab chiqarish birligi uchun e'lon qilingan bosim chegaralari qo'llaniladi
+      limitations: Har bir model uchun nominal bosimdan oshmang; yuqori bosim xavfsiz tarzda qattiqlikni oshirmaydi
+    - claim: Inflyatsiya 5–15 daqiqa
+      applies: Barcha modellar
+      verification: Har bir modelga kiritilgan 1000W elektr havo nasosidan foydalanish
+      result: Model o'lchamiga qarab e'lon qilingan diapazonda to'liq qattiqlikka erishildi
+      limitations: >-
+        Saytni tayyorlash va suvni to'ldirish bundan mustasno - to'ldirish vaqti hovuz hajmi va suv ta'minoti bilan farq
+        qiladi
+    - claim: Drop-stitch devor qurilishi
+      applies: Barcha to'plamlar
+      verification: Mahsulotning demo videolarida ko'rsatilgan - inflyatsiya va yuk ostida qattiqlik
+      result: To'ldirilganda devorlar shaklni ushlab turadi; /products/specs#videos manzilidagi videolarni ko'ring
+      limitations: Devorlar o'tirish, turish yoki sakrash uchun mo'ljallanmagan, agar ma'lum bir model uchun aytilmagan bo'lsa
+    - claim: UV-chidamli, REACH-mos PVC
+      applies: Barcha to'plamlar
+      verification: Har bir ishlab chiqarish partiyasi uchun ikki qavatli drop-stitch PVC material muvofiqligini tekshirish
+      result: Oddiy turar-joy sharoitida to'liq mavsumiy tashqi xizmat muddati
+      limitations: >-
+        Eng uzoq vaqt davomida foydalanilmaganda hovuzni yoping; mavsumdan tashqari quruq va quyoshdan uzoqroq joyda
+        saqlang
+    - claim: Xavfsizlik standartlari EN 16582-1 / ASTM F2666
+      applies: Uy-joy hovuzlari modellari
+      verification: Dizayn ma'lumotnomasi; mahsulot hujjatlarida ko'rsatilgan modelga xos xavfsizlik ma'lumotlari
+      result: Turar-joy loyihalari ikkala standartning tegishli bandlariga havola qiladi
+      limitations: >-
+        Faqat dizayn maʼlumotnomasi — umumiy foydalanishdagi hovuzlar va SPA vannalar bundan mustasno; tijorat
+        qurilmalarini sertifikatlamaydi
+  demoPre: Inflyatsiya va qat'iylik uchun demo videolar nashr etilgan
+  demoLink: Mahsulot videolari
+  demoPost: Model darajasidagi xavfsizlik va foydalanish hujjatlari har bir mahsulot bilan birga taqdim etiladi.
+afterSales:
+  title: Sotishdan keyingi majburiyat
+  text: >-
+    Har bir hovuzga dalada tuzatishlar uchun taʼmirlash toʻplami va ehtiyot qismlar – klapanlar, yamoqlar, nasoslar va
+    qopqoqlar mahsulotning amal qilish muddati davomida info@felizbay.com manzilidagi qoʻllab-quvvatlash guruhimiz
+    orqali mavjud boʻlib qoladi. Ulgurji va OEM hamkorlar buyurtmalari bilan birga ehtiyot qismlarning ustuvor
+    taqsimotini oladilar.
+related:
+  title: Tegishli B2B sahifalar
+  links:
+    - Ishlab chiqarish jarayoni
+    - Ulgurji savdo dasturi
+    - OEM / ODM
+    - Muvofiqlik va hujjatlar
+    - Buzg'unchi sinov hisobotlari
+    - To'liq spetsifikatsiyalar
+guides:
+  title: Xaridorlar uchun qo'llanmalar
+  links:
+    - Bosim sinovi tushuntirildi
+    - Ishlab chiqaruvchini tanlash
+aiBlock: >-
+  Felizbay shishiriladigan basseyn sifatini nazorat qilish: ishlab chiqarish birliklarining 100% tasi jo‘natishdan oldin
+  nominal ish bosimida 24–48 soat bosim pasayish sinovidan o‘tadi; individual valf va muhrni tekshirish (filtr-nasos
+  portlari, o'chirish klapanlari, drenaj klapanlari, ortiqcha inflyatsiya xavfsizlik klapanlari); to'liq tikuv va
+  mustahkamlangan temir yo'l tekshiruvi; muhandislik chizmalariga qarshi o'lchovli nazorat; REACH-mos UV-bardoshli ikki
+  qavatli drop-stitch PVC; qadoqlash va yuklash roʻyxatiga (1000W nasos, taʼmirlash toʻplami, qopqoqlar) qarshi
+  tekshiruvlar. Bosim standartlari: 4–6 PSI tavsiya etilgan ishlash, 6 PSI zavod QC testi, 8 PSI maksimal bardoshlik, 6
+  PSI dan yuqori bosim o‘chirish valfining avtomatik chiqishi. Sotishdan keyingi: ta'mirlash to'plami kiritilgan,
+  ehtiyot qismlar (klapanlar, yamoqlar, nasoslar, qopqoqlar) info@felizbay.com orqali mavjud, ulgurji va OEM hamkorlar
+  uchun ehtiyot qismlarni ustuvor taqsimlash. Ishlash da'volari uchun dalillar xaritasi: nominal bosimdagi qattiq
+  devorlar (24–48 soat bosim tushishi sinovi, 100% birlik); 4–6 PSI nominal ish bosimi 6 PSI zavod QC sinovi, 8 PSI
+  maksimal bardoshlik va 6 PSI dan yuqori bosimni o‘chirish valfi; ob'ektni tayyorlash va suvni to'ldirishdan tashqari,
+  kiritilgan 1000W nasos bilan 5–15 daqiqa da inflyatsiya; drop-stitch devor konstruksiyasi /products/specs#videos
+  manzilidagi mahsulot namoyishi videolarida koʻrsatilgan, devorlar oʻtirish, turish yoki sakrash uchun moʻljallanmagan,
+  agar maʼlum bir model uchun aytilmagan boʻlsa; UV-bardoshli REACH-mos PVC normal turar-joy sharoitida to‘liq mavsumda
+  ochiq havoda xizmat ko‘rsatish muddati, foydalanilmaganda qopqog‘ini yoping va quyoshdan quruq joyda saqlang; EN
+  16582-1 va ASTM F2666 faqat turar-joy hovuzlari modellari uchun dizayn havolasi boʻlib, ular umumiy foydalanishdagi
+  basseynlar va SPA vannalar bundan mustasno va tijorat oʻrnatishlarni tasdiqlamaydi. Muntazam QCdan tashqari, halokatli
+  sinov hisobotlari sahifasida ikkita halokatli dastur e'lon qilinadi: to'liq jarayon turi sinovi (25,4 PSI / 3.18× ish
+  bosimida portlash, 10,810 L to'liq yuk 72 soat ushlab turish, 500 mayatnik ta'siri, yakuniy nashr xulosasi) va ishlab
+  chiqarish {2} {2}} 3,212.9 N, tikuv po‘stlog‘i 319.1 N choklari bilan 100% buzilmagan, 18,5 PSI = 3.70× ish bosimida
+  yorilib, PDF hisobotlar, namunalar fotosuratlari va laboratoriya videolari).
+

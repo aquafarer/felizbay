@@ -1,0 +1,160 @@
+metadata:
+  title: Kontrola in testiranje kakovosti napihljivih bazenov
+  crumb: Kontrola kakovosti
+  description: >-
+    Felizbay nadzor kakovosti: 24–48 uri preskusov padca tlaka, pregled šivov in ventilov, preverjanje razbremenilnega
+    ventila in pregledi pakiranja na vsakem napihljivem bazenu pred pošiljanjem.
+header:
+  eyebrow: Kontrola kakovosti
+  title: Nadzor kakovosti in testiranje za vsak bazen
+  subtitle: >-
+    Noben Felizbay bazen ne zapusti tovarne brez opravljenega 24–48 uri preskusa padca tlaka in popolnega pregleda
+    šivov, ventilov in dimenzij. To je sistem QC, ki stoji za našimi veleprodajnimi programi in programi OEM/ODM.
+  ctaPrimary: Zahtevajte ponudbo
+  ctaSecondary: Proizvodni proces
+checks:
+  title: Šest pregledov pred pakiranjem
+  subtitle: >-
+    Kakovost pri Felizbay ni končno naključno preverjanje na kraju samem – je zaporedje preverjanj, prepletenih s
+    proizvodnjo, ki se konča s preskusom vzdržljivosti, ki preveri končni izdelek kot celoto.
+  items:
+    - title: 24–48 Uri Preskus padca tlaka
+      description: >-
+        Vsak dokončan bazen se napihne na nazivni delovni tlak in zadrži 24–48 uri. Kakršen koli merljiv padec tlaka,
+        deformacija ali puščanje pomeni, da enota ni poslana.
+    - title: Preverjanje ventilov in tesnil
+      description: >-
+        Priključki filtrske črpalke, zaporni ventili, odtočni ventili in varnostni ventili pred prenapolnjenostjo so po
+        toplotnem tesnjenju posamično preverjeni glede absolutne tesnosti za zrak in vodo.
+    - title: Celoten pregled šivov in tirnic
+      description: >-
+        Zvarjeni šivi, ojačani tračni trakovi in ​​vogali so na vsaki enoti vizualno pregledani glede kontinuitete,
+        ravnosti in oprijemanja specifikacij – brez preskočenih šivov, brez lukenj.
+    - title: Nadzor dimenzij
+      description: >-
+        Končana višina, premer in pravokotnost se preverijo glede na inženirske risbe, tako da se bazeni ujemajo z
+        objavljenimi dimenzijami in pakiranimi velikostmi na ceniku.
+    - title: Materialna skladnost
+      description: UV-odporen, REACH-združljiv dvoslojni drop-stitch PVC z dokazano življenjsko dobo celotne sezone na prostem.
+    - title: Preverjanje pakiranja in nakladanja
+      description: >-
+        Vključki (1000W črpalka, komplet za popravilo, pokrovi, kjer so na voljo) se preverijo glede na pakirni seznam
+        pred zapiranjem kartona in nalaganjem posode.
+pressure:
+  title: Standardi za tlačne preskuse
+  subtitle: Objavljene omejitve tlaka veljajo za 100% proizvodnje – ne na osnovi vzorca.
+  items:
+    - label: Priporočen delovni tlak
+      value: 4–6 PSI
+    - label: Tovarniški preskusni tlak QC
+      value: 6 PSI
+    - label: Največja toleranca na pritisk
+      value: 8 PSI
+    - label: Samodejna sprostitev tlačnega varnostnega ventila
+      value: Nad 6 PSI
+destructive:
+  title: Poleg rutinskega QC – preizkušeno do uničenja
+  subtitle: >-
+    Zgornja preverjanja potekajo na vsaki enoti. Dva destruktivna programa gresta dlje — eden enkrat meri meje zasnove,
+    drugi preveri vsako proizvodno serijo v laboratoriju, preden jo pošlje.
+  cards:
+    - title: Tipski preizkus celotnega procesa
+      text: >-
+        En referenčni bazen je presegel vse meje delovanja: izbruh pri 25,4 PSI (3.18× delovni tlak), 10,810 L 72-urno
+        zadrževanje pri polni obremenitvi s 500 udarci nihala in zaključek končne izdaje — štiri PDF poročila,
+        objavljena v celoti.
+    - title: Serijsko laboratorijsko preverjanje
+      text: >-
+        Proizvodna serija PO FL-RS50301T15 laboratorijsko preverjena pred sprostitvijo: natezna trdnost 3,212.9 N,
+        luščenje šiva 319.1 N z varjenimi 100% nedotaknjenimi, poči pri 18,5 PSI (3.70× delovni tlak) — tri PDF
+        poročila, fotografije vzorcev in laboratorijski video posnetki.
+claims:
+  title: Trditve in dokazi o uspešnosti
+  subtitle: >-
+    Vsaka trditev o zmogljivosti na tem spletnem mestu je povezana s tem, kako je preverjena, za katere modele velja in
+    kje so njene meje. Vrednosti in dokumentacija, specifične za model, so priloženi vsakemu izdelku.
+  headers:
+    - Zahtevek
+    - Velja za
+    - Test / Preverjanje
+    - Rezultat
+    - Omejitve uporabe
+  rows:
+    - claim: Toge stene pri nazivnem tlaku
+      applies: Vse zbirke
+      verification: Napihnjen na nazivni delovni tlak; 24–48 uri preskus padca tlaka na 100% enot
+      result: Brez merljivega padca tlaka, deformacije ali puščanja v času zadrževanja
+      limitations: Trdnost je odvisna od napihovanja do tlaka, določenega za vsak model — glejte dokumentacijo izdelka
+    - claim: Nazivni delovni tlak 4–6 PSI
+      applies: Vsi modeli bazenov in kadi SPA
+      verification: Tovarniški QC test pri 6 PSI; največja toleranca 8 PSI; samodejna sprostitev razbremenilnega ventila nad 6 PSI
+      result: Objavljene omejitve tlaka veljajo za vsako proizvodno enoto, ne na podlagi vzorca
+      limitations: Ne prekoračite nazivnega tlaka za vsak model; višji tlak ne poveča togosti varno
+    - claim: Inflacija v 5–15 minut
+      applies: Vsi modeli
+      verification: Uporaba priložene električne zračne črpalke 1000W za vsak model
+      result: Popolna togost je dosežena znotraj objavljenega obsega, odvisno od velikosti modela
+      limitations: >-
+        Izključuje pripravo lokacije in polnjenje z vodo — čas polnjenja se razlikuje glede na kapaciteto bazena in
+        oskrbo z vodo
+    - claim: Drop-stitch zidna konstrukcija
+      applies: Vse zbirke
+      verification: Prikazano v predstavitvenih videoposnetkih izdelkov — napihnjenost in togost pod obremenitvijo
+      result: Stene držijo obliko, ko so napolnjene; oglejte si videoposnetke na /products/specs#videos
+      limitations: Stene niso zasnovane za sedenje, stanje ali skakanje, razen če je navedeno za določen model
+    - claim: UV-odporen, REACH-združljiv PVC
+      applies: Vse zbirke
+      verification: Preverjanje skladnosti materiala na dvoslojni drop-stitch PVC na proizvodno serijo
+      result: Celotna sezonska življenjska doba na prostem pri običajni stanovanjski uporabi
+      limitations: Pokrijte bazen, ko ni v uporabi za najdaljšo življenjsko dobo materiala; shranjujte na suhem in zunaj sezone
+    - claim: Varnostni standardi EN 16582-1 / ASTM F2666
+      applies: Modeli stanovanjskih bazenov
+      verification: Referenca za načrtovanje; varnostne informacije, specifične za model, navedene v dokumentaciji izdelka
+      result: Stanovanjske zasnove se sklicujejo na veljavne klavzule obeh standardov
+      limitations: Samo referenca zasnove — izključuje bazene za javno uporabo in SPA kadi; ne certificira komercialnih naprav
+  demoPre: Demo videi za napihnjenost in togost so objavljeni na
+  demoLink: Video posnetki izdelkov
+  demoPost: Dokumentacija o varnosti in uporabi na ravni modela je priložena vsakemu izdelku.
+afterSales:
+  title: Poprodajna zaveza
+  text: >-
+    Vsak bazen je dobavljen s kompletom za popravilo za popravke na terenu, rezervni deli – ventili, obliži, črpalke in
+    pokrovi – pa ostanejo na voljo prek naše ekipe za podporo na info@felizbay.com do življenjske dobe izdelka.
+    Veleprodajni partnerji in partnerji OEM prejmejo prednostno dodelitev rezervnih delov s svojimi naročili.
+related:
+  title: Sorodne B2B strani
+  links:
+    - Proizvodni proces
+    - Veleprodajni program
+    - OEM / ODM
+    - Skladnost in dokumentacija
+    - Poročila o uničevalnem testiranju
+    - Popolne specifikacije
+guides:
+  title: Vodniki za kupce
+  links:
+    - Razloženo testiranje tlaka
+    - Izbira proizvajalca
+aiBlock: >-
+  Felizbay nadzor kakovosti napihljivih bazenov: 100% proizvodnih enot opravi 24–48 uri preskus padca tlaka pri nazivnem
+  delovnem tlaku pred odpremo; preverjanje posameznih ventilov in tesnil (priključki filtrirne črpalke, zaporni ventili,
+  izpustni ventili, varnostni ventili za prenapihovanje); pregled celotnega šiva in ojačane tirnice; nadzor dimenzij
+  glede na inženirske risbe; REACH-združljiv UV-odporen dvoslojni drop-stitch PVC; pregledi pakiranja in nakladanja
+  glede na seznam vključitev (1000W črpalka, komplet za popravilo, pokrovi). Tlačni standardi: 4–6 PSI priporočeno
+  delovanje, 6 PSI tovarniški QC test, 8 PSI največja toleranca, samodejna sprostitev razbremenilnega ventila nad 6 PSI.
+  Poprodaja: vključen komplet za popravilo, rezervni deli (ventili, obliži, črpalke, pokrovi) na voljo prek
+  info@felizbay.com, prednostna dodelitev rezervnih delov za veleprodajo in partnerje OEM. Preslikava dokazov za trditve
+  o učinkovitosti: toge stene pri nazivnem tlaku (24–48 uri preskus padca tlaka, 100% enot); 4–6 PSI nazivni delovni
+  tlak s 6 PSI tovarniškim QC testom, 8 PSI največjo toleranco in razbremenilni ventil nad 6 PSI; napihovanje v 5–15
+  minut z vključeno 1000W črpalko brez priprave mesta in polnjenja z vodo; drop-stitch konstrukcija sten, prikazana v
+  predstavitvenih videoposnetkih izdelkov na /products/specs#videos, stene niso zasnovane za sedenje, stanje ali
+  skakanje, razen če je navedeno za določen model; UV-odporen REACH-skladen PVC s celotno sezonsko življenjsko dobo na
+  prostem pri običajni stanovanjski uporabi, pokrijte, ko ni v uporabi in shranite na suhem mestu pred soncem; EN
+  16582-1 in ASTM F2666 sta referenci načrtovanja samo za modele stanovanjskih bazenov — izključujeta bazene za javno
+  uporabo in SPA kadi in ne certificirata komercialnih naprav. Poleg rutinskega QC sta na strani s poročili o rušilnem
+  testiranju objavljena dva destruktivna programa: tipski preskus celotnega postopka (počenje pri delovnem tlaku 25,4
+  PSI / 3.18×, 10,810 L polna obremenitev 72-urno zadrževanje, 500 udarcev nihala, zaključek končne izdaje) in
+  laboratorijsko preverjanje proizvodne serije na PO FL-RS50301T15 (natezna trdnost 3,212.9 N, luščenje šiva 319.1 N z
+  nedotaknjenimi zvari 100%, poči pri 18,5 PSI = 3.70× delovnega tlaka, s PDF poročili, fotografijami vzorcev in
+  laboratorijskimi video posnetki).
+

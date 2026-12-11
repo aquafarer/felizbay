@@ -1,0 +1,165 @@
+metadata:
+  title: Ilmatäytteisen uima-altaan laadunvalvonta ja testaus
+  crumb: Laadunvalvonta
+  description: >-
+    Felizbay laadunvalvonta: 24–48 tuntia paineenpudotustestit, sauman ja venttiilin tarkastus, ylipaineventtiilien
+    tarkastus ja pakkaustarkistukset jokaisessa ilmatäytteisessä altaassa ennen toimitusta.
+header:
+  eyebrow: Laadunvalvonta
+  title: Laadunvalvonta ja testaus jokaiselle uima-altaalle
+  subtitle: >-
+    Yksikään Felizbay-allas ei poistu tehtaalta läpäisemättä 24–48 tuntia paineenpudotustestiä ja täydellistä saumojen,
+    venttiilien ja mittojen tarkastusta. Tämä on tukkumyynti- ja OEM/ODM-ohjelmiemme takana oleva
+    laadunvalvontajärjestelmä.
+  ctaPrimary: Pyydä tarjous
+  ctaSecondary: Valmistusprosessi
+checks:
+  title: Kuusi tarkistusta ennen pakkaamista
+  subtitle: >-
+    Laatu Felizbay:ssa ei ole lopullinen satunnainen pistokoe – se on tuotannon läpi kudottu tarkastussarja, joka
+    päättyy odotusaikatestiin, joka varmistaa valmiin tuotteen kokonaisuutena.
+  items:
+    - title: 24–48 Tuntia Painehäviötesti
+      description: >-
+        Jokainen valmis allas täytetään nimelliskäyttöpaineeseensa ja pidetään 24–48 tuntia. Mitattavissa oleva
+        painehäviö, muodonmuutos tai vuoto tarkoittaa, että yksikköä ei toimiteta.
+    - title: Venttiilien ja tiivisteiden tarkastus
+      description: >-
+        Suodatinpumppujen liitäntöjen, sulkuventtiilien, tyhjennysventtiilien ja ylitäyttövaroventtiilien absoluuttinen
+        ilma- ja vesitiiviys tarkastetaan erikseen lämpösaumauksen jälkeen.
+    - title: Täysi sauman ja kiskon tarkastus
+      description: >-
+        Hitsatut saumat, vahvistetut kiskon nauhat ja kulmat tarkastetaan silmämääräisesti jokaisessa yksikössä
+        jatkuvuuden, tasaisuuden ja spesifikaation kiinnittymisen varalta – ei ohitettuja ompeleita, ei reikiä.
+    - title: Mittojen ohjaus
+      description: >-
+        Valmis korkeus, halkaisija ja suorakulmaisuus tarkistetaan teknisten piirustusten perusteella, jotta uima-altaat
+        vastaavat hinnaston julkaistuja mittoja ja pakkauskokoja.
+    - title: Materiaalin vaatimustenmukaisuus
+      description: >-
+        UV-kestävä, REACH-yhteensopiva kaksikerroksinen drop-stitch PVC, jolla on todistettu koko kauden käyttöikä
+        ulkona.
+    - title: Pakkauksen ja lastauksen tarkistus
+      description: >-
+        Sisällykset (1000W pumppu, korjaussarja, kannet tarvittaessa) tarkistetaan pakkausluettelon perusteella ennen
+        laatikon sulkemista ja säiliön lataamista.
+pressure:
+  title: Painetestistandardit
+  subtitle: Julkaistut painerajat ovat voimassa 100% tuotannossa – ei näytepohjalta.
+  items:
+    - label: Suositeltu käyttöpaine
+      value: 4–6 PSI
+    - label: Tehtaan QC-testipaine
+      value: 6 PSI
+    - label: Suurin paineensietokyky
+      value: 8 PSI
+    - label: Paineenalennusventtiilin automaattinen vapautus
+      value: Yli 6 PSI
+destructive:
+  title: Rutiininmukainen laadunvalvonta - testattu tuhoon
+  subtitle: >-
+    Yllä olevat tarkistukset suoritetaan jokaisessa yksikössä. Kaksi tuhoisaa ohjelmaa menevät pidemmälle – yksi mittaa
+    suunnittelun rajoja kerran, toinen tarkistaa jokaisen tuotantoerän laboratoriossa ennen kuin se lähetetään.
+  cards:
+    - title: Koko prosessin tyyppitesti
+      text: >-
+        Yksi vertailuryhmä ylitti jokaisen käyttörajan: purske 25,4 PSI (3.18× työpaine), 10,810 L täyden kuorman 72
+        tunnin pito 500 heiluriiskulla ja lopullinen julkaisupäätös – neljä PDF raporttia julkaistu kokonaisuudessaan.
+    - title: Erälaboratorion vahvistus
+      text: >-
+        Tuotantoerä PO FL-RS50301T15 laboratoriovarmennettu ennen julkaisua: vetolujuus 3,212.9 N, sauman kuoriminen
+        319.1 N hitsauksilla 100% ehjä, halkeama 18,5 PSI (3.70× käyttöpaine) – kolme PDF raporttia, näytekuvat ja
+        laboratoriovideot.
+claims:
+  title: Suoritusvaatimukset ja todisteet
+  subtitle: >-
+    Jokainen tämän sivuston suorituskykyväite kertoo, miten se varmistetaan, mitä malleja se koskee ja missä sen rajat
+    ovat. Mallikohtaiset arvot ja dokumentaatio toimitetaan jokaisen tuotteen mukana.
+  headers:
+    - Väite
+    - Koskee
+    - Testi / varmistus
+    - Tulos
+    - Käytä rajoituksia
+  rows:
+    - claim: Jäykät seinät nimellispaineella
+      applies: Kaikki kokoelmat
+      verification: Täytetty nimelliskäyttöpaineeseen; 24–48 tuntia paineenpudotustesti 100% yksiköstä
+      result: Ei mitattavissa olevaa painehäviötä, muodonmuutosta tai vuotoa pitoaikana
+      limitations: Jäykkyys riippuu täyttämisestä kullekin mallille määritettyyn paineeseen – katso tuotedokumentaatio
+    - claim: Nimelliskäyttöpaine 4–6 PSI
+      applies: Kaikki allas- ja SPA kylpyammemallit
+      verification: >-
+        Tehtaan laadunvalvontatesti klo 6 PSI; suurin toleranssi 8 PSI; paineenalennusventtiilin automaattinen vapautus
+        yli 6 PSI
+      result: Julkaistut painerajat, joita sovelletaan jokaiseen tuotantoyksikköön, ei näytekohtaisesti
+      limitations: Älä ylitä kunkin mallin nimellispainetta; korkeampi paine ei lisää jäykkyyttä turvallisesti
+    - claim: Inflaatio 5–15 minuuttia
+      applies: Kaikki mallit
+      verification: Mukana toimitetun 1000W sähköilmapumpun käyttäminen mallia kohti
+      result: Täysi jäykkyys saavutettu julkaistulla alueella mallin koosta riippuen
+      limitations: Ei sisällä paikan valmistelua ja veden täyttöä – täyttöaika vaihtelee altaan kapasiteetin ja vesihuollon mukaan
+    - claim: Drop-stitch seinän rakentaminen
+      applies: Kaikki kokoelmat
+      verification: Tuotteen esittelyvideoissa osoitettu – inflaatio ja jäykkyys kuormituksen alaisena
+      result: Seinät pitävät muotonsa täytettäessä; katso videot osoitteessa /products/specs#videos
+      limitations: Seiniä ei ole suunniteltu istumiseen, seisomiseen tai hyppäämiseen, ellei toisin mainita tietylle mallille
+    - claim: UV-kestävä, REACH-yhteensopiva PVC
+      applies: Kaikki kokoelmat
+      verification: Materiaalin vaatimustenmukaisuuden tarkistus kaksikerroksisessa drop-stitch PVC tuotantoerässä
+      result: Koko kauden ulkokäyttöikä normaalissa asuinkäytössä
+      limitations: >-
+        Peitä allas, kun sitä ei käytetä materiaalin pisimmän käyttöiän varmistamiseksi; säilytä kuivassa ja poissa
+        auringosta sesongin ulkopuolella
+    - claim: Turvallisuusstandardit EN 16582-1 / ASTM F2666
+      applies: Asuin uima-allasmallit
+      verification: Suunnittelun viittaus; mallikohtaiset turvallisuustiedot tuotedokumentaatiossa
+      result: Asuinrakennuksissa viitataan molempien standardien soveltuviin lausekkeisiin
+      limitations: >-
+        Vain suunnitteluviite – ei sisällä yleisessä käytössä olevia altaita ja SPA altaita; ei sertifioi kaupallisia
+        asennuksia
+  demoPre: Demovideoita inflaatiosta ja jäykkyydestä julkaistaan ​​osoitteessa
+  demoLink: Tuotevideot
+  demoPost: Jokaisen tuotteen mukana toimitetaan mallitason turvallisuus- ja käyttödokumentaatio.
+afterSales:
+  title: Myynnin jälkeinen sitoutuminen
+  text: >-
+    Jokaisen altaan mukana toimitetaan korjaussarja kenttäkorjauksia varten, ja varaosat – venttiilit, paikat, pumput ja
+    kannet – ovat saatavilla tukitiimimme kautta osoitteessa info@felizbay.com tuotteen käyttöiän ajan. Tukku- ja OEM
+    kumppania saavat tilauksensa yhteydessä ensisijaisen varaosien allokoinnin.
+related:
+  title: Aiheeseen liittyvät B2B-sivut
+  links:
+    - Valmistusprosessi
+    - Tukkukauppaohjelma
+    - OEM / ODM
+    - Vaatimustenmukaisuus ja dokumentaatio
+    - Tuhoavien testien raportit
+    - Täydelliset tekniset tiedot
+guides:
+  title: Oppaat ostajille
+  links:
+    - Painetestaus selitetty
+    - Valmistajan valinta
+aiBlock: >-
+  Felizbay puhallettavan uima-altaan laadunvalvonta: 100% tuotantoyksiköistä läpäisee 24–48 tuntia paineenpudotustestin
+  nimelliskäyttöpaineella ennen toimitusta; yksittäisten venttiilien ja tiivisteiden tarkastus (suodatin-pumppuportit,
+  sulkuventtiilit, tyhjennysventtiilit, ylitäyttövaroventtiilit); täydellinen sauman ja vahvistetun kiskon tarkastus;
+  mittojen hallinta teknisiä piirustuksia vastaan; REACH-yhteensopiva UV-resistentti kaksikerroksinen drop-stitch PVC;
+  pakkaus- ja lastaustarkistukset sisällysluetteloon (1000W pumppu, korjaussarja, kannet). Painestandardit: 4–6 PSI
+  suositeltu käyttö, 6 PSI tehtaan laadunvalvontatesti, 8 PSI maksimitoleranssi, paineenalennusventtiilin automaattinen
+  vapautus yli 6 PSI. Jälkimyynti: mukana korjaussarja, varaosat (venttiilit, paikat, pumput, kannet) saatavilla
+  osoitteesta info@felizbay.com, ensisijainen varaosien jako tukkumyyjille ja OEM yhteistyökumppaneille. Todisteiden
+  kartoitus suorituskykyväitteille: jäykät seinät nimellispaineella (24–48 tuntia paineen pudotustesti, 100% yksikköä);
+  4–6 PSI nimelliskäyttöpaine ja 6 PSI tehdaslaatutesti, 8 PSI maksimitoleranssi ja paineenalennusventtiili yli 6 PSI;
+  inflaatio 5–15 minuuttia mukana toimitetulla 1000W pumpulla ilman työpaikan valmistelua ja veden täyttöä; drop-stitch
+  seinärakenne esitelty tuotteen esittelyvideoissa osoitteessa /products/specs#videos, seiniä ei ole suunniteltu
+  istumiseen, seisomiseen tai hyppäämiseen, ellei toisin mainita tietylle mallille; UVkestävä REACH-yhteensopiva PVC,
+  koko kauden ulkokäyttöikä normaalissa asuinkäytössä, peitä, kun sitä ei käytetä, ja säilytä kuivassa poissa
+  auringosta; EN 16582-1 ja ASTM F2666 ovat suunnitteluviittauksia vain asuinmalleille – ne eivät sisällä julkisessa
+  käytössä olevia uima-altaita ja SPA altaita eivätkä sertifioi kaupallisia asennuksia. Rutiininomaisen
+  laadunvarmistuksen lisäksi kaksi tuhoavaa ohjelmaa julkaistaan tuhoavien testausraporttien sivulla: koko prosessin
+  tyyppitesti (purske 25,4 PSI / 3.18× työpaineella, 10,810 L täyden kuorman 72 tunnin pito, 500 heilurin iskua,
+  lopullinen julkaisulaboratorio {{2}erän tarkastus) 3,212.9 N, sauman kuoriminen 319.1 N hitsauksilla 100% ehjä,
+  halkeama 18,5 PSI = 3.70× työpaine, PDF raportteja, näytevalokuvia ja laboratoriovideoita).
+

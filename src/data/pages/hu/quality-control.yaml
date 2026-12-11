@@ -1,0 +1,170 @@
+metadata:
+  title: Felfújható medence minőségellenőrzése és tesztelése
+  crumb: Minőségellenőrzés
+  description: >-
+    Felizbay minőségellenőrzés: 24–48 óra nyomásesési tesztek, varratok és szelepek ellenőrzése, nyomáscsökkentő
+    szelepek ellenőrzése és csomagolás ellenőrzése minden felfújható medencénél szállítás előtt.
+header:
+  eyebrow: Minőségellenőrzés
+  title: Minőségellenőrzés és tesztelés minden medence számára
+  subtitle: >-
+    Egyetlen Felizbay medence sem hagyja el a gyárat a 24–48 óra nyomásesési teszt, valamint a varratok, szelepek és
+    méretek teljes körű ellenőrzése nélkül. Ez a minőségellenőrzési rendszer a nagykereskedelmi és OEM/ODM programjaink
+    mögött.
+  ctaPrimary: Kérjen árajánlatot
+  ctaSecondary: Gyártási folyamat
+checks:
+  title: Hat ellenőrzés a csomagolás előtt
+  subtitle: >-
+    A(z) Felizbay minősége nem egy utolsó véletlenszerű szúrópróba – ez a gyártás során összefüggő ellenőrzések
+    sorozata, amely egy tartási teszttel végződik, amely a késztermék egészét ellenőrzi.
+  items:
+    - title: 24–48 Óra Nyomásesés-teszt
+      description: >-
+        Minden elkészült medencét felfújnak a névleges üzemi nyomására, és 24–48 óra-ig tartják. Bármilyen mérhető
+        nyomásesés, deformáció vagy szivárgás azt jelenti, hogy az egység nem szállítható.
+    - title: Szelep és tömítés ellenőrzése
+      description: >-
+        A szűrőszivattyú nyílásait, az elzárószelepeket, a leeresztő szelepeket és a túlfújó biztonsági szelepeket a
+        hőzárás után egyedileg ellenőrizzük az abszolút lég- és víztömörség szempontjából.
+    - title: Teljes varrat- és sínvizsgálat
+      description: >-
+        A hegesztett varratokat, a megerősített sínszalagokat és a sarkokat minden egységen szemrevételezéssel
+        ellenőrzik a folytonosság, a síkság és a specifikációs tapadás szempontjából – nincs kihagyott öltés, nincsenek
+        lyukak.
+    - title: Dimenziószabályozás
+      description: >-
+        A kész magasságot, átmérőt és négyszögletességet a műszaki rajzok alapján ellenőrzik, így a medencék megfelelnek
+        az árlistán közzétett méreteknek és csomagolt méreteknek.
+    - title: Anyagmegfelelőség
+      description: UV-ellenálló, REACH-kompatibilis kétrétegű drop-stitch PVC, bizonyított teljes szezonos kültéri élettartammal.
+    - title: Csomagolás és berakodás ellenőrzése
+      description: >-
+        A tartozékokat (1000W szivattyú, javítókészlet, burkolatok, ahol vannak) a csomagolási lista alapján ellenőrzik
+        a kartondoboz lezárása és a konténer betöltése előtt.
+pressure:
+  title: Nyomásvizsgálati szabványok
+  subtitle: A közzétett nyomáskorlátozások a gyártás 100% napján érvényesek – nem minta alapján.
+  items:
+    - label: Ajánlott üzemi nyomás
+      value: 4–6 PSI
+    - label: Gyári QC próbanyomás
+      value: 6 PSI
+    - label: Maximális nyomástűrés
+      value: 8 PSI
+    - label: Nyomáscsökkentő szelep automatikus kioldó
+      value: 6 felett PSI
+destructive:
+  title: A rutin minőségellenőrzésen túl – Megsemmisítésig tesztelve
+  subtitle: >-
+    A fenti ellenőrzések minden egységen lefutnak. Két destruktív program továbbmegy – az egyik egyszer méri a tervezési
+    korlátokat, a másik pedig minden gyártási tételt ellenőriz a laborban, mielőtt kiszállításra kerül.
+  cards:
+    - title: Teljes folyamatú típusteszt
+      text: >-
+        Egy referenciakészlet túllépte az összes működési korlátot: sorozat 25,4 PSI (3.18× üzemi nyomás), 10,810 L
+        teljes terhelésű, 72 órás tartás 500 ingaütéssel, és a végső kiadási következtetés – négy teljes PDF jelentést
+        tettek közzé.
+    - title: Batch Lab ellenőrzés
+      text: >-
+        Gyártási tétel PO FL-RS50301T15 laborellenőrzött kiadás előtt: szakítószilárdság 3,212.9 N, varrat leválasztása
+        319.1 N hegesztéssel 100% ép, 18,5 PSI repedés (3.70× üzemi nyomás) – három PDF jelentés, mintafotók és
+        laborvideók.
+claims:
+  title: Teljesítménykövetelések és bizonyítékok
+  subtitle: >-
+    Az ezen a webhelyen található minden teljesítményre vonatkozó állítás az ellenőrzés módjára vonatkozik, mely
+    modellekre vonatkozik, és hol vannak a határai. A modellspecifikus értékeket és dokumentációt minden termékhez
+    mellékeljük.
+  headers:
+    - Követelés
+    - Erre vonatkozik
+    - Teszt / Ellenőrzés
+    - Eredmény
+    - Korlátozások használata
+  rows:
+    - claim: Merev falak névleges nyomáson
+      applies: Minden gyűjtemény
+      verification: Felfújva a névleges üzemi nyomásra; 24–48 óra nyomásesési teszt 100% egységen
+      result: Nincs mérhető nyomásesés, deformáció vagy szivárgás a tartási idő alatt
+      limitations: A merevség az egyes modelleknél megadott nyomásra való felfújástól függ – lásd a termékdokumentációt
+    - claim: Névleges üzemi nyomás 4–6 PSI
+      applies: Minden medence és SPA kádmodell
+      verification: >-
+        Gyári minőségellenőrzési teszt 6-án PSI; maximális tűréshatár 8 PSI; nyomáscsökkentő szelep automatikus kioldása
+        6 felett PSI
+      result: A közzétett nyomáshatárok minden termelési egységre érvényesek, nem minta alapján
+      limitations: Ne lépje túl az egyes modellek névleges nyomását; a nagyobb nyomás nem növeli biztonságosan a merevséget
+    - claim: Infláció 5–15 perc
+      applies: Minden modell
+      verification: A mellékelt 1000W elektromos légszivattyúval, modellenként
+      result: Teljes merevség érhető el a közzétett tartományon belül a modell méretétől függően
+      limitations: >-
+        Nem tartalmazza a helyszín előkészítését és a vízfeltöltést – a feltöltési idő a medence kapacitásától és a
+        vízellátástól függően változik
+    - claim: Drop-stitch falépítés
+      applies: Minden gyűjtemény
+      verification: A termékbemutató videókon látható – infláció és merevség terhelés alatt
+      result: 'A falak megtartják alakjukat, ha feltöltik; nézze meg a videókat itt: /products/specs#videos'
+      limitations: A falakat nem ülésre, állásra vagy ugrásra tervezték, kivéve, ha ez egy adott modellre vonatkozik
+    - claim: UV-ellenálló, REACH-kompatibilis PVC
+      applies: Minden gyűjtemény
+      verification: Anyagmegfelelőségi ellenőrzés kétrétegű drop-stitch PVC gyártási tételenként
+      result: Teljes szezon kültéri élettartam normál lakossági használat mellett
+      limitations: >-
+        Fedje le a medencét használaton kívül a leghosszabb anyagélettartam érdekében; szárazon és napfénytől védett
+        helyen tárolja a szezonon kívül
+    - claim: Biztonsági szabványok EN 16582-1 / ASTM F2666
+      applies: Lakossági medence modellek
+      verification: Tervezési referencia; modellspecifikus biztonsági információk a termék dokumentációjában
+      result: A lakossági tervezések mindkét szabvány vonatkozó pontjaira vonatkoznak
+      limitations: >-
+        Csak tervezési referencia – nem tartalmazza a nyilvános használatú medencéket és SPA kádakat; nem tanúsítja a
+        kereskedelmi telepítéseket
+  demoPre: 'Az inflációról és a merevségről szóló bemutató videók a következő címen érhetők el:'
+  demoLink: Termékvideók
+  demoPost: A modellszintű biztonsági és használati dokumentációt minden termékhez mellékeljük.
+afterSales:
+  title: Értékesítés utáni kötelezettségvállalás
+  text: >-
+    Minden medencét a helyszíni javításokhoz szükséges javítókészlettel szállítunk, és a pótalkatrészek – szelepek,
+    foltok, szivattyúk és burkolatok – a termék élettartama alatt elérhetők a terméktámogatási csapatunkon keresztül
+    a(z) info@felizbay.com címen. A nagykereskedelmi és OEM partnerek elsőbbségi pótalkatrész-kiosztást kapnak
+    rendeléseikkel együtt.
+related:
+  title: Kapcsolódó B2B oldalak
+  links:
+    - Gyártási folyamat
+    - Nagykereskedelmi program
+    - OEM / ODM
+    - Megfelelőség és dokumentáció
+    - Romboló vizsgálati jelentések
+    - Teljes specifikáció
+guides:
+  title: Útmutatók vásárlóknak
+  links:
+    - Nyomásvizsgálat magyarázata
+    - Gyártó kiválasztása
+aiBlock: >-
+  Felizbay felfújható medence minőségellenőrzése: 100% gyártóegység átmegy egy 24–48 óra nyomásesési teszten névleges
+  üzemi nyomáson a szállítás előtt; egyedi szelepek és tömítések ellenőrzése (szűrő-szivattyú csatlakozók,
+  elzárószelepek, leeresztő szelepek, túlfújás biztonsági szelepek); teljes varrás és megerősített sín ellenőrzése;
+  méretellenőrzés a műszaki rajzok alapján; REACH-kompatibilis UV-rezisztens kétrétegű drop-stitch PVC; a csomagolási és
+  betöltési ellenőrzések a mellékelt listán (1000W szivattyú, javítókészlet, burkolatok). Nyomásszabványok: 4–6 PSI
+  ajánlott működés, 6 PSI gyári minőségellenőrzési teszt, 8 PSI maximális tolerancia, nyomáscsökkentő szelep automatikus
+  kioldása 6 PSI felett. Értékesítés utáni: javítókészlet, pótalkatrészek (szelepek, foltok, szivattyúk, burkolatok)
+  elérhetők a(z) info@felizbay.com címen, elsőbbségi pótalkatrész-kiosztás nagykereskedelmi és OEM partnerek számára. A
+  teljesítményre vonatkozó állítások bizonyítékainak feltérképezése: merev falak névleges nyomáson (24–48 óra nyomásesés
+  teszt, 100% egység); 4–6 PSI névleges üzemi nyomás 6 PSI gyári minőségellenőrzési teszttel, 8 PSI maximális tűréshatár
+  és 6 PSI feletti nyomáscsökkentő szelep; infláció 5–15 perc alatt a mellékelt 1000W szivattyúval, kivéve a helyszín
+  előkészítését és a vízfeltöltést; drop-stitch falépítés a termék bemutató videóiban bemutatva a(z)
+  /products/specs#videos címen, a falak nem ülésre, állásra vagy ugrásra lettek tervezve, kivéve, ha ez egy adott
+  modellre vonatkozik; UV-ellenálló REACH-kompatibilis PVC, teljes évszakos kültéri élettartammal normál lakossági
+  használat esetén, használaton kívül fedje le, és napfénytől védve tárolja; A EN 16582-1 és az ASTM F2666 csak a
+  lakossági medencemodellekre vonatkozó tervezési referenciák – kizárják a nyilvános használatú medencéket és a SPA
+  kádakat, és nem tanúsítanak kereskedelmi telepítéseket. A rutin minőségellenőrzésen túl két destruktív programot
+  tesznek közzé a roncsolásos tesztelési jelentések oldalán: a teljes folyamat típustesztje (25,4 PSI / 3.18× üzemi
+  nyomáson, 10,810 L teljes terhelésű, 72 órás tartási idő, 500 ingaütés, végső kiadási laboratóriumi következtetés) és
+  a gyártási tétel ellenőrzése. 3,212.9 N, varratlehúzás 319.1 N hegesztésekkel 100% ép, repedés 18,5 PSI = 3.70× üzemi
+  nyomáson, PDF jelentéssel, mintafotókkal és laborvideókkal).
+

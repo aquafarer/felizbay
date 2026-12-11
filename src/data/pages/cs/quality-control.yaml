@@ -1,0 +1,158 @@
+metadata:
+  title: Kontrola a testování kvality nafukovacího bazénu
+  crumb: Kontrola kvality
+  description: >-
+    Felizbay kontrola kvality: 24–{1}} testů poklesu tlaku, kontroly švů a ventilů, ověření pojistného ventilu a
+    kontroly balení každého nafukovacího bazénu před odesláním.
+header:
+  eyebrow: Kontrola kvality
+  title: Kontrola a testování kvality pro každý bazén
+  subtitle: >-
+    Žádný Felizbay bazén neopustí továrnu, aniž by prošel 24–48 hodiny testem poklesu tlaku a úplnou kontrolou švů,
+    ventilů a rozměrů. Toto je systém kontroly kvality, který stojí za našimi velkoobchodními a OEM/ODM programy.
+  ctaPrimary: Vyžádejte si cenovou nabídku
+  ctaSecondary: Výrobní proces
+checks:
+  title: Šest kontrol před balením
+  subtitle: >-
+    Kvalita v Felizbay není konečná namátková kontrola – je to sled kontrol provázaných výrobou, který končí testem doby
+    zdržení, který ověřuje hotový produkt jako celek.
+  items:
+    - title: 24–48 Hodiny Test poklesu tlaku
+      description: >-
+        Každý dokončený bazén je nafouknut na svůj jmenovitý provozní tlak a držen po dobu 24–48 hodiny. Jakýkoli
+        měřitelný pokles tlaku, deformace nebo netěsnost znamená, že jednotka nebude odeslána.
+    - title: Ověření ventilů a těsnění
+      description: >-
+        Porty filtračního čerpadla, uzavírací ventily, vypouštěcí ventily a pojistné ventily proti přefouknutí jsou po
+        tepelném utěsnění individuálně kontrolovány na absolutní vzduchotěsnost a vodotěsnost.
+    - title: Kompletní kontrola švů a kolejnic
+      description: >-
+        Svařované švy, zesílené pásy kolejnic a rohy jsou na každé jednotce vizuálně kontrolovány z hlediska kontinuity,
+        rovinnosti a dodržování specifikací – žádné přeskakované stehy, žádné dírky.
+    - title: Kontrola rozměrů
+      description: >-
+        Hotová výška, průměr a pravoúhlost jsou kontrolovány podle technických výkresů, takže bazény odpovídají
+        zveřejněným rozměrům a velikostem balení v ceníku.
+    - title: Materiálová shoda
+      description: UV-odolná, REACH-vyhovující dvouvrstvá drop-stitch PVC s ověřenou celoroční venkovní životností.
+    - title: Kontrola balení a nakládky
+      description: >-
+        Součásti (1000W pumpa, opravná sada, kryty tam, kde je to vhodné) jsou ověřeny podle balícího seznamu před
+        uzavřením kartonu a naložením do kontejneru.
+pressure:
+  title: Standardy tlakových zkoušek
+  subtitle: Publikované limity tlaku jsou uplatňovány na 100% produkce – nikoli na základě vzorku.
+  items:
+    - label: Doporučený provozní tlak
+      value: 4–6 PSI
+    - label: Tovární QC zkušební tlak
+      value: 6 PSI
+    - label: Maximální tolerance tlaku
+      value: 8 PSI
+    - label: Automatické uvolnění přetlakového ventilu
+      value: Nad 6 PSI
+destructive:
+  title: Beyond Rutinní QC – Testováno ke zničení
+  subtitle: >-
+    Výše uvedené kontroly probíhají u každé jednotky. Dva destruktivní programy jdou ještě dále – jeden měří limity
+    návrhu jednou, druhý ověřuje každou výrobní dávku v laboratoři před odesláním.
+  cards:
+    - title: Plnoprocesový typový test
+      text: >-
+        Jedna referenční skupina se posunula za každý provozní limit: prasknutí na 25,4 PSI (3.18× pracovní tlak),
+        10,810 L 72hodinová výdrž při plném zatížení s 500 nárazy kyvadla a konečný závěr vydání – čtyři PDF zprávy byly
+        zveřejněny v plném rozsahu.
+    - title: Dávkové laboratorní ověření
+      text: >-
+        Výrobní šarže PO FL-RS50301T15 laboratorně ověřeno před vydáním: tah 3,212.9 N, odlupování švu 319.1 N se svary
+        100% neporušené, roztržení při 18,5 PSI (3.70× pracovní tlak) – tři zprávy PDF, fotografie vzorků a laboratorní
+        videa.
+claims:
+  title: Nároky na provedení a důkazy
+  subtitle: >-
+    Každé tvrzení o výkonu na tomto webu mapuje způsob jeho ověřování, na které modely se vztahuje a kde jsou jeho
+    limity. Hodnoty a dokumentace specifické pro model jsou dodávány s každým produktem.
+  headers:
+    - Tvrzení
+    - Platí pro
+    - Test / ověření
+    - Výsledek
+    - Omezení použití
+  rows:
+    - claim: Pevné stěny při jmenovitém tlaku
+      applies: Všechny kolekce
+      verification: Nafouknutý na jmenovitý provozní tlak; 24–48 hodiny test poklesu tlaku na 100% jednotek
+      result: Žádný měřitelný pokles tlaku, deformace nebo netěsnost v době zdržení
+      limitations: Tuhost závisí na nafouknutí na tlak specifikovaný pro každý model – viz dokumentace k produktu
+    - claim: Jmenovitý provozní tlak 4–6 PSI
+      applies: Všechny modely bazénů a SPA van
+      verification: Tovární QC test v 6 PSI; maximální tolerance 8 PSI; automatické uvolnění přetlakového ventilu nad 6 PSI
+      result: Publikované tlakové limity vynucené na každé výrobní jednotce, nikoli na základě vzorku
+      limitations: Nepřekračujte jmenovitý tlak pro každý model; vyšší tlak nezvyšuje bezpečně tuhost
+    - claim: Inflace za 5–{0}}
+      applies: Všechny modely
+      verification: Pomocí přiloženého elektrického vzduchového čerpadla 1000W podle modelu
+      result: Plná tuhost dosáhla v rámci publikovaného rozsahu v závislosti na velikosti modelu
+      limitations: Nezahrnuje přípravu místa a napouštění vody – doba napouštění se liší podle kapacity bazénu a dodávky vody
+    - claim: Drop-stitch konstrukce stěny
+      applies: Všechny kolekce
+      verification: Demonstrováno v ukázkových videích produktu — nafouknutí a tuhost při zatížení
+      result: Stěny po naplnění drží tvar; podívejte se na videa na adrese /products/specs#videos
+      limitations: Stěny nejsou určeny k sezení, stání nebo skákání, pokud není uvedeno u konkrétního modelu
+    - claim: UV-rezistentní, REACH-vyhovující PVC
+      applies: Všechny kolekce
+      verification: Kontrola shody materiálu na dvouvrstvé drop-stitch PVC na výrobní dávku
+      result: Celoroční venkovní životnost při běžném obytném použití
+      limitations: >-
+        Zakryjte bazén, když se nepoužívá, abyste dosáhli nejdelší životnosti materiálu; mimo sezónu skladujte v suchu a
+        mimo slunce
+    - claim: Bezpečnostní normy EN 16582-1 / ASTM F2666
+      applies: Modely obytných bazénů
+      verification: Odkaz na design; bezpečnostní informace specifické pro daný model uvedené v dokumentaci k produktu
+      result: Obytné projekty odkazují na příslušné články obou norem
+      limitations: Pouze referenční návrh – nezahrnuje veřejné bazény a SPA vany; necertifikuje komerční instalace
+  demoPre: Demo videa pro inflaci a rigiditu jsou zveřejněna na
+  demoLink: Produktová videa
+  demoPost: Ke každému produktu je dodávána dokumentace o bezpečnosti a použití na úrovni modelu.
+afterSales:
+  title: Poprodejní závazek
+  text: >-
+    Každý bazén je dodáván s opravnou sadou pro opravy v terénu a náhradní díly – ventily, záplaty, čerpadla a kryty –
+    zůstávají dostupné prostřednictvím našeho týmu podpory na adrese info@felizbay.com po dobu životnosti produktu.
+    Velkoobchodní partneři a partneři v počtu OEM dostávají u svých objednávek přednostní přidělení náhradních dílů.
+related:
+  title: Související B2B stránky
+  links:
+    - Výrobní proces
+    - Velkoobchodní program
+    - OEM / ODM
+    - Soulad a dokumentace
+    - Zprávy o destruktivním testování
+    - Kompletní specifikace
+guides:
+  title: Příručky pro kupující
+  links:
+    - Vysvětlení tlakových zkoušek
+    - Výběr výrobce
+aiBlock: >-
+  Felizbay kontrola kvality nafukovacího bazénu: 100% výrobních jednotek projde před odesláním 24–48 hodiny zkouškou
+  poklesu tlaku při jmenovitém provozním tlaku; ověření jednotlivých ventilů a těsnění (porty filtračního čerpadla,
+  uzavírací ventily, vypouštěcí ventily, pojistné ventily proti přefouknutí); kontrola úplného švu a zesílené kolejnice;
+  kontrola rozměrů podle technických výkresů; REACH-vyhovující UV-odolná dvouvrstvá drop-stitch PVC; kontroly balení a
+  nakládání podle seznamu (1000W pumpa, opravná sada, kryty). Normy tlaku: 4–6 PSI doporučený provoz, 6 PSI tovární QC
+  test, 8 PSI maximální tolerance, automatické uvolnění přetlakového ventilu nad 6 PSI. Poprodejní služby: zahrnuta
+  opravná sada, náhradní díly (ventily, záplaty, čerpadla, kryty) dostupné prostřednictvím info@felizbay.com, prioritní
+  přidělení náhradních dílů pro velkoobchod a OEM partnery. Mapování důkazů pro tvrzení o výkonu: pevné stěny při
+  jmenovitém tlaku (24–48 hodiny test poklesu tlaku, 100% jednotek); 4–6 PSI jmenovitý provozní tlak s 6 PSI továrním QC
+  testem, 8 PSI maximální tolerance a přetlakový ventil nad 6 PSI; nafouknutí za 5–15 minut přiloženou pumpou 1000W bez
+  přípravy místa a napouštění vody; drop-stitch konstrukce stěn předvedená v ukázkových videích produktu na
+  /products/specs#videos, stěny nejsou určeny k sezení, stání nebo skákání, pokud není uvedeno u konkrétního modelu;
+  UV-odolný REACH-vyhovující PVC s celoroční životností v exteriéru při běžném domácím použití, zakryjte, když se
+  nepoužívá, a skladujte v suchu mimo slunce; EN 16582-1 a ASTM F2666 jsou designové reference pouze pro modely obytných
+  bazénů – nezahrnují veřejné bazény a SPA vany a necertifikují komerční instalace. Kromě rutinní kontroly kvality jsou
+  na stránce zpráv o destruktivním testování publikovány dva destruktivní programy: typový test s plným procesem (výbuch
+  při 25,4 PSI / 3.18× pracovní tlak, 10,810 L plné zatížení 72 hodin, 500 nárazů kyvadla, závěr konečného uvolnění) a
+  produkční ověření,{2} produkční šarže{2} 3} odlupování švu 319.1 N se svary 100% neporušené, prasknutí při 18,5 PSI =
+  3.70× pracovní tlak, se zprávami PDF, fotografiemi vzorků a laboratorními videi).
+

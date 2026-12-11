@@ -1,0 +1,169 @@
+metadata:
+  title: Pripučiamo baseino kokybės kontrolė ir bandymai
+  crumb: Kokybės kontrolė
+  description: >-
+    Felizbay kokybės kontrolė: 24–48 valandas slėgio kritimo bandymai, siūlių ir vožtuvų patikra, apsauginio vožtuvo
+    patikra ir kiekvieno pripučiamo baseino pakuotės patikra prieš išsiunčiant.
+header:
+  eyebrow: Kokybės kontrolė
+  title: Kiekvieno baseino kokybės kontrolė ir bandymai
+  subtitle: >-
+    Joks Felizbay baseinas neiškeliauja iš gamyklos neatlikus 24–48 valandas slėgio kritimo bandymo ir visapusiško
+    siūlių, vožtuvų ir matmenų patikrinimo. Tai yra mūsų didmeninės prekybos ir OEM/ODM programų kokybės kontrolės
+    sistema.
+  ctaPrimary: Prašyti kainos pasiūlymo
+  ctaSecondary: Gamybos procesas
+checks:
+  title: Šeši patikrinimai prieš pakuojant
+  subtitle: >-
+    Kokybė Felizbay nėra galutinis atsitiktinis patikrinimas vietoje – tai gamybos metu atliekama patikrų seka, kuri
+    baigiasi palaikymo testu, kuriuo patikrinamas visas galutinis produktas.
+  items:
+    - title: 24–48 Valandas slėgio kritimo bandymas
+      description: >-
+        Kiekvienas užbaigtas baseinas pripučiamas iki vardinio darbinio slėgio ir palaikomas 24–48 valandas. Bet koks
+        išmatuojamas slėgio kritimas, deformacija ar nuotėkis reiškia, kad įrenginys nesiunčiamas.
+    - title: Vožtuvų ir sandariklių patikra
+      description: >-
+        Filtrų-siurblių prievadai, uždarymo vožtuvai, išleidimo vožtuvai ir apsauginiai vožtuvai nuo pernelyg didelio
+        pripūtimo po terminio sandarinimo yra individualiai tikrinami dėl absoliutaus oro ir vandens sandarumo.
+    - title: Visiška siūlių ir bėgių patikra
+      description: >-
+        Suvirintos siūlės, sustiprintos bėgių juostos ir kampai yra vizualiai tikrinami kiekviename įrenginyje dėl
+        tęstinumo, plokštumo ir specifikacijų laikymosi – nėra praleistų siūlių, nėra skylių.
+    - title: Matmenų valdymas
+      description: >-
+        Užbaigtas aukštis, skersmuo ir kvadratiškumas tikrinami pagal inžinerinius brėžinius, todėl baseinai atitinka
+        paskelbtus matmenis ir pakuotės dydžius kainoraštyje.
+    - title: Medžiagos atitiktis
+      description: >-
+        Atsparus UV, REACH reikalavimus atitinkantis dvisluoksnis drop-stitch PVC, kurio eksploatavimo laikas lauke visą
+        sezoną.
+    - title: Pakavimo ir pakrovimo patikrinimas
+      description: >-
+        Inkliuzai (1000W siurblys, remonto rinkinys, dangteliai, jei taikoma) patikrinami pagal pakuočių sąrašą prieš
+        uždarant dėžutę ir pakraunant konteinerį.
+pressure:
+  title: Slėgio bandymo standartai
+  subtitle: Paskelbti slėgio apribojimai taikomi 100% gamybai, o ne pavyzdžiu.
+  items:
+    - label: Rekomenduojamas darbinis slėgis
+      value: 4–6 PSI
+    - label: Gamyklinis QC bandymo slėgis
+      value: 6 PSI
+    - label: Didžiausia slėgio tolerancija
+      value: 8 PSI
+    - label: Slėgio mažinimo vožtuvo automatinis atleidimas
+      value: Virš 6 PSI
+destructive:
+  title: Be įprastinės kokybės kontrolės – išbandyta iki sunaikinimo
+  subtitle: >-
+    Aukščiau pateikti patikrinimai atliekami kiekviename įrenginyje. Dvi destruktyvios programos eina toliau – viena
+    vieną kartą išmatuoja dizaino ribas, kita patikrina kiekvieną gamybos partiją laboratorijoje prieš ją išsiunčiant.
+  cards:
+    - title: Viso proceso tipo testas
+      text: >-
+        Vienas atskaitos telkinys viršijo visas veikimo ribas: serija esant 25,4 PSI (3.18× darbinis slėgis), 10,810 L
+        visos apkrovos 72 valandų palaikymas su 500 švytuoklės smūgių ir galutinė išleidimo išvada – visos paskelbtos
+        keturios PDF ataskaitos.
+    - title: Paketinis laboratorinis patikrinimas
+      text: >-
+        Gamybos partija PO FL-RS50301T15 laboratoriškai patikrinta prieš išleidimą: tempimas 3, 212.9 N, siūlės
+        atplėšimas 319.1 N su suvirinimo siūlėmis 100% nepažeistas, plyšimas esant 18,5 PSI (3.70× darbinis slėgis) –
+        trys PDF ataskaitos, pavyzdžių nuotraukos ir laboratorijos vaizdo įrašai.
+claims:
+  title: Pretenzijos dėl veiklos rezultatų ir įrodymai
+  subtitle: >-
+    Kiekvienas šioje svetainėje pateiktas našumo teiginys nurodo, kaip jis patikrinamas, kokiems modeliams jis taikomas
+    ir kur yra jo ribos. Konkrečios modelio vertės ir dokumentai pateikiami su kiekvienu gaminiu.
+  headers:
+    - Reikalauti
+    - Taikoma
+    - Bandymas / patikrinimas
+    - Rezultatas
+    - Naudojimo apribojimai
+  rows:
+    - claim: Standžios sienos esant vardiniam slėgiui
+      applies: Visos kolekcijos
+      verification: Pripūstas iki vardinio darbinio slėgio; 24–48 valandas slėgio kritimo bandymas 100% vienetų
+      result: Jokio išmatuojamo slėgio kritimo, deformacijos ar nuotėkio palaikymo metu
+      limitations: Standumas priklauso nuo pripūtimo iki kiekvienam modeliui nurodyto slėgio – žr. gaminio dokumentaciją
+    - claim: Vardinis darbinis slėgis 4–6 PSI
+      applies: Visi baseinų ir SPA kubilų modeliai
+      verification: >-
+        Gamyklos kokybės kontrolės testas 6 PSI; didžiausia tolerancija 8 PSI; slėgio mažinimo vožtuvo automatinis
+        atleidimas virš 6 PSI
+      result: Paskelbtos slėgio ribos, taikomos kiekviename gamybos padalinyje, o ne pavyzdžiu
+      limitations: Neviršykite kiekvieno modelio vardinio slėgio; didesnis slėgis nepadidina standumo saugiai
+    - claim: Infliacija per 5–15 minutes
+      applies: Visi modeliai
+      verification: Kiekvienam modeliui naudojamas pridedamas 1000W elektrinis oro siurblys
+      result: Visiškas standumas pasiekiamas paskelbtame diapazone, atsižvelgiant į modelio dydį
+      limitations: >-
+        Neapima aikštelės paruošimo ir vandens užpildymo – užpildymo laikas priklauso nuo baseino talpos ir vandens
+        tiekimo
+    - claim: Drop-stitch sienų statyba
+      applies: Visos kolekcijos
+      verification: Produkto demonstraciniuose vaizdo įrašuose parodyta – infliacija ir standumas veikiant apkrovai
+      result: Užpildytos sienos išlaiko formą; žiūrėkite vaizdo įrašus adresu /products/specs#videos
+      limitations: Sienos nėra skirtos sėdėti, stovėti ar šokinėti, nebent tai nurodyta konkrečiam modeliui
+    - claim: UVatsparus, REACHsuderinamas PVC
+      applies: Visos kolekcijos
+      verification: Dvigubo sluoksnio drop-stitch PVC vienos gamybos partijos medžiagų atitikties patikra
+      result: Viso sezono eksploatavimo laikas lauke, kai naudojamas įprastas gyvenamasis plotas
+      limitations: >-
+        Uždenkite baseiną, kai jis nenaudojamas, kad būtų ilgiausias medžiagos tarnavimo laikas; ne sezono metu
+        laikykite sausoje ir atokiau nuo saulės
+    - claim: Saugos standartai EN 16582-1 / ASTM F2666
+      applies: Gyvenamųjų baseinų modeliai
+      verification: Projektavimo nuoroda; konkretaus modelio saugos informacija, pateikta gaminio dokumentacijoje
+      result: Gyvenamųjų namų projektuose nurodomos abiejų standartų taikomos sąlygos
+      limitations: Tik dizaino nuoroda – neapima viešo naudojimo baseinų ir SPA kubilų; nesertifikuoja komercinių įrenginių
+  demoPre: Infliacijos ir standumo demonstraciniai vaizdo įrašai skelbiami adresu
+  demoLink: Produktų vaizdo įrašai
+  demoPost: Modelio lygio saugos ir naudojimo dokumentai pateikiami su kiekvienu gaminiu.
+afterSales:
+  title: Įsipareigojimas po pardavimo
+  text: >-
+    Kiekvienas baseinas pristatomas su remonto rinkiniu, skirtu pataisyti vietoje, o atsarginės dalys – vožtuvai,
+    pleistrai, siurbliai ir dangteliai – per visą gaminio naudojimo laiką lieka prieinamos per mūsų palaikymo komandą
+    adresu info@felizbay.com. Didmeninės prekybos ir OEM partneriai gauna pirmenybę atsarginių dalių paskirstymui su
+    savo užsakymais.
+related:
+  title: Susiję B2B puslapiai
+  links:
+    - Gamybos procesas
+    - Didmeninės prekybos programa
+    - OEM / ODM
+    - Atitiktis ir dokumentacija
+    - Ardomųjų bandymų ataskaitos
+    - Visos specifikacijos
+guides:
+  title: Vadovai pirkėjams
+  links:
+    - Slėgio bandymo paaiškinimas
+    - Gamintojo pasirinkimas
+aiBlock: >-
+  Felizbay pripučiamo baseino kokybės kontrolė: 100% gamybos vienetų išlaiko 24–48 valandas slėgio kritimo bandymą esant
+  vardiniam darbiniam slėgiui prieš išsiunčiant; atskirų vožtuvų ir sandariklių patikra (filtrų-siurblių prievadai,
+  uždarymo vožtuvai, išleidimo vožtuvai, apsauginiai vožtuvai su perpildymu); pilnas siūlės ir sustiprintų bėgių
+  patikrinimas; matmenų kontrolė pagal inžinerinius brėžinius; Suderinamas su REACH UV atsparus dvigubas sluoksnis
+  drop-stitch PVC; pakavimo ir pakrovimo patikros pagal įtraukimo sąrašą (1000W siurblys, remonto rinkinys, dangčiai).
+  Slėgio standartai: 4–6 PSI rekomenduojamas veikimo režimas, 6 PSI gamyklos kokybės kontrolės bandymas, 8 PSI
+  didžiausia tolerancija, slėgio mažinimo vožtuvo automatinis atleidimas virš 6 PSI. Pardavimas po pardavimo: įtrauktas
+  remonto rinkinys, atsarginės dalys (vožtuvai, pleistrai, siurbliai, dangteliai) per info@felizbay.com, pirmenybinis
+  atsarginių dalių paskirstymas didmeninei prekybai ir OEM partneriams. Veiklos tvirtinimų įrodymų žemėlapis: standžios
+  sienos esant vardiniam slėgiui (24–48 valandas slėgio kritimo bandymas, 100% vienetų); 4–6 PSI vardinis darbinis
+  slėgis su 6 PSI gamyklos kokybės kontrolės bandymu, 8 PSI didžiausia tolerancija ir slėgio mažinimo vožtuvas didesnis
+  nei 6 PSI; pripūtimas per 5–15 minutes su pridedamu 1000W siurbliu, neįskaitant aikštelės paruošimo ir vandens
+  užpildymo; drop-stitch sienų konstrukcija, parodyta produkto demonstraciniame vaizdo įraše adresu
+  /products/specs#videos, sienos neskirtos sėdėti, stovėti ar šokinėti, nebent nurodyta konkrečiam modeliui; UVatsparus
+  REACH-suderinamas PVC, eksploatavimo laikas lauke visą sezoną, kai naudojamas įprastai gyvenamosiose patalpose,
+  uždenkite, kai nenaudojate, ir laikykite sausoje vietoje; EN 16582-1 ir ASTM F2666 yra tik gyvenamųjų baseinų modelių
+  projektavimo nuorodos – jie neapima viešo naudojimo baseinų ir SPA kubilų ir nesertifikuoja komercinių įrenginių. Be
+  įprasto kokybės tikrinimo, destrukcinių bandymų ataskaitų puslapyje yra paskelbtos dvi naikinančios programos: viso
+  proceso tipo testas (pertrauka esant 25,4 PSI / 3.18× darbiniam slėgiui, 10,810 L pilnos apkrovos 72 valandų
+  palaikymas, 500 švytuoklės smūgių, galutinė išleidimo laboratorijos išvada) ir gamybos bandymas. 3,212.9 N, siūlės
+  nulupimas 319.1 N su suvirinimo siūlėmis 100% nepažeistas, plyšimas esant 18,5 PSI = 3.70× darbiniam slėgiui, su PDF
+  ataskaitomis, pavyzdžių nuotraukomis ir laboratorijos vaizdo įrašais).
+

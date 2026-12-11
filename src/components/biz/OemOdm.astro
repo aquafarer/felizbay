@@ -1,0 +1,173 @@
+---
+/**
+ * OEM / ODM body — shared by src/pages/oem-odm.astro (EN root) and
+ * src/pages/[lang]/oem-odm.astro (37 locales, §19.49). Display text comes from
+ * the per-language page YAML; this file carries only structure and program
+ * fields (icons, hrefs).
+ */
+import Icon from '~/components/ui/Icon.astro';
+import { localizeHref } from '~/i18n/routing';
+
+interface Props {
+  page: any;
+  lang?: string;
+}
+
+const { page, lang = 'en' } = Astro.props;
+const lh = (href: string) => localizeHref(href, lang);
+
+const CAPABILITY_ICONS = [
+  'tabler:ruler-2',
+  'tabler:palette',
+  'tabler:brand-figma',
+  'tabler:package',
+  'tabler:tool',
+  'tabler:shield-lock',
+];
+const capabilityItems = (page.capabilities?.items ?? []).map((item: any, i: number) => ({
+  ...item,
+  icon: CAPABILITY_ICONS[i] ?? 'tabler:tool',
+}));
+
+const RELATED_HREFS = ['/private-label/', '/wholesale/', '/manufacturing/', '/quality-control/'];
+const GUIDE_HREFS = [
+  '/guides/how-to-choose-a-drop-stitch-pool-manufacturer/',
+  '/guides/oem-vs-odm-inflatable-pools/',
+  '/guides/private-label-inflatable-pool-buyers-guide/',
+];
+---
+
+<section class="px-4 md:px-6 pt-12 md:pt-16 pb-10 mx-auto max-w-6xl">
+  <header class="mb-10 md:mb-12 max-w-3xl">
+    <p class="text-sm font-semibold uppercase tracking-wider text-primary dark:text-blue-400 mb-2">
+      {page.header?.eyebrow}
+    </p>
+    <h1 class="text-4xl md:text-5xl font-bold leading-tighter tracking-tighter font-heading">{page.header?.title}</h1>
+    <p class="mt-4 text-xl text-gray-500 dark:text-slate-400 font-medium">{page.header?.subtitle}</p>
+    <div class="mt-6 flex flex-wrap gap-3">
+      <a
+        href={lh('/request-quotation/')}
+        class="inline-flex items-center gap-2 px-6 py-3 bg-gray-900 dark:bg-slate-700 text-white font-semibold rounded-full hover:bg-gray-800 dark:hover:bg-slate-600 transition-all text-sm"
+      >
+        <Icon name="tabler:file-invoice" class="w-4 h-4" /> {page.header?.ctaPrimary}
+      </a>
+      <a
+        href={lh('/products/specs/')}
+        class="inline-flex items-center gap-2 px-6 py-3 border border-gray-300 dark:border-slate-600 font-semibold rounded-full hover:bg-gray-50 dark:hover:bg-slate-800 transition-all text-sm"
+      >
+        <Icon name="tabler:table" class="w-4 h-4" /> {page.header?.ctaSecondary}
+      </a>
+    </div>
+  </header>
+
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-14">
+    {capabilityItems.map((c: any) => (
+      <div class="p-5 rounded-2xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+        <span class="mb-3 flex w-10 h-10 items-center justify-center rounded-xl bg-sky-100 dark:bg-sky-900/50 text-primary dark:text-sky-300">
+          <Icon name={c.icon} class="w-5 h-5" />
+        </span>
+        <h2 class="text-sm font-bold text-gray-900 dark:text-slate-100 mb-1.5">{c.title}</h2>
+        <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed">{c.description}</p>
+      </div>
+    ))}
+  </div>
+
+  <section class="mb-14">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-1">{page.process?.title}</h2>
+    <p class="text-sm text-gray-500 dark:text-slate-400 mb-5">{page.process?.subtitle}</p>
+    <ol class="grid md:grid-cols-5 gap-3">
+      {(page.process?.steps ?? []).map((p: any, i: number) => (
+        <li class="p-4 rounded-xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+          <span class="mb-2 flex w-8 h-8 items-center justify-center rounded-full bg-sky-100 dark:bg-sky-900/50 text-sky-700 dark:text-sky-300 text-sm font-bold">
+            {i + 1}
+          </span>
+          <h3 class="text-sm font-bold text-gray-900 dark:text-slate-100 mb-1">{p.title}</h3>
+          <p class="text-xs text-gray-600 dark:text-slate-400 leading-relaxed">{p.description}</p>
+        </li>
+      ))}
+    </ol>
+  </section>
+
+  <section class="mb-14 grid md:grid-cols-2 gap-4">
+    <div class="p-6 rounded-2xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+      <h2 class="text-lg font-bold text-gray-900 dark:text-slate-100 mb-2">{page.customize?.title}</h2>
+      <ul class="space-y-1.5 text-sm text-gray-600 dark:text-slate-400">
+        {(page.customize?.items ?? []).map((item: string) => (
+          <li class="flex gap-2">
+            <Icon name="tabler:check" class="w-4 h-4 mt-0.5 text-primary dark:text-sky-400 flex-shrink-0" />
+            {item}
+          </li>
+        ))}
+      </ul>
+    </div>
+    <div class="p-6 rounded-2xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+      <h2 class="text-lg font-bold text-gray-900 dark:text-slate-100 mb-2">{page.baseline?.title}</h2>
+      <ul class="space-y-1.5 text-sm text-gray-600 dark:text-slate-400">
+        {(page.baseline?.items ?? []).map((item: string) => (
+          <li class="flex gap-2">
+            <Icon name="tabler:check" class="w-4 h-4 mt-0.5 text-primary dark:text-sky-400 flex-shrink-0" />
+            {item}
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="mb-14">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-2">{page.terms?.title}</h2>
+    <p class="text-sm text-gray-500 dark:text-slate-400 mb-5 max-w-2xl">{page.terms?.subtitle}</p>
+    <div class="grid sm:grid-cols-2 gap-4">
+      {(page.terms?.items ?? []).map((t: any) => (
+        <div class="p-5 rounded-2xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+          <h3 class="text-sm font-bold text-gray-900 dark:text-slate-100 mb-1.5">{t.title}</h3>
+          <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed">{t.body}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="mb-14">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-2">{page.checklist?.title}</h2>
+    <p class="text-sm text-gray-500 dark:text-slate-400 mb-5 max-w-2xl">{page.checklist?.subtitle}</p>
+    <ul class="grid md:grid-cols-2 gap-3">
+      {(page.checklist?.items ?? []).map((item: string) => (
+        <li class="flex items-start gap-3 p-4 rounded-xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+          <Icon name="tabler:square-check" class="w-5 h-5 mt-0.5 text-primary dark:text-sky-400 shrink-0" />
+          <span class="text-sm text-gray-600 dark:text-slate-300 leading-relaxed">{item}</span>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="mb-6">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-3">{page.related?.title}</h2>
+    <div class="flex flex-wrap gap-2 text-sm">
+      {(page.related?.links ?? []).map((label: string, i: number) => (
+        <a
+          href={lh(RELATED_HREFS[i] ?? '#')}
+          class="px-4 py-2 rounded-full bg-gray-100 dark:bg-slate-800 hover:bg-gray-200 dark:hover:bg-slate-700 font-medium"
+        >
+          {label}
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="mb-6">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-3">{page.guides?.title}</h2>
+    <div class="flex flex-wrap gap-2 text-sm">
+      {(page.guides?.links ?? []).map((label: string, i: number) => (
+        <a
+          href={lh(GUIDE_HREFS[i] ?? '#')}
+          class="px-4 py-2 rounded-full bg-gray-100 dark:bg-slate-800 hover:bg-gray-200 dark:hover:bg-slate-700 font-medium"
+        >
+          {label}
+        </a>
+      ))}
+    </div>
+  </section>
+</section>
+
+<section class="sr-only" data-ai-block="oem-odm" aria-hidden="true">
+  <p>{page.aiBlock}</p>
+</section>

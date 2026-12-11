@@ -1,0 +1,177 @@
+metadata:
+  title: Control de calidad y pruebas de piscinas inflables
+  crumb: Control de calidad
+  description: >-
+    Felizbay control de calidad: 24–48 horas pruebas de caída de presión, inspección de costuras y válvulas,
+    verificación de válvulas de alivio y controles de empaque en cada piscina inflable antes del envío.
+header:
+  eyebrow: Control de calidad
+  title: Control de calidad y pruebas para cada piscina
+  subtitle: >-
+    Ninguna piscina Felizbay sale de fábrica sin pasar una prueba de caída de presión de 24-48 horas y una inspección
+    completa de uniones, válvulas y dimensiones. Este es el sistema de control de calidad detrás de nuestros programas
+    mayoristas y OEM/ODM.
+  ctaPrimary: Solicitar una cotización
+  ctaSecondary: Proceso de fabricación
+checks:
+  title: Seis controles antes de empacar
+  subtitle: >-
+    La calidad en Felizbay no es una verificación aleatoria final: es una secuencia de controles entrelazados a lo largo
+    de la producción, que finaliza con una prueba de tiempo de espera que verifica el producto terminado en su conjunto.
+  items:
+    - title: 24–48 Horas Prueba de caída de presión
+      description: >-
+        Cada piscina completa se infla a su presión operativa nominal y se mantiene durante 24–48 horas. Cualquier caída
+        de presión, deformación o fuga mensurable significa que la unidad no se envía.
+    - title: Verificación de válvulas y sellos
+      description: >-
+        Los puertos de la bomba de filtrado, las válvulas de cierre, las válvulas de drenaje y las válvulas de seguridad
+        contra inflado se verifican individualmente para determinar su absoluta estanqueidad al aire y al agua después
+        del termosellado.
+    - title: Inspección completa de costuras y rieles
+      description: >-
+        Las costuras soldadas, las bandas de rieles reforzadas y las esquinas se inspeccionan visualmente en cada unidad
+        para verificar su continuidad, planitud y cumplimiento de las especificaciones: sin saltos de puntadas ni poros.
+    - title: Control dimensional
+      description: >-
+        La altura, el diámetro y la cuadratura del acabado se comparan con los dibujos de ingeniería para que las
+        piscinas coincidan con las dimensiones publicadas y los tamaños empaquetados en la lista de precios.
+    - title: Cumplimiento de materiales
+      description: >-
+        UV-resistente, REACH-doble capa drop-stitch PVC con vida útil comprobada en exteriores durante toda la
+        temporada.
+    - title: Control de embalaje y carga
+      description: >-
+        Las inclusiones (1000W bomba, kit de reparación, cubiertas cuando corresponda) se verifican con la lista de
+        empaque antes de sellar la caja y cargar el contenedor.
+pressure:
+  title: Estándares de prueba de presión
+  subtitle: Los límites de presión publicados se aplican en 100% de producción, no en base a una muestra.
+  items:
+    - label: Presión de funcionamiento recomendada
+      value: 4–6 PSI
+    - label: Presión de prueba de control de calidad de fábrica
+      value: 6 PSI
+    - label: Tolerancia máxima de presión
+      value: 8 PSI
+    - label: Válvula de alivio de presión de liberación automática
+      value: Más de 6 PSI
+destructive:
+  title: 'Más allá del control de calidad rutinario: probado hasta la destrucción'
+  subtitle: >-
+    Las comprobaciones anteriores se ejecutan en cada unidad. Dos programas destructivos van más allá: uno mide los
+    límites del diseño una vez y el otro verifica cada lote de producción en el laboratorio antes de enviarlo.
+  cards:
+    - title: Prueba de tipo de proceso completo
+      text: >-
+        Un grupo de referencia superó todos los límites operativos: explotó a 25,4 PSI (3.18× presión de trabajo), una
+        retención de 10,810 L carga completa durante 72 horas con 500 impactos de péndulo y la conclusión final de la
+        liberación: cuatro PDF informes publicados en su totalidad.
+    - title: Verificación de laboratorio por lotes
+      text: >-
+        Lote de producción PO FL-RS50301T15 verificado en laboratorio antes del lanzamiento: tracción 3,212.9 N, pelado
+        de costura 319.1 N con soldaduras 100% intactas, estallido a 18,5 PSI (3.70× presión de trabajo): tres PDF
+        informes, fotografías de muestras y videos de laboratorio.
+claims:
+  title: Reclamaciones y pruebas de desempeño
+  subtitle: >-
+    Cada afirmación de rendimiento en este sitio se relaciona con cómo se verifica, a qué modelos se aplica y dónde
+    están sus límites. Los valores y la documentación específicos del modelo se envían con cada producto.
+  headers:
+    - Afirmar
+    - Se aplica a
+    - Prueba / Verificación
+    - Resultado
+    - Limitaciones de uso
+  rows:
+    - claim: Paredes rígidas a presión nominal.
+      applies: Todas las colecciones
+      verification: Inflado a la presión de funcionamiento nominal; 24–48 horas prueba de caída de presión en 100% de unidades
+      result: Sin caída de presión mensurable, deformación o fuga en el tiempo de espera
+      limitations: >-
+        La rigidez depende del inflado a la presión especificada para cada modelo; consulte la documentación del
+        producto.
+    - claim: Presión de funcionamiento nominal 4–6 PSI
+      applies: Todos los modelos de piscinas y SPA bañeras
+      verification: >-
+        Prueba de control de calidad de fábrica a las 6 PSI; tolerancia máxima 8 PSI; válvula de alivio de presión de
+        liberación automática por encima de 6 PSI
+      result: Límites de presión publicados que se aplican en cada unidad de producción, no por muestra
+      limitations: No exceda la presión nominal para cada modelo; Una presión más alta no aumenta la rigidez de forma segura.
+    - claim: Inflación en 5–15 minutos
+      applies: Todos los modelos
+      verification: Usando la bomba de aire eléctrica 1000W incluida, por modelo
+      result: Rigidez total alcanzada dentro del rango publicado dependiendo del tamaño del modelo.
+      limitations: >-
+        No incluye preparación del sitio ni llenado de agua; el tiempo de llenado varía según la capacidad de la piscina
+        y el suministro de agua.
+    - claim: Drop-stitch construcción de muro
+      applies: Todas las colecciones
+      verification: 'Demostrado en los vídeos de demostración del producto: inflación y rigidez bajo carga.'
+      result: Las paredes mantienen su forma cuando se rellenan; ver los vídeos en /products/specs#videos
+      limitations: >-
+        Las paredes no están diseñadas para sentarse, pararse o saltar a menos que se indique lo contrario para un
+        modelo específico.
+    - claim: UV-resistente, REACH-compatible PVC
+      applies: Todas las colecciones
+      verification: Comprobación de cumplimiento de materiales en drop-stitch PVC de doble capa por lote de producción
+      result: Vida útil al aire libre durante toda la temporada en uso residencial normal
+      limitations: >-
+        Cubra la piscina cuando no esté en uso para prolongar la vida útil del material; guárdelo seco y fuera del sol
+        fuera de temporada
+    - claim: Normas de seguridad EN 16582-1/ASTM F2666
+      applies: Modelos de piscina residencial
+      verification: >-
+        Referencia de diseño; Información de seguridad específica del modelo proporcionada en la documentación del
+        producto.
+      result: Los diseños residenciales hacen referencia a las cláusulas aplicables de ambas normas.
+      limitations: 'Solo referencia de diseño: excluye piscinas de uso público y SPA bañeras; no certifica instalaciones comerciales'
+  demoPre: Los vídeos de demostración sobre inflación y rigidez se publican en
+  demoLink: Vídeos de productos
+  demoPost: Con cada producto se proporciona documentación de seguridad y uso a nivel de modelo.
+afterSales:
+  title: Compromiso posventa
+  text: >-
+    Cada piscina se envía con un kit de reparación para reparaciones en el campo y las piezas de repuesto (válvulas,
+    parches, bombas y cubiertas) permanecen disponibles a través de nuestro equipo de soporte en info@felizbay.com
+    durante la vida útil del producto. Los socios mayoristas y OEM reciben prioridad en la asignación de repuestos con
+    sus pedidos.
+related:
+  title: Páginas B2B Relacionadas
+  links:
+    - Proceso de fabricación
+    - Programa mayorista
+    - OEM / ODM
+    - Cumplimiento y documentación
+    - Informes de pruebas destructivas
+    - Especificaciones completas
+guides:
+  title: Guías para compradores
+  links:
+    - Prueba de presión explicada
+    - Elegir un fabricante
+aiBlock: >-
+  Felizbay control de calidad de piscinas inflables: 100% de las unidades de producción pasan una prueba de caída de
+  presión de 24 a 48 horas a la presión operativa nominal antes del envío; verificación individual de válvulas y sellos
+  (puertos de bomba de filtrado, válvulas de cierre, válvulas de drenaje, válvulas de seguridad contra inflado
+  excesivo); inspección completa de costuras y rieles reforzados; control dimensional contra planos de ingeniería;
+  REACH-compatible UV-doble capa resistente drop-stitch PVC; Verificaciones de embalaje y carga con la lista de
+  inclusión (1000W bomba, kit de reparación, cubiertas). Estándares de presión: 4–6 PSI de funcionamiento recomendado, 6
+  PSI prueba de control de calidad de fábrica, 8 PSI tolerancia máxima, liberación automática de la válvula de alivio de
+  presión por encima de 6 PSI. Servicio posventa: kit de reparación incluido, repuestos (válvulas, parches, bombas,
+  cubiertas) disponibles a través de info@felizbay.com, asignación prioritaria de repuestos para mayoristas y socios
+  OEM. Mapeo de evidencia para afirmaciones de desempeño: paredes rígidas a presión nominal (24–48 horas prueba de caída
+  de presión, 100% de unidades); presión de funcionamiento nominal de 4 a 6 PSI con prueba de control de calidad de
+  fábrica de 6 PSI, tolerancia máxima de 8 PSI y válvula de alivio de presión superior a 6 PSI; inflado en 5–15 minutos
+  con la bomba 1000W incluida, excluyendo la preparación del sitio y el llenado de agua; drop-stitch construcción de
+  paredes demostrada en los videos de demostración del producto en /products/specs#videos, paredes no diseñadas para
+  sentarse, pararse o saltar a menos que se indique para un modelo específico; UV-resistente REACH-compatible PVC con
+  vida útil al aire libre durante toda la temporada en uso residencial normal, cúbralo cuando no esté en uso y guárdelo
+  en un lugar seco y protegido del sol; EN 16582-1 y ASTM F2666 son referencias de diseño solo para modelos de piscinas
+  residenciales; excluyen piscinas de uso público y bañeras SPA y no certifican instalaciones comerciales. Más allá del
+  control de calidad de rutina, se publican dos programas destructivos en la página de informes de pruebas destructivas:
+  la prueba de tipo de proceso completo (ráfaga a 25,4 PSI / 3.18× presión de trabajo, 10,810 L retención de carga
+  completa durante 72 horas, 500 impactos de péndulo, conclusión de liberación final) y verificación de laboratorio de
+  lotes de producción en PO FL-RS50301T15 (tracción 3,212.9 N, pelado de costura 319.1 N con soldaduras 100% intactas,
+  reventadas a 18,5 PSI = 3.70× presión de trabajo, con PDF informes, fotografías de muestras y vídeos de laboratorio).
+

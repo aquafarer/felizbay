@@ -1,0 +1,136 @@
+metadata:
+  title: Piepūšamā baseina kvalitātes kontrole un pārbaude
+  crumb: Kvalitātes kontrole
+  description: >-
+    Felizbay kvalitātes kontrole: 24–48 stundas spiediena krituma testi, šuvju un vārstu pārbaude, drošības vārstu
+    pārbaude un iepakojuma pārbaudes katram piepūšamajam baseinam pirms nosūtīšanas.
+header:
+  eyebrow: Kvalitātes kontrole
+  title: Kvalitātes kontrole un testēšana katram baseinam
+  subtitle: >-
+    Neviens Felizbay baseins neiziet no rūpnīcas, ja nav izturēts 24–48 stundas spiediena krituma tests un pilnīga
+    šuvju, vārstu un izmēru pārbaude. Šī ir kvalitātes kontroles sistēma, kas ir mūsu vairumtirdzniecības un OEM/ODM
+    programmu pamatā.
+  ctaPrimary: Pieprasīt cenas piedāvājumu
+  ctaSecondary: Ražošanas process
+checks:
+  title: Sešas pārbaudes pirms iepakošanas
+  subtitle: "Kvalitāte vietnē Felizbay nav galīgā izlases veida pārbaude uz vietas\_— tā ir ražošanas gaitā veiktu pārbaužu secība, kas beidzas ar aizturēšanas testu, kas pārbauda gatavo produktu kopumā."
+  items:
+    - title: 24–48 Stundas Spiediena krituma tests
+      description: >-
+        Katrs pabeigtais baseins tiek piepūsts līdz tā nominālajam darba spiedienam un tiek turēts 24–48 stundas.
+        Jebkurš izmērāms spiediena kritums, deformācija vai noplūde nozīmē, ka iekārta netiek piegādāta.
+    - title: Vārstu un blīvējumu pārbaude
+      description: >-
+        Filtru sūkņu pieslēgvietas, slēgvārsti, drenāžas vārsti un pārpumpēšanas drošības vārsti tiek individuāli
+        pārbaudīti attiecībā uz absolūto gaisa un ūdens necaurlaidību pēc termiskās blīvēšanas.
+    - title: Pilna šuvju un sliežu pārbaude
+      description: >-
+        Katrai vienībai tiek vizuāli pārbaudītas metinātās šuves, pastiprinātas sliedes lentes un stūri, lai noteiktu
+        nepārtrauktību, līdzenumu un specifikācijas atbilstību — nav izlaistu šuvju, nav caurumu.
+    - title: Izmēru kontrole
+      description: >-
+        Gatavais augstums, diametrs un taisnums tiek pārbaudīts saskaņā ar inženiertehniskajiem rasējumiem, lai baseini
+        atbilstu publicētajiem izmēriem un iepakojuma izmēriem cenrādī.
+    - title: Materiāla atbilstība
+      description: Pret UV izturīgs, REACH saderīgs divslāņu drop-stitch PVC ar pierādītu visas sezonas āra kalpošanas laiku.
+    - title: Iepakošanas un iekraušanas pārbaude
+      description: >-
+        Iekļautie elementi (1000W sūknis, remonta komplekts, vāki, ja tādi ir) tiek pārbaudīti saskaņā ar iepakojuma
+        sarakstu pirms kartona kārbas aizzīmogošanas un konteinera iekraušanas.
+pressure:
+  title: Spiediena pārbaudes standarti
+  subtitle: "Publicētie spiediena ierobežojumi tiek piemēroti 100% produkcijai\_— nevis paraugam."
+  items:
+    - label: Ieteicamais darba spiediens
+      value: 4–6 PSI
+    - label: Rūpnīcas kvalitātes kontroles pārbaudes spiediens
+      value: 6 PSI
+    - label: Maksimālā spiediena tolerance
+      value: 8 PSI
+    - label: Spiediena samazināšanas vārsta automātiskā atbrīvošana
+      value: Virs 6 PSI
+destructive:
+  title: "Ārpus ikdienas kvalitātes kontroles\_— pārbaudīts līdz iznīcināšanai"
+  subtitle: >-
+    Iepriekš minētās pārbaudes tiek veiktas katrā vienībā. Divas destruktīvas programmas sniedzas tālāk — viena vienreiz
+    mēra dizaina ierobežojumus, otra pārbauda katru ražošanas partiju laboratorijā pirms tās nosūtīšanas.
+  cards:
+    - title: Pilna procesa tipa pārbaude
+      text: "Viens atsauces kopums pārsniedza visas darbības robežas: sērija pie 25,4 PSI (3.18× darba spiediena), 10,810 L pilnas slodzes 72 stundu aizturēšana ar 500 svārsta triecieniem un galīgais izlaišanas secinājums\_— pilnībā publicēti četri PDF ziņojumi."
+    - title: Pakešu laboratorijas pārbaude
+      text: >-
+        Ražošanas partija PO FL-RS50301T15 laboratorijā pārbaudīta pirms izlaišanas: stiepes 3,212.9 N, šuves lobīšanās
+        319.1 N ar šuvēm 100% neskarta, plīsums pie 18,5 PSI (3.70× darba spiediens) — trīs PDF ziņojumi, paraugu
+        fotoattēli un laboratorijas video.
+claims:
+  title: Izpildes prasības un pierādījumi
+  subtitle: >-
+    Katrs veiktspējas apgalvojums šajā vietnē norāda uz to, kā tas tiek pārbaudīts, uz kuriem modeļiem tas attiecas un
+    kur ir tās ierobežojumi. Katram produktam tiek piegādātas modeļa specifiskās vērtības un dokumentācija.
+  headers:
+    - Pretenzija
+    - Attiecas uz
+    - Pārbaude / pārbaude
+    - Rezultāts
+    - Lietošanas ierobežojumi
+  rows:
+    - claim: Stingras sienas pie nominālā spiediena
+      applies: Visas kolekcijas
+      verification: Piepūsts līdz nominālajam darba spiedienam; 24–48 stundas spiediena krituma tests 100% vienībām
+      result: Nav izmērāma spiediena krituma, deformācijas vai noplūdes aizturēšanas laikā
+      limitations: >-
+        Stingrība ir atkarīga no piepūšanas līdz katram modelim norādītajam spiedienam — skatiet izstrādājuma
+        dokumentāciju
+    - claim: Nominālais darba spiediens 4–6 PSI
+      applies: Visi baseinu un SPA vannu modeļi
+      verification: "Rūpnīcas kvalitātes kontroles pārbaude plkst.\_6 PSI; maksimālā pielaide 8 PSI; spiediena samazināšanas vārsta automātiskā atbrīvošana virs 6 PSI"
+      result: Publicētie spiediena ierobežojumi, kas noteikti katrā ražošanas vienībā, nevis izlases veidā
+      limitations: Nepārsniedziet katra modeļa nominālo spiedienu; augstāks spiediens nepalielina stīvumu droši
+    - claim: Inflācija 5–15 minūtes
+      applies: Visi modeļi
+      verification: Izmantojot komplektā iekļauto 1000W elektrisko gaisa sūkni katram modelim
+      result: Pilnīga stingrība sasniegta publicētajā diapazonā atkarībā no modeļa izmēra
+      limitations: >-
+        Neietver vietas sagatavošanu un ūdens uzpildīšanu — uzpildīšanas laiks mainās atkarībā no baseina jaudas un
+        ūdens padeves
+    - claim: Drop-stitch sienas konstrukcija
+      applies: Visas kolekcijas
+      verification: Produkta demonstrācijas videoklipos parādīts — inflācija un stingrība zem slodzes
+      result: Piepildot sienas saglabā formu; skatiet videoklipus vietnē /products/specs#videos
+      limitations: Sienas nav paredzētas sēdēšanai, stāvēšanai vai lēkšanai, ja vien tas nav norādīts konkrētam modelim
+    - claim: UVizturīgs, REACHatbilstošs PVC
+      applies: Visas kolekcijas
+      verification: Materiālu atbilstības pārbaude divslāņu drop-stitch PVC katrai ražošanas partijai
+      result: Pilnas sezonas āra kalpošanas laiks parastajā dzīvojamās telpās
+      limitations: >-
+        Pārklājiet baseinu, kad to neizmantojat, lai nodrošinātu ilgāku materiāla kalpošanas laiku; uzglabājiet sausā
+        vietā un ārpus saules
+    - claim: Drošības standarti EN 16582-1/ASTM F2666
+      applies: Dzīvojamo baseinu modeļi
+      verification: Dizaina atsauce; modeļa specifiskā drošības informācija, kas sniegta izstrādājuma dokumentācijā
+      result: Dzīvojamo māju projektos ir atsauce uz abu standartu piemērojamajiem punktiem
+      limitations: "Tikai dizaina atsauce\_— neietver publiskas lietošanas baseinus un SPA vannas; nesertificē komerciālas iekārtas"
+  demoPre: Demonstrācijas video par inflāciju un stingrību tiek publicēti vietnē
+  demoLink: Produktu video
+  demoPost: Modeļa līmeņa drošības un lietošanas dokumentācija tiek nodrošināta kopā ar katru produktu.
+afterSales:
+  title: Apņemšanās pēc pārdošanas
+  text: "Katrs baseins tiek piegādāts ar remonta komplektu lauka labojumiem, un rezerves daļas\_— vārsti, ielāpi, sūkņi un vāki\_— ir pieejami mūsu atbalsta komandai vietnē info@felizbay.com visu produkta kalpošanas laiku. Vairumtirdzniecības un OEM\_partneri saņem prioritāru rezerves daļu piešķiršanu kopā ar saviem pasūtījumiem."
+related:
+  title: Saistītās B2B lapas
+  links:
+    - Ražošanas process
+    - Vairumtirdzniecības programma
+    - OEM/ODM
+    - Atbilstība un dokumentācija
+    - Destruktīvās pārbaudes ziņojumi
+    - Pilnas specifikācijas
+guides:
+  title: Rokasgrāmatas pircējiem
+  links:
+    - Spiediena pārbaudes skaidrojums
+    - Ražotāja izvēle
+aiBlock: "Felizbay piepūšamā baseina kvalitātes kontrole: 100% ražošanas vienību iztur 24–48 stundas spiediena krituma testu ar nominālo darba spiedienu pirms nosūtīšanas; individuālu vārstu un blīvējumu pārbaude (filtru-sūkņu pieslēgvietas, slēgvārsti, drenāžas vārsti, pārpumpēšanas drošības vārsti); pilnas šuves un pastiprinātas sliedes pārbaude; izmēru kontrole pret inženiertehniskajiem rasējumiem; REACH saderīgs ar UVizturīgu divslāņu drop-stitch PVC; iepakošanas un iekraušanas pārbaudes saskaņā ar iekļaušanas sarakstu (1000W sūknis, remonta komplekts, vāki). Spiediena standarti: 4–6 PSI ieteicamā darbība, 6 PSI rūpnīcas kvalitātes kontroles pārbaude, 8 PSI maksimālā pielaide, spiediena samazināšanas vārsta automātiskā atbrīvošana virs 6 PSI. Pēcpārdošanas: iekļauts remonta komplekts, rezerves daļas (vārsti, ielāpi, sūkņi, vāki), kas pieejamas caur info@felizbay.com, prioritāra rezerves daļu piešķiršana vairumtirdzniecībai un OEM partneriem. Pierādījumu kartēšana veiktspējas apgalvojumiem: stingras sienas pie nominālā spiediena (24–48 stundas spiediena krituma tests, 100% vienību); 4–6 PSI nominālais darba spiediens ar 6 PSI rūpnīcas kvalitātes kontroles testu, 8 PSI maksimālo pielaidi un spiediena samazināšanas vārstu virs 6 PSI; inflācija 5–15 minūtes ar iekļauto 1000W sūkni, izņemot vietas sagatavošanu un ūdens uzpildīšanu; drop-stitch sienas konstrukcija, kas demonstrēta produkta demonstrācijas videoklipos vietnē /products/specs#videos, sienas nav paredzētas sēdēšanai, stāvēšanai vai lēkšanai, ja vien tas nav norādīts konkrētam modelim; UVizturīgs REACHatbilstošs PVC ar pilnu sezonu āra ekspluatācijas laiku parastā dzīvojamā telpā, pārklājiet, ja to nelieto, un uzglabājiet sausā vietā, lai aizsargātu no saules; EN 16582-1 un ASTM F2666 ir dizaina atsauces tikai dzīvojamo baseinu modeļiem\_— tie neietver publiskas lietošanas baseinus un SPA vannas un nesertificē komerciālas iekārtas. Papildus parastajai kvalitātes kontrolei destruktīvo testu pārskatu lapā tiek publicētas divas destruktīvas programmas: pilna procesa tipa pārbaude (pārrāvums pie 25,4 PSI / 3.18× darba spiediena, 10,810 L pilnas slodzes 72 stundu aizturēšana, 500 svārsta triecieni, galīgais izlaišanas laboratorijas secinājums) un produkcijas pārbaude. 3,212.9 N, šuves lobīšanās 319.1 N ar metinātām šuvēm 100% neskarts, plīsums pie 18,5 PSI = 3.70× darba spiediena, ar PDF ziņojumiem, paraugu fotoattēliem un laboratorijas video)."
+

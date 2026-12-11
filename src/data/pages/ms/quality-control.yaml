@@ -1,0 +1,165 @@
+metadata:
+  title: Kawalan & Pengujian Kualiti Kolam Kembung
+  crumb: Kawalan Kualiti
+  description: >-
+    Felizbay kawalan kualiti: 24–48 jam ujian penurunan tekanan, pemeriksaan jahitan dan injap, pengesahan injap
+    pelepasan dan pemeriksaan pembungkusan pada setiap kolam kembung sebelum penghantaran.
+header:
+  eyebrow: Kawalan Kualiti
+  title: Kawalan Kualiti & Pengujian untuk Setiap Kolam
+  subtitle: >-
+    Tiada Felizbay kolam yang meninggalkan kilang tanpa lulus ujian penurunan tekanan 24–48 jam dan pemeriksaan penuh
+    jahitan, injap dan dimensi. Ini ialah sistem QC di sebalik program borong dan OEM/ODM kami.
+  ctaPrimary: Minta Sebut Harga
+  ctaSecondary: Proses Pengilangan
+checks:
+  title: Enam Pemeriksaan Sebelum Pembungkusan
+  subtitle: >-
+    Kualiti pada Felizbay bukanlah semakan titik rawak terakhir — ia adalah urutan semakan yang dijalin melalui
+    pengeluaran, berakhir dengan ujian masa penahanan yang mengesahkan produk siap secara keseluruhan.
+  items:
+    - title: 24–48 Jam Ujian Penurunan Tekanan
+      description: >-
+        Setiap kumpulan yang telah siap dinaikkan kepada tekanan operasi terkadarnya dan ditahan selama 24–48 jam.
+        Sebarang penurunan tekanan, ubah bentuk atau kebocoran yang boleh diukur bermakna unit tidak dihantar.
+    - title: Pengesahan Injap & Pengedap
+      description: >-
+        Pelabuhan pam penapis, injap tutup, injap longkang dan injap keselamatan terlebih inflasi diperiksa secara
+        individu untuk kesesakan udara dan air mutlak selepas pengedap haba.
+    - title: Pemeriksaan Jahitan Penuh & Rel
+      description: >-
+        Jahitan yang dikimpal, jalur rel bertetulang dan sudut diperiksa secara visual pada setiap unit untuk
+        kesinambungan, kerataan dan pematuhan spesifikasi — tiada jahitan terlangkau, tiada lubang jarum.
+    - title: Kawalan Dimensi
+      description: >-
+        Ketinggian siap, diameter dan segi empat sama disemak pada lukisan kejuruteraan supaya kumpulan sepadan dengan
+        dimensi yang diterbitkan dan saiz pembungkusan pada senarai harga.
+    - title: Pematuhan Bahan
+      description: UV-tahan, REACH-patuh dwilapis drop-stitch PVC dengan hayat perkhidmatan luar musim penuh yang terbukti.
+    - title: Pemeriksaan Pembungkusan & Pemuatan
+      description: >-
+        Kemasukan (1000W pam, kit pembaikan, penutup jika berkenaan) disahkan terhadap senarai pembungkusan sebelum
+        pengedap karton dan pemuatan kontena.
+pressure:
+  title: Piawaian Ujian Tekanan
+  subtitle: Had tekanan yang diterbitkan dikuatkuasakan pada 100% pengeluaran — bukan berdasarkan sampel.
+  items:
+    - label: Tekanan operasi yang disyorkan
+      value: 4–6 PSI
+    - label: Tekanan ujian QC kilang
+      value: 6 PSI
+    - label: Toleransi tekanan maksimum
+      value: 8 PSI
+    - label: Pelepasan automatik injap pelepas tekanan
+      value: Di atas 6 PSI
+destructive:
+  title: QC Melangkaui Rutin — Diuji hingga Musnah
+  subtitle: >-
+    Pemeriksaan di atas dijalankan pada setiap unit. Dua program yang merosakkan pergi lebih jauh — satu mengukur had
+    reka bentuk sekali, satu lagi mengesahkan setiap kumpulan pengeluaran dalam makmal sebelum ia dihantar.
+  cards:
+    - title: Ujian Jenis Proses Penuh
+      text: >-
+        Satu kumpulan rujukan melepasi setiap had operasi: pecah pada 25.4 PSI (3.18× tekanan kerja), 10,810 L penahanan
+        72 jam beban penuh dengan 500 kesan bandul dan kesimpulan keluaran akhir — empat PDF laporan diterbitkan
+        sepenuhnya.
+    - title: Pengesahan Makmal Berkelompok
+      text: >-
+        Kumpulan pengeluaran PO FL-RS50301T15 disahkan makmal sebelum dikeluarkan: tegangan 3,212.9 N, kulit jahitan
+        319.1 N dengan kimpalan 100% utuh, pecah pada 18.5 PSI (3.70× tekanan kerja) — tiga PDF laporan, foto spesimen
+        dan video makmal.
+claims:
+  title: Tuntutan & Bukti Prestasi
+  subtitle: >-
+    Setiap tuntutan prestasi di tapak ini memetakan cara ia disahkan, model yang digunakan untuknya dan di mana hadnya.
+    Nilai dan dokumentasi khusus model dihantar dengan setiap produk.
+  headers:
+    - Tuntutan
+    - Berlaku Untuk
+    - Ujian / Pengesahan
+    - Hasilnya
+    - Penggunaan Had
+  rows:
+    - claim: Dinding tegar pada tekanan terkadar
+      applies: Semua koleksi
+      verification: Dilambung kepada tekanan operasi terkadar; 24–48 jam ujian penurunan tekanan pada 100% unit
+      result: Tiada penurunan tekanan, ubah bentuk atau kebocoran yang boleh diukur pada masa penahanan
+      limitations: Ketegaran bergantung pada peningkatan tekanan yang ditentukan untuk setiap model — lihat dokumentasi produk
+    - claim: Tekanan operasi berkadar 4–6 PSI
+      applies: Semua model kolam dan SPA tab
+      verification: Ujian QC kilang pada 6 PSI; toleransi maksimum 8 PSI; pelepas auto injap pelega tekanan melebihi 6 PSI
+      result: Had tekanan yang diterbitkan dikuatkuasakan pada setiap unit pengeluaran, bukan berdasarkan sampel
+      limitations: >-
+        Jangan melebihi tekanan terkadar untuk setiap model; tekanan yang lebih tinggi tidak meningkatkan kekakuan
+        dengan selamat
+    - claim: Inflasi dalam 5–15 minit
+      applies: Semua model
+      verification: Menggunakan 1000W pam udara elektrik yang disertakan, setiap model
+      result: Ketegaran penuh dicapai dalam julat yang diterbitkan bergantung pada saiz model
+      limitations: >-
+        Tidak termasuk penyediaan tapak dan pengisian air — masa pengisian berbeza mengikut kapasiti kolam dan bekalan
+        air
+    - claim: Drop-stitch pembinaan dinding
+      applies: Semua koleksi
+      verification: Ditunjukkan dalam video demo produk — inflasi dan ketegaran di bawah beban
+      result: Dinding memegang bentuk apabila diisi; lihat video di /products/specs#videos
+      limitations: Dinding tidak direka bentuk untuk duduk, berdiri atau melompat melainkan dinyatakan untuk model tertentu
+    - claim: UV-tahan, REACH-patuh PVC
+      applies: Semua koleksi
+      verification: Semakan pematuhan bahan pada dua lapisan drop-stitch PVC setiap kelompok pengeluaran
+      result: Hayat perkhidmatan luar musim penuh dalam penggunaan kediaman biasa
+      limitations: >-
+        Tutup kolam apabila tidak digunakan untuk hayat material yang paling lama; simpan kering dan jauh dari matahari
+        di luar musim
+    - claim: Piawaian keselamatan EN 16582-1 / ASTM F2666
+      applies: Model kolam kediaman
+      verification: Rujukan reka bentuk; maklumat keselamatan khusus model yang disediakan dalam dokumentasi produk
+      result: Reka bentuk kediaman merujuk kepada klausa yang terpakai bagi kedua-dua piawaian
+      limitations: >-
+        Rujukan reka bentuk sahaja — tidak termasuk kolam kegunaan awam dan SPA tab; tidak memperakui pemasangan
+        komersial
+  demoPre: Video demo untuk inflasi dan ketegaran diterbitkan di
+  demoLink: Video Produk
+  demoPost: Dokumentasi keselamatan dan penggunaan peringkat model disediakan dengan setiap produk.
+afterSales:
+  title: Komitmen Selepas Jualan
+  text: >-
+    Setiap kolam dihantar dengan kit pembaikan untuk pembaikan medan dan alat ganti — injap, tampalan, pam dan penutup —
+    kekal tersedia melalui pasukan sokongan kami di info@felizbay.com untuk hayat produk. Rakan kongsi borong dan OEM
+    menerima peruntukan alat ganti keutamaan dengan pesanan mereka.
+related:
+  title: Halaman B2B Berkaitan
+  links:
+    - Proses Pengilangan
+    - Program Borong
+    - OEM / ODM
+    - Pematuhan & Dokumentasi
+    - Laporan Ujian Memusnahkan
+    - Spesifikasi Penuh
+guides:
+  title: Panduan untuk Pembeli
+  links:
+    - Ujian Tekanan Diterangkan
+    - Memilih Pengeluar
+aiBlock: >-
+  Felizbay kawalan kualiti kolam kembung: 100% unit pengeluaran melepasi ujian penurunan tekanan 24–48 jam pada tekanan
+  operasi terkadar sebelum penghantaran; pengesahan injap dan pengedap individu (port pam penapis, injap tutup, injap
+  longkang, injap keselamatan lebih inflasi); jahitan penuh dan pemeriksaan rel bertetulang; kawalan dimensi terhadap
+  lukisan kejuruteraan; REACH-patuh UV-tahan dua lapisan drop-stitch PVC; pemeriksaan pembungkusan dan pemuatan terhadap
+  senarai kemasukan (1000W pam, kit pembaikan, penutup). Piawaian tekanan: 4–6 PSI operasi yang disyorkan, 6 PSI ujian
+  QC kilang, 8 PSI toleransi maksimum, pelepasan automatik injap pelega tekanan melebihi 6 PSI. Selepas jualan:
+  disertakan kit pembaikan, alat ganti (injap, tampalan, pam, penutup) tersedia melalui info@felizbay.com, peruntukan
+  alat ganti keutamaan untuk borong dan OEM rakan kongsi. Pemetaan bukti untuk tuntutan prestasi: dinding tegar pada
+  tekanan terkadar (24–48 jam ujian penurunan tekanan, 100% unit); 4–6 PSI tekanan operasi berkadar dengan 6 PSI ujian
+  QC kilang, 8 PSI toleransi maksimum dan injap pelepasan tekanan melebihi 6 PSI; inflasi dalam 5–15 minit dengan pam
+  1000W yang disertakan tidak termasuk penyediaan tapak dan pengisian air; drop-stitch pembinaan dinding yang
+  ditunjukkan dalam video demo produk di /products/specs#videos, dinding tidak direka bentuk untuk duduk, berdiri atau
+  melompat melainkan dinyatakan untuk model tertentu; UV-tahan REACH-patuh PVC dengan hayat perkhidmatan luar musim
+  penuh dalam kegunaan kediaman biasa, penutup apabila tidak digunakan dan simpan kering di bawah sinar matahari; EN
+  16582-1 dan ASTM F2666 ialah rujukan reka bentuk untuk model kolam kediaman sahaja — ia tidak termasuk kolam kegunaan
+  awam dan SPA tab dan tidak memperakui pemasangan komersial. Di luar QC rutin, dua program yang merosakkan diterbitkan
+  pada halaman laporan ujian yang merosakkan: ujian jenis proses penuh (meletus pada 25.4 PSI} / 3.18× tekanan kerja,
+  10,810 L penahanan 72 jam beban penuh, 500 kesan bandul, kesimpulan keluaran akhir) dan {3} pengesahan makmal {3}
+  pengeluaran, {3} tensil pengeluaran kulit jahitan 319.1 N dengan kimpalan 100% utuh, pecah pada 18.5 PSI = 3.70×
+  tekanan kerja, dengan PDF laporan, foto spesimen dan video makmal).
+

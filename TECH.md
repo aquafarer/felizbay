@@ -2837,6 +2837,23 @@ GROUP CO.,LTD` 等任意空白断点，通用正则 `/QINGDAO[ \t\r\n]+VATRAD[ \
 
 **已知限制（§19.49 候选）**：①de "guideCta: Führung"（Guides & Care 误译家族，§19.47 ③延续）；②ar "طائرات"（jets 直译为"飞机"）、"تسجيل الخروج"（sign-off 误译）等 MT 语义错误——机翻语义抽样轮处理；③for-businesses ×7、guides、support、returns-and-warranty、products/specs|compare、best-drop-stitch、user-manual 仍 root-only（下一增量 for-businesses）。
 
+### 19.49 for-businesses ×7 页族全量本地化（37 语言） (2026-12-11)
+
+**背景**：§19.48 已知限制 ③ 的最大遗留——7 个 B2B 英文专属页（/for-businesses/ /commercial-pools/ /oem-odm/ /wholesale/ /private-label/ /manufacturing/ /quality-control/，原硬编码 161–352 行/页），prod-smoke 对 7 页各有一项 title marker 断言（L223-226、L259-264），重构不得破坏。
+
+**实现**：
+
+- **7 个 EN 源 SSOT** `src/data/pages/{for-businesses,commercial-pools,oem-odm,wholesale,private-label,manufacturing,quality-control}.yaml`（新，合计 347 串）：metadata（title/crumb/description）、header、页面主体（tracks/useCases/capabilities/seriesRows names/benefits/checks/claims 表）、related/guides 链接标签、**aiBlock（sr-only AI 段，data-ai-block）**——本地化 AI 语料，翻译失败回退 EN 仍可渲染。POOL_PRODUCTION_STEPS/POOL_PRESSURE_SPECS 的 EN 文案副本进 manufacturing/quality-control YAML（pool-catalog.ts 程序源未动）。crumb 键存面包屑短名，保持 EN 面包屑与原页一致。
+- **7 个共享组件** `src/components/biz/*.astro`（新）：props `{page, lang}`，程序字段（icons/hrefs/sizes/wall/price/SKU/标准号/集装箱规格）留组件结构数组，href 全走 localizeHref；wholesale howto step1 拆 pre/link/post（内嵌 /products/specs/ 链接）；seriesRows 只译 name。
+- **14 个薄壳**：7 个根页覆写为薄壳（for-businesses 1 crumb，其余 2 crumbs）+ 7 个 `pages/[lang]/{name}.astro`（getStaticPaths 37 语言含 en，getUiForLang + t('nav.home')）。
+- **路由接线**：`root-only.ts` LOCALIZED_ROUTE_STEMS（16 项）+ `routing.ts` LOCALIZED_ROUTES（18 项）各加 7 stem → hreflang/Layout/Header nav 自动生效；generate-data-json/_gen-pages/search-index glob 自动收录（101 pages 模块）。
+- **翻译管线** `scripts/translate-biz-yaml.mjs`（新）：**7 页合并收集翻译串**（同串跨页去重共享字典，比 7 次独立跑省 API）+ 复用三通道（translate_a/t 批量 → single → MyMemory）+ isFossil + keptFossil + applyUnitFix + biz-yaml-cache.json；§19.49 追加保护：标准号 EN 16582-1/ASTM F2666/REACH/RoHS、贸易术语 CFR/CIF/DDP/NDA/RFQ/CNC/FRP/EVA/QR、集装箱 20GP/40HQ、站内路径、PO 批号 FL-RS50301T15、力学单位 N/kN、倍数 1.25x。**结果**：347 串 ×36 语言，525 次 API 调用仅 5 段质量门失败留 EN（el×1、tl×3、fa×1——均为 quality-control 等页 aiBlock 长段，非拉丁语系 MT 整段回显；sr-only AI 块 EN 回退不影响可见内容）。
+- **YAML 引号修复**：oem-odm.yaml L68 `title: Checklist: What We Need for a Precise Custom Quote` 含 `: ` 未加引号（js-yaml "bad indentation"）——单引号包裹；全 7 页扫描仅此 1 处。
+
+**验证**：`npm run check` 0 errors（astro check + ESLint + Prettier + check-translations 全过）；build EXIT=0——**astro 1633 页（基线 1374+259 精确吻合；§19.48 记录的"1375"实为 validate-dist 口径含 404.html）**、validate-dist PASS（1572 sitemap URLs，+252=36×7）、audit-links PASS（0 断链/断 hreflang）、fold-canonical folded=17 基线持平、`_redirects` 22 locale × 88 规则不变；259 个语言页落盘（7 族 × 37 locale 全数）；mojibake 零（259 YAML 源 + 266 dist 页 U+FFFD 扫描）；dist 抽查——/ru/wholesale/ 标题"Надувные бассейны оптом — заводские цены"+self-canonical、/ar/oem-odm/ 标题 RTL、/he/quality-control/ 希伯来语标题、/de/wholesale/ 价格 $137.96+20GP 保留、/de/quality-control/ PO 批号 FL-RS50301T15 保留、/tr/manufacturing/ EN 16582-1 保留；**7 个根页 prod-smoke markers 全保留**（wholesale/for-businesses/oem-odm/quality-control/private-label/commercial-pools/manufacturing 逐页命中，root 页 noindex=False + self-canonical）。
+
+**已知限制（§19.50 候选）**：①aiBlock 5 段 EN 回退（el/tl/fa，quality-control 长段为主）——机翻语义抽样轮或手工定点修复（§19.48 tl 同模式）；②pool-idea-detail-l10n 37 语言 MD 内 /oem-odm/ 等链接维持 EN 根（正文内链本地化未做）；③§19.48 遗留 de "Führung"、ar MT 语义错仍在；④剩余 root-only：guides、support、returns-and-warranty、products/specs|compare、best-drop-stitch、user-manual。
+
 ---
 
 ## 20. 业务交接：询盘回访模板与待解锁清单 (2026-11-14)

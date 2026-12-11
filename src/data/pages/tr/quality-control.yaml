@@ -1,0 +1,162 @@
+metadata:
+  title: Şişme Havuz Kalite Kontrol ve Testleri
+  crumb: Kalite Kontrol
+  description: >-
+    Felizbay kalite kontrol: 24–48 saat basınç düşüşü testleri, dikiş ve valf incelemesi, tahliye valfi doğrulaması ve
+    göndermeden önce her şişme havuzda paketleme kontrolleri.
+header:
+  eyebrow: Kalite Kontrol
+  title: Her Havuz İçin Kalite Kontrol ve Testler
+  subtitle: >-
+    Hiçbir Felizbay havuzu, 24–48 saat basınç düşüşü testini geçmeden ve dikişler, valfler ve boyutlar tam olarak
+    incelenmeden fabrikadan ayrılmaz. Bu, toptan satış ve OEM/ODM programlarımızın arkasındaki QC sistemidir.
+  ctaPrimary: Fiyat Teklifi İste
+  ctaSecondary: Üretim Süreci
+checks:
+  title: Paketlemeden Önce Altı Kontrol
+  subtitle: >-
+    Felizbay'da kalite, rastgele bir son kontrol değildir; üretim boyunca gerçekleştirilen ve bitmiş ürünü bir bütün
+    olarak doğrulayan bir bekletme süresi testiyle biten bir dizi kontroldür.
+  items:
+    - title: 24–48 Saat Basınç Düşüşü Testi
+      description: >-
+        Tamamlanan her havuz, nominal çalışma basıncına kadar şişirilir ve 24–48 saat süreyle tutulur. Ölçülebilir
+        herhangi bir basınç düşüşü, deformasyon veya sızıntı, ünitenin gönderilmeyeceği anlamına gelir.
+    - title: Valf ve Conta Doğrulaması
+      description: >-
+        Filtre pompası portları, kapatma vanaları, tahliye vanaları ve aşırı şişirme emniyet vanaları, ısıl yapıştırma
+        sonrasında mutlak hava ve su sızdırmazlığı açısından ayrı ayrı kontrol edilir.
+    - title: Tam Dikiş ve Ray Denetimi
+      description: >-
+        Kaynaklı dikişler, güçlendirilmiş ray bantları ve köşeler her ünitede süreklilik, düzlük ve spesifikasyonlara
+        bağlılık açısından görsel olarak incelenir; atlanan dikişler veya iğne delikleri yoktur.
+    - title: Boyutsal Kontrol
+      description: >-
+        Biten yükseklik, çap ve karelik mühendislik çizimleriyle kontrol edilerek havuzların fiyat listesinde yayınlanan
+        boyutlara ve paketlenmiş boyutlara uyması sağlanır.
+    - title: Malzeme Uyumluluğu
+      description: UV-dayanıklı, REACH-uyumlu çift katmanlı drop-stitch PVC kanıtlanmış tam sezon dış mekan hizmet ömrüne sahiptir.
+    - title: Paketleme ve Yükleme Kontrolü
+      description: >-
+        İlaveler (1000W pompa, tamir takımı, varsa kapaklar), karton mühürleme ve konteyner yüklemeden önce paketleme
+        listesine göre doğrulanır.
+pressure:
+  title: Basınç Testi Standartları
+  subtitle: Yayınlanan basınç sınırları, numune bazında değil, üretimin 100% tanesinde uygulanır.
+  items:
+    - label: Önerilen çalışma basıncı
+      value: 4–6 PSI
+    - label: Fabrika kalite kontrol test basıncı
+      value: 6 PSI
+    - label: Maksimum basınç toleransı
+      value: 8 PSI
+    - label: Basınç tahliye valfi otomatik serbest bırakma
+      value: 6'nın üstünde PSI
+destructive:
+  title: Rutin Kalite Kontrolün Ötesinde - Yıkılana Kadar Test Edildi
+  subtitle: >-
+    Yukarıdaki kontroller her ünitede gerçekleştirilir. İki yıkıcı program daha da ileri gidiyor; biri tasarımın
+    sınırlarını bir kez ölçüyor, diğeri ise her üretim partisini gönderilmeden önce laboratuvarda doğruluyor.
+  cards:
+    - title: Tam Süreç Tip Testi
+      text: >-
+        Bir referans havuzu tüm işletim limitlerini aştı: 25,4 PSI (3.18× çalışma basıncı) değerinde patlama, 500 sarkaç
+        darbesiyle 10,810 L tam yükte 72 saatlik bekleme ve son sürüm sonucu — tam olarak yayınlanan dört PDF rapor.
+    - title: Toplu Laboratuvar Doğrulaması
+      text: >-
+        Üretim partisi PO FL-RS50301T15 piyasaya sürülmeden önce laboratuarda doğrulandı: çekme 3,212.9 N, dikiş
+        soyulması 319.1 N, kaynaklar 100% sağlam, 18,5'te patlama PSI (3.70× çalışma basıncı) — üç PDF rapor, örnek
+        fotoğraf ve laboratuvar videosu.
+claims:
+  title: Performans İddiaları ve Kanıtları
+  subtitle: >-
+    Bu sitedeki her performans iddiası, nasıl doğrulandığı, hangi modeller için geçerli olduğu ve sınırlarının nerede
+    olduğuyla eşleşir. Modele özgü değerler ve belgeler her ürünle birlikte gönderilir.
+  headers:
+    - İddia
+    - 'Şunlara Uygulanır:'
+    - Test / Doğrulama
+    - Sonuç
+    - Kullanım Sınırlamaları
+  rows:
+    - claim: Nominal basınçta sert duvarlar
+      applies: Tüm koleksiyonlar
+      verification: Nominal çalışma basıncına kadar şişirilmiş; 100% birim üzerinde 24–48 saat basınç düşüşü testi
+      result: Tutma süresinde ölçülebilir basınç düşüşü, deformasyon veya sızıntı yok
+      limitations: Sertlik, her model için belirtilen basınca kadar şişirilmeye bağlıdır; ürün belgelerine bakın
+    - claim: Nominal çalışma basıncı 4–6 PSI
+      applies: Tüm havuz ve SPA küvet modelleri
+      verification: >-
+        Saat 6 PSI'da fabrika kalite kontrol testi; maksimum tolerans 8 PSI; 6 PSI üzerinde basınç tahliye valfi
+        otomatik tahliyesi
+      result: Örnek bazında değil, her üretim biriminde uygulanan yayınlanmış basınç sınırları
+      limitations: Her model için nominal basıncı aşmayın; daha yüksek basınç sertliği güvenli bir şekilde artırmaz
+    - claim: Enflasyon 5–15 dakika
+      applies: Tüm modeller
+      verification: Model başına dahil edilen 1000W elektrikli hava pompasını kullanma
+      result: Model boyutuna bağlı olarak yayınlanan aralık dahilinde tam sertliğe ulaşıldı
+      limitations: Saha hazırlığı ve su dolumu hariçtir — doldurma süresi havuz kapasitesine ve su kaynağına göre değişir
+    - claim: Drop-stitch duvar inşaatı
+      applies: Tüm koleksiyonlar
+      verification: Ürün demo videolarında gösterilmiştir - yük altında şişme ve sertlik
+      result: Duvarlar doldurulduğunda şeklini korur; /products/specs#videos adresindeki videolara bakın
+      limitations: Belirli bir model için belirtilmediği sürece duvarlar oturmak, ayakta durmak veya zıplamak için tasarlanmamıştır
+    - claim: UV-dirençli, REACH-uyumlu PVC
+      applies: Tüm koleksiyonlar
+      verification: Üretim partisi başına çift katmanlı drop-stitch PVC malzeme uygunluğu kontrolü
+      result: Normal konut kullanımında tam sezon dış mekan hizmet ömrü
+      limitations: >-
+        En uzun malzeme ömrü için havuzun kullanılmadığı zamanlarda üzerini örtün; sezon dışı dönemde kuru ve güneşten
+        uzak bir yerde saklayın
+    - claim: Güvenlik standartları EN 16582-1 / ASTM F2666
+      applies: Konut havuzu modelleri
+      verification: Tasarım referansı; Ürün belgelerinde sağlanan modele özel güvenlik bilgileri
+      result: Konut tasarımları her iki standardın geçerli maddelerine atıfta bulunmaktadır
+      limitations: >-
+        Yalnızca tasarım referansı — genel kullanıma açık havuzları ve SPA küvetleri hariç tutar; ticari kurulumları
+        onaylamaz
+  demoPre: 'Enflasyon ve sertlik için demo videolar şu adreste yayınlanmaktadır:'
+  demoLink: Ürün Videoları
+  demoPost: Model düzeyinde güvenlik ve kullanım belgeleri her ürünle birlikte sağlanır.
+afterSales:
+  title: Satış Sonrası Taahhüt
+  text: >-
+    Her havuz, saha onarımları için bir tamir kitiyle birlikte gönderilir ve yedek parçalar (valfler, yamalar, pompalar
+    ve kapaklar) ürünün ömrü boyunca info@felizbay.com adresindeki destek ekibimiz aracılığıyla mevcut olmaya devam
+    eder. Toptan satış ve OEM iş ortakları, siparişleriyle birlikte öncelikli yedek parça tahsisi alırlar.
+related:
+  title: İlgili B2B Sayfaları
+  links:
+    - Üretim Süreci
+    - Toptan Satış Programı
+    - OEM / ODM
+    - Uyumluluk ve Dokümantasyon
+    - Tahribatlı Muayene Raporları
+    - Tüm Özellikler
+guides:
+  title: Alıcılar için Kılavuzlar
+  links:
+    - Basınç Testinin Açıklaması
+    - Üretici Seçimi
+aiBlock: >-
+  Felizbay şişirilebilir havuz kalite kontrolü: Üretim birimlerinin 100% tanesi sevkıyattan önce nominal çalışma
+  basıncında 24–48 saat basınç düşüşü testini geçmiştir; bireysel vana ve conta doğrulaması (filtre pompası portları,
+  kapatma vanaları, tahliye vanaları, aşırı şişirme emniyet vanaları); tam dikiş ve güçlendirilmiş ray denetimi;
+  mühendislik çizimlerine göre boyutsal kontrol; REACH-uyumlu UV-dirençli çift katmanlı drop-stitch PVC; dahil edilenler
+  listesine (1000W pompa, tamir seti, kapaklar) göre paketleme ve yükleme kontrolleri. Basınç standartları: 4–6 PSI
+  önerilen çalıştırma, 6 PSI fabrika QC testi, 8 PSI maksimum tolerans, 6 PSI üzerinde basınç tahliye vanasının otomatik
+  serbest bırakılması. Satış sonrası: tamir seti dahildir, yedek parçalar (valfler, yamalar, pompalar, kapaklar)
+  info@felizbay.com üzerinden temin edilebilir, toptan satış ve OEM iş ortakları için öncelikli yedek parça tahsisi.
+  Performans iddiaları için kanıt eşleme: nominal basınçta sert duvarlar (24–48 saat basınç düşüşü testi, 100% birim); 6
+  PSI fabrika kalite kontrol testi, 8 PSI maksimum tolerans ve 6 PSI üzerinde basınç tahliye valfi ile 4–6 PSI nominal
+  çalışma basıncı; saha hazırlığı ve su doldurma hariç dahil edilen 1000W pompayla 5–15 dakika enflasyon; drop-stitch
+  duvar yapısı, /products/specs#videos adresindeki ürün demo videolarında gösterilmiştir; duvarlar, belirli bir model
+  için belirtilmediği sürece oturmak, ayakta durmak veya atlamak için tasarlanmamıştır; Normal konut kullanımında tüm
+  sezon dış mekan hizmet ömrüne sahip UVdayanıklı REACH-uyumlu PVC, kullanılmadığında üzerini örtün ve güneşten uzakta
+  kuru bir şekilde saklayın; EN 16582-1 ve ASTM F2666 yalnızca konut havuz modelleri için tasarım referanslarıdır;
+  kamuya açık havuzları ve SPA küvetleri hariç tutarlar ve ticari kurulumları onaylamazlar. Rutin QC'nin ötesinde,
+  yıkıcı test raporları sayfasında iki yıkıcı program yayınlanmaktadır: tam süreç tip testi (25,4 PSI / 3.18× çalışma
+  basıncında patlama, 10,810 L tam yükte 72 saatlik tutma, 500 sarkaç darbesi, son sürüm sonucu) ve PO FL-RS50301T15
+  (gerilme 3,212.9 N, dikiş soyma 319.1 N ile üretim partisi laboratuvar doğrulaması kaynaklar 100% sağlam, 18,5'te
+  patlama PSI = 3.70× çalışma basıncı, PDF raporlar, numune fotoğrafları ve laboratuvar videoları ile).
+

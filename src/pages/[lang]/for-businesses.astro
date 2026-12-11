@@ -1,0 +1,30 @@
+---
+export const prerender = true;
+
+import Layout from '~/layouts/PageLayout.astro';
+import ForBusinesses from '~/components/biz/ForBusinesses.astro';
+import { SITE } from 'astrowind:config';
+import { getPageContent, setPageContentData } from '~/i18n/page-content';
+import __pageData from '~/i18n/generated/pages/for-businesses.ts';
+import { languages, defaultLang } from '~/i18n/config';
+
+export async function getStaticPaths() {
+  return Object.keys(languages).map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const locale = lang || defaultLang;
+
+setPageContentData(__pageData);
+const page = getPageContent(locale, 'for-businesses');
+
+const metadata = {
+  title: `${page.metadata?.title ?? 'For Businesses'} | ${SITE.name}`,
+  description: page.metadata?.description ?? '',
+};
+const crumbs = [{ name: page.metadata?.crumb ?? 'For Businesses', href: `/${locale}/` }];
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <ForBusinesses page={page} lang={locale} />
+</Layout>

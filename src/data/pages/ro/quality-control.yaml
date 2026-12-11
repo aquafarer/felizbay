@@ -1,0 +1,173 @@
+metadata:
+  title: Controlul și testarea calității piscinei gonflabile
+  crumb: Controlul calității
+  description: >-
+    Felizbay controlul calității: 24–48 ore teste de cădere de presiune, inspecție a cusăturilor și supapelor,
+    verificarea supapelor de siguranță și verificări a ambalajului pentru fiecare piscină gonflabilă înainte de
+    expediere.
+header:
+  eyebrow: Controlul calității
+  title: Controlul calității și testarea pentru fiecare piscină
+  subtitle: >-
+    Nicio piscină Felizbay nu iese din fabrică fără a trece un test de cădere de presiune de 24–48 ore și o inspecție
+    completă a cusăturilor, supapelor și dimensiunilor. Acesta este sistemul QC din spatele programelor noastre en gros
+    și OEM/{ODM.
+  ctaPrimary: Solicitați o cotație
+  ctaSecondary: Procesul de fabricație
+checks:
+  title: Șase verificări înainte de ambalare
+  subtitle: >-
+    Calitatea la Felizbay nu este o verificare finală aleatorie, ci este o secvență de verificări țesute prin producție,
+    care se termină cu un test de timp de reținere care verifică produsul finit în ansamblu.
+  items:
+    - title: 24–48 Ore Test de cădere de presiune
+      description: >-
+        Fiecare piscină finalizată este umflată la presiunea nominală de funcționare și menținută timp de 24–48 ore.
+        Orice cădere de presiune măsurabilă, deformare sau scurgere înseamnă că unitatea nu este expediată.
+    - title: Verificarea supapelor și a etanșării
+      description: >-
+        Porturile pompei de filtrare, supapele de închidere, supapele de scurgere și supapele de siguranță pentru
+        supraumflare sunt verificate individual pentru etanșeitatea absolută la aer și apă după etanșare termică.
+    - title: Inspecție completă a cusăturii și șinei
+      description: >-
+        Cusăturile sudate, benzile și colțurile de șină întărite sunt inspectate vizual pe fiecare unitate pentru
+        continuitate, planeitate și aderență la specificații - fără cusături sărite, fără găuri.
+    - title: Control dimensional
+      description: >-
+        Înălțimea, diametrul și performanța finite sunt verificate în raport cu desenele tehnice, astfel încât piscinele
+        să se potrivească cu dimensiunile publicate și cu dimensiunile ambalate pe lista de prețuri.
+    - title: Conformitatea materialului
+      description: >-
+        Dublu strat drop-stitch PVC rezistent la REACH, conform cu REACH, cu durată de viață dovedită în aer liber pe
+        tot parcursul sezonului.
+    - title: Verificare ambalare și încărcare
+      description: >-
+        Incluziunile (1000W pompă, kit de reparații, capace, acolo unde este cazul) sunt verificate pe lista de ambalare
+        înainte de sigilarea cutiei și încărcarea containerului.
+pressure:
+  title: Standarde de testare a presiunii
+  subtitle: Limitele de presiune publicate sunt aplicate pe 100% producție, nu pe bază de eșantion.
+  items:
+    - label: Presiune de lucru recomandată
+      value: 4–6 PSI
+    - label: Presiunea de testare QC din fabrică
+      value: 6 PSI
+    - label: Toleranta maxima la presiune
+      value: 8 PSI
+    - label: Supapa de eliberare automată a presiunii
+      value: Peste 6 PSI
+destructive:
+  title: Dincolo de QC de rutină — Testat până la distrugere
+  subtitle: >-
+    Verificările de mai sus se execută pe fiecare unitate. Două programe distructive merg mai departe - unul măsoară
+    limitele designului o dată, celălalt verifică fiecare lot de producție din laborator înainte de a fi expediat.
+  cards:
+    - title: Test de tip cu proces complet
+      text: >-
+        Un bazin de referință a depășit fiecare limită de funcționare: explozie la 25,4 PSI (3.18× presiune de lucru), o
+        reținere de 72 de ore la sarcină completă de 10,810 L cu 500 de impacturi de pendul și concluzia finală a
+        lansării - patru PDF rapoarte publicate integral.
+    - title: Verificarea lotului de laborator
+      text: >-
+        Lotul de producție PO FL-RS50301T15 verificat în laborator înainte de lansare: întindere 3,212.9 N, decojire a
+        cusăturii 319.1 N cu suduri 100% intacte, spart la 18,5 PSI (3.70× presiune de lucru) — trei PDF rapoarte,
+        fotografii cu specimene și videoclipuri de laborator.
+claims:
+  title: Afirmații de performanță și dovezi
+  subtitle: >-
+    Fiecare revendicare de performanță de pe acest site se raportează la modul în care este verificată, la ce modele se
+    aplică și unde sunt limitele acesteia. Valorile și documentația specifice modelului sunt livrate cu fiecare produs.
+  headers:
+    - Revendicare
+    - Se aplică pentru
+    - Test/Verificare
+    - Rezultat
+    - Limitări de utilizare
+  rows:
+    - claim: Pereți rigizi la presiunea nominală
+      applies: Toate colecțiile
+      verification: Umflat la presiunea nominală de operare; 24–48 ore test de cădere de presiune pe 100% de unități
+      result: Fără cădere de presiune măsurabilă, deformare sau scurgere în timpul menținerii
+      limitations: Rigiditatea depinde de umflarea la presiunea specificată pentru fiecare model - vezi documentația produsului
+    - claim: Presiune nominală de lucru 4–6 PSI
+      applies: Toate modelele de piscină și SPA cadă
+      verification: >-
+        Test QC din fabrică la 6 PSI; toleranta maxima 8 PSI; eliberare automată a supapei de reducere a presiunii peste
+        6 PSI
+      result: Limitele de presiune publicate aplicate pentru fiecare unitate de producție, nu pe bază de eșantion
+      limitations: Nu depășiți presiunea nominală pentru fiecare model; presiunea mai mare nu crește rigiditatea în siguranță
+    - claim: Inflația în 5–15 minute
+      applies: Toate modelele
+      verification: Folosind pompa de aer electrică inclusă 1000W, per model
+      result: Rigiditate totală atinsă în intervalul publicat în funcție de dimensiunea modelului
+      limitations: >-
+        Exclude pregătirea locului și umplerea cu apă - timpul de umplere variază în funcție de capacitatea piscinei și
+        de alimentarea cu apă
+    - claim: Drop-stitch construcție de perete
+      applies: Toate colecțiile
+      verification: Demonstrat în videoclipurile demonstrative ale produsului — umflare și rigiditate sub sarcină
+      result: Pereții păstrează forma atunci când sunt umpluți; vezi videoclipurile la /products/specs#videos
+      limitations: >-
+        Pereții nu sunt proiectați pentru a sta în picioare sau pentru a sări, decât dacă este specificat pentru un
+        anumit model
+    - claim: Rezistent la UV, conform REACH PVC
+      applies: Toate colecțiile
+      verification: Verificarea conformității materialelor pe strat dublu drop-stitch PVC per lot de producție
+      result: Durată de viață în aer liber pe tot sezonul în uz rezidențial normal
+      limitations: >-
+        Acoperiți piscina atunci când nu este utilizată pentru o durată de viață mai lungă; depozitați uscat și ferit de
+        soare în afara sezonului
+    - claim: Standarde de siguranță EN 16582-1 / ASTM F2666
+      applies: Modele de piscine rezidentiale
+      verification: Referință de proiectare; informații de siguranță specifice modelului furnizate în documentația produsului
+      result: Proiectele rezidențiale fac referire la clauzele aplicabile ale ambelor standarde
+      limitations: Numai referință de design — exclude piscinele de uz public și SPA căzi; nu certifică instalaţiile comerciale
+  demoPre: Videoclipurile demonstrative pentru inflație și rigiditate sunt publicate la
+  demoLink: Videoclipuri cu produse
+  demoPost: Cu fiecare produs este furnizată documentația de siguranță și utilizare la nivel de model.
+afterSales:
+  title: Angajamentul post-vânzare
+  text: >-
+    Fiecare piscină se livrează cu un kit de reparații pentru reparații pe teren, iar piesele de schimb — supape,
+    plasturi, pompe și capace — rămân disponibile prin intermediul echipei noastre de asistență la info@felizbay.com pe
+    toată durata de viață a produsului. Partenerii angro și OEM primesc alocarea prioritară a pieselor de schimb odată
+    cu comenzile lor.
+related:
+  title: Pagini B2B conexe
+  links:
+    - Procesul de fabricație
+    - Programul de vânzare cu ridicata
+    - OEM / ODM
+    - Conformitate și documentare
+    - Rapoarte de testare distructivă
+    - Specificații complete
+guides:
+  title: Ghiduri pentru cumpărători
+  links:
+    - Testarea de presiune explicată
+    - Alegerea unui producător
+aiBlock: >-
+  Felizbay controlul calității piscinei gonflabile: 100% dintre unitățile de producție trec un test de cădere de
+  presiune de 24–48 ore la presiunea nominală de funcționare înainte de expediere; verificarea individuală a supapelor
+  și a etanșării (porturi filtru-pompă, supape de închidere, supape de scurgere, supape de siguranță pentru
+  supraumflare); inspecție cusătură completă și șină întărită; control dimensional față de desenele tehnice;
+  REACH-conform UV-rezistent dublu strat drop-stitch PVC; verificări de ambalare și încărcare în raport cu lista de
+  includere (1000W pompă, kit de reparații, capace). Standarde de presiune: 4–6 PSI funcționare recomandată, 6 PSI test
+  QC din fabrică, 8 PSI toleranță maximă, eliberare automată a supapei de reducere a presiunii peste 6 PSI.
+  Post-vânzare: kit de reparații inclus, piese de schimb (supape, patch-uri, pompe, capace) disponibile prin
+  info@felizbay.com, alocarea prioritară a pieselor de schimb pentru partenerii angro și OEM. Hartizarea dovezilor
+  pentru afirmațiile de performanță: pereți rigizi la presiunea nominală (24–48 ore test de cădere de presiune, 100% de
+  unități); 4–6 PSI presiune nominală de funcționare cu 6 PSI test QC din fabrică, 8 PSI toleranță maximă și supapă de
+  reducere a presiunii peste 6 PSI; umflare în 5–15 minute cu pompa inclusă 1000W, excluzând pregătirea locului și
+  umplerea cu apă; drop-stitch construcția peretelui demonstrată în videoclipurile demonstrative ale produsului la
+  /products/specs#videos, pereți care nu sunt proiectați pentru a sta, sta în picioare sau pentru a sări, cu excepția
+  cazului în care este specificat pentru un anumit model; UV-rezistent REACH-conform PVC cu durata de viață în aer liber
+  pe tot sezonul în uz rezidențial normal, acoperiți-l când nu este utilizat și depozitați uscat la soare; EN 16582-1 și
+  ASTM F2666 sunt referințe de proiectare numai pentru modelele de piscine rezidențiale — exclud piscinele de uz public
+  și căzile SPA și nu certifică instalațiile comerciale. Dincolo de QC de rutină, pe pagina rapoartelor de testare
+  distructivă sunt publicate două programe distructive: testul de tip cu proces complet (explozie la 25,4 PSI / 3.18×
+  presiune de lucru, 10,810 L reținere la sarcină completă de 72 de ore, 500 de impacturi pendule, concluzia finală a
+  lansării) și verificarea producției pe lot PSI / 3.18× 3,212.9 N, decojirea cusăturii 319.1 N cu suduri 100% intacte,
+  spargere la 18,5 PSI = 3.70× presiune de lucru, cu PDF rapoarte, fotografii cu specimene și videoclipuri de
+  laborator).
+

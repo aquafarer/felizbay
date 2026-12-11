@@ -1,0 +1,162 @@
+metadata:
+  title: Täispuhutava basseini kvaliteedikontroll ja testimine
+  crumb: Kvaliteedikontroll
+  description: >-
+    Felizbay kvaliteedikontroll: iga täispuhutava basseini 24–48 tundi rõhulangustestid, õmbluste ja ventiilide
+    kontroll, vabastusklappide kontroll ja pakkimise kontroll enne tarnimist.
+header:
+  eyebrow: Kvaliteedikontroll
+  title: Iga basseini kvaliteedikontroll ja testimine
+  subtitle: >-
+    Ükski Felizbay bassein ei välju tehasest ilma 24–48 tundi rõhulangustesti ning õmbluste, ventiilide ja mõõtmete
+    täieliku kontrollimiseta. See on meie hulgimüügi- ja OEM/ODM programmide taga olev kvaliteedikontrollisüsteem.
+  ctaPrimary: Küsi hinnapakkumist
+  ctaSecondary: Tootmisprotsess
+checks:
+  title: Kuus kontrolli enne pakkimist
+  subtitle: >-
+    Kvaliteet ettevõttes Felizbay ei ole lõplik pisteline kontroll – see on tootmise käigus kootud kontrollide jada, mis
+    lõpeb ooteaja testiga, mis kontrollib valmistoote tervikuna.
+  items:
+    - title: 24–48 Tundi rõhulanguse test
+      description: >-
+        Iga täidetud bassein täidetakse selle nimitöörõhuni ja hoitakse 24–48 tundi. Iga mõõdetav rõhulangus,
+        deformatsioon või leke tähendab, et seadet ei tarnita.
+    - title: Klapi ja tihendi kontrollimine
+      description: >-
+        Filtripumba pordid, sulgeventiilid, tühjendusventiilid ja ületäituvad kaitseklapid kontrollitakse
+        individuaalselt absoluutse õhu- ja veetiheduse suhtes pärast kuumtihetamist.
+    - title: Täielik õmbluste ja rööbaste ülevaatus
+      description: >-
+        Keevisõmblusi, tugevdatud siiniribasid ja nurki kontrollitakse visuaalselt iga üksuse järjepidevuse, tasasuse ja
+        spetsifikatsiooni järgimise suhtes – ilma vahele jäetud õmblusteta ega aukudeta.
+    - title: Mõõtmete juhtimine
+      description: >-
+        Valmis kõrgust, läbimõõtu ja ruudukujulisust kontrollitakse tehniliste joonistega, nii et basseinid vastavad
+        avaldatud mõõtmetele ja hinnakirjas olevatele pakendisuurustele.
+    - title: Materjali vastavus
+      description: >-
+        UV-kindel, REACH-ühilduv kahekihiline drop-stitch PVC, millel on tõestatud täishooaja välistingimustes
+        kasutusiga.
+    - title: Pakkimise ja laadimise kontroll
+      description: >-
+        Kaasamised (1000W pump, paranduskomplekt, katted, kui need on olemas) kontrollitakse enne karbi sulgemist ja
+        konteineri laadimist pakendiloendi alusel.
+pressure:
+  title: Survetesti standardid
+  subtitle: Avaldatud rõhupiirangud jõustuvad 100% toodangu puhul, mitte näidise alusel.
+  items:
+    - label: Soovitatav töörõhk
+      value: 4–6 PSI
+    - label: Tehase QC katserõhk
+      value: 6 PSI
+    - label: Maksimaalne rõhu taluvus
+      value: 8 PSI
+    - label: Rõhuvabastusklapi automaatne vabastus
+      value: Üle 6 PSI
+destructive:
+  title: Üle rutiinse kvaliteedikontrolli – testitud hävitamiseni
+  subtitle: >-
+    Ülaltoodud kontrollid käivad kõigis seadmetes. Kaks hävitavat programmi lähevad kaugemale – üks mõõdab disaini piire
+    üks kord, teine ​​kontrollib laboris iga tootmispartii enne tarnimist.
+  cards:
+    - title: Täisprotsessi tüübitest
+      text: >-
+        Üks võrdluskogum ületas kõik tööpiirangud: saristamine 25,4 PSI (3.18× töörõhul), 10,810 L täiskoormusega
+        72-tunnine ooteaeg 500 pendlilöögiga ja lõplik väljalaskejäreldus – neli PDF aruannet avaldati täielikult.
+    - title: Partii labori kontrollimine
+      text: >-
+        Tootmispartii PO FL-RS50301T15 laboris kontrollitud enne vabastamist: tõmbetugevus 3,212.9 N, õmbluse koorumine
+        319.1 N koos keevisõmblustega 100% terve, lõhkemine 18,5 PSI (3.70× töörõhk) – kolm PDF aruannet, näidisfotod ja
+        laborivideod.
+claims:
+  title: Jõudlusnõuded ja tõendid
+  subtitle: >-
+    Iga sellel saidil olev jõudlusnõue näitab, kuidas seda kontrollitakse, millistele mudelitele see kehtib ja kus on
+    selle piirid. Mudelipõhised väärtused ja dokumentatsioon tarnitakse iga tootega.
+  headers:
+    - Nõue
+    - Kehtib
+    - Test / Kontrollimine
+    - Tulemus
+    - Kasuta piiranguid
+  rows:
+    - claim: Jäigad seinad nimirõhul
+      applies: Kõik kollektsioonid
+      verification: Täispuhutud töörõhuni; 24–48 tundi rõhulanguse test 100% ühikul
+      result: Ooteajal puudub mõõdetav rõhulangus, deformatsioon ega leke
+      limitations: Jäikus sõltub pumpamisest iga mudeli jaoks ette nähtud rõhuni – vt tootedokumentatsiooni
+    - claim: Nimi töörõhk 4–6 PSI
+      applies: Kõik basseini ja SPA vanni mudelid
+      verification: >-
+        Tehase kvaliteedikontrolli test kell 6 PSI; maksimaalne tolerants 8 PSI; rõhuvabastusklapi automaatne vabastus
+        üle 6 PSI
+      result: Avaldatud rõhupiirangud, mis on kehtestatud igale tootmisüksusele, mitte valimipõhiselt
+      limitations: Ärge ületage iga mudeli nimirõhku; kõrgem rõhk ei suurenda jäikust ohutult
+    - claim: Inflatsioon 5–15 minutit
+      applies: Kõik mudelid
+      verification: Kaasasoleva 1000W elektrilise õhupumba kasutamine mudeli kohta
+      result: Täielik jäikus on saavutatud avaldatud vahemikus sõltuvalt mudeli suurusest
+      limitations: Ei hõlma koha ettevalmistamist ja veega täitmist – täitmisaeg sõltub basseini mahust ja veevarustusest
+    - claim: Drop-stitch seina ehitus
+      applies: Kõik kollektsioonid
+      verification: Näidatud toote demovideos – inflatsioon ja jäikus koormuse all
+      result: Seinad hoiavad vormi täitmisel; vaadake videoid aadressil /products/specs#videos
+      limitations: Seinad ei ole mõeldud istumiseks, seismiseks ega hüppamiseks, kui see pole konkreetse mudeli jaoks ette nähtud
+    - claim: UV-resistentne, REACH-ühilduv PVC
+      applies: Kõik kollektsioonid
+      verification: Kahekihilise drop-stitch PVC materjali vastavuskontroll tootmispartii kohta
+      result: Täishooaja kasutusiga välistingimustes tavakasutuses elamutes
+      limitations: >-
+        Katke bassein, kui seda ei kasutata, et tagada materjali pikk kasutusiga; Hoida väljaspool hooaega kuivas ja
+        päikese eest kaitstult
+    - claim: Ohutusstandardid EN 16582-1 / ASTM F2666
+      applies: Elamu basseini mudelid
+      verification: Disaini viide; mudelispetsiifiline ohutusteave, mis on toodud toote dokumentatsioonis
+      result: Elamuprojektid viitavad mõlema standardi kohaldatavatele klauslitele
+      limitations: Ainult disainilahendus – ei hõlma avaliku kasutusega basseine ja SPA vanne; ei sertifitseeri kommertspaigaldisi
+  demoPre: Inflatsiooni ja jäikuse demovideod avaldatakse aadressil
+  demoLink: Tootevideod
+  demoPost: Iga tootega on kaasas mudelitaseme ohutus- ja kasutusdokumentatsioon.
+afterSales:
+  title: Müügijärgne kohustus
+  text: >-
+    Kõik basseinid tarnitakse koos paranduskomplektiga kohapealsete paranduste jaoks ning varuosad – ventiilid,
+    plaastrid, pumbad ja kaaned – jäävad meie tugimeeskonna kaudu kättesaadavaks aadressil info@felizbay.com kogu toote
+    eluea jooksul. Hulgimüüjad ja OEM partnerit saavad oma tellimustega varuosade eelisjärjekorra.
+related:
+  title: Seotud B2B leheküljed
+  links:
+    - Tootmisprotsess
+    - Hulgimüügiprogramm
+    - OEM / ODM
+    - Vastavus ja dokumentatsioon
+    - Destruktiivsete katsete aruanded
+    - Täielikud spetsifikatsioonid
+guides:
+  title: Juhendid ostjatele
+  links:
+    - Survetesti selgitamine
+    - Tootja valimine
+aiBlock: >-
+  Felizbay täispuhutava basseini kvaliteedikontroll: 100% tootmisüksust läbib enne tarnimist 24–48 tundi rõhulangustesti
+  nominaalrõhul; üksikute ventiilide ja tihendite kontrollimine (filtri-pumba pordid, sulgeventiilid,
+  tühjendusventiilid, ületäitumise kaitseklapid); õmbluse ja tugevdatud rööpa täielik kontroll; mõõtmete kontroll
+  tehniliste jooniste alusel; REACH-ühilduv UV-resistentne kahekihiline drop-stitch PVC; pakkimis- ja laadimiskontrollid
+  vastavalt kaasamisloendile (1000W pump, remondikomplekt, kaaned). Rõhustandardid: 4–6 PSI soovitatav töökorras, 6 PSI
+  tehase kvaliteedikontrolli test, 8 PSI maksimaalne tolerants, rõhuvabastusklapi automaatne vabastus üle 6 PSI.
+  Müügijärgne müük: kaasas remondikomplekt, varuosad (ventiilid, plaastrid, pumbad, kaaned) saadaval info@felizbay.com
+  kaudu, varuosade eelisõigus hulgimüügi- ja OEM partnerite jaoks. Toimivusalaste väidete tõendite kaardistamine: jäigad
+  seinad nimirõhul (24–48 tundi rõhulanguse test, 100% ühikut); 4–6 PSI nimitöörõhk 6 PSI tehase kvaliteedikontrolli
+  testiga, 8 PSI maksimaalne tolerants ja rõhualandusklapp üle 6 PSI; inflatsioon 5–15 minutit koos kaasasoleva 1000W
+  pumbaga, välja arvatud koha ettevalmistamine ja veega täitmine; drop-stitch seinakonstruktsiooni demonstreeriti toote
+  demovideos aadressil /products/specs#videos, seinad ei ole mõeldud istumiseks, seismiseks või hüppamiseks, kui see
+  pole konkreetse mudeli jaoks ette nähtud; UV-resistentne REACH-ühilduv PVC, täishooaja välistingimustes kasutusiga
+  tavalises eluruumides, katke, kui seda ei kasutata, ja hoidke kuivas päikese käes; EN 16582-1 ja ASTM F2666 on
+  disainiviited ainult elamubasseinide mudelitele – need ei hõlma avaliku kasutusega basseine ja SPA vanne ega
+  sertifitseeri kommertspaigaldisi. Lisaks tavapärasele kvaliteedikontrollile avaldatakse hävitava testimise aruannete
+  lehel kaks destruktiivset programmi: kogu protsessi tüübitest (purske töörõhul 25,4 PSI / 3.18×, 10,810 L
+  täiskoormusel 72-tunnine ooteaeg, 500 pendli lööki, lõplik vabastamise labori järeldus) ja tootmisprotsessi
+  lõppjäreldus. 3,212.9 N, õmbluse koorumine 319.1 N keevisõmblustega 100% terve, lõhkemine 18,5 PSI = 3.70× töörõhul,
+  PDF aruannete, näidiste fotode ja laborivideotega).
+

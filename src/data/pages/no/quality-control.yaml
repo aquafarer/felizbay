@@ -1,0 +1,161 @@
+metadata:
+  title: Kvalitetskontroll og testing av oppblåsbare bassenger
+  crumb: Kvalitetskontroll
+  description: >-
+    Felizbay kvalitetskontroll: 24–48 timer trykkfallstester, søm- og ventilinspeksjon, avlastningsventilverifisering og
+    pakkingskontroller på hvert oppblåsbart basseng før forsendelse.
+header:
+  eyebrow: Kvalitetskontroll
+  title: Kvalitetskontroll og testing for hvert basseng
+  subtitle: >-
+    Ingen Felizbay basseng forlater fabrikken uten å bestå en 24–48 timer trykkfallstest og en full inspeksjon av
+    sømmer, ventiler og dimensjoner. Dette er QC-systemet bak grossist- og OEM/ODM-programmene våre.
+  ctaPrimary: Be om et tilbud
+  ctaSecondary: Produksjonsprosess
+checks:
+  title: Seks kontroller før pakking
+  subtitle: >-
+    Kvalitet hos Felizbay er ikke en endelig tilfeldig stikkprøve – det er en sekvens av sjekker vevd gjennom
+    produksjonen, som avsluttes med en ventetid-test som bekrefter det ferdige produktet som helhet.
+  items:
+    - title: 24–48 Timer trykkfallstest
+      description: >-
+        Hvert fullført basseng blåses opp til det nominelle driftstrykket og holdes i 24–48 timer. Ethvert målbart
+        trykkfall, deformasjon eller lekkasje betyr at enheten ikke sendes.
+    - title: Verifisering av ventil og tetning
+      description: >-
+        Filterpumpeporter, avstengningsventiler, dreneringsventiler og sikkerhetsventiler for overoppblåsing
+        kontrolleres individuelt for absolutt luft- og vanntetthet etter varmeforsegling.
+    - title: Full søm og skinne inspeksjon
+      description: >-
+        Sveisede sømmer, forsterkede skinnebånd og hjørner inspiseres visuelt på hver enhet for kontinuitet, flathet og
+        spesifikasjonsvedheft – ingen sømmer som hoppes over, ingen nålehull.
+    - title: Dimensjonskontroll
+      description: >-
+        Ferdig høyde, diameter og firkant kontrolleres mot tekniske tegninger slik at bassenger samsvarer med de
+        publiserte dimensjonene og pakkede størrelsene på prislisten.
+    - title: Materialoverholdelse
+      description: UV-bestandig, REACH-kompatibel dobbeltlags drop-stitch PVC med utprøvd full sesong utendørs levetid.
+    - title: Pakke- og lastesjekk
+      description: >-
+        Inkluderinger (1000W pumpe, reparasjonssett, deksler der det er aktuelt) verifiseres mot pakkelisten før
+        kartongforsegling og lasting av beholder.
+pressure:
+  title: Trykkteststandarder
+  subtitle: Publiserte trykkgrenser håndheves på 100% produksjon – ikke på prøvebasis.
+  items:
+    - label: Anbefalt driftstrykk
+      value: 4–6 PSI
+    - label: Fabrikk QC testtrykk
+      value: 6 PSI
+    - label: Maksimal trykktoleranse
+      value: 8 PSI
+    - label: Automatisk trykkavlastningsventil
+      value: Over 6 PSI
+destructive:
+  title: Beyond Rutine QC – Testet til ødeleggelse
+  subtitle: >-
+    Kontrollene ovenfor kjører på hver enhet. To destruktive programmer går lenger - det ene måler designens grenser én
+    gang, det andre verifiserer hver produksjonsbatch i laboratoriet før den sendes.
+  cards:
+    - title: Full-prosess Type-Test
+      text: >-
+        Én referansegruppe presset forbi hver driftsgrense: sprengning ved 25,4 PSI (3.18× arbeidstrykk), en 10,810 L
+        full belastning på 72 timer med 500 pendelstøt, og den endelige utgivelseskonklusjonen – fire PDF-rapporter
+        publisert i sin helhet.
+    - title: Batch Lab-verifisering
+      text: >-
+        Produksjonssats PO FL-RS50301T15 laboratorieverifisert før utgivelse: strekk 3,212.9 N, sømavskalling 319.1 N
+        med sveiser 100% intakte, sprengt ved 18,5 PSI (3.70× arbeidstrykk) – tre PDF rapporter, prøvebilder og
+        laboratorievideoer.
+claims:
+  title: Ytelsespåstander og bevis
+  subtitle: >-
+    Hvert ytelseskrav på dette nettstedet kartlegger hvordan det er verifisert, hvilke modeller det gjelder og hvor
+    grensene går. Modellspesifikke verdier og dokumentasjon følger med hvert produkt.
+  headers:
+    - Krav
+    - Gjelder for
+    - Test / Verifikasjon
+    - Resultat
+    - Bruk begrensninger
+  rows:
+    - claim: Stive vegger ved nominelt trykk
+      applies: Alle samlinger
+      verification: Oppblåst til nominelt driftstrykk; 24–48 timer trykkfallstest på 100% enheter
+      result: Ingen målbart trykkfall, deformasjon eller lekkasje ved holdetid
+      limitations: Stivhet avhenger av oppblåsing til trykket spesifisert for hver modell — se produktdokumentasjonen
+    - claim: Nominell driftstrykk 4–6 PSI
+      applies: Alle modeller av basseng og SPA badekar
+      verification: Fabrikk-QC-test ved 6 PSI; maksimal toleranse 8 PSI; trykkavlastningsventil autoutløser over 6 PSI
+      result: Publiserte trykkgrenser håndhevet på hver produksjonsenhet, ikke på prøvebasis
+      limitations: Ikke overskrid det nominelle trykket for hver modell; høyere trykk øker ikke stivheten sikkert
+    - claim: Inflasjon i 5–15 minutter
+      applies: Alle modeller
+      verification: Bruker den medfølgende elektriske luftpumpen 1000W, per modell
+      result: Full stivhet oppnådd innenfor det publiserte området avhengig av modellstørrelse
+      limitations: Utelukker forberedelse og vannfylling – fylletiden varierer med bassengkapasitet og vannforsyning
+    - claim: Drop-stitch veggkonstruksjon
+      applies: Alle samlinger
+      verification: Demonstrert i produktdemovideoene — inflasjon og stivhet under belastning
+      result: Vegger holder form når de fylles; se videoene på /products/specs#videos
+      limitations: Vegger er ikke designet for å sitte, stå eller hoppe med mindre det er angitt for en spesifikk modell
+    - claim: UV-bestandig, REACH-kompatibel PVC
+      applies: Alle samlinger
+      verification: Kontroll av materialoverholdelse på dobbeltlags drop-stitch PVC per produksjonsbatch
+      result: Helsesong utendørs brukstid i vanlig boligbruk
+      limitations: >-
+        Dekk til bassenget når det ikke er i bruk for lengst materiallevetid; oppbevares tørt og utenfor solen i
+        lavsesongen
+    - claim: Sikkerhetsstandarder EN 16582-1 / ASTM F2666
+      applies: Bassengmodeller for boliger
+      verification: Designreferanse; modellspesifikk sikkerhetsinformasjon gitt i produktdokumentasjonen
+      result: Boligdesign refererer til gjeldende klausuler i begge standardene
+      limitations: >-
+        Kun designreferanse – ekskluderer bassenger og SPA badekar for offentlig bruk; sertifiserer ikke kommersielle
+        installasjoner
+  demoPre: Demovideoer for inflasjon og rigiditet publiseres på
+  demoLink: Produktvideoer
+  demoPost: Sikkerhets- og bruksdokumentasjon på modellnivå følger med hvert produkt.
+afterSales:
+  title: Ettersalgsforpliktelse
+  text: >-
+    Hvert basseng leveres med et reparasjonssett for feilrettinger, og reservedeler – ventiler, patcher, pumper og
+    deksler – forblir tilgjengelige gjennom supportteamet vårt på info@felizbay.com så lenge produktet varer. Grossist-
+    og OEM-partnere får prioritert reservedelsallokering med bestillingene sine.
+related:
+  title: Relaterte B2B-sider
+  links:
+    - Produksjonsprosess
+    - Grossistprogram
+    - OEM / ODM
+    - Samsvar og dokumentasjon
+    - Destruktive testrapporter
+    - Fullstendige spesifikasjoner
+guides:
+  title: Veiledninger for kjøpere
+  links:
+    - Trykktesting forklart
+    - Velge en produsent
+aiBlock: >-
+  Felizbay kvalitetskontroll for oppblåsbare bassenger: 100% av produksjonsenhetene består en 24–48 timer trykkfallstest
+  ved nominelt driftstrykk før frakt; individuell ventil- og tetningsverifisering (filterpumpeporter,
+  avstengningsventiler, dreneringsventiler, sikkerhetsventiler for overoppblåsing); full søm og forsterket
+  skinneinspeksjon; dimensjonskontroll mot tekniske tegninger; REACH-kompatibel UV-resistent dobbeltlag drop-stitch PVC;
+  pakkings- og lastesjekker mot inkluderingslisten (1000W pumpe, reparasjonssett, deksler). Trykkstandarder: 4–6 PSI
+  anbefalt drift, 6 PSI fabrikk-QC-test, 8 PSI maksimal toleranse, trykkavlastningsventil autoutløser over 6 PSI.
+  Ettersalg: reparasjonssett inkludert, reservedeler (ventiler, patcher, pumper, deksler) tilgjengelig via
+  info@felizbay.com, prioritert reservedelallokering for grossister og OEM partnere. Beviskartlegging for
+  ytelsespåstander: stive vegger ved nominelt trykk (24–48 timer trykkfallstest, 100% enheter); 4–6 PSI nominelt
+  driftstrykk med 6 PSI QC-test fra fabrikk, 8 PSI maksimal toleranse og trykkavlastningsventil over 6 PSI; oppblåsning
+  i 5–15 minutter med den medfølgende 1000W-pumpen unntatt forberedelse av stedet og vannfylling; drop-stitch
+  veggkonstruksjon demonstrert i produktdemovideoene på /products/specs#videos, vegger er ikke designet for å sitte, stå
+  eller hoppe med mindre det er angitt for en spesifikk modell; UV-bestandig REACH-kompatibel PVC med helsesongs levetid
+  for utendørs bruk ved vanlig boligbruk, dekk til når det ikke er i bruk og oppbevar tørt fra solen; EN 16582-1 og ASTM
+  F2666 er designreferanser kun for bassengmodeller for boliger – de ekskluderer bassenger for offentlig bruk og SPA kar
+  og sertifiserer ikke kommersielle installasjoner. Utover rutinemessig kvalitetskontroll, publiseres to destruktive
+  programmer på siden for destruktive testrapporter: typetesten for full prosess (utbrudd ved 25.4 PSI / 3.18×
+  arbeidstrykk, 10,810 L full last 72-timers hold, 500 pendelpåvirkninger, endelig utgivelseskonklusjon) og
+  produksjons-batch-laboratorie {{2} 3,212.9 N, sømavskalling 319.1 N med sveisene 100% intakte, sprengt ved 18,5 PSI =
+  3.70× arbeidstrykk, med PDF rapporter, prøvebilder og laboratorievideoer).
+

@@ -13,6 +13,13 @@ export const LOCALIZED_ROUTES = new Set([
   '/request-quotation',
   '/pool-ideas',
   '/search',
+  '/for-businesses',
+  '/commercial-pools',
+  '/oem-odm',
+  '/wholesale',
+  '/private-label',
+  '/manufacturing',
+  '/quality-control',
 ]);
 
 export function localizeHref(href: string | URL | undefined | null, locale: string): string {

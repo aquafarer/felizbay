@@ -1,0 +1,172 @@
+metadata:
+  title: Qualitätskontrolle und Prüfung von aufblasbaren Pools
+  crumb: Qualitätskontrolle
+  description: >-
+    Felizbay Qualitätskontrolle: 24–48 Stunden Druckabfalltests, Naht- und Ventilinspektion, Überdruckventilüberprüfung
+    und Verpackungsprüfungen an jedem aufblasbaren Pool vor dem Versand.
+header:
+  eyebrow: Qualitätskontrolle
+  title: Qualitätskontrolle und Tests für jeden Pool
+  subtitle: >-
+    Kein Felizbay-Pool verlässt das Werk, ohne einen 24-{3}}-Druckabfalltest und eine vollständige Inspektion der Nähte,
+    Ventile und Abmessungen bestanden zu haben. Dies ist das QC-System hinter unseren Großhandels- und
+    OEM/ODM-Programmen.
+  ctaPrimary: Fordern Sie ein Angebot an
+  ctaSecondary: Herstellungsprozess
+checks:
+  title: Sechs Kontrollen vor dem Packen
+  subtitle: >-
+    Bei Felizbay handelt es sich bei der Qualität nicht um eine abschließende stichprobenartige Stichprobe, sondern um
+    eine Abfolge von Kontrollen, die sich über die gesamte Produktion erstrecken und mit einem Haltezeittest enden, der
+    das fertige Produkt als Ganzes überprüft.
+  items:
+    - title: 24–48 Stunden Druckabfalltest
+      description: >-
+        Jeder fertiggestellte Pool wird auf seinen Nennbetriebsdruck aufgeblasen und 24–48 Stunden lang gehalten. Jeder
+        messbare Druckabfall, jede Verformung oder Undichtigkeit bedeutet, dass das Gerät nicht versendet werden kann.
+    - title: Überprüfung von Ventilen und Dichtungen
+      description: >-
+        Filterpumpenanschlüsse, Absperrventile, Ablassventile und Überdruck-Sicherheitsventile werden nach dem
+        Heißsiegeln einzeln auf absolute Luft- und Wasserdichtheit überprüft.
+    - title: Vollständige Naht- und Schieneninspektion
+      description: >-
+        Schweißnähte, verstärkte Schienenbänder und Ecken werden bei jeder Einheit visuell auf Kontinuität, Ebenheit und
+        Einhaltung der Spezifikationen überprüft – keine übersprungenen Nähte, keine Nadellöcher.
+    - title: Dimensionskontrolle
+      description: >-
+        Die fertige Höhe, der Durchmesser und die Rechtwinkligkeit werden anhand der technischen Zeichnungen überprüft,
+        damit die Pools den veröffentlichten Abmessungen und Packmaßen in der Preisliste entsprechen.
+    - title: Materialkonformität
+      description: >-
+        UV-beständige, REACH-konforme Doppelschicht drop-stitch PVC mit bewährter Lebensdauer im Freien über die gesamte
+        Saison.
+    - title: Verpackungs- und Ladekontrolle
+      description: >-
+        Der Lieferumfang (1000W Pumpe, Reparatursatz, ggf. Abdeckungen) wird vor dem Verschließen des Kartons und dem
+        Beladen des Behälters anhand der Packliste überprüft.
+pressure:
+  title: Druckprüfnormen
+  subtitle: Veröffentlichte Druckgrenzwerte werden für 100% der Produktion durchgesetzt – nicht auf Stichprobenbasis.
+  items:
+    - label: Empfohlener Betriebsdruck
+      value: 4–6 PSI
+    - label: Werksseitiger QC-Testdruck
+      value: 6 PSI
+    - label: Maximale Drucktoleranz
+      value: 8 PSI
+    - label: Automatische Freigabe des Überdruckventils
+      value: Über 6 PSI
+destructive:
+  title: Über die routinemäßige Qualitätskontrolle hinaus – bis zur Zerstörung getestet
+  subtitle: >-
+    Die oben genannten Prüfungen werden auf jeder Einheit durchgeführt. Zwei destruktive Programme gehen noch einen
+    Schritt weiter – das eine misst einmal die Grenzen des Designs, das andere überprüft jede Produktionscharge im
+    Labor, bevor sie ausgeliefert wird.
+  cards:
+    - title: Vollständiger Typtest
+      text: >-
+        Ein Referenzpool überschritt alle Betriebsgrenzen: Bersten bei 25,4 PSI (3.18× Arbeitsdruck), ein 10,810 L
+        72-stündiger Volllasthalt mit 500 Pendelschlägen und die endgültige Schlussfolgerung zur Freigabe – vier
+        PDF-Berichte wurden vollständig veröffentlicht.
+    - title: Batch-Laborüberprüfung
+      text: >-
+        Produktionscharge PO FL-RS50301T15 vor Freigabe laborgeprüft: Zugfestigkeit 3,212.9 N, Nahtablösung 319.1 N mit
+        intakten Schweißnähten 100%, Bersten bei 18,5 PSI (3.70× Arbeitsdruck) – drei PDF Berichte, Probenfotos und
+        Laborvideos.
+claims:
+  title: Leistungsansprüche und Nachweise
+  subtitle: >-
+    Jeder Leistungsanspruch auf dieser Website hängt davon ab, wie er überprüft wird, für welche Modelle er gilt und wo
+    seine Grenzen liegen. Modellspezifische Werte und Dokumentation liegen jedem Produkt bei.
+  headers:
+    - Beanspruchen
+    - Gilt für
+    - Test / Verifizierung
+    - Ergebnis
+    - Nutzungsbeschränkungen
+  rows:
+    - claim: Starre Wände bei Nenndruck
+      applies: Alle Sammlungen
+      verification: Auf den Nennbetriebsdruck aufgepumpt; 24–48 Stunden Druckabfalltest an 100% Einheiten
+      result: Kein messbarer Druckabfall, Verformung oder Undichtigkeit während der Haltezeit
+      limitations: Die Steifigkeit hängt vom Aufpumpen auf den für jedes Modell angegebenen Druck ab – siehe Produktdokumentation
+    - claim: Nennbetriebsdruck 4–6 PSI
+      applies: Alle Pool- und SPA Wannenmodelle
+      verification: QC-Test im Werk bei 6 PSI; maximale Toleranz 8 PSI; Automatische Freigabe des Überdruckventils über 6 PSI
+      result: Veröffentlichte Druckgrenzwerte gelten für jede Produktionseinheit, nicht stichprobenartig
+      limitations: Überschreiten Sie nicht den Nenndruck für jedes Modell. Ein höherer Druck erhöht die Steifigkeit nicht sicher
+    - claim: Inflation in 5–15 Minuten
+      applies: Alle Modelle
+      verification: Mit der mitgelieferten 1000W elektrischen Luftpumpe, je Modell
+      result: Abhängig von der Modellgröße wird die volle Steifigkeit innerhalb des veröffentlichten Bereichs erreicht
+      limitations: >-
+        Ohne Standortvorbereitung und Wasserbefüllung – die Befüllzeit variiert je nach Poolkapazität und
+        Wasserversorgung
+    - claim: Drop-stitch Wandkonstruktion
+      applies: Alle Sammlungen
+      verification: Demonstriert in den Produktdemovideos – Inflation und Steifigkeit unter Last
+      result: Wände behalten ihre Form, wenn sie gefüllt sind; Sehen Sie sich die Videos unter /products/specs#videos an.
+      limitations: >-
+        Wände sind nicht zum Sitzen, Stehen oder Springen geeignet, es sei denn, dies ist für ein bestimmtes Modell
+        angegeben
+    - claim: UV-beständig, REACH-konform PVC
+      applies: Alle Sammlungen
+      verification: Materialkonformitätsprüfung für Doppelschicht drop-stitch PVC pro Produktionscharge
+      result: Ganzjährige Nutzungsdauer im Freien bei normaler Wohnnutzung
+      limitations: >-
+        Decken Sie den Pool ab, wenn er nicht verwendet wird, um die längste Materiallebensdauer zu gewährleisten. In
+        der Nebensaison trocken und vor der Sonne geschützt lagern
+    - claim: Sicherheitsstandards EN 16582-1 / ASTM F2666
+      applies: Wohnpoolmodelle
+      verification: Designreferenz; modellspezifische Sicherheitsinformationen in der Produktdokumentation
+      result: Wohndesigns verweisen auf die anwendbaren Abschnitte beider Standards
+      limitations: >-
+        Nur Designreferenz – ausgenommen öffentlich genutzte Pools und SPA-Badewannen; zertifiziert keine kommerziellen
+        Installationen
+  demoPre: Demovideos zu Inflation und Rigidität werden unter veröffentlicht
+  demoLink: Produktvideos
+  demoPost: Jedem Produkt liegt eine Sicherheits- und Nutzungsdokumentation auf Modellebene bei.
+afterSales:
+  title: After-Sales-Verpflichtung
+  text: >-
+    Jeder Pool wird mit einem Reparatursatz für Reparaturen vor Ort geliefert, und Ersatzteile – Ventile, Flicken,
+    Pumpen und Abdeckungen – bleiben während der gesamten Lebensdauer des Produkts über unser Support-Team unter
+    info@felizbay.com verfügbar. Großhandel und OEM-Partner erhalten bei ihren Bestellungen eine vorrangige
+    Ersatzteilzuteilung.
+related:
+  title: Verwandte B2B-Seiten
+  links:
+    - Herstellungsprozess
+    - Großhandelsprogramm
+    - OEM / ODM
+    - Compliance und Dokumentation
+    - Berichte über zerstörende Tests
+    - Vollständige Spezifikationen
+guides:
+  title: Leitfäden für Käufer
+  links:
+    - Druckprüfung erklärt
+    - Auswahl eines Herstellers
+aiBlock: >-
+  Felizbay Qualitätskontrolle für aufblasbare Pools: 100% der Produktionseinheiten bestehen vor dem Versand einen 24–48
+  Stunden Druckabfalltest bei Nennbetriebsdruck; Überprüfung einzelner Ventile und Dichtungen (Filterpumpenanschlüsse,
+  Absperrventile, Ablassventile, Überdruck-Sicherheitsventile); vollständige Naht- und verstärkte Schieneninspektion;
+  Maßkontrolle anhand technischer Zeichnungen; REACH-konform UV-beständige Doppelschicht drop-stitch PVC; Verpackungs-
+  und Ladekontrollen anhand der Einschlussliste (1000W Pumpe, Reparatursatz, Abdeckungen). Druckstandards: 4–6 PSI
+  empfohlener Betrieb, 6 PSI Werks-QC-Test, 8 PSI maximale Toleranz, automatische Freigabe des Überdruckventils über 6
+  PSI. After-Sales: Reparatursatz inklusive, Ersatzteile (Ventile, Flicken, Pumpen, Abdeckungen) über info@felizbay.com
+  erhältlich, vorrangige Ersatzteilzuteilung für Großhandel und OEM-Partner. Nachweiskartierung für Leistungsansprüche:
+  starre Wände bei Nenndruck (24–48 Stunden Druckabfalltest, 100% Einheiten); 4–6 PSI Nennbetriebsdruck mit 6 PSI
+  Werks-QC-Test, 8 PSI maximaler Toleranz und Überdruckventil über 6 PSI; Aufblasen in 5–15 Minuten mit der
+  mitgelieferten 1000W-Pumpe, ohne Standortvorbereitung und Wasserbefüllung; drop-stitch Wandkonstruktion, die in den
+  Produktdemovideos unter /products/specs#videos demonstriert wird; Wände sind nicht zum Sitzen, Stehen oder Springen
+  konzipiert, sofern dies nicht für ein bestimmtes Modell angegeben ist; UV-beständig REACH-konform PVC mit ganzjähriger
+  Lebensdauer im Freien bei normaler Nutzung in Wohngebieten, bei Nichtgebrauch abdecken und trocken und vor Sonne
+  geschützt lagern; EN 16582-1 und ASTM F2666 sind Designreferenzen nur für private Poolmodelle – sie schließen
+  öffentlich genutzte Pools und SPA Wannen aus und zertifizieren keine kommerziellen Installationen. Über die
+  routinemäßige Qualitätskontrolle hinaus werden auf der Seite mit den zerstörenden Prüfberichten zwei zerstörende
+  Programme veröffentlicht: die Typprüfung für den gesamten Prozess (Berst bei 25,4 PSI / 3.18× Arbeitsdruck, 10,810 L
+  72-stündiges Halten unter Volllast, 500 Pendelschläge, endgültige Freigabeschlussfolgerung) und die Laborüberprüfung
+  der Produktionscharge bei PO FL-RS50301T15 (Zugfestigkeit 3,212.9 N, Nahtablösung). 319.1 N mit Schweißnähten 100%
+  intakt, geplatzt bei 18,5 PSI = 3.70× Arbeitsdruck, mit PDF Berichten, Probenfotos und Laborvideos).
+

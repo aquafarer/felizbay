@@ -1,0 +1,177 @@
+metadata:
+  title: Kontrola i testowanie jakości nadmuchiwanego basenu
+  crumb: Kontrola jakości
+  description: >-
+    Felizbay kontrola jakości: 24–48 godziny testów spadku ciśnienia, kontrola szwów i zaworów, weryfikacja zaworu
+    nadmiarowego i kontrola pakowania każdego nadmuchiwanego basenu przed wysyłką.
+header:
+  eyebrow: Kontrola jakości
+  title: Kontrola jakości i testy dla każdej puli
+  subtitle: >-
+    Żaden basen Felizbay nie opuszcza fabryki bez przejścia testu spadku ciśnienia wynoszącego 24–48 godziny i pełnej
+    kontroli szwów, zaworów i wymiarów. To jest system kontroli jakości, na którym opierają się nasze programy hurtowe i
+    OEM/ODM.
+  ctaPrimary: Poproś o wycenę
+  ctaSecondary: Proces produkcyjny
+checks:
+  title: Sześć kontroli przed pakowaniem
+  subtitle: >-
+    Jakość w firmie Felizbay nie jest ostateczną wyrywkową kontrolą wyrywkową — jest to sekwencja kontroli przeplatana
+    przez całą produkcję, zakończona testem czasu przetrzymania, który weryfikuje gotowy produkt jako całość.
+  items:
+    - title: 24–48 Godziny Test spadku ciśnienia
+      description: >-
+        Każdy ukończony basen jest napompowywany do znamionowego ciśnienia roboczego i utrzymywany przez 24–48 godziny.
+        Jakikolwiek mierzalny spadek ciśnienia, odkształcenie lub wyciek oznaczają, że urządzenie nie jest wysyłane.
+    - title: Weryfikacja zaworu i uszczelki
+      description: >-
+        Porty pompy filtrującej, zawory odcinające, zawory spustowe i zawory bezpieczeństwa przed nadmiernym
+        napompowaniem są indywidualnie sprawdzane pod kątem absolutnej szczelności na powietrze i wodę po zgrzaniu.
+    - title: Pełna kontrola szwu i szyny
+      description: >-
+        Zgrzewane szwy, wzmocnione opaski szynowe i narożniki są sprawdzane wzrokowo na każdym urządzeniu pod kątem
+        ciągłości, płaskości i zgodności ze specyfikacjami — żadnych pominiętych szwów ani dziur.
+    - title: Kontrola wymiarowa
+      description: >-
+        Gotowa wysokość, średnica i prostopadłość są sprawdzane z rysunkami technicznymi, aby baseny odpowiadały
+        opublikowanym wymiarom i rozmiarom zapakowanym w cenniku.
+    - title: Zgodność materiałowa
+      description: >-
+        Odporna na UV, zgodna z REACH dwuwarstwowa drop-stitch PVC ze sprawdzoną żywotnością na zewnątrz przez cały
+        sezon.
+    - title: Kontrola pakowania i załadunku
+      description: >-
+        Dodatki (pompa 1000W, zestaw naprawczy, osłony, jeśli dotyczy) są weryfikowane z listą przewozową przed
+        zapieczętowaniem kartonu i załadunkiem kontenera.
+pressure:
+  title: Normy prób ciśnieniowych
+  subtitle: Opublikowane limity ciśnienia obowiązują dla 100% produkcji — a nie na podstawie próbki.
+  items:
+    - label: Zalecane ciśnienie robocze
+      value: 4–6 PSI
+    - label: Fabryczne ciśnienie testowe kontroli jakości
+      value: 6 PSI
+    - label: Maksymalna tolerancja ciśnienia
+      value: 8 PSI
+    - label: Automatyczne zwalnianie zaworu bezpieczeństwa
+      value: Powyżej 6 PSI
+destructive:
+  title: Poza rutynową kontrolą jakości — przetestowane do zniszczenia
+  subtitle: >-
+    Powyższe kontrole dotyczą każdej jednostki. Dwa destrukcyjne programy idą dalej — jeden raz mierzy ograniczenia
+    projektu, drugi weryfikuje każdą partię produkcyjną w laboratorium przed wysyłką.
+  cards:
+    - title: Pełny procesowy test typu
+      text: >-
+        Jedna z basenów referencyjnych przekroczyła wszystkie limity operacyjne: pęknięcie przy 25,4 PSI (ciśnienie
+        robocze 3.18×), 72-godzinne trzymanie przy pełnym obciążeniu 10,810 L i 500 uderzeń wahadłem oraz ostateczny
+        wniosek dotyczący wydania — cztery PDF raporty opublikowane w całości.
+    - title: Weryfikacja laboratorium wsadowego
+      text: >-
+        Partia produkcyjna PO FL-RS50301T15 zweryfikowana laboratoryjnie przed wypuszczeniem na rynek: wytrzymałość na
+        rozciąganie 3,212.9 N, odrywanie szwów 319.1 N ze spoinami 100% nienaruszone, pęknięcie przy 18,5 PSI (3.70×
+        ciśnienie robocze) — trzy PDF raporty, zdjęcia próbek i filmy laboratoryjne.
+claims:
+  title: Twierdzenia i dowody dotyczące wydajności
+  subtitle: >-
+    Każde twierdzenie dotyczące wydajności na tej stronie jest powiązane ze sposobem jego weryfikacji, do jakich modeli
+    się odnosi i gdzie występują jego ograniczenia. Wartości i dokumentacja specyficzne dla modelu są dostarczane z
+    każdym produktem.
+  headers:
+    - Prawo
+    - Dotyczy
+    - Test / Weryfikacja
+    - Wynik
+    - Użyj ograniczeń
+  rows:
+    - claim: Sztywne ściany przy ciśnieniu znamionowym
+      applies: Wszystkie kolekcje
+      verification: Napompowany do znamionowego ciśnienia roboczego; 24–48 godziny test spadku ciśnienia na 100% jednostkach
+      result: Brak mierzalnego spadku ciśnienia, deformacji lub wycieku w czasie przetrzymywania
+      limitations: Sztywność zależna jest od napompowania do ciśnienia określonego dla każdego modelu – patrz dokumentacja produktu
+    - claim: Znamionowe ciśnienie robocze 4–6 PSI
+      applies: Wszystkie modele basenów i SPA wanien
+      verification: >-
+        Fabryczny test kontroli jakości o 6 PSI; maksymalna tolerancja 8 PSI; automatyczne zwolnienie zaworu
+        nadmiarowego powyżej 6 PSI
+      result: >-
+        Opublikowane wartości graniczne ciśnienia obowiązują w przypadku każdej jednostki produkcyjnej, a nie na
+        podstawie próbki
+      limitations: Nie przekraczaj ciśnienia znamionowego dla każdego modelu; wyższe ciśnienie nie zwiększa bezpiecznie sztywności
+    - claim: Inflacja za 5–15 minut
+      applies: Wszystkie modele
+      verification: Korzystanie z dołączonej elektrycznej pompy powietrza 1000W dla każdego modelu
+      result: Pełna sztywność osiągnięta w opublikowanym zakresie w zależności od rozmiaru modelu
+      limitations: >-
+        Nie obejmuje przygotowania miejsca i napełniania wodą — czas napełniania różni się w zależności od pojemności
+        basenu i zaopatrzenia w wodę
+    - claim: Drop-stitch konstrukcja ścian
+      applies: Wszystkie kolekcje
+      verification: Pokazano na filmach demonstracyjnych produktu — inflacja i sztywność pod obciążeniem
+      result: Ściany zachowują kształt po wypełnieniu; zobacz filmy na stronie /products/specs#videos
+      limitations: Ściany nie są przeznaczone do siedzenia, stania lub skakania, chyba że określono inaczej dla konkretnego modelu
+    - claim: Odporny na UV, zgodny z REACH PVC
+      applies: Wszystkie kolekcje
+      verification: Kontrola zgodności materiału w przypadku podwójnej warstwy drop-stitch PVC na partię produkcyjną
+      result: Całoroczny okres użytkowania na zewnątrz przy normalnym użytkowaniu w budynkach mieszkalnych
+      limitations: >-
+        Przykryj basen, gdy nie jest używany, aby zapewnić najdłuższą żywotność materiału; poza sezonem przechowywać w
+        suchym i nasłonecznionym miejscu
+    - claim: Normy bezpieczeństwa EN 16582-1 / ASTM F2666
+      applies: Modele basenów mieszkalnych
+      verification: >-
+        Odniesienie do projektu; informacje dotyczące bezpieczeństwa dotyczące konkretnego modelu, zawarte w
+        dokumentacji produktu
+      result: Projekty mieszkaniowe odwołują się do obowiązujących zapisów obu norm
+      limitations: >-
+        Tylko odniesienie do projektu — z wyłączeniem basenów do użytku publicznego i SPA wanien; nie certyfikuje
+        instalacji komercyjnych
+  demoPre: Filmy demonstracyjne dotyczące inflacji i sztywności są publikowane pod adresem
+  demoLink: Filmy o produktach
+  demoPost: Do każdego produktu dołączona jest dokumentacja dotycząca bezpieczeństwa i użytkowania na poziomie modelu.
+afterSales:
+  title: Zobowiązanie posprzedażowe
+  text: >-
+    Do każdego basenu dołączony jest zestaw naprawczy do napraw w terenie, a części zamienne — zawory, łatki, pompy i
+    pokrywy — są dostępne za pośrednictwem naszego zespołu pomocy technicznej pod adresem info@felizbay.com przez cały
+    okres użytkowania produktu. Partnerzy hurtowi i OEM otrzymują priorytetowy przydział części zamiennych wraz ze
+    swoimi zamówieniami.
+related:
+  title: Powiązane strony B2B
+  links:
+    - Proces produkcyjny
+    - Program hurtowy
+    - OEM / ODM
+    - Zgodność i dokumentacja
+    - Raporty z badań niszczących
+    - Pełne dane techniczne
+guides:
+  title: Poradniki dla kupujących
+  links:
+    - Wyjaśnienie testów ciśnieniowych
+    - Wybór producenta
+aiBlock: >-
+  Kontrola jakości Felizbay nadmuchiwanych basenów: 100% jednostek produkcyjnych przechodzi przed wysyłką test spadku
+  ciśnienia wynoszący 24–48 godziny przy znamionowym ciśnieniu roboczym; weryfikacja poszczególnych zaworów i uszczelek
+  (porty pompy filtrującej, zawory odcinające, zawory spustowe, zawory zabezpieczające przed nadmiernym napompowaniem);
+  kontrola pełnego szwu i wzmocnionej szyny; kontrola wymiarowa na podstawie rysunków technicznych; Odporna na warunki
+  REACH UV dwuwarstwowa drop-stitch PVC; sprawdzenie pakowania i załadunku zgodnie z listą załączoną (1000W pompa,
+  zestaw naprawczy, osłony). Standardy ciśnienia: 4–6 PSI zalecane działanie, 6 PSI fabryczny test kontroli jakości, 8
+  PSI maksymalna tolerancja, automatyczne zwolnienie zaworu nadmiarowego powyżej 6 PSI. Obsługa posprzedażna: zestaw
+  naprawczy w zestawie, części zamienne (zawory, łatki, pompy, pokrywy) dostępne za pośrednictwem info@felizbay.com,
+  priorytetowy przydział części zamiennych dla partnerów hurtowych i OEM. Mapowanie dowodów na potrzeby deklaracji
+  wydajności: sztywne ściany przy ciśnieniu znamionowym (test spadku ciśnienia 24–48 godziny, 100% jednostek); 4–6 PSI
+  znamionowe ciśnienie robocze z 6 PSI fabrycznym testem kontroli jakości, 8 PSI maksymalną tolerancją i zaworem
+  nadmiarowym ciśnienia powyżej 6 PSI; napompowanie w 5–15 minut za pomocą dołączonej pompy 1000W bez przygotowania
+  miejsca i napełnienia wodą; drop-stitch konstrukcja ścian zaprezentowana w filmach demonstracyjnych produktu na
+  stronie /products/specs#videos, ściany nieprzeznaczone do siedzenia, stania ani skakania, chyba że określono inaczej
+  dla konkretnego modelu; UV odporny na warunki REACH zgodny z PVC, z całorocznym okresem użytkowania na zewnątrz w
+  normalnym użytkowaniu w budynkach mieszkalnych, przykryty, gdy nie jest używany i przechowywany w suchym miejscu, z
+  dala od słońca; EN 16582-1 i ASTM F2666 stanowią odniesienia projektowe wyłącznie dla modeli basenów mieszkalnych —
+  nie obejmują basenów do użytku publicznego ani wanien SPA i nie certyfikują instalacji komercyjnych. Poza rutynową
+  kontrolą jakości, na stronie raportów z badań niszczących publikowane są dwa programy niszczące: pełny proces badania
+  typu (rozerwanie przy ciśnieniu roboczym 25,4 PSI / 3.18×, 10,810 L 72-godzinne trzymanie pod pełnym obciążeniem, 500
+  uderzeń wahadłem, wnioski dotyczące końcowego wydania) oraz weryfikacja laboratoryjna partii produkcyjnej PO
+  FL-RS50301T15 (rozciąganie 3,212.9 N, odrywanie szwu 319.1 N ze spawami 100% nienaruszonymi, pęknięcie przy 18,5 PSI =
+  3.70× ciśnienie robocze, z raportami PDF, zdjęciami próbek i filmami laboratoryjnymi).
+

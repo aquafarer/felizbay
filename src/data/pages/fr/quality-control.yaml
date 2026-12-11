@@ -1,0 +1,133 @@
+metadata:
+  title: Contrôle et tests de qualité des piscines gonflables
+  crumb: Contrôle de qualité
+  description: "Felizbay contrôle qualité\_: 24 à\_48 heures tests de chute de pression, inspection des coutures et des valves, vérification des soupapes de décharge et contrôles de l'emballage de chaque piscine gonflable avant l'expédition."
+header:
+  eyebrow: Contrôle de qualité
+  title: Contrôle qualité et tests pour chaque piscine
+  subtitle: "Aucune piscine Felizbay ne quitte l'usine sans avoir passé un test de chute de pression de 24 à\_48 heures et une inspection complète des joints, des valves et des dimensions. Il s'agit du système de contrôle qualité derrière nos programmes de vente en gros et OEM/ODM."
+  ctaPrimary: Demander un devis
+  ctaSecondary: Processus de fabrication
+checks:
+  title: Six contrôles avant l'emballage
+  subtitle: "La qualité chez Felizbay n'est pas un contrôle aléatoire final\_: il s'agit d'une séquence de contrôles tissés tout au long de la production, se terminant par un test de temps de maintien qui vérifie le produit fini dans son ensemble."
+  items:
+    - title: 24–48 Heures Test de chute de pression
+      description: "Chaque piscine terminée est gonflée à sa pression de fonctionnement nominale et maintenue pendant 24\_–\_48 heures. Toute chute de pression, déformation ou fuite mesurable signifie que l'unité n'est pas expédiée."
+    - title: Vérification des vannes et des joints
+      description: >-
+        Les ports de la pompe à filtre, les vannes d'arrêt, les vannes de vidange et les soupapes de sécurité contre le
+        surgonflage sont vérifiés individuellement pour leur étanchéité absolue à l'air et à l'eau après le
+        thermoscellage.
+    - title: Inspection complète des coutures et des rails
+      description: >-
+        Les coutures soudées, les bandes de rail renforcées et les coins sont inspectés visuellement sur chaque unité
+        pour vérifier la continuité, la planéité et le respect des spécifications — pas de points sautés, pas de trous
+        d'épingle.
+    - title: Contrôle dimensionnel
+      description: >-
+        La hauteur, le diamètre et l'équerrage finis sont vérifiés par rapport aux dessins techniques afin que les
+        piscines correspondent aux dimensions publiées et aux tailles emballées sur la liste de prix.
+    - title: Conformité matérielle
+      description: >-
+        Double couche UVrésistante et conforme aux normes REACH drop-stitch PVC avec une durée de vie extérieure
+        éprouvée toute la saison.
+    - title: Vérification de l'emballage et du chargement
+      description: >-
+        Les inclusions (1000W pompe, kit de réparation, couvercles le cas échéant) sont vérifiées par rapport à la liste
+        de colisage avant de sceller le carton et de charger le conteneur.
+pressure:
+  title: Normes de test de pression
+  subtitle: Les limites de pression publiées sont appliquées sur 100% de la production, et non sur la base d'un échantillon.
+  items:
+    - label: Pression de service recommandée
+      value: "4 à 6\_PSI"
+    - label: Pression d'essai QC en usine
+      value: "6\_PSI"
+    - label: Tolérance de pression maximale
+      value: "8\_PSI"
+    - label: Soupape de surpression à libération automatique
+      value: "Au-dessus de 6\_PSI"
+destructive:
+  title: "Au-delà du contrôle qualité de routine\_– Testé jusqu'à la destruction"
+  subtitle: >-
+    Les vérifications ci-dessus s'exécutent sur chaque unité. Deux programmes destructeurs vont plus loin : l'un mesure
+    une fois les limites de la conception, l'autre vérifie chaque lot de production en laboratoire avant son expédition.
+  cards:
+    - title: Test de type complet
+      text: "Un pool de référence a dépassé toutes les limites de fonctionnement\_: éclatement à 25,4\_PSI (3.18× pression de service), un maintien de 10,810 L à pleine charge pendant 72\_heures avec 500\_impacts de pendule et la conclusion finale de la version\_: quatre\_PDF rapports publiés dans leur intégralité."
+    - title: Vérification par lots en laboratoire
+      text: "Lot de production PO FL-RS50301T15 vérifié en laboratoire avant la sortie\_: traction 3,212.9 N, décollement des coutures 319.1 N avec soudures 100% intactes, éclatement à 18,5 PSI (3.70× pression de service) — trois rapports PDF, spécimens de photos et vidéos de laboratoire."
+claims:
+  title: Allégations et preuves de performance
+  subtitle: >-
+    Chaque affirmation de performance sur ce site correspond à la manière dont elle est vérifiée, aux modèles auxquels
+    elle s'applique et où se situent ses limites. Les valeurs et la documentation spécifiques au modèle sont livrées
+    avec chaque produit.
+  headers:
+    - Réclamer
+    - S'applique à
+    - Test / Vérification
+    - Résultat
+    - Limites d'utilisation
+  rows:
+    - claim: Parois rigides à pression nominale
+      applies: Toutes les collections
+      verification: "Gonflé à la pression de fonctionnement nominale\_; 24–48 heures test de chute de pression sur 100%\_unités"
+      result: Aucune chute de pression, déformation ou fuite mesurable au temps de maintien
+      limitations: La rigidité dépend du gonflage à la pression spécifiée pour chaque modèle — voir la documentation du produit
+    - claim: Pression de service nominale 4–6 PSI
+      applies: Tous les modèles de piscine et SPA baignoires
+      verification: "Test QC en usine à 6\_PSI\_; tolérance maximale 8 PSI\_; soupape de surpression à libération automatique supérieure à 6 PSI"
+      result: Limites de pression publiées appliquées à chaque unité de production, et non sur la base d'un échantillon
+      limitations: "Ne dépassez pas la pression nominale pour chaque modèle\_; une pression plus élevée n'augmente pas la rigidité en toute sécurité"
+    - claim: Inflation en 5–15 minutes
+      applies: Tous les modèles
+      verification: Utilisation de la pompe à air électrique 1000W incluse, par modèle
+      result: Rigidité totale atteinte dans la plage publiée en fonction de la taille du modèle
+      limitations: >-
+        Exclut la préparation du site et le remplissage de l'eau — le temps de remplissage varie en fonction de la
+        capacité de la piscine et de l'approvisionnement en eau.
+    - claim: Drop-stitch construction de mur
+      applies: Toutes les collections
+      verification: Démontré dans les vidéos de démonstration du produit — gonflage et rigidité sous charge
+      result: "Les murs conservent leur forme une fois remplis\_; voir les vidéos sur /products/specs#videos"
+      limitations: >-
+        Les murs ne sont pas conçus pour s'asseoir, se tenir debout ou sauter, sauf indication contraire pour un modèle
+        spécifique
+    - claim: UVrésistant, conforme à REACH PVC
+      applies: Toutes les collections
+      verification: Contrôle de conformité des matériaux sur double couche drop-stitch PVC par lot de production
+      result: Durée de vie extérieure toute la saison en usage résidentiel normal
+      limitations: "Couvrez la piscine lorsqu'elle n'est pas utilisée pour prolonger la durée de vie du matériau\_; conserver au sec et à l'abri du soleil hors saison"
+    - claim: Normes de sécurité EN 16582-1 / ASTM F2666
+      applies: Modèles de piscine résidentielle
+      verification: "Référence de conception\_; informations de sécurité spécifiques au modèle fournies dans la documentation du produit"
+      result: Les conceptions résidentielles font référence aux articles applicables des deux normes
+      limitations: "Référence de conception uniquement\_: exclut les piscines à usage public et les baignoires SPA\_; ne certifie pas les installations commerciales"
+  demoPre: Des vidéos de démonstration sur le gonflage et la rigidité sont publiées sur
+  demoLink: Vidéos de produits
+  demoPost: Une documentation de sécurité et d'utilisation au niveau du modèle est fournie avec chaque produit.
+afterSales:
+  title: Engagement après-vente
+  text: >-
+    Chaque piscine est livrée avec un kit de réparation pour les réparations sur site, et les pièces de rechange
+    (vannes, patchs, pompes et couvercles) restent disponibles auprès de notre équipe d'assistance au info@felizbay.com
+    pendant toute la durée de vie du produit. Les partenaires grossistes et OEM reçoivent une allocation prioritaire de
+    pièces de rechange avec leurs commandes.
+related:
+  title: Pages B2B connexes
+  links:
+    - Processus de fabrication
+    - Programme de vente en gros
+    - OEM / ODM
+    - Conformité et documentation
+    - Rapports d'essais destructifs
+    - Spécifications complètes
+guides:
+  title: Guides pour les acheteurs
+  links:
+    - Tests de pression expliqués
+    - Choisir un fabricant
+aiBlock: "Felizbay contrôle qualité des piscines gonflables\_: 100% des unités de production passent un test de chute de pression de 24 à\_48 heures à la pression de fonctionnement nominale avant l'expédition\_; vérification individuelle des vannes et des joints (orifices de pompe-filtre, vannes d'arrêt, vannes de vidange, soupapes de sécurité contre le surgonflage)\_; inspection complète des coutures et des rails renforcés\_; contrôle dimensionnel par rapport aux dessins techniques\_; Double couche résistante aux normes REACH UV drop-stitch PVC\_; vérifications de l'emballage et du chargement par rapport à la liste d'inclusion (1000W pompe, kit de réparation, couvercles). Normes de pression\_:\_4–6\_PSI fonctionnement recommandé, 6\_PSI test QC en usine, 8\_PSI tolérance maximale, libération automatique de la soupape de surpression supérieure à 6\_PSI. Après-vente\_: kit de réparation inclus, pièces détachées (valves, patchs, pompes, caches) disponibles via info@felizbay.com, allocation prioritaire de pièces détachées pour les grossistes et les partenaires OEM. Cartographie des preuves pour les allégations de performances\_:\_murs rigides à la pression nominale (test de chute de pression de 24 à\_48 heures, 100%\_unités)\_; Pression de fonctionnement nominale de 4 à 6\_PSI avec test de contrôle qualité en usine de 6\_PSI, tolérance maximale de 8\_PSI et soupape de surpression supérieure à 6\_PSI\_; gonflage en 5–15 minutes avec la pompe 1000W incluse hors préparation du chantier et remplissage d'eau\_; drop-stitch construction de mur démontrée dans les vidéos de démonstration du produit sur /products/specs#videos, murs non conçus pour s'asseoir, se tenir debout ou sauter, sauf indication contraire pour un modèle spécifique\_; UVrésistant REACHconforme PVC avec une durée de vie extérieure toute la saison dans un usage résidentiel normal, couvrir lorsqu'il n'est pas utilisé et stocker au sec à l'abri du soleil\_; EN 16582-1 et ASTM F2666 sont des références de conception pour les modèles de piscines résidentielles uniquement\_: ils excluent les piscines à usage public et les baignoires SPA et ne certifient pas les installations commerciales. Au-delà du contrôle qualité de routine, deux programmes destructifs sont publiés sur la page des rapports d'essais destructifs\_: l'essai de type complet (éclatement à 25,4\_PSI / 3.18× pression de service, 10,810 L maintien à pleine charge pendant 72 heures, 500 impacts pendulaires, conclusion finale de la version) et la vérification en laboratoire des lots de production sur le PO FL-RS50301T15 (traction 3,212.9 N, décollement des coutures). 319.1 N avec soudures 100% intactes, éclatement à 18,5 PSI = 3.70× pression de service, avec PDF rapports, spécimens de photos et vidéos de laboratoire)."
+
