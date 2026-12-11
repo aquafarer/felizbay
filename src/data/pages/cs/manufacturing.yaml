@@ -39,10 +39,7 @@ steps:
         následuje důkladná vizuální kontrola každého švu, těsnění ventilu a rozměru, aby bylo dosaženo hladkého povrchu
         a přísného dodržování specifikací.
     - title: Testování tlaku a těsnosti
-      description: >-
-        Každý dokončený bazén se nafoukne na svůj jmenovitý provozní tlak a před konečným vyfouknutím, vyčištěním a
-        zabalením je podroben přísnému 24–{0}} testu poklesu tlaku, který ověřuje vzduchotěsnost, strukturální tuhost a
-        nulovou netěsnost.
+      description: "Každý dokončený bazén je nafouknut na jmenovitý provozní tlak a\_podroben náročné 24–48 hourhodinové zkoušce poklesu tlaku, při níž se ověřuje vzduchotěsnost, pevnost konstrukce a\_nepřítomnost úniku vzduchu před konečným vyfouknutím, vyčištěním a\_zabalením."
 pressure:
   title: Specifikace tlaku a bezpečnosti
   subtitle: >-

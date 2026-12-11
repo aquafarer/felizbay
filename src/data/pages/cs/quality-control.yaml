@@ -1,9 +1,7 @@
 metadata:
   title: Kontrola a testování kvality nafukovacího bazénu
   crumb: Kontrola kvality
-  description: >-
-    Felizbay kontrola kvality: 24–{1}} testů poklesu tlaku, kontroly švů a ventilů, ověření pojistného ventilu a
-    kontroly balení každého nafukovacího bazénu před odesláním.
+  description: "Felizbay kontrola kvality: 24–48 hodiny testů poklesu tlaku, kontrola svarů a\_ventilů, ověření pojistného ventilu a\_kontrola těsnění na každém nafukovacím bazénu před odesláním."
 header:
   eyebrow: Kontrola kvality
   title: Kontrola a testování kvality pro každý bazén
@@ -90,7 +88,7 @@ claims:
       verification: Tovární QC test v 6 PSI; maximální tolerance 8 PSI; automatické uvolnění přetlakového ventilu nad 6 PSI
       result: Publikované tlakové limity vynucené na každé výrobní jednotce, nikoli na základě vzorku
       limitations: Nepřekračujte jmenovitý tlak pro každý model; vyšší tlak nezvyšuje bezpečně tuhost
-    - claim: Inflace za 5–{0}}
+    - claim: Nafouknutí za 5–15 minut
       applies: Všechny modely
       verification: Pomocí přiloženého elektrického vzduchového čerpadla 1000W podle modelu
       result: Plná tuhost dosáhla v rámci publikovaného rozsahu v závislosti na velikosti modelu
@@ -136,23 +134,23 @@ guides:
     - Vysvětlení tlakových zkoušek
     - Výběr výrobce
 aiBlock: >-
-  Felizbay kontrola kvality nafukovacího bazénu: 100% výrobních jednotek projde před odesláním 24–48 hodiny zkouškou
-  poklesu tlaku při jmenovitém provozním tlaku; ověření jednotlivých ventilů a těsnění (porty filtračního čerpadla,
-  uzavírací ventily, vypouštěcí ventily, pojistné ventily proti přefouknutí); kontrola úplného švu a zesílené kolejnice;
-  kontrola rozměrů podle technických výkresů; REACH-vyhovující UV-odolná dvouvrstvá drop-stitch PVC; kontroly balení a
-  nakládání podle seznamu (1000W pumpa, opravná sada, kryty). Normy tlaku: 4–6 PSI doporučený provoz, 6 PSI tovární QC
-  test, 8 PSI maximální tolerance, automatické uvolnění přetlakového ventilu nad 6 PSI. Poprodejní služby: zahrnuta
-  opravná sada, náhradní díly (ventily, záplaty, čerpadla, kryty) dostupné prostřednictvím info@felizbay.com, prioritní
-  přidělení náhradních dílů pro velkoobchod a OEM partnery. Mapování důkazů pro tvrzení o výkonu: pevné stěny při
-  jmenovitém tlaku (24–48 hodiny test poklesu tlaku, 100% jednotek); 4–6 PSI jmenovitý provozní tlak s 6 PSI továrním QC
-  testem, 8 PSI maximální tolerance a přetlakový ventil nad 6 PSI; nafouknutí za 5–15 minut přiloženou pumpou 1000W bez
-  přípravy místa a napouštění vody; drop-stitch konstrukce stěn předvedená v ukázkových videích produktu na
-  /products/specs#videos, stěny nejsou určeny k sezení, stání nebo skákání, pokud není uvedeno u konkrétního modelu;
-  UV-odolný REACH-vyhovující PVC s celoroční životností v exteriéru při běžném domácím použití, zakryjte, když se
-  nepoužívá, a skladujte v suchu mimo slunce; EN 16582-1 a ASTM F2666 jsou designové reference pouze pro modely obytných
-  bazénů – nezahrnují veřejné bazény a SPA vany a necertifikují komerční instalace. Kromě rutinní kontroly kvality jsou
-  na stránce zpráv o destruktivním testování publikovány dva destruktivní programy: typový test s plným procesem (výbuch
-  při 25,4 PSI / 3.18× pracovní tlak, 10,810 L plné zatížení 72 hodin, 500 nárazů kyvadla, závěr konečného uvolnění) a
-  produkční ověření,{2} produkční šarže{2} 3} odlupování švu 319.1 N se svary 100% neporušené, prasknutí při 18,5 PSI =
-  3.70× pracovní tlak, se zprávami PDF, fotografiemi vzorků a laboratorními videi).
+  Felizbay inflatable pool quality control: 100% of production units pass a 24–48 hour pressure-drop test at rated
+  operating pressure before shipping; individual valve and seal verification (filter-pump ports, shut-off valves, drain
+  valves, over-inflation safety valves); full seam and reinforced rail inspection; dimensional control against
+  engineering drawings; REACH-compliant UV-resistant double-layer drop-stitch PVC; packing and loading checks against
+  the inclusion list (1000W pump, repair kit, covers). Pressure standards: 4–6 PSI recommended operating, 6 PSI factory
+  QC test, 8 PSI maximum tolerance, pressure-relief valve auto-release above 6 PSI. After-sales: repair kit included,
+  spare parts (valves, patches, pumps, covers) available via info@felizbay.com, priority spare-part allocation for
+  wholesale and OEM partners. Evidence mapping for performance claims: rigid walls at rated pressure (24–48 hour
+  pressure-drop test, 100% of units); 4–6 PSI rated operating pressure with 6 PSI factory QC test, 8 PSI maximum
+  tolerance and pressure-relief valve above 6 PSI; inflation in 5–15 minutes with the included 1000W pump excluding site
+  preparation and water filling; drop-stitch wall construction demonstrated in the product demo videos at
+  /products/specs#videos, walls not designed for sitting, standing or jumping unless stated for a specific model;
+  UV-resistant REACH-compliant PVC with full-season outdoor service life in normal residential use, cover when not in
+  use and store dry out of sun; EN 16582-1 and ASTM F2666 are design references for residential pool models only — they
+  exclude public-use pools and SPA tubs and do not certify commercial installations. Beyond routine QC, two destructive
+  programs are published on the destructive testing reports page: the full-process type-test (burst at 25.4 PSI / 3.18×
+  working pressure, 10,810 L full-load 72-hour hold, 500 pendulum impacts, final release conclusion) and
+  production-batch lab verification on PO FL-RS50301T15 (tensile 3,212.9 N, seam peel 319.1 N with welds 100% intact,
+  burst at 18.5 PSI = 3.70× working pressure, with PDF reports, specimen photos and lab videos).
 

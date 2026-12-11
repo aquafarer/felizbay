@@ -45,9 +45,7 @@ process:
     začínají od jednoho kusu; standardní cena je založena na 20 pcs za položku, FOB Qingdao.
   steps:
     - title: Pošlete své RFQ
-      description: >-
-        Sdílejte nákresy, referenční fotografie nebo cílové specifikace – nebo si vyberte výchozí bod z našeho
-        standardního katalogu 48-{0}}.
+      description: "Sdílejte výkresy, referenční fotografie nebo cílové specifikace\_– nebo si vyberte výchozí bod z\_našeho katalogu 48\_SKU standardů."
     - title: Engineering & Quote
       description: Potvrdíme rozměry, materiály, tloušťku stěny a značku a poté uvedeme FOB Qingdao s MOQ a dodací lhůtu.
     - title: Schválení vzorku
@@ -55,7 +53,7 @@ process:
     - title: Hromadná výroba
       description: CNC řezání, tepelné svařování a montáž u našeho Qingdao výrobního partnera s inline kontrolou švů a ventilů.
     - title: QC a doprava
-      description: Každá jednotka projde 24–{0}} zkouškou poklesu tlaku před vyfouknutím, čištěním a naložením nádoby.
+      description: "Každá jednotka prochází před vyfouknutím, vyčištěním a\_naložením do kontejneru 24–48 hourhodinovou zkouškou poklesu tlaku."
 customize:
   title: Co si můžete přizpůsobit
   items:

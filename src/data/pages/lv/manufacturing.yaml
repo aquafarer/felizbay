@@ -40,9 +40,9 @@ steps:
         specifikāciju ievērošanu.
     - title: Spiediena un noplūdes pārbaude
       description: >-
-        Katrs pabeigtais baseins tiek piepūsts līdz tā nominālajam darba spiedienam un tiek turēts stingrai 24–{0}}
-        spiediena krituma pārbaudei, pārbaudot hermētiskumu, konstrukcijas stingrību un nulles noplūdi pirms galīgās
-        iztukšošanas, tīrīšanas un iepakošanas.
+        Katrs pabeigtais baseins tiek piepūsts līdz tā nominālajam darba spiedienam un tiek veikts rūpīgs 24–48 stundas
+        stundu spiediena krituma tests, pārbaudot hermētiskumu, konstrukcijas stingrību un to, vai nav noplūdes, pirms
+        galīgās gaisa izlaišanas, tīrīšanas un iepakošanas.
 pressure:
   title: Spiediena un drošības specifikācijas
   subtitle: >-

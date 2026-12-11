@@ -183,6 +183,29 @@ function unprotect(text, map) {
   return text.replace(/\{\{(\d+)\}\}/g, (m, i) => map[Number(i)] ?? m);
 }
 
+// §19.49 修复：MT 偶发吞掉令牌括号（{{0}} → {0}}）或复制/丢失令牌，
+// unprotect 正则失配导致字面 "{0}}" 泄漏进产出 YAML（70 处 / 23 语言）。
+// 校验规则：剥离合法 {{N}} 后不得残留单括号形态；令牌多重集必须与源一致
+// （允许重排，禁止复制/丢失/越界索引）。
+function tokenCounts(text) {
+  const m = new Map();
+  for (const mm of text.matchAll(/\{\{(\d+)\}\}/g)) m.set(mm[1], (m.get(mm[1]) || 0) + 1);
+  return m;
+}
+
+function tokensIntact(src, t) {
+  if (typeof t !== 'string') return false;
+  const stripped = t.replace(/\{\{\d+\}\}/g, '');
+  if (/\{\d+\}\}/.test(stripped) || /\{\{\d+\}(?!\})/.test(stripped)) return false;
+  const a = tokenCounts(src);
+  const b = tokenCounts(t);
+  if (a.size !== b.size) return false;
+  for (const [k, n] of a) {
+    if (b.get(k) !== n) return false;
+  }
+  return true;
+}
+
 async function fetchJson(url) {
   const res = await fetch(url, { signal: AbortSignal.timeout(20000) });
   if (!res.ok) throw new Error(`http ${res.status}`);
@@ -270,7 +293,8 @@ async function fillDict(dict, lang, allSegments) {
     if (translated) {
       batch.forEach((item, i) => {
         const t = translated[i];
-        if (typeof t === 'string' && t && !isFossil(lang, item.preserved, t)) dict.set(item.preserved, t);
+        if (typeof t === 'string' && t && !isFossil(lang, item.preserved, t) && tokensIntact(item.preserved, t))
+          dict.set(item.preserved, t);
       });
     }
     // 批量失败/质量门拒绝的段 → 逐段回退 single + MyMemory（均过质量门）
@@ -281,7 +305,7 @@ async function fillDict(dict, lang, allSegments) {
         await sleep(RATE_MS);
         t = await googleSingle(item.preserved, lang);
         apiCalls++;
-        if (isFossil(lang, item.preserved, t)) t = null;
+        if (isFossil(lang, item.preserved, t) || !tokensIntact(item.preserved, t)) t = null;
       } catch {
         apiCalls++;
         t = null;
@@ -291,7 +315,7 @@ async function fillDict(dict, lang, allSegments) {
           await sleep(RATE_MS);
           t = await myMemory(item.preserved, lang);
           apiCalls++;
-          if (isFossil(lang, item.preserved, t)) t = null;
+          if (isFossil(lang, item.preserved, t) || !tokensIntact(item.preserved, t)) t = null;
         } catch {
           apiCalls++;
           t = null;
@@ -393,6 +417,19 @@ async function main() {
   }
 
   loadCache();
+
+  // §19.49 修复：清除令牌损坏的缓存条目（值单括号残留/令牌多重集不匹配），
+  // 剔除后由 fillDict 走 single + MyMemory 重译；全通道失败安全回退 EN
+  let purged = 0;
+  for (const [k, v] of Object.entries(cache)) {
+    const idx = k.indexOf('::');
+    if (idx < 0) continue;
+    if (!tokensIntact(k.slice(idx + 2), v)) {
+      delete cache[k];
+      purged++;
+    }
+  }
+  if (purged > 0) console.log(`cache: purged ${purged} token-corrupted entries`);
 
   let totalFailed = 0;
 

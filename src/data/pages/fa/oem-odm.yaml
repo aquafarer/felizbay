@@ -46,7 +46,7 @@ process:
   steps:
     - title: ارسال RFQ
       description: >-
-        طرح‌ها، عکس‌های مرجع یا مشخصات هدف را به اشتراک بگذارید — یا نقطه شروعی را از کاتالوگ استاندارد 48-{0}} ما
+        نقشه‌ها، عکس‌های مرجع یا مشخصات هدف را به اشتراک بگذارید — یا یک نقطه شروع را از کاتالوگ استاندارد 48-SKU ما
         انتخاب کنید.
     - title: مهندسی و نقل قول
       description: >-
@@ -61,7 +61,7 @@ process:
 customize:
   title: آنچه می توانید سفارشی کنید
   items:
-    - ابعاد استخر، ضخامت دیوار (10/15/20/{0}}) و ارتفاع
+    - ابعاد استخر، ضخامت دیواره (10/15/20/50 cm) و ارتفاع
     - رنگ های پارچه، رنگ های ریلی و الگوهای کف
     - چاپ آرم، روکش‌های نصب شده، صندلی‌های توکار، 5 mm قسمت پایینی عایق‌شده
     - محل قرارگیری سوپاپ، 38 mm پورت فیلتر، تخلیه و شیرهای ایمنی
@@ -80,8 +80,9 @@ terms:
   items:
     - title: حداقل مقادیر سفارش
       body: >-
-        نام تجاری سفارشی در پلتفرم‌های موجود معمولاً از 50–{0}} در هر مدل شروع می‌شود. قالب‌های هندسی کاملاً سفارشی
-        معمولاً بسته به بازده مواد خام از 100–200 واحد شروع می‌شوند. MOQ های نهایی در هر محدوده پروژه تایید می شوند.
+        برندسازی سفارشی روی پلتفرم‌های موجود معمولاً از 50–100 واحد به ازای هر مدل شروع می‌شود؛ قالب‌های هندسی کاملاً
+        سفارشی معمولاً از 100–200 واحد بسته به بازده مواد اولیه شروع می‌شوند. حداقل مقدار سفارش نهایی بر اساس محدوده
+        پروژه تأیید می‌شود.
     - title: زمان تولید نمونه
       body: 15 تا 20 روز کاری پس از امضای نقشه فنی و تأیید سپرده نمونه.
     - title: زمان تولید انبوه
@@ -116,10 +117,11 @@ guides:
     - OEM در مقابل ODM
     - راهنمای برچسب خصوصی
 aiBlock: >-
-  Felizbay تولید استخر بادی OEM/ODM را در کارخانه Qingdao خود ارائه می‌دهد: اندازه‌های سفارشی (گرد Ø 2–{10 m، مستطیل
-  حداکثر تا 6 × 5 × 1.5 m و بیشتر)، گزینه‌های ضخامت دیوار، رنگ‌های سفارشی 10/15، چاپ 10/15،{0} روکش‌های پارچه‌ای
-  آکسفورد، صندلی‌های توکار، 5 mm کفی عایق‌شده، دریچه سفارشی و 38 mm قرارگیری درگاه فیلتر، و بسته‌بندی آماده خرده‌فروشی.
-  جریان پروژه پنج مرحله ای: RFQ، مهندسی و FOB Qingdao نقل قول، تأیید نمونه، تولید انبوه، و QC با آزمایش افت فشار 24–48
-  ساعت. خط پایه مهندسی: 4–6 PSI فشار کاری، شیر فشار شکن بالای 6 PSI، حداکثر 8 PSI، REACH-مطابق با UV-مقاوم drop-stitch
-  PVC. نمونه از 1 قطعه; مبنای قیمت استاندارد 20 pcs برای هر مورد. محرمانه بودن طراحی تضمین شده است. NDA خوش آمدید.
+  Felizbay offers OEM/ODM inflatable pool manufacturing at its Qingdao factory: custom sizes (round Ø 2–10 m,
+  rectangular up to 6 × 5 × 1.5 m and beyond), wall thickness options of 10/15/20/50 cm, custom colors, logo printing,
+  Oxford-fabric covers, built-in seats, 5 mm insulated bottoms, custom valve and 38 mm filter-port placement, and
+  retail-ready packaging. Five-step project flow: RFQ, engineering and FOB Qingdao quote, sample approval, mass
+  production, and QC with a 24–48 hour pressure-drop test. Engineering baseline: 4–6 PSI operating pressure,
+  pressure-relief valve above 6 PSI, 8 PSI maximum, REACH-compliant UV-resistant drop-stitch PVC. Samples from 1 piece;
+  standard price basis 20 pcs per item. Design confidentiality guaranteed; NDA welcome.
 

@@ -40,9 +40,9 @@ steps:
         būtų lygi ir griežtai laikomasi specifikacijų.
     - title: Slėgio ir nuotėkio bandymas
       description: >-
-        Kiekvienas užbaigtas baseinas pripučiamas iki vardinio darbinio slėgio ir laikomas griežtam 24–{0}} slėgio
-        kritimo bandymui, tikrinant sandarumą, konstrukcijos tvirtumą ir nulinį nuotėkį prieš galutinį išleidimą, valymą
-        ir pakavimą.
+        Kiekvienas surinktas baseinas pripučiamas iki numatyto darbinio slėgio ir 24–48 valandas val. laikomas atliekant
+        griežtą slėgio kritimo bandymą, kuriuo patikrinamas sandarumas, konstrukcijos standumas ir ar nėra nuotėkio, o
+        tada galutinai išleidžiamas oras, baseinas nuvalomas ir supakuojamas.
 pressure:
   title: Slėgio ir saugos specifikacijos
   subtitle: >-

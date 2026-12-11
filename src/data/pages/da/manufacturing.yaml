@@ -40,8 +40,9 @@ steps:
         specifikationer.
     - title: Tryk- og lækagetest
       description: >-
-        Hver færdig pool pustes op til dets nominelle driftstryk og holdes til en streng 24–{0}} trykfaldstest, der
-        verificerer lufttæthed, strukturel stivhed og ingen lækage før den endelige tømning, rengøring og emballering.
+        Hver færdig pool pustes op til sit nominelle driftstryk og holdes under et grundigt trykfaldstest på 24–48
+        timer, hvor lufttæthed, strukturel stivhed og nul lækage kontrolleres, før den endelige tømning for luft,
+        rengøring og emballering.
 pressure:
   title: Tryk & sikkerhedsspecifikationer
   subtitle: >-

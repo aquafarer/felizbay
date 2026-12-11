@@ -40,9 +40,9 @@ steps:
         vaatimusten noudattamisen varmistamiseksi.
     - title: Paineen ja vuodon testaus
       description: >-
-        Jokainen valmis allas täytetään nimelliskäyttöpaineeseensa ja pidetään tiukkaa 24–{0}} paineenpudotustestiä
-        varten, jossa tarkistetaan ilmatiiviys, rakenteellinen jäykkyys ja nollavuoto ennen lopullista tyhjennystä,
-        puhdistusta ja pakkaamista.
+        Jokainen valmis allas täytetään sen nimelliseen käyttöpaineeseen ja sille tehdään tiukka 24–48 tuntia tunnin
+        painehäviötesti, jossa varmistetaan ilmatiiviys, rakenteellinen jäykkyys ja vuotamattomuus ennen lopullista
+        tyhjentämistä, puhdistamista ja pakkaamista.
 pressure:
   title: Paine- ja turvallisuustiedot
   subtitle: >-
