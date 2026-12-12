@@ -1,0 +1,237 @@
+metadata:
+  title: Tuhoavien testien raportit
+  crumb: Tuhoavien testien raportit
+  description: >-
+    Felizbay tuhoavien testien raportit kokonaisuudessaan: tuotantoerän laboratoriovarmennus ostotilaukselle
+    FL-RS50301T15 – vetolujuus 3,212.9 N, sauman irtoaminen 319.1 N hitsaussaumojen 100% ollessa ehjät, halkeilu 18,5
+    PSI arvossa (3.70× käyttöpaine) – sekä koko prosessin tyyppitesti: hitsaussauman raja-arvon halkeilu 25,4 PSI
+    arvossa (3.18×), 10,810 L täydellä kuormituksella 72 tunnin ajan 500 heilurilla tehtävällä iskulla ja lopullinen
+    hyväksymispäätös. Kaikki PDF raporttia ja laboratoriotestivideot ovat ladattavissa.
+header:
+  eyebrow: Tuhoava testaus
+  title: Koko prosessin tuhoavat testiraportit
+  subtitle: >-
+    Jokainen Felizbay pooli painetestataan ennen toimitusta – tämä on rutiininomaista laadunvalvontaa. Nämä raportit
+    menevät pidemmälle: täydellinen pooli testattiin tarkoituksella tuhoon vaihe vaiheelta, jotta voidaan mitata, kuinka
+    paljon marginaalia on normaalin toiminnan ja vian välillä. Tyyppitestin lisäksi jokainen tuotantoerä
+    laboratoriovarmentaa ennen julkaisua – eräraportit, näytekuvat ja laboratoriovideot julkaistaan ​​myös täällä.
+  ctaPrimary: Lopullinen johtopäätös (PDF)
+  ctaSecondary: Rutiinilaadunvalvonta
+specimen:
+  title: Testinäyte
+  text: >-
+    Yksi edustava allasspesifikaatio testattiin päästä päähän: 400 × 300 × 120 cm drop-stitch allas, jossa on 20 cm
+    drop-stitch seinät, yhdistetty HF / kuumailmahitsauksella + kaksikomponenttisella PU kylmäliima-aineella. Raportit
+    sisältävät tunnukset RPT-FB-QC-20261113-S1/S2/S3/FINAL (testauspäivämäärä 2026-11-13) ja ne laadittiin yhtenä
+    vaiheittaisena ohjelmana: materiaali ensin, liitokset toiseksi, koko rakenne viimeisenä.
+keyStats:
+  items:
+    - value: 25.4 PSI
+      label: Lopullinen purkauspaine
+    - value: 3.18×
+      label: Turvallisuustekijä yli 8 PSI maksimikäyttöpaine
+    - value: 10,810 L
+      label: 110% ylikuormituksen täyttötilavuus
+    - value: 72 h
+      label: Täyden kuorman pitoaika
+    - value: '500'
+      label: Heilurin iskuja
+    - value: 5.6°
+      label: Suurin ulkoseinän kallistus ylikuormituksen alaisena
+stages:
+  title: Kolme testivaihetta
+  subtitle: >-
+    Ohjelma laajenee materiaalinäytteistä koko rakenteeseen: kangas testataan rikkoutumiseen asti, liitokset pidetään
+    yli virumis- ja murtumisrajat, sitten koottu allas ylikuormitettu vedellä, painolla ja toistuvilla iskuilla.
+  items:
+    - stage: Vaihe 1
+      title: Raaka-aineiden ja kankaiden tuhoava testi
+      intro: >-
+        Itse kangas testataan tuhoutumiseen ennen kuin siitä rakennetaan mitään rakennetta: 1000D drop-stitch
+        avaruuskangas otetaan tuotantomateriaalista ja kuoritaan, vedetään ja puhkaistaan ​​paineen alaisena.
+      items:
+        - 1000D drop-stitch avaruuskankaan näytteenotto tuotantomateriaalista
+        - 120 °C kuumailma-esikuorinnan valmistelu
+        - 180° irrotusvetotesti
+        - Käyttöliittymän fuzz-yhteensopivuus-virhearviointi erotetuista kasvoista
+        - 8.0 PSI paineistettu yhden pisteen puhkaisutesti (ylämurto).
+      photos: 4 paikan päällä olevaa valokuvaa täydellisillä testitiedoilla
+      download: Lataa vaiheen 1 raportti (PDF, 3 sivua)
+    - stage: Vaihe 2
+      title: Hitsaus- ja liimausprosessin raja ja ylipaineen purkaus
+      intro: >-
+        Liitokset työnnetään yli jokaisen käyttörajan: komposiittihitsattuja ja liimattuja reunoja pidetään korkeassa
+        lämpötilassa kaksi päivää, minkä jälkeen koko rakenne puhalletaan räjähtäen räjähdyshäkin sisällä.
+      items:
+        - >-
+          W.A.L. (hitsauslinja) misalignment-line 48 tunnin korkean lämpötilan virumisen mittaus komposiittihitsatulla
+          ja liimatulla reunalla
+        - Askel askeleelta ylipaine puhkesi räjäytyshäkin sisällä
+        - Lopullinen murtumispaine 25,4 PSI – 3.18× 8 PSI maksimikäyttöpaine
+        - Vaiheittaiset painetiedot tallennetaan vikaan asti
+      photos: Virumismittaus ja räjäytyshäkkipurskekuvat askeltiedoilla
+      download: Lataa vaiheen 2 raportti (PDF, 3 sivua)
+    - stage: Vaihe 3
+      title: Täyden kuorman hydrostaattinen paine ja dynaamisen iskun validointi
+      intro: >-
+        Kokoonpantu allas on ylikuormitettu vedellä, kuormitetaan painolla ja lyötiin toistuvasti – rakenne validoidaan
+        kokonaisuutena, ei erillisinä materiaalinäytteinä.
+      items:
+        - '110% overload fill: 10,810 L vettä säilytetty 72 tuntia'
+        - 20 cm seinän sivukaltevuuden muodonmuutosvalvonta – suurin ulospäin kallistuminen 5.6°
+        - 150 kg istuimen puristus seinällä
+        - 500 heilurin iskua rakennetta vasten
+        - Venttiililaipan vääntömomenttitesti seinässä 20 cm
+      photos: Vesi- ja hiekkasäkkirakennetestialue, heilurilaite ja venttiilin vääntömomenttikuvat
+      download: Lataa vaiheen 3 raportti (PDF, 3 sivua)
+finalReport:
+  title: Koko prosessin tuhoavan testin yhteenveto – Lopullinen johtopäätös
+  items:
+    - Kaikki 8 tuhoisaa varmennusmittaria kolmesta vaiheesta yhdistettiin
+    - Turvamarginaalin tekninen arviointi suunnittelun, materiaalin ja prosessin osalta
+    - Massatuotannon julkaisun hyväksymislausunto
+  download: Lataa lopullinen johtopäätösraportti (PDF, 2 sivua)
+batch:
+  titlePre: Erälaboratoriovarmennus – PO
+  po: FL-RS50301T15
+  subtitle: >-
+    Yllä oleva tyyppitesti mittaa yhden vertailueritelmän rajat kerran. Rutiinierän tarkastus toimii toisinkin päin:
+    materiaali-, hitsaus- ja murtonäytteet otetaan varsinaisesta tuotantoajosta ja vedetään tuhoon samassa
+    tehdaslaboratoriossa ennen erän lähettämistä. Erä FL-RS50301T15 – 5 × 3 × 1 m poolia, joissa on 15 cm seinät 2700 g
+    kaksikerroksisessa drop-stitch - vahvistettiin 2026-10-20 - 2026-10-26. Laboratoriomateriaali, näytekuvat ja kaikki
+    kolme PDF raporttia ovat alla.
+  stats:
+    - value: 3,212.9 N
+      label: Eräloimen vetolujuus (spec ≥ 2,500 N)
+    - value: 930.6 N
+      label: Drop-stitch lankarajoitus (spec ≥ 700 N)
+    - value: 319.1 N
+      label: HF sauman kuorinnan keskiarvo – hitsit 100% ehjät
+    - value: 18.5 PSI
+      label: Erän purkauspaine – 3.70× käyttöpaine
+labTests:
+  videoAriaSuffix: laboratoriotesti video
+  items:
+    - title: Veto- ja repäisylujuus
+      intro: >-
+        Tuotantoerän seinäkangas, drop-stitch ydinlangat ja ulompi PVC vedettiin tuhoon WDW-5 yleisessä testauskoneessa
+        nopeudella 100 mm/min (23.0 °C / 50% RH) – simuloivat useiden tonnejen veden vanteen kireyttä ja
+        naarmuuntumista.
+      items:
+        - Loimen (vanteen) vetolujuus 3, 212.9 N keskiarvo – sp ≥ 2,500 N
+        - Kuteen vetolujuus 2, 917.8 N keskiarvo – sp ≥ 2,200 N
+        - Drop-stitch ydinlangat katkesivat tasaisesti keskiarvolla 930.6 N ilman PVC ihon irtoamista – sp ≥ 700 N
+        - >-
+          Ulompi PVC puolisuunnikkaan repeämä (15 mm lovi) 399.1 N loimi / 361.1 N kude – polyesterikangas pysäytti
+          jokaisen repeämän
+      imagesAlts:
+        - WDW-5 yleinen testauskone, joka venyttää tuotantoerän seinäkangasnauhaa
+        - 'Reaaliaikainen testinäyttö puolisuunnikkaan repeämisen aikana: repäisyvoiman huippu, menetelmä ja PASS-tulos'
+        - Jälkitestin veto- ja repeytysnäytteet, joiden reunat ovat revenneet ja jotka on pidätetty kankaalla
+      download: Lataa veto- ja repeytyskestävyysraportti (PDF)
+    - title: Sauman kuoriutumislujuus
+      intro: >-
+        Nauhat leikattu tuotanto HF hitsatut saumat ja kuumailmavahvistetut reunat, kuorittu 180° (T-kuori, 50 mm
+        leveys) epäonnistumiseen asti. Kultaisen passin kriteeri: PVC substraatti repeytyy, kun taas hitsattu rajapinta
+        pysyy 100% sulatettuna.
+      items:
+        - HF hitsatut saumat 319.1 N keskimääräinen huippuvoima (min. 312.7 N) — hitsit 100% ehjät
+        - Kuumalla ilmalla vahvistetut reunat 286.5 N keskimäärin (min. 279.7 N) – reunanauha ehjä
+        - Kaikki 6 näytettä epäonnistuivat perusmateriaalissa – nolla pinnan kuoriutumista tai kylmähitsausvirheitä
+      imagesAlts:
+        - 180° T-kuorintatesti tuotannossa HF hitsatussa saumanauhassa vetokoestuskoneessa
+        - Huippuvoiman näyttö sauman kuoriutumistestin aikana PASS-päätöksellä
+      download: Lataa sauman kuoriutumislujuusraportti (PDF)
+    - title: Räjähdyspaine
+      intro: >-
+        Valmis allas massatuotannosta (sarja FL-RS50301T15-001), joka paineistetaan askel askeleelta tehtaan
+        turvalaiturissa murtumiseen asti. Hyväksyminen edellyttää, että halkeamispaine saavuttaa vähintään 3.0×
+        käyttöpaineen ilman sauman irtoamista ennen tätä kynnystä.
+      items:
+        - Räjähdyspaine 18,5 PSI (1.28 bar) – 3.70× käyttöpaine, PÄÄSTÖ (hyväksytty K ≥ 3.0)
+        - 'Repeämä sivuseinässä drop-stitch perusmateriaali: ~30 cm lineaarinen repeämä vetolangan katkeamisesta'
+        - Kaikki HF hitsit, kuumailmakulmat, pohjasaumat ja venttiilin pohjat ehjät – nolla delaminaatiota
+      download: Lataa purskepaineraportti (PDF)
+    - title: Täysin veden staattinen kuormitus ja dynaaminen isku
+      reportLabel: Videotodisteet
+      intro: >-
+        Valmis uima-allas samasta erästä täynnä vettä: seinän tasaisuus tarkistetaan lasertasolla täytön poikki, sitten
+        seinä kestää istuvan aikuisen kuorman ja toistuvan dynaamisen iskun. Tämän kokeen instrumentoitu vastine on
+        tyyppitestin vaihe 3 edellä.
+      items:
+        - >-
+          Päivien mittainen staattinen täysvesipito, jossa seinän tasaisuus tarkistetaan lasertason avulla – ei
+          pullistumia
+        - Aikuisten istuva kuorma seinään ja toistuva dynaaminen isku
+        - Vain filmi – instrumentoidut 110% ylikuormituspito- ja heilurin iskutiedot, katso vaihe 3 yllä
+      imagesAlts:
+        - Allas täynnä vettä lasertason viivalla, joka varmistaa seinän tasaisuuden
+howToRead:
+  title: Kuinka lukea nämä tulokset
+  items:
+    - pre: >-
+        Nämä ovat tehtaan tuhoavia tyyppitestejä yhdelle edustavalle spesifikaatiolle (400 × 300 × 120 cm, 20 cm
+        drop-stitch seinät). Ne mittaavat turvamarginaaleja hallitun ylikuormituksen alaisena – ne eivät ole tuotteen
+        sertifikaatti; vaatimustenmukaisuusasiakirjat on lueteltu erikseen
+      link: noudattamissivu
+      post: .
+    - >-
+      25,4 PSI purskerajoitus ja 3.18× marginaali ovat liikkumavaraa, eivät toimintatavoite. Päivittäinen käyttö pysyy
+      suositellussa 4–6 PSI, ja paineenalennusventtiili pitää käyttöpaineen automaattisesti alueella.
+    - >-
+      Erälaboratoriotarkistus (PO FL-RS50301T15) on rutiininomaista tuotannon laadunvalvontaa: varsinaisesta
+      valmistusajosta leikattujen näytteiden on täytettävä materiaalin, hitsin ja purskeen hyväksymiskriteerit
+      raporteissa FL-TRT01, FL-PST01 ja FL-BPT01. Se vahvistaa erän – yllä oleva tyyppitesti mittaa suunnittelua.
+    - >-
+      110% ylikuormituksen täyttö, 150 kg istuimen kuormitus ja 500 heilurin iskua olivat kertaluonteisia tuhoisia
+      tapahtumia testiyksikössä. Tuotantoyksiköitä ei toimiteta tällaisten kuormien jälkeen – jokainen lähetetty pooli
+      läpäisee sen sijaan rutiininomaisen 24–48 tuntia painehäviötestin.
+    - >-
+      Seiniä ei ole suunniteltu normaalikäytössä istumiseen, seisomiseen tai hyppäämiseen, eikä mikään tuhoisa tulos
+      muuta tuotedokumentaatiossa olevia käyttörajoituksia.
+related:
+  title: Aiheeseen liittyvät sivut
+  links:
+    - Laadunvalvonta ja testaus
+    - Vaatimustenmukaisuus ja dokumentaatio
+    - Valmistusprosessi
+    - Tukkukauppaohjelma
+aiBlock1: >-
+  Felizbay koko prosessin tuhoavat testiraportit: täydellinen 400 × 300 × 120 cm drop-stitch puhallettava uima-allas 20
+  cm seinillä, liitetty suurtaajuus/kuumailmahitsauksella sekä kaksikomponenttisella
+  polyuretaanikylmäliimakomposiittiliitoksella, testattiin tuhoutumiseen kolmessa vaiheessa (raportit
+  RPT-FB-QC-20261113-S1/S2/S3/FINAL, testipäivä 2026-11-13). Vaihe 1 raaka-aine ja kangas: 1000D drop-stitch
+  avaruuskankaan näytteenotto, 120 °C kuumailmaesikuoritus, 180° kuoriutumisvetotesti, rajapinnan fuzz-kohesiivisen
+  epäonnistumisen tarkastus, 8,0 PSI paineistettu yhden pisteen puhkaisu ylämurtotesti. Vaiheen 2 hitsaus- ja
+  liimausprosessin raja: W.A.L. hitsin kohdistuslinja 48 tunnin korkean lämpötilan virumamittaus komposiittihitsatulla
+  ja liimatulla reunalla, porrasylipainepurkaus puhallushäkin sisällä, lopullinen murtumispaine 25,4 PSI – 3.18× 8 PSI
+  maksimikäyttöpaine. Vaiheen 3 täysi kuormitus hydrostaattinen ja dynaaminen isku: 110% ylikuormitustäyttö 10,810 L
+  pidetty 72 tuntia maksimaalisella ulkoseinän kalleella 5.6°, 150 kg istukan puristus, 500 heilurin iskua, venttiilin
+  laipan vääntömomenttitesti 20 cm seinässä. Lopullinen johtopäätös: kaikki 8 tuhoavaa todentamismetriikkaa yhdistetty,
+  turvallisuusmarginaalien tekninen arviointi koko suunnittelun, materiaalin ja prosessin osalta, massatuotannon
+  julkaisun hyväksyntä. Kaikki neljä PDF raporttia ovat ladattavissa tältä sivulta. Lukuopas: tehtaan tuhoavat
+  tyyppitestit yhdelle edustavalle spesifikaatiolle, joka mittaa turvamarginaalit hallitun ylikuormituksen alaisena, ei
+  tuotteen sertifikaattia (vaatimustenmukaisuusasiakirjat lueteltu erikseen); räjähdysmarginaali on korkeustila, ei
+  käyttötavoite – päivittäinen käyttö pysyy suositellussa 4–6 PSI paineenalennusventtiilin automaattisen vapautuksen
+  yhteydessä; ylikuormitus, istuimen kuormitus ja heiluritapahtumat olivat kertaluonteisia tuhoisia tapahtumia
+  testiyksikössä, kun taas tuotantoyksiköt läpäisivät rutiininomaisen 24–48 tuntia paineenpudotuksen
+  laadunvalvontatestin.
+aiBlock2: >-
+  Felizbay tuotantoerän laboratoriovarmennus tilauksessa FL-RS50301T15 (5 × 3 × 1 m drop-stitch poolit, 15 cm seinät,
+  2700 g kaksikerroksinen drop-stitch, 1000D PVC; testattu 2026-10-20–2026-10-26 AQUAFARER SPORTS FACTORYn puhallettavan
+  uima-altaan tehdaslaboratoriossa). Raportoi FL-TRT01 veto- ja repäisylujuus, WDW-5 yleinen testauslaite nopeudella 100
+  mm/min (23.0 °C / 50% RH): loimivanteen vetolujuus 3, 212.9 N keskiarvo vs ≥ 2,500 N spesifikaatio, kude veto 2, 917.8
+  N vs ≥ 2,200 N, drop-stitch ydinlangat katkesivat tasaisesti kohdassa 930.6 N avg vs ≥ 700 N ilman PVC ihon
+  irtoamista, ulompi PVC puolisuunnikkaan repeämä (15 mm lovi) 399.1 N loimi / 361.1 N kude vs ≥ 300 / 280 N
+  polyesterikangasrepeämissuojalla – kaikki PÄÄSTÖ. Raportoi FL-PST01 sauman kuoriutumislujuus, 180° T-kuorinta 50 mm
+  leveydellä: HF hitsatut saumat 319.1 N keskimääräinen huippuvoima (min. 312.7 N), kuumailmavahvisteiset reunat 286.5 N
+  keskiarvo (min. 279.7 N); kaikki 6 näytettä epäonnistuivat PVC-substraatissa hitsausrajapinnat 100% ehjät – kultainen
+  läpäisykriteeri täytetty, nolla rajapinnan kuoriutuminen tai kylmähitsausvirhe. Raportoi FL-BPT01 purkauspaine
+  valmiissa allassarjassa FL-RS50301T15-001: asteittainen paineistus räjähdyspisteeseen 18,5 PSI (1.28 bar) — 3.70×
+  käyttöpaine vastaan ​​hyväksymiskerroin K ≥ 3.0; repeämä tapahtui sivuseinän drop-stitch perusmateriaalissa noin 30 cm
+  lineaarisena repeytymänä vetolangan katkeamisesta, kun taas kaikki HF hitsit, kuumailmakulmat, pohjasaumat ja
+  venttiilin jalustat pysyivät ehjinä (paineenalennusventtiili suljettiin väliaikaisesti tuhoamista varten). Täysveden
+  staattinen kuorma ja dynaaminen iskukuva samasta erästä: päivän mittainen täysvesipito lasertasolla seinän tasaisuuden
+  tarkastuksella, aikuisten istumakuormalla ja toistuvalla dynaamisella iskulla seinään. Kolme eräraporttia PDF,
+  näytekuvat ja neljä laboratoriotestivideota ovat ladattavissa tältä sivulta.
+

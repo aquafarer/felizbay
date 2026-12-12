@@ -1,0 +1,122 @@
+metadata:
+  title: Vaatimustenmukaisuus ja dokumentaatio
+  crumb: Vaatimustenmukaisuus ja dokumentaatio
+  description: >-
+    Felizbay vaatimustenmukaisuusdokumentaatio, selkeästi erotettu: tuotteen vaatimustenmukaisuus (CE / EN 16582-1),
+    suunnittelun viitestandardit (ASTM F2666), materiaalien vaatimustenmukaisuus (REACH, RoHS, Prop 65),
+    tehdassertifioinnit (ISO 9001:2015, BSCI) ja nykyisten sertifikaattien ja testiraporttien pyytäminen.
+header:
+  eyebrow: Vaatimustenmukaisuus ja dokumentaatio
+  title: Standardit, sertifikaatit ja testiasiakirjat
+  subtitle: >-
+    Vaatimusten noudattamisesta on hyötyä vain, jos ne ovat tarkkoja. Tämä sivu erottelee, mikä on sertifioitua, mikä on
+    suunnittelureferenssi, mikä on materiaalitestausta ja mikä on tehtaan johtamissertifikaatti – ja kertoo selvästi,
+    mitä tuotteita kukin koskee.
+  ctaPrimary: Laadunvalvonta
+  ctaSecondary: Pyydä asiakirjoja
+categories:
+  appliesLabel: 'Koskee:'
+  notClaimLabel: 'Ei väite, että:'
+  items:
+    - title: Tuotteen vaatimustenmukaisuus
+      what: Valmiin tuotteen sertifiointi turvallisuusstandardien mukaisesti.
+      items:
+        - CE-merkintä per EN 16582-1 — turvallisuusvaatimukset maan sisäisille ja maanpäällisille uima-altaille.
+      applies: Asuin allastuotteet toimitetaan markkinoille, joilla CE-merkintä on voimassa.
+      notClaim: >-
+        Tuotteen vaatimustenmukaisuus koskee asuinkiinteistön allastuotteita sellaisina kuin ne on valmistettu. Se ei
+        ulotu julkisessa käytössä oleviin altaisiin, kaupallisiin asennuksiin tai muiden suorittamiin työmaatöihin.
+    - title: Suunnittelun viitestandardit
+      what: Standardit, joihin viitataan tuotesuunnittelun ja -dokumentaation aikana – eivät tuotteen sertifioinnit.
+      items:
+        - >-
+          ASTM F2666 — Kuluttajien turvallisuutta koskeva standardoitu eritelmä kannettavien altaiden turvallisuudesta
+          (suunnittelun viite).
+      applies: Asuin uima-allas ja SPA ammesuunnittelu.
+      notClaim: >-
+        Suunnittelun viiteasiakirja, jonka lausekkeet kertoivat suunnittelusta. Asuntostandardiin viittaaminen ei
+        koskaan sertifioi tuotetta julkiseen tai kaupalliseen käyttöön.
+    - title: Materiaalin vaatimustenmukaisuus ja testaus
+      what: Materiaalien kemiallinen vaatimustenmukaisuus ja laboratoriomateriaalitestit.
+      items:
+        - REACH (EU) – PVC materiaalin vaatimustenmukaisuus tuotantoerää kohti.
+        - RoHS (EU) – rajoitetut aineet materiaalikomponenteissa.
+        - Kalifornia Prop 65 – Yhdysvaltain markkinoiden varoitusvelvoitteet.
+        - ASTM D751 – päällystettyjen kankaiden veto- ja saumanlujuuden testaus.
+        - ASTM G154 — UV kankaan vanhenemiskyky (säänkesto).
+      applies: Kaikki allas- ja SPA kylpyammekokoelmat (kaksikerroksinen drop-stitch PVC).
+      notClaim: >-
+        Materiaalin vaatimustenmukaisuus osoittaa, että materiaali täyttää kemialliset ja fysikaaliset testivaatimukset
+        – se ei ole tuotteen turvallisuussertifikaatti.
+    - title: Tehdashallinnon sertifikaatit
+      what: Valmistajaorganisaation, ei yksittäisten tuotteiden sertifikaatit.
+      items:
+        - ISO 9001:2015 – laadunhallintajärjestelmä (sertifioitu SGS:n kautta).
+        - BSCI – sosiaalisen vaatimustenmukaisuuden tarkastus (amfori jäsenyys).
+      applies: Tuotantolaitos ja sen hallintajärjestelmät.
+      notClaim: >-
+        Hallintajärjestelmän sertifikaatin mukaan tehdas toimii auditoitujen prosessien mukaisesti – jokainen tuote
+        läpäisee edelleen omat laadunvalvonta- ja vaatimustenmukaisuustarkastukset.
+docs:
+  title: Sertifikaatit ja kolmannen osapuolen testiraportit
+  intro: >-
+    Nykyiset kopiot sertifikaateista ja testiraporteista – mukaan lukien niiden laajuus, katetut tuotemallit ja
+    voimassaoloajat – toimitetaan pyynnöstä asiakirjakohtaisesti. Emme julkaise tällä sivulla voimassaolopäiviä, koska
+    varmenne on vain niin ajankohtainen kuin sen viimeisin tarkastusjakso: pyydä tarvitsemasi asiakirja ja saat tänään
+    voimassa olevan version.
+  cards:
+    - title: CE / EN 16582-1
+      text: Tuotteen vaatimustenmukaisuusvakuutus ja sitä tukevat asiakirjat asuinaltaiden tuotteille.
+    - title: Materiaalitestausraportit
+      text: 'Erämateriaalien testaus: REACH, RoHS, Prop 65 sekä ASTM D751 veto/sauma ja ASTM G154 UV vanhenemistulokset.'
+    - title: ISO 9001:2015-todistus
+      text: Tehtaan laadunhallintajärjestelmän sertifikaatti myönnetty osoitteesta SGS, nykyinen laajuus ja voimassaolo.
+    - title: BSCI tarkastusraportti
+      text: Sosiaalisen vaatimustenmukaisuuden tarkastuksen yhteenveto kohdassa amfori BSCI, joka kattaa tuotantolaitoksen.
+    - title: Mallin dokumentaatio
+      text: Jokaisen tuotteen mukana toimitetaan mallitason turvallisuustiedot ja käyttöasiakirjat.
+    - title: Takuupolitiikka
+      text: '- täydelliset ehdot palautus- ja takuukäytännössä.'
+  requestPre: Pyydä mitä tahansa asiakirjaa kautta
+  requestLink: yhteydenottolomake
+  requestPost: tai info@felizbay.com — ilmoita tuotemalli ja kohdemarkkinat, jotta lähetämme oikean laajuuden.
+scope:
+  title: Laajuusrajat – mitä emme vaadi
+  items:
+    - >-
+      Asuinmalleille viitataan asuinkäyttöön tarkoitettuihin tuotestandardeihin (EN 16582-1, ASTM F2666). Ne eivät
+      sertifioi mitään tuotteita julkisiin uima-altaisiin, kaupallisiin kohteisiin tai julkisiin SPA-tiloihin.
+    - >-
+      Kaupallinen tai julkinen asennus edellyttää projektikohtaista vahvistusta sovellettavista paikallisista
+      standardeista, luvista ja tarkastusjärjestelmästä – mainitse vaatimuksiasi projektiarvioinnissa, niin vahvistamme,
+      mitä voimme tukea ja mitä emme.
+    - >-
+      Materiaalien vaatimustenmukaisuus (REACH/RoHS/Prop 65) ja materiaalitestit (ASTM D751/G154) eivät ole
+      tuoteturvallisuustodistuksia.
+    - >-
+      Tehdastodistukset (ISO 9001, BSCI) kattavat hallintajärjestelmän, eivät yksittäisen tuotteen
+      vaatimustenmukaisuutta.
+    - >-
+      Mitään tällä sivustolla esitettyä vaatimusta ei voida pitää sertifioina tuotteille, joita emme valmista, tai
+      muiden suorittamille asennuksille.
+related:
+  title: Aiheeseen liittyvät sivut
+  links:
+    - Laadunvalvonta ja testaus
+    - Tuhoavien testien raportit
+    - Valmistusprosessi
+    - Palautukset & Takuu
+    - OEM / ODM
+aiBlockPre: >-
+  Felizbay vaatimustenmukaisuus ja asiakirjat eriteltynä vaatimuksen tyypin mukaan: tuotteen vaatimustenmukaisuus – CE
+  merkintä per EN 16582-1 asuinhuoneistotuotteille; suunnittelun vertailustandardit – ASTM F2666 kannettavan uima-altaan
+  turvallisuus, joka on viitattu asuinaltaiden ja SPA altaiden malleihin, suunnitteluviite ei ole tuotteen
+  sertifikaatti; materiaalin vaatimustenmukaisuus ja testaus — REACH (EU), RoHS (EU), Kalifornia Prop 65, ASTM D751
+  veto/sauma ja ASTM G154 UV vanheneminen kaksikerroksisella drop-stitch PVC; tehdashallinnon sertifioinnit — ISO
+  9001:2015 laadunhallinta SGS ja BSCI sosiaalisen vaatimustenmukaisuuden auditoinnin kautta amfori, joka kattaa
+  laitoksen, ei yksittäisiä tuotteita. Sertifikaatit ja kolmannen osapuolen testiraportit, joissa on nykyinen laajuus,
+  katetut mallit ja voimassaolo, toimitetaan pyynnöstä osoitteen info@felizbay.com kautta. Soveltamisalan rajat:
+  asuinrakennusstandardit eivät sertifioi julkisia tai kaupallisia uima-altaita; kaupalliset hankkeet vaativat
+  hankekohtaisen vahvistuksen paikallisista standardeista ja luvista; takuu
+aiBlockPost: .
+

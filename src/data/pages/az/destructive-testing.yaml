@@ -1,0 +1,239 @@
+metadata:
+  title: Dağıdıcı Test Hesabatları
+  crumb: Dağıdıcı Test Hesabatları
+  description: >-
+    Felizbay tam şəkildə dağıdıcı sınaq hesabatları: PO FL-RS50301T15 üzrə istehsal-toplu laboratoriya yoxlanışı —
+    dartılma 3,212.9 N, tikiş qabığı 319.1 N qaynaqlarla 100% bütöv, 18,5 PSI (3.70× iş təzyiqində partlama) — üstəgəl
+    tam proses növü-4. PSI (3.18×), 500 sarkaç zərbəsi ilə 10,810 L tam yüklü 72 saatlıq saxlama və son buraxılış
+    nəticəsi. Bütün PDF hesabat və laboratoriya testi videoları endirilə bilər.
+header:
+  eyebrow: Dağıdıcı sınaq
+  title: Tam Prosesli Dağıdıcı Test Hesabatları
+  subtitle: >-
+    Hər Felizbay hovuz göndərilməzdən əvvəl təzyiq sınağından keçirilir - bu, müntəzəm QC-dir. Bu hesabatlar daha da
+    irəli gedir: normal əməliyyat və uğursuzluq arasında fərqin nə qədər olduğunu ölçmək üçün tam hovuz qəsdən məhv
+    olmaq üçün mərhələ-mərhələ sınaqdan keçirilmişdir. Növ sınağı ilə yanaşı, hər bir istehsal partiyası buraxılmazdan
+    əvvəl laboratoriya tərəfindən yoxlanılır - partiya hesabatları, nümunə fotoşəkilləri və laboratoriya videoları da
+    burada dərc olunur.
+  ctaPrimary: Yekun Nəticə Hesabatı (PDF)
+  ctaSecondary: Rutin Keyfiyyətə Nəzarət
+specimen:
+  title: Test Nümunəsi
+  text: >-
+    Bir nümayəndəsi hovuz spesifikasiyası başdan-başa sınaqdan keçirildi: 400 × 300 × 120 cm drop-stitch 20 cm
+    drop-stitch divarlı hovuz, HF / isti hava qaynağı + iki komponentli PU soyuq yapışdırıcı ilə birləşdirildi.
+    Hesabatlar RPT-FB-QC-20261113-S1/S2/S3/FINAL (sınaq tarixi 2026-11-13) identifikatorlarını daşıyır və bir mərhələli
+    proqram kimi buraxılır: birinci material, ikinci birləşmə, sonuncu tam quruluş.
+keyStats:
+  items:
+    - value: 25.4 PSI
+      label: Son partlayış təzyiqi
+    - value: 3.18×
+      label: 8 PSI maksimum iş təzyiqindən çox təhlükəsizlik əmsalı
+    - value: 10,810 L
+      label: 110% həddən artıq yükləmə doldurma həcmi
+    - value: 72 h
+      label: Tam yük saxlama müddəti
+    - value: '500'
+      label: Sarkaç təsirləri
+    - value: 5.6°
+      label: Həddindən artıq yüklənmə altında maksimum xarici divar
+stages:
+  title: Üç sınaq mərhələsi
+  subtitle: >-
+    Proqram material nümunələrindən tam struktura qədər yüksəlir: parça sıradan çıxmağa qədər sınaqdan keçirilib,
+    birləşmələr sürünmə və partlama sərhədlərindən kənarda saxlanılıb, sonra yığılmış hovuz su, çəki və təkrar zərbə ilə
+    həddən artıq yüklənib.
+  items:
+    - stage: Mərhələ 1
+      title: Xammal və Parça Dağıdıcı Test
+      intro: >-
+        Parçanın özü ondan hər hansı struktur tikilməzdən əvvəl məhv olmaq üçün sınaqdan keçirilir: 1000D drop-stitch
+        kosmik parça istehsal materialından nümunə götürülür və təzyiq altında soyulur, çəkilir və deşilir.
+      items:
+        - 1000D drop-stitch istehsal materialından kosmik parça nümunəsi
+        - 120 °C isti havada qabıq qabığının soyulmasından əvvəl hazırlıq
+        - 180° soyma dartılma sınağı
+        - Interface fuzz cohesive - ayrılmış üzlərin uğursuzluğunun nəzərdən keçirilməsi
+        - 8.0 PSI təzyiqli tək nöqtəli ponksiyon (yuxarı qırılma) testi
+      photos: Tam test məlumatları ilə 4 yerində fotoşəkil
+      download: Mərhələ 1 hesabatını endirin (PDF, 3 səhifə)
+    - stage: Mərhələ 2
+      title: Qaynaq və Yapışqan Proses Limiti və Həddindən artıq təzyiq partlaması
+      intro: >-
+        Birləşmələr hər bir əməliyyat həddini aşır: qaynaqlanmış və yapışdırılmış kompozit kənarlar iki gün yüksək
+        temperaturda saxlanılır, sonra bütün struktur bir partlayış qəfəsinin içərisində partlamaq üçün şişirilir.
+      items:
+        - >-
+          W.A.L. (qaynaq hizalama xətti) qarışıq qaynaqlanmış və yapışdırılmış kənarda 48 saatlıq yüksək temperaturda
+          sürüşmə ölçülməsi
+        - Partlayış qəfəsinin içərisində addım-addım həddindən artıq təzyiq partladı
+        - Son partlayış təzyiqi 25,4 PSI — 3.18× 8 PSI maksimum iş təzyiqi
+        - Mərhələ-mərhələ təzyiq məlumatları uğursuzluğa qədər qeydə alınıb
+      photos: Sürünmə ölçmə və pilləli məlumatlarla partlayış qəfəsli fotoşəkillər
+      download: Mərhələ 2 hesabatını endirin (PDF, 3 səhifə)
+    - stage: Mərhələ 3
+      title: Tam Yüklü Hidrostatik Təzyiq və Dinamik Təsirin Qiymətləndirilməsi
+      intro: >-
+        Yığılmış hovuz su ilə həddən artıq yüklənir, çəki ilə yüklənir və dəfələrlə vurulur — struktur ayrı-ayrı
+        material nümunələri kimi deyil, bütövlükdə təsdiqlənir.
+      items:
+        - '110% həddən artıq yüklənmə: 10,810 L su 72 saat üçün saxlanılır'
+        - 20 cm divarın yan-yayıq deformasiyasının monitorinqi — maksimum xaricə əyilmə 5.6°
+        - 150 kg oturacağın divara sıxılması
+        - 500 sarkaç struktura qarşı təsir göstərir
+        - 20 cm divarında klapan flanşının fırlanma momenti sınağı
+      photos: Su və qum torbası struktur test zonası, sarkaç qurğusu və klapan fırlanma momentinin fotoşəkilləri
+      download: Mərhələ 3 hesabatını endirin (PDF, 3 səhifə)
+finalReport:
+  title: Tam Proses Dağıdıcı Test Xülasəsi — Yekun Nəticə Hesabatı
+  items:
+    - Üç mərhələdən bütün 8 dağıdıcı doğrulama göstəriciləri birləşdirilmişdir
+    - Dizayn, material və proses üzrə təhlükəsizlik marjasının texniki qiymətləndirilməsi
+    - Kütləvi istehsal buraxılışının təsdiqi rəyi
+  download: Yekun nəticə hesabatını endirin (PDF, 2 səhifə)
+batch:
+  titlePre: Toplu Laboratoriya Doğrulaması - PO
+  po: FL-RS50301T15
+  subtitle: >-
+    Yuxarıdakı tip testi bir istinad spesifikasiyasının sərhədlərini bir dəfə ölçür. Adi partiya yoxlanışı başqa yolla
+    gedir: material, qaynaq və partlama nümunələri faktiki istehsal mərhələsindən götürülür və partiya göndərilməzdən
+    əvvəl eyni zavod laboratoriyasında məhv edilmək üçün götürülür. Partiya FL-RS50301T15 — 5 × 3 × 1 m 2700 g ikiqatlı
+    drop-stitch 15 cm divarlı hovuzlar — təsdiqləndi 2026-10-20 — 2026-10-26. Laboratoriya görüntüləri, nümunə
+    fotoşəkilləri və hər üç PDF hesabat aşağıdadır.
+  stats:
+    - value: 3,212.9 N
+      label: Partiya əyilmə dartılma gücü (spec ≥ 2,500 N)
+    - value: 930.6 N
+      label: Drop-stitch iplik limiti (spec ≥ 700 N)
+    - value: 319.1 N
+      label: HF tikiş qabığı orta — qaynaqlar 100% toxunulmaz
+    - value: 18.5 PSI
+      label: Partlayış təzyiqi — 3.70× iş təzyiqi
+labTests:
+  videoAriaSuffix: Laboratoriya testi video
+  items:
+    - title: Dartma və Yırtılma Müqaviməti
+      intro: >-
+        İstehsal partiyası divar parçası, drop-stitch əsas ipliklər və xarici PVC WDW-5 universal sınaq maşınında 100
+        mm/dəq (23.0 °C / 50% RH) ilə məhv olmaq üçün çəkildi — bir neçə ton suyun halqa gərginliyini və cızıq tipli
+        yırtığı simulyasiya edir.
+      items:
+        - Çarpma (halqa) dartılma 3,212.9 N orta — spesifikasiya ≥ 2,500 N
+        - Arğac dartılması 2,917.8 N orta — spesifikasiya ≥ 2,200 N
+        - >-
+          Drop-stitch əsas ipliklər 930.6 N orta hesabla PVC dəri delaminasiyası olmadan bərabər şəkildə qırıldı —
+          spesifikasiya ≥ 700 N
+        - >-
+          Xarici PVC trapezoid yırtığı (15 mm çentik) 399.1 N əyilmə / 361.1 N arğac — hər yırtığı tutan polyester
+          cırtdan
+      imagesAlts:
+        - WDW-5 istehsal toplu divar parça zolağı uzanan universal sınaq maşını
+        - 'Trapezoid yırtığı zamanı canlı sınaq ekranı: pik yırtılma gücü, metod və PASS hökmü'
+        - Sınaqdan sonrakı dartılma və cırılma nümunələri kənarları cırılmışdır
+      download: Dartma və Yırtılma Müqaviməti hesabatını endirin (PDF)
+    - title: Dikiş soyma gücü
+      intro: >-
+        İstehsalın HF qaynaq tikişləri və isti hava ilə gücləndirilmiş kənarları boyunca kəsilmiş zolaqlar, uğursuz
+        olana qədər 180° (T-qabığı, 50 mm eni) ilə soyulmuşdur. Qızıl keçid meyarı: qaynaqlanmış interfeys 100%
+        əridilmiş vəziyyətdə qalarkən, PVC substrat cırılır.
+      items:
+        - HF qaynaq tikişləri 319.1 N orta zirvə qüvvəsi (min. 312.7 N) — qaynaq tikişləri 100% toxunulmaz
+        - İsti hava ilə gücləndirilmiş kənarlar 286.5 N orta (min. 279.7 N) — kənar lent toxunulmaz
+        - Bütün 6 nümunə əsas materialda uğursuz oldu - sıfır interfatik qabıq və ya soyuq qaynaq qüsurları
+      imagesAlts:
+        - Dartma sınağı maşınında istehsal HF qaynaqlı tikiş zolağında 180° T-pil testi
+        - PASS hökmü ilə tikişin soyulması sınağı zamanı maksimum güc göstəricisi
+      download: Dikiş Soyma Gücü hesabatını endirin (PDF)
+    - title: Partlayış təzyiqi
+      intro: >-
+        Kütləvi istehsaldan hazır hovuz (seriya FL-RS50301T15-001) qopana qədər fabrikin təhlükəsizlik bölməsinin
+        içərisində addım-addım təzyiq altında saxlanılır. Qəbul üçün partlayış təzyiqinin ən azı 3.0× iş təzyiqinə
+        çatması tələb olunur ki, bu həddən əvvəl tikişlərin ayrılması yoxdur.
+      items:
+        - Partlayış təzyiqi 18,5 PSI (1.28 bar) — 3.70× iş təzyiqi, PASS (qəbul K ≥ 3.0)
+        - 'Yan divarın drop-stitch əsas materialında qopma: ~30 cm dartılan iplik çatışmazlığından xətti yırtılma'
+        - Bütün HF qaynaqlar, isti hava küncləri, alt tikişlər və klapan əsasları bütöv - sıfır təbəqələşmə
+      download: Burst Pressure hesabatını endirin (PDF)
+    - title: Tam Su Statik Yük və Dinamik Təsir
+      reportLabel: Video sübut
+      intro: >-
+        Eyni partiyadan su ilə dolu olan hazır hovuz: divarın hamarlığı doldurma boyunca lazer səviyyəsinə qarşı
+        yoxlanılır, sonra divar oturmuş böyüklər yükünü və təkrar dinamik təsirini qəbul edir. Bu sınağın
+        cihazlaşdırılmış ekvivalenti yuxarıdakı 3-cü tip test mərhələsidir.
+      items:
+        - Lazer səviyyəsi ilə yoxlanılan divarın düzlüyü ilə günlərlə dolu tam su statik saxlama - qabarıqlıq yoxdur
+        - Divarda böyüklər oturmuş yük və təkrarlanan dinamik təsir
+        - >-
+          Yalnız film — cihazlaşdırılmış 110% həddən artıq yükləmə saxlama və sarkaç təsir məlumatları üçün yuxarıdakı
+          Mərhələ 3-ə baxın
+      imagesAlts:
+        - Divarın düzlüyünü yoxlayan lazer səviyyəli xətt ilə su ilə dolu hovuz
+howToRead:
+  title: Bu nəticələri necə oxumaq olar
+  items:
+    - pre: >-
+        Bunlar bir təmsilçi spesifikasiya üzrə zavod dağıdıcı tip testləridir (400 × 300 × 120 cm, 20 cm drop-stitch
+        divarlar). Onlar nəzarət olunan həddən artıq yüklənmə altında təhlükəsizlik marjalarını ölçürlər — onlar məhsul
+        sertifikatı deyil; uyğunluq sənədləri ayrıca qeyd olunur
+      link: uyğunluq səhifəsi
+      post: .
+    - >-
+      25.4 PSI partlama limiti və 3.18× marja əməliyyat hədəfi deyil, boşluqdur. Gündəlik istifadə tövsiyə olunan 4–6
+      PSI səviyyəsində qalır və təzyiq relyef klapan avtomatik olaraq iş təzyiqini diapazonda saxlayır.
+    - >-
+      Partiya laboratoriyasının yoxlanılması (PO FL-RS50301T15) adi istehsal QC-dir: faktiki istehsal mərhələsindən
+      kəsilmiş nümunələr FL-TRT01, FL-PST01 və FL-BPT01 hesabatlarda material, qaynaq və partlama qəbulu meyarlarına
+      cavab verməlidir. Bu, partiyanı təsdiqləyir - yuxarıdakı tip testi dizaynı ölçür.
+    - >-
+      110% həddən artıq yüklənmə, 150 kg oturacaq yükü və 500 sarkaç zərbəsi sınaq blokunda birdəfəlik dağıdıcı
+      hadisələr idi. İstehsal bölmələri bu cür yüklərdən sonra göndərilmir — hər göndərilən hovuz əvəzinə adi 24–48 saat
+      təzyiq düşməsi QC testindən keçir.
+    - >-
+      Divarlar normal istifadədə oturmaq, ayaq üstə durmaq və ya tullanmaq üçün nəzərdə tutulmayıb və heç bir dağıdıcı
+      nəticə məhsul sənədlərindəki istifadə məhdudiyyətlərini dəyişdirmir.
+related:
+  title: Əlaqədar Səhifələr
+  links:
+    - Keyfiyyətə Nəzarət və Test
+    - Uyğunluq və Sənədləşdirmə
+    - İstehsal prosesi
+    - Topdansatış proqramı
+aiBlock1: >-
+  Felizbay tam prosesli dağıdıcı sınaq hesabatları: tam 400 × 300 × 120 cm drop-stitch 20 cm divarlı şişmə hovuz, yüksək
+  tezlikli/isti hava qaynağı üstəgəl iki komponentli poliuretan soyuq yapışdırıcı kompozit birləşmə ilə birləşdirilir,
+  üç mərhələdə məhv olmaq üçün sınaqdan keçirilmişdir (hesabatlar RPT-FB-QC-20261113-S1/S2/S3/FINAL, sınaq tarixi
+  2026-11-13). Mərhələ 1 xammal və parça: 1000D drop-stitch kosmik parça nümunəsi, 120 °C isti havada qabıq qabığı, 180°
+  soyma dartılma sınağı, interfeys qeyri-səlis yapışqanlıq-nasazlıq baxışı, 8.0 PSI təzyiqli tək nöqtəli ponksiyon üst
+  qırılma testi. Mərhələ 2 qaynaq və yapışqan prosesi limiti: W.A.L. qaynaq dikişinin hizalanması xətti 48 saatlıq
+  qaynaqlanmış və yapışdırılmış kompozit kənarda yüksək temperaturda sürüşmənin ölçülməsi, son partlama təzyiqi 25,4 PSI
+  — 3.18× 8 PSI maksimum iş təzyiqi ilə partlayış qəfəsi daxilində pilləli həddindən artıq təzyiq partlaması. Mərhələ 3
+  tam yüklü hidrostatik və dinamik təsir: 110% 10,810 L həddən artıq yüklə doldurulması 72 saat maksimum xaricə yalın
+  divar 5.6°, 150 kg oturacaq sıxılması, 500 sarkaç zərbəsi, 20 cm divarında klapan flanşının fırlanma momenti sınağı.
+  Yekun nəticə hesabatı: bütün 8 dağıdıcı yoxlama göstəriciləri birləşdirilmiş, dizayn, material və proses üzrə
+  təhlükəsizlik marjasının texniki qiymətləndirilməsi, kütləvi istehsal buraxılışının təsdiqi. Bütün dörd PDF hesabat bu
+  səhifədən endirilə bilər. Oxuma təlimatı: məhsulun sertifikatlaşdırılması deyil, nəzarət olunan həddindən artıq
+  yüklənmə altında təhlükəsizlik normalarının ölçülməsi üçün bir nümayəndəsi spesifikasiya üzrə zavod dağıdıcı tip
+  sınaqları (uyğunluq sənədləri ayrıca sadalanır); partlama marjası əməliyyat hədəfi deyil, boşluqdur - gündəlik
+  istifadə təzyiqi azaltma klapanının avtomatik buraxılması ilə tövsiyə olunan 4–6 PSI səviyyəsində qalır; həddindən
+  artıq yüklənmə, oturacaq yükü və sarkaç hadisələri sınaq blokunda birdəfəlik dağıdıcı hadisələr idi, istehsal
+  bölmələri isə adi 24–48 saat təzyiq düşməsi QC testindən keçir.
+aiBlock2: >-
+  Felizbay PO FL-RS50301T15 (5 × 3 × 1 m drop-stitch hovuzlar, 15 cm divarlar, 2700 g ikiqat drop-stitch, 1000D PVC
+  üzərində  istehsal-toplu laboratoriya yoxlanışı; 2026-10-20 - 2026-10-26 AQUAFARER İDMAN FABRİKİ şişmə hovuz fabriki
+  laboratoriyasında sınaqdan keçirilmişdir). FL-TRT01 dartılma və qopma müqaviməti, WDW-5 universal sınaq maşını 100
+  mm/dəq (23.0 °C / 50% RH): əyilmə halqasının dartılması 3,212.9 N orta vs ≥ 2,500 N spesifikasiya, arğac dartılması
+  2,917.8 N vs ≥ 2,200 N, drop-stitch əsas ipliklər 930.6 N orta və ≥ 700 N nisbətində PVC dəri delaminasiyası olmadan
+  bərabər şəkildə qırıldı, xarici PVC trapezoid yırtığı (15 mm çentik) 399.1 N əyilmə / 361.1 N arğac vs ≥ 300 / 280 N
+  polyester cırtdan yırtılmaz - hamısı PASS. Hesabat FL-PST01 tikişin soyulma gücü, 50 mm enində 180° T-qabıq: HF
+  qaynaqlanmış tikişlər 319.1 N orta pik qüvvə (min. 312.7 N), isti hava ilə gücləndirilmiş kənarlar 286.5 N orta (min.
+  279.7 N); bütün 6 nümunə qaynaq interfeysləri 100% bütöv olan PVC substratda uğursuz oldu — qızıl keçid meyarına cavab
+  verdi, sıfır faza qabığı və ya soyuq qaynaq qüsurları. Hazır hovuz seriyasında FL-BPT01 partlayış təzyiqini bildirin
+  FL-RS50301T15-001: 18,5 PSI (1.28 bar)-da partlamaq üçün addım-addım təzyiq - 3.70× K ≥ 3.0 qəbul əmsalına qarşı iş
+  təzyiqi; bütün HF qaynaqlar, isti hava küncləri, alt tikişlər və klapan əsasları toxunulmaz qalarkən dartılma iplik
+  çatışmazlığından təxminən 30 cm xətti cırılma kimi yan divar drop-stitch əsas materialında qırılma baş verdi (təzyiq
+  relyef klapan dağıdıcı sınaq üçün müvəqqəti olaraq bağlandı). Eyni partiyadan tam su statik yükü və dinamik təsir
+  görüntüləri: Lazer səviyyəsində divarın düzlüyünün yoxlanılması, böyüklərin oturduğu yük və divara təkrar dinamik
+  təsir ilə günlərlə dolu su saxlama. Üç toplu PDF hesabat, nümunə fotoşəkilləri və dörd laboratoriya test videosu bu
+  səhifədən endirilə bilər.
+

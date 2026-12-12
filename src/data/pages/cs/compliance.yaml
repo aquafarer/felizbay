@@ -1,0 +1,116 @@
+metadata:
+  title: Soulad a dokumentace
+  crumb: Soulad a dokumentace
+  description: >-
+    Dokumentace o shodě Felizbay, jasně oddělená: shoda produktu (CE / EN 16582-1), referenční standardy designu (ASTM
+    F2666), shoda s materiálem (REACH, RoHS, Prop 65), tovární certifikace (ISO 9001:2015, BSCI) a jak žádat o aktuální
+    certifikáty a zprávy o zkouškách.
+header:
+  eyebrow: Soulad a dokumentace
+  title: Standardy, certifikáty a zkušební dokumentace
+  subtitle: >-
+    Tvrzení o shodě jsou užitečná pouze tehdy, když jsou přesná. Tato stránka odděluje, co je certifikováno, co je
+    konstrukční reference, co je testování materiálu a co je certifikát vedení závodu – a jasně uvádí, na které produkty
+    se každý vztahuje.
+  ctaPrimary: Kontrola kvality
+  ctaSecondary: Vyžádejte si dokumenty
+categories:
+  appliesLabel: 'Platí pro:'
+  notClaimLabel: 'Není tvrzení, že:'
+  items:
+    - title: Shoda produktu
+      what: Certifikace hotového výrobku podle bezpečnostní normy.
+      items:
+        - Označení CE podle EN 16582-1 – bezpečnostní požadavky pro obytné zapuštěné a nadzemní bazény.
+      applies: Produkty pro obytné bazény zasílány na trhy, kde platí označení CE.
+      notClaim: >-
+        Shoda produktu se vztahuje na produkty pro obytné bazény tak, jak byly vyrobeny. Nevztahuje se na fondy pro
+        veřejné použití, komerční instalace nebo práce na místě prováděné jinými osobami.
+    - title: Návrhové referenční normy
+      what: Normy, na které se odkazuje při návrhu a dokumentaci produktu – nikoli certifikace produktu.
+      items:
+        - >-
+          ASTM F2666 — Standardní specifikace bezpečnosti spotřebitelů pro bezpečnost přenosných bazénů (odkaz na
+          design).
+      applies: Návrhy obytných bazénů a SPA van.
+      notClaim: >-
+        Odkaz na design dokumentuje, které klauzule informovaly o návrhu. Odkaz na obytnou normu nikdy necertifikuje
+        produkt pro veřejné nebo komerční bazény.
+    - title: Shoda materiálu a testování
+      what: Chemická shoda materiálů a laboratorní zkoušky materiálů.
+      items:
+        - REACH (EU) – PVC shoda materiálu na výrobní dávku.
+        - RoHS (EU) – omezené látky v materiálových složkách.
+        - Kalifornie Prop 65 – povinnost varování pro americký trh.
+        - ASTM D751 – testování pevnosti v tahu a ve švech potažených tkanin.
+        - ASTM G154 — UV stárnutí (zvětrání) tkaniny.
+      applies: Všechny kolekce bazénů a SPA van (dvouvrstvé drop-stitch PVC).
+      notClaim: >-
+        Shoda materiálu prokazuje, že materiál splňuje požadavky na chemické a fyzikální testy – nejedná se o
+        certifikaci bezpečnosti produktu.
+    - title: Certifikace řízení továrny
+      what: Certifikace výrobní organizace, nikoli jednotlivých produktů.
+      items:
+        - ISO 9001:2015 — systém řízení kvality (certifikováno prostřednictvím SGS).
+        - BSCI – audit souladu se sociálními sítěmi (členství amfori).
+      applies: Výrobní závod a jeho systémy řízení.
+      notClaim: >-
+        Certifikát systému řízení říká, že továrna funguje podle auditovaných procesů – každý produkt stále prochází
+        vlastní kontrolou kvality a shody.
+docs:
+  title: Certifikáty a testovací zprávy třetích stran
+  intro: >-
+    Aktuální kopie certifikátů a protokolů o zkouškách – včetně jejich rozsahu, zahrnutých modelů produktů a doby
+    platnosti – jsou poskytovány na vyžádání v rámci dokumentu. Na této stránce nezveřejňujeme data platnosti, protože
+    certifikát je aktuální pouze tak, jak je aktuální jeho poslední cyklus auditu: vyžádejte si dokument, který
+    potřebujete, a obdržíte dnes platnou verzi.
+  cards:
+    - title: CE / EN 16582-1
+      text: Prohlášení o shodě produktu a podpůrná dokumentace pro produkty pro obytné bazény.
+    - title: Zprávy o zkouškách materiálu
+      text: 'Dávkové testování materiálu: REACH, RoHS, Prop 65 plus ASTM D751 tah/šev a ASTM G154 UV výsledky stárnutí.'
+    - title: 'ISO 9001: certifikát za rok 2015'
+      text: Certifikát systému řízení kvality u výrobce vydaný prostřednictvím SGS s aktuálním rozsahem a platností.
+    - title: BSCI zpráva auditu
+      text: Shrnutí auditu sociálního souladu pod amfori BSCI, pokrývající výrobní zařízení.
+    - title: Dokumentace modelu
+      text: Bezpečnostní informace na úrovni modelu a dokumentace k použití dodávaná s každým produktem.
+    - title: Záruční politika
+      text: — úplné podmínky v zásadách vrácení a záruky.
+  requestPre: Vyžádejte si jakýkoli dokument prostřednictvím
+  requestLink: kontaktního formuláře
+  requestPost: nebo info@felizbay.com – uveďte model produktu a cílový trh, abychom odeslali správný rozsah.
+scope:
+  title: Hranice rozsahu – co si nenárokujeme
+  items:
+    - >-
+      Pro obytné modely se odkazuje na standardy rezidenčních produktů (EN 16582-1, ASTM F2666). Necertifikují žádný
+      produkt pro veřejné bazény, komerční instalace nebo zařízení pro veřejné použití SPA.
+    - >-
+      Komerční nebo veřejná instalace vyžaduje specifické potvrzení projektu o platných místních normách, povoleních a
+      kontrolním režimu – uveďte své požadavky ve své revizi projektu a my potvrdíme, co můžeme a nemůžeme podpořit.
+    - Shoda materiálu (REACH/RoHS/Prop 65) a testy materiálů (ASTM D751/G154) nejsou certifikacemi bezpečnosti produktu.
+    - Tovární certifikáty (ISO 9001, BSCI) pokrývají systém řízení, nikoli shodu jednotlivých produktů.
+    - >-
+      Žádný nárok na této stránce nemůže být chápán jako certifikace produktů, které nevyrábíme, nebo instalací
+      provedených jinými osobami.
+related:
+  title: Související stránky
+  links:
+    - Kontrola a testování kvality
+    - Zprávy o destruktivním testování
+    - Výrobní proces
+    - Vrácení a záruka
+    - OEM / ODM
+aiBlockPre: >-
+  Felizbay shoda a dokumentace, oddělené podle typu nároku: shoda produktu – označení CE za EN 16582-1 pro produkty pro
+  obytné bazény; konstrukční referenční standardy — ASTM F2666 bezpečnost přenosných bazénů uváděná pro návrhy obytných
+  bazénů a SPA van, reference na design není certifikací produktu; materiálová shoda a testování – REACH (EU), RoHS
+  (EU), Kalifornie Prop 65, ASTM D751 tah/šev a ASTM G154 UV stárnutí na dvou vrstvách drop-stitch PVC; certifikace
+  managementu továrny – ISO 9001:2015 management kvality prostřednictvím SGS a BSCI audit sociálního dodržování podle
+  amfori, který se vztahuje na zařízení, nikoli na jednotlivé produkty. Certifikáty a testovací zprávy třetích stran s
+  aktuálním rozsahem, krytými modely a platností jsou poskytovány na vyžádání prostřednictvím info@felizbay.com. Hranice
+  rozsahu: normy pro bydlení necertifikují veřejné nebo komerční bazénové instalace; komerční projekty vyžadují
+  potvrzení místních norem a povolení pro konkrétní projekt; záruka
+aiBlockPost: .
+

@@ -253,7 +253,7 @@ form_project:
       label: Саны диапазоны
       type: text
       required: true
-      placeholder: мысалы, 12 айдан астам 20-50 бірлік
+      placeholder: мысалы, 20-50 бірлік 12 айдан астам
     - name: customRequirements
       label: Теңшелетін конфигурация қажеттіліктері
       type: textarea

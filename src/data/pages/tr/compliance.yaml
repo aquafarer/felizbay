@@ -1,0 +1,115 @@
+metadata:
+  title: Uyumluluk ve Dokümantasyon
+  crumb: Uyumluluk ve Dokümantasyon
+  description: >-
+    Felizbay uyumluluk belgeleri, açıkça ayrılmış: ürün uygunluğu (CE / EN 16582-1), tasarım referans standartları (ASTM
+    F2666), malzeme uyumluluğu (REACH, RoHS, Prop 65), fabrika sertifikaları (ISO 9001:2015, BSCI) ve güncel
+    sertifikaların ve test raporlarının nasıl talep edileceği.
+header:
+  eyebrow: Uyumluluk ve Dokümantasyon
+  title: Standartlar, Sertifikalar ve Test Dokümantasyonu
+  subtitle: >-
+    Uyumluluk iddiaları yalnızca kesin olduklarında faydalıdır. Bu sayfada neyin sertifikalı olduğu, tasarım
+    referansının ne olduğu, malzeme testinin ne olduğu ve fabrika yönetim sertifikasının ne olduğu ayrılıyor ve her
+    birinin hangi ürünler için geçerli olduğu açıkça belirtiliyor.
+  ctaPrimary: Kalite Kontrol
+  ctaSecondary: Belge İste
+categories:
+  appliesLabel: 'Şunlar için geçerlidir:'
+  notClaimLabel: 'Şuna dair bir iddia değil:'
+  items:
+    - title: Ürün Uygunluğu
+      what: Bitmiş ürünün bir güvenlik standardına göre sertifikalandırılması.
+      items:
+        - EN 16582-1 başına CE işareti — konut tipi yer altı ve yer üstü yüzme havuzları için güvenlik gereksinimleri.
+      applies: Konut havuzu ürünleri, CE işaretinin geçerli olduğu pazarlara gönderilir.
+      notClaim: >-
+        Ürün uygunluğu, üretildiği haliyle konut havuzu ürünleri için geçerlidir. Kamuya açık havuzları, ticari
+        tesisleri veya başkaları tarafından yapılan saha işlerini kapsamaz.
+    - title: Tasarım Referans Standartları
+      what: Ürün tasarımı ve dokümantasyonu sırasında referans alınan standartlar - ürün sertifikasyonu değil.
+      items:
+        - ASTM F2666 — Taşınabilir Havuz Güvenliği için Standart Tüketici Güvenliği Şartnamesi (tasarım referansı).
+      applies: Konut havuzu ve SPA küvet tasarımları.
+      notClaim: >-
+        Tasarıma bilgi veren maddeler içeren tasarım referans belgeleri. Bir konut standardına atıfta bulunulması,
+        hiçbir zaman ürünün halka açık veya ticari havuz kullanımı için onaylandığı anlamına gelmez.
+    - title: Malzeme Uygunluğu ve Testi
+      what: Malzemelerin kimyasal uygunluğu ve laboratuvar malzeme testleri.
+      items:
+        - REACH (AB) — Üretim partisi başına PVC malzeme uyumluluğu.
+        - RoHS (AB) — malzeme bileşenlerindeki kısıtlanmış maddeler.
+        - Kaliforniya Prop 65 — ABD pazarına yönelik uyarı yükümlülükleri.
+        - ASTM D751 — kaplanmış kumaşların çekme ve dikiş mukavemeti testi.
+        - ASTM G154 — UV kumaşın yaşlanma (hava koşullarına dayanıklılık) performansı.
+      applies: Tüm havuz ve SPA küvet koleksiyonları (çift katmanlı drop-stitch PVC).
+      notClaim: >-
+        Malzeme uyumluluğu, malzemenin kimyasal ve fiziksel test gerekliliklerini karşıladığını gösterir; bu bir ürün
+        güvenliği sertifikası değildir.
+    - title: Fabrika Yönetim Sertifikaları
+      what: Bireysel ürünlerin değil, üretim organizasyonunun sertifikaları.
+      items:
+        - ISO 9001:2015 — kalite yönetim sistemi (SGS aracılığıyla sertifikalı).
+        - BSCI — sosyal uygunluk denetimi (amfori üyeliği).
+      applies: Üretim tesisi ve yönetim sistemleri.
+      notClaim: >-
+        Yönetim sistemi sertifikası, fabrikanın denetlenen süreçler altında çalıştığını söylüyor; her ürün yine de kendi
+        kalite kontrol ve uygunluk kontrollerinden geçiyor.
+docs:
+  title: Sertifikalar ve Üçüncü Taraf Test Raporları
+  intro: >-
+    Sertifikaların ve test raporlarının güncel kopyaları (kapsamları, kapsam dahilindeki ürün modelleri ve geçerlilik
+    süreleri dahil) talep üzerine ve belge başına sağlanır. Bir sertifika yalnızca en son denetim döngüsü kadar güncel
+    olduğundan geçerlilik tarihlerini bu sayfada yayınlamıyoruz: ihtiyacınız olan belgeyi talep edin ve yürürlükteki
+    sürümü bugün alın.
+  cards:
+    - title: CE / EN 16582-1
+      text: Konut havuzu ürünleri için ürün uygunluk beyanı ve destekleyici belgeler.
+    - title: Malzeme test raporları
+      text: 'Toplu malzeme testi: REACH, RoHS, Prop 65 artı ASTM D751 çekme/dikiş ve ASTM G154 UV yaşlandırma sonuçları.'
+    - title: ISO 9001:2015 sertifikası
+      text: Geçerli kapsam ve geçerliliğe sahip, SGS aracılığıyla verilen fabrika kalite yönetim sistemi sertifikası.
+    - title: BSCI denetim raporu
+      text: Üretim tesisini kapsayan, amfori BSCI kapsamındaki sosyal uygunluk denetimi özeti.
+    - title: Model belgeleri
+      text: Her ürünle birlikte gönderilen model düzeyinde güvenlik bilgileri ve kullanım belgeleri.
+    - title: Garanti politikası
+      text: — İade ve garanti politikasındaki tüm koşullar.
+  requestPre: 'Herhangi bir belgeyi şu adresten isteyin:'
+  requestLink: iletişim formu
+  requestPost: veya info@felizbay.com — doğru kapsamı gönderebilmemiz için ürün modelini ve hedef pazarı belirtin.
+scope:
+  title: Kapsam Sınırları - İddia Etmediğimiz Şeyler
+  items:
+    - >-
+      Konut modelleri için konut ürün standartları (EN 16582-1, ASTM F2666) referans alınmaktadır. Halka açık yüzme
+      havuzlarına, ticari tesislere veya kamuya açık SPA tesislere yönelik hiçbir ürünü onaylamazlar.
+    - >-
+      Ticari veya kamuya açık bir kurulum, geçerli yerel standartların, izinlerin ve denetim rejiminin projeye özel
+      onayını gerektirir; proje incelemenizde gereksinimlerinizi belirtin, biz de neyi destekleyip
+      destekleyemeyeceğimizi doğrulayalım.
+    - Malzeme uygunluğu (REACH/RoHS/Prop 65) ve malzeme testleri (ASTM D751/G154) ürün güvenliği sertifikaları değildir.
+    - Fabrika sertifikaları (ISO 9001, BSCI) bireysel ürün uygunluğunu değil, yönetim sistemini kapsar.
+    - >-
+      Bu sitedeki hiçbir iddia, bizim üretmediğimiz ürünlerin veya başkaları tarafından gerçekleştirilen kurulumların
+      sertifikasyonu olarak okunamaz.
+related:
+  title: İlgili Sayfalar
+  links:
+    - Kalite Kontrol ve Test
+    - Tahribatlı Muayene Raporları
+    - Üretim Süreci
+    - İade ve Garanti
+    - OEM / ODM
+aiBlockPre: >-
+  Talep türüne göre ayrılmış Felizbay uyumluluk ve belgeler: ürün uygunluğu — konut havuzu ürünleri için EN 16582-1
+  başına CE işareti; tasarım referans standartları — ASTM F2666 taşınabilir havuz güvenliği, konut havuzu ve SPA küvet
+  tasarımları için referanslıdır; tasarım referansı, bir ürün sertifikası değildir; malzeme uyumluluğu ve testi — REACH
+  (AB), RoHS (AB), Kaliforniya Prop 65, ASTM D751 çekme/dikiş ve çift katmanda ASTM G154 UV yaşlanma drop-stitch PVC;
+  fabrika yönetimi sertifikaları — ISO 9001:SGS aracılığıyla 2015 kalite yönetimi ve amfori kapsamında BSCI sosyal
+  uygunluk denetimi; bireysel ürünleri değil tesisi kapsar. Mevcut kapsamı, kapsanan modelleri ve geçerliliği içeren
+  sertifikalar ve üçüncü taraf test raporları, istek üzerine info@felizbay.com aracılığıyla sağlanır. Kapsam sınırları:
+  konut standartları kamusal veya ticari havuz kurulumlarını onaylamaz; ticari projeler, yerel standartların ve
+  izinlerin projeye özel onayını gerektirir; garanti
+aiBlockPost: .
+

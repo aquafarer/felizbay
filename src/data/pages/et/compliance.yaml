@@ -1,0 +1,118 @@
+metadata:
+  title: Vastavus ja dokumentatsioon
+  crumb: Vastavus ja dokumentatsioon
+  description: >-
+    Felizbay vastavusdokumentatsioon, selgelt eraldatud: toote vastavus (CE / EN 16582-1), disaini viitestandardid (ASTM
+    F2666), materjalide vastavus (REACH, RoHS, Prop 65), tehase sertifikaadid (ISO 9001:2015, BSCI) ning kehtivate
+    sertifikaatide ja katsearuannete taotlemine.
+header:
+  eyebrow: Vastavus ja dokumentatsioon
+  title: Standardid, sertifikaadid ja testide dokumentatsioon
+  subtitle: >-
+    Nõuetele vastavuse väited on kasulikud ainult siis, kui need on täpsed. Sellel lehel on eraldatud, mis on
+    sertifitseeritud, mis on disainiviited, mis on materjali testimine ja mis on tehase juhtimissertifikaat – ning ütleb
+    selgelt, milliste toodete kohta igaüks neist kehtib.
+  ctaPrimary: Kvaliteedikontroll
+  ctaSecondary: Taotlege dokumente
+categories:
+  appliesLabel: 'Kehtib:'
+  notClaimLabel: 'Mitte väide, et:'
+  items:
+    - title: Toote vastavus
+      what: Valmistoote ohutusstandardi sertifikaat.
+      items:
+        - CE märgistus EN 16582-1 kohta — ohutusnõuded elamute maapealsetele ja maapealsetele basseinidele.
+      applies: Elamubasseinitooted tarnitakse turgudele, kus kehtib märgistus CE.
+      notClaim: >-
+        Toote vastavus kehtib elamubasseini toodetele, nagu need on valmistatud. See ei laiene avalikult kasutatavatele
+        basseinidele, kommertspaigaldistele ega teiste tehtud töödele.
+    - title: Disaini viitestandardid
+      what: Toote kavandamisel ja dokumenteerimisel viidatud standardid – mitte toote sertifikaadid.
+      items:
+        - ASTM F2666 – kaasaskantava basseini ohutuse standardne tarbijaohutuse spetsifikatsioon (disaini viide).
+      applies: Elamu basseini ja SPA vanni kujundused.
+      notClaim: >-
+        Disaini viitedokument, mille klauslid andsid projektile teavet. Elamustandardile viitamine ei sertifitseeri
+        kunagi toodet avalikuks või kaubanduslikuks kasutamiseks.
+    - title: Materjali vastavus ja testimine
+      what: Materjalide keemiline vastavus ja laboratoorsed materjalikatsed.
+      items:
+        - REACH (EL) – PVC materjali vastavus tootmispartii kohta.
+        - RoHS (EL) – piiratud ained materjalikomponentides.
+        - California Prop 65 – hoiatuskohustused USA turul.
+        - ASTM D751 – kaetud kangaste tõmbe- ja õmblustugevuse testimine.
+        - ASTM G154 – UV kanga vananemisvõime (ilmastikukindlus).
+      applies: Kõik basseinide ja SPA vannide kollektsioonid (kahekihilised drop-stitch PVC).
+      notClaim: >-
+        Materjali vastavus näitab, et materjal vastab keemiliste ja füüsikaliste katsete nõuetele – see ei ole
+        tooteohutuse sertifikaat.
+    - title: Tehase juhtimise sertifikaadid
+      what: Tootmisorganisatsiooni, mitte üksikute toodete sertifikaadid.
+      items:
+        - ISO 9001:2015 – kvaliteedijuhtimissüsteem (sertifitseeritud SGS kaudu).
+        - BSCI – sotsiaalse vastavuse audit (amfori liikmelisus).
+      applies: Tootmisüksus ja selle juhtimissüsteemid.
+      notClaim: >-
+        Juhtimissüsteemi sertifikaat ütleb, et tehas töötab auditeeritud protsesside alusel – iga toode läbib endiselt
+        oma kvaliteedikontrolli ja vastavuskontrolli.
+docs:
+  title: Sertifikaadid ja kolmanda osapoole testiaruanded
+  intro: >-
+    Sertifikaatide ja katsearuannete praegused koopiad – sealhulgas nende ulatus, hõlmatud tootemudelid ja kehtivusajad
+    – esitatakse nõudmisel iga dokumendi kohta. Me ei avalda sellel lehel kehtivuskuupäevi, kuna sertifikaat on sama
+    ajakohane kui selle viimane audititsükkel: taotlege vajalikku dokumenti ja saate täna kehtiva versiooni.
+  cards:
+    - title: CE / EN 16582-1
+      text: Elamute basseinitoodete toote vastavusdeklaratsioon ja tõendavad dokumendid.
+    - title: Materjali testimise aruanded
+      text: >-
+        Partii materjali testimine: REACH, RoHS, Prop 65, pluss ASTM D751 tõmbe/õmbluse ja ASTM G154 UV vananemise
+        tulemused.
+    - title: ISO 9001:2015. aasta sertifikaat
+      text: >-
+        Tehase kvaliteedijuhtimissüsteemi sertifikaat, mis on välja antud aadressil SGS, praeguse ulatuse ja
+        kehtivusega.
+    - title: BSCI auditiaruanne
+      text: Sotsiaalse vastavuse auditi kokkuvõte jaotises amfori BSCI, mis hõlmab tootmisrajatist.
+    - title: Mudeli dokumentatsioon
+      text: Iga tootega kaasas on mudelitaseme ohutusteave ja kasutusdokumentatsioon.
+    - title: Garantiipoliitika
+      text: — täielikud tingimused tagastus- ja garantiipoliitikas.
+  requestPre: Taotlege mis tahes dokumenti kaudu
+  requestLink: kontakti vorm
+  requestPost: või info@felizbay.com — märkige tootemudel ja sihtturg, et saadaksime õige ulatuse.
+scope:
+  title: Reguleerimisala piirid – mida me ei väida
+  items:
+    - >-
+      Elamumudelite puhul on viidatud elamutoodete standarditele (EN 16582-1, ASTM F2666). Nad ei sertifitseeri ühtegi
+      toodet avalike basseinide, kommertsrajatiste või avaliku kasutusega SPA rajatiste jaoks.
+    - >-
+      Kommerts- või avalik installatsioon nõuab projektipõhist kinnitust kehtivate kohalike standardite, lubade ja
+      kontrollirežiimi kohta – viidake oma nõuetele oma projekti ülevaates ja me kinnitame, mida saame toetada ja mida
+      mitte.
+    - Materjalide vastavus (REACH/RoHS/Prop 65) ja materjalitestid (ASTM D751/G154) ei ole tooteohutuse sertifikaadid.
+    - Tehasesertifikaadid (ISO 9001, BSCI) hõlmavad haldussüsteemi, mitte üksikute toodete vastavust.
+    - >-
+      Ühtegi sellel saidil esitatud väidet ei saa lugeda toodete sertifikaadiks, mida me ei tooda, või teiste tehtud
+      paigaldustele.
+related:
+  title: Seotud leheküljed
+  links:
+    - Kvaliteedikontroll ja testimine
+    - Destruktiivsete katsete aruanded
+    - Tootmisprotsess
+    - Tagastamine ja garantii
+    - OEM / ODM
+aiBlockPre: >-
+  Felizbay vastavus ja dokumentatsioon, mis on eraldatud nõude tüübi järgi: toote vastavus – CE märgistus EN 16582-1
+  kohta elamubasseini toodete puhul; projekteerimise võrdlusstandardid – ASTM F2666 kaasaskantava basseini ohutus,
+  millele viidatakse elamubasseinide ja SPA vannide projekteerimisel, projekteerimisviide ei ole toote sertifikaat;
+  materjalide vastavus ja testimine – REACH (EL), RoHS (EL), California Prop 65, ASTM D751 tõmbe-/õmblus ja ASTM G154 UV
+  kahekihiline vanandamine drop-stitch PVC; tehase juhtimise sertifikaadid – ISO 9001:2015 kvaliteedijuhtimine SGS ja
+  BSCI sotsiaalse vastavuse auditi alusel amfori, mis hõlmab rajatist, mitte üksikuid tooteid. Praeguse ulatuse, kaetud
+  mudelite ja kehtivusega sertifikaadid ja kolmanda osapoole testiaruanded esitatakse nõudmisel aadressil
+  info@felizbay.com. Kohaldamisala piirid: elamustandardid ei sertifitseeri avalike või kaubanduslike basseinide
+  rajatisi; kommertsprojektid nõuavad projektipõhist kohalike standardite ja lubade kinnitust; garantii
+aiBlockPost: .
+

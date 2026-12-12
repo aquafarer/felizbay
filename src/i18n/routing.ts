@@ -20,6 +20,12 @@ export const LOCALIZED_ROUTES = new Set([
   '/private-label',
   '/manufacturing',
   '/quality-control',
+  '/best-drop-stitch-inflatable-pools',
+  '/compliance',
+  '/destructive-testing',
+  '/returns-and-warranty',
+  '/support',
+  '/user-manual',
 ]);
 
 export function localizeHref(href: string | URL | undefined | null, locale: string): string {

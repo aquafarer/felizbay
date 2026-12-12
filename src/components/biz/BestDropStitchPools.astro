@@ -1,0 +1,337 @@
+---
+/**
+ * Best Drop Stitch Inflatable Pools body — shared by
+ * src/pages/best-drop-stitch-inflatable-pools.astro (EN root) and
+ * src/pages/[lang]/best-drop-stitch-inflatable-pools.astro (37 locales,
+ * §19.50). Display text comes from the per-language page YAML; this file
+ * carries only structure and program fields (icons, hrefs, ItemList JSON-LD
+ * from the product collection). FAQPage JSON-LD uses the translated FAQs.
+ */
+import Icon from '~/components/ui/Icon.astro';
+import JsonLd from '~/components/common/JsonLd.astro';
+import { SITE } from 'astrowind:config';
+import { getProducts } from '~/utils/products';
+import { localizeHref } from '~/i18n/routing';
+
+interface Props {
+  page: any;
+  lang?: string;
+}
+
+const { page, lang = 'en' } = Astro.props;
+const lh = (href: string) => localizeHref(href, lang);
+
+const products = await getProducts();
+
+const COLLECTION_HREFS = [
+  '/products/round-blue-drop-stitch-pool/',
+  '/products/rectangular-drop-stitch-pool/',
+  '/products/hot-tub-round/',
+  '/products/hot-tub-square-rect/',
+];
+
+const SCENARIO_ICONS = ['tabler:home', 'tabler:layout-grid', 'tabler:ripple', 'tabler:beach'];
+const SCENARIO_LINK_HREFS = [
+  [
+    '/products/round-blue-drop-stitch-pool/',
+    '/products/rectangular-drop-stitch-pool/',
+    '/guides/how-much-space-do-you-need-for-an-inflatable-pool/',
+  ],
+  ['/pool-ideas/pools-for-small-backyards/', '/products/hot-tub-square-rect/'],
+  ['/products/hot-tub-round/', '/products/hot-tub-square-rect/'],
+  ['/guides/inflatable-pools-for-vacation-rentals/', '/for-businesses/'],
+];
+
+const COMPARE_ACTION_HREFS = ['/products/compare/', '/products/specs/', '/find-your-pool/'];
+const BUY_BUTTON_HREFS = ['/products/', '/find-your-pool/', '/contact/'];
+
+const itemListData = {
+  '@type': 'ItemList',
+  name: 'Felizbay Drop Stitch Inflatable Pool Collections',
+  itemListElement: products.map((p: any, i: number) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name: p.title,
+    url: new URL(`/products/${p.slug}/`, SITE.site).toString(),
+  })),
+};
+
+const faqs = (page.faq?.items ?? []).map((f: any) => ({ question: f.q, answer: f.a }));
+---
+
+<JsonLd type="ItemList" data={itemListData} />
+<JsonLd type="FAQPage" faqs={faqs} />
+
+<!-- 01 Direct answer -->
+<section class="px-4 md:px-6 pt-12 pb-8 sm:pt-16 mx-auto max-w-4xl text-center">
+  <p class="text-sm font-semibold uppercase tracking-wider text-primary dark:text-blue-400 mb-3">
+    {page.hero?.eyebrow}
+  </p>
+  <h1 class="text-4xl md:text-5xl font-bold leading-tighter tracking-tighter font-heading">{page.hero?.title}</h1>
+  <p class="mt-6 text-lg text-gray-600 dark:text-slate-400 leading-relaxed">{page.hero?.subtitle}</p>
+  <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
+    <a
+      href={lh('/products/')}
+      class="inline-flex items-center gap-2 px-6 py-3 bg-primary text-white font-semibold rounded-full hover:bg-primary/90 transition-colors"
+    >
+      {page.hero?.ctaPrimary}
+      <Icon name="tabler:arrow-right" class="w-4 h-4" />
+    </a>
+    <a
+      href={lh('/find-your-pool/')}
+      class="inline-flex items-center gap-2 px-6 py-3 border-2 border-gray-200 dark:border-slate-600 text-gray-700 dark:text-slate-300 font-medium rounded-full hover:border-gray-300 dark:hover:border-slate-500 hover:bg-gray-50 dark:hover:bg-slate-800 transition-colors"
+    >
+      {page.hero?.ctaSecondary}
+    </a>
+  </div>
+</section>
+
+<!-- 02 What is a drop stitch pool -->
+<section class="bg-white dark:bg-slate-950 border-y border-gray-100 dark:border-slate-800">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 py-10 md:py-14">
+    <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-4">
+      {page.whatIs?.title}
+    </h2>
+    {(page.whatIs?.paras ?? []).map((p: string) => (
+      <p class="text-base text-gray-600 dark:text-slate-400 leading-relaxed mb-4">{p}</p>
+    ))}
+    <div class="mt-6 flex flex-wrap gap-3">
+      <a
+        href={lh('/guides/what-is-a-drop-stitch-inflatable-pool/')}
+        class="inline-flex items-center gap-1.5 px-4 py-2 border border-gray-200 dark:border-slate-700 rounded-full text-sm font-medium text-gray-600 dark:text-slate-300 hover:bg-gray-50 dark:hover:bg-slate-800 transition-colors"
+      >
+        <Icon name="tabler:book" class="w-4 h-4" /> {page.whatIs?.link1}
+      </a>
+      <a
+        href={lh('/guides/drop-stitch-vs-traditional-inflatable-pools/')}
+        class="inline-flex items-center gap-1.5 px-4 py-2 border border-gray-200 dark:border-slate-700 rounded-full text-sm font-medium text-gray-600 dark:text-slate-300 hover:bg-gray-50 dark:hover:bg-slate-800 transition-colors"
+      >
+        <Icon name="tabler:arrows-diff" class="w-4 h-4" /> {page.whatIs?.link2}
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 03 Model comparison -->
+<section class="px-4 sm:px-6 py-12 mx-auto max-w-6xl">
+  <div class="text-center mb-8">
+    <h2 class="text-3xl md:text-4xl font-bold tracking-tight font-heading">{page.compare?.title}</h2>
+    <p class="mt-3 text-lg text-gray-500 dark:text-slate-400 max-w-2xl mx-auto">{page.compare?.subtitle}</p>
+  </div>
+  <div class="overflow-x-auto rounded-2xl border border-gray-100 dark:border-slate-700">
+    <table class="w-full text-sm">
+      <thead>
+        <tr class="bg-gray-50 dark:bg-slate-800/60 text-left">
+          {(page.compare?.headers ?? []).map((h: string) => (
+            <th class="px-4 py-3 font-semibold text-gray-900 dark:text-slate-100">{h}</th>
+          ))}
+        </tr>
+      </thead>
+      <tbody>
+        {(page.compare?.rows ?? []).map((row: any, i: number) => (
+          <tr class={i % 2 === 0 ? 'bg-white dark:bg-slate-900' : 'bg-gray-50/60 dark:bg-slate-900/60'}>
+            <td class="px-4 py-3">
+              <a
+                class="font-medium text-primary dark:text-blue-400 hover:underline"
+                href={lh(COLLECTION_HREFS[i] ?? '#')}
+              >
+                {row.collection}
+              </a>
+            </td>
+            <td class="px-4 py-3 text-gray-600 dark:text-slate-300 whitespace-nowrap">{row.sizes}</td>
+            <td class="px-4 py-3 text-gray-600 dark:text-slate-300">{row.capacity}</td>
+            <td class="px-4 py-3 text-gray-600 dark:text-slate-300 whitespace-nowrap">{row.pressure}</td>
+            <td class="px-4 py-3 text-gray-600 dark:text-slate-300 whitespace-nowrap">{row.price}</td>
+            <td class="px-4 py-3 text-gray-600 dark:text-slate-300">{row.bestFor}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <div class="mt-6 grid sm:grid-cols-3 gap-4 text-sm">
+    <a
+      href={lh(COMPARE_ACTION_HREFS[0])}
+      class="inline-flex items-center justify-center gap-2 px-4 py-3 bg-primary text-white font-semibold rounded-xl hover:bg-primary/90 transition-colors"
+    >
+      <Icon name="tabler:arrows-diff" class="w-4 h-4" /> {page.compare?.actions?.[0]}
+    </a>
+    <a
+      href={lh(COMPARE_ACTION_HREFS[1])}
+      class="inline-flex items-center justify-center gap-2 px-4 py-3 border border-gray-200 dark:border-slate-700 text-gray-700 dark:text-slate-300 font-medium rounded-xl hover:bg-gray-50 dark:hover:bg-slate-800 transition-colors"
+    >
+      <Icon name="tabler:table" class="w-4 h-4" /> {page.compare?.actions?.[1]}
+    </a>
+    <a
+      href={lh(COMPARE_ACTION_HREFS[2])}
+      class="inline-flex items-center justify-center gap-2 px-4 py-3 border border-gray-200 dark:border-slate-700 text-gray-700 dark:text-slate-300 font-medium rounded-xl hover:bg-gray-50 dark:hover:bg-slate-800 transition-colors"
+    >
+      <Icon name="tabler:compass" class="w-4 h-4" /> {page.compare?.actions?.[2]}
+    </a>
+  </div>
+</section>
+
+<!-- 04 By-scenario recommendations -->
+<section class="bg-white dark:bg-slate-950 border-y border-gray-100 dark:border-slate-800">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12 md:py-16">
+    <h2 class="text-3xl md:text-4xl font-bold tracking-tight font-heading text-center">{page.scenarios?.title}</h2>
+    <p class="mt-3 text-lg text-gray-500 dark:text-slate-400 text-center max-w-2xl mx-auto mb-10">
+      {page.scenarios?.subtitle}
+    </p>
+    <div class="grid gap-6 md:grid-cols-2">
+      {(page.scenarios?.items ?? []).map((s: any, i: number) => (
+        <div class="flex flex-col bg-gray-50/60 dark:bg-slate-900/60 rounded-2xl border border-gray-100 dark:border-slate-800 p-6">
+          <div class="flex items-center gap-3 mb-3">
+            <Icon name={SCENARIO_ICONS[i] ?? 'tabler:home'} class="w-7 h-7 text-primary dark:text-blue-400" />
+            <h3 class="text-lg font-semibold font-heading dark:text-slate-100">{s.title}</h3>
+          </div>
+          <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed flex-1">{s.text}</p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            {(s.linkTexts ?? []).map((text: string, j: number) => (
+              <a
+                href={lh(SCENARIO_LINK_HREFS[i]?.[j] ?? '#')}
+                class="inline-flex items-center gap-1 px-3 py-1.5 border border-gray-200 dark:border-slate-700 rounded-full text-xs font-medium text-gray-600 dark:text-slate-300 hover:bg-white dark:hover:bg-slate-800 hover:text-primary dark:hover:text-blue-400 transition-colors"
+              >
+                {text}
+                <Icon name="tabler:arrow-right" class="w-3 h-3" />
+              </a>
+            ))}
+          </div>
+        </div>
+      ))}
+    </div>
+
+    <div class="mt-12 overflow-x-auto rounded-2xl border border-gray-100 dark:border-slate-700">
+      <table class="w-full text-sm">
+        <thead>
+          <tr class="bg-gray-50 dark:bg-slate-800/60 text-left">
+            {(page.scenarios?.recommendHeaders ?? []).map((h: string) => (
+              <th class="px-4 py-3 font-semibold text-gray-900 dark:text-slate-100">{h}</th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {(page.scenarios?.recommendRows ?? []).map((r: any, i: number) => (
+            <tr class={i % 2 === 0 ? 'bg-white dark:bg-slate-900' : 'bg-gray-50/60 dark:bg-slate-900/60'}>
+              <td class="px-4 py-3 font-medium text-gray-900 dark:text-slate-100 whitespace-nowrap">{r.need}</td>
+              <td class="px-4 py-3 text-gray-600 dark:text-slate-300">{r.logic}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 05 Drop stitch vs other pool types -->
+<section class="px-4 sm:px-6 py-12 mx-auto max-w-6xl">
+  <div class="text-center mb-8">
+    <h2 class="text-3xl md:text-4xl font-bold tracking-tight font-heading">{page.poolTypes?.title}</h2>
+    <p class="mt-3 text-lg text-gray-500 dark:text-slate-400 max-w-2xl mx-auto">{page.poolTypes?.subtitle}</p>
+  </div>
+  <div class="overflow-x-auto rounded-2xl border border-gray-100 dark:border-slate-700">
+    <table class="w-full text-sm">
+      <thead>
+        <tr class="bg-gray-50 dark:bg-slate-800/60 text-left">
+          {(page.poolTypes?.headers ?? []).map((h: string) => (
+            <th class="px-4 py-3 font-semibold text-gray-900 dark:text-slate-100">{h}</th>
+          ))}
+        </tr>
+      </thead>
+      <tbody>
+        {(page.poolTypes?.rows ?? []).map((row: any, i: number) => (
+          <tr class={i % 2 === 0 ? 'bg-white dark:bg-slate-900' : 'bg-gray-50/60 dark:bg-slate-900/60'}>
+            <td class="px-4 py-3 font-medium text-gray-900 dark:text-slate-100">{row.aspect}</td>
+            <td class="px-4 py-3 text-gray-600 dark:text-slate-300">{row.dropStitch}</td>
+            <td class="px-4 py-3 text-gray-600 dark:text-slate-300">{row.traditional}</td>
+            <td class="px-4 py-3 text-gray-600 dark:text-slate-300">{row.frame}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="mt-4 text-sm text-gray-400 dark:text-slate-500">{page.poolTypes?.disclaimer}</p>
+</section>
+
+<!-- 06 What to compare before buying -->
+<section class="bg-white dark:bg-slate-950 border-y border-gray-100 dark:border-slate-800">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 py-12 md:py-16">
+    <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-4">
+      {page.compareBeforeBuying?.title}
+    </h2>
+    <ul class="mt-6 grid sm:grid-cols-2 gap-3">
+      {(page.compareBeforeBuying?.items ?? []).map((item: string) => (
+        <li class="flex items-start gap-2.5 text-sm text-gray-600 dark:text-slate-300">
+          <Icon name="tabler:circle-check" class="w-5 h-5 text-primary dark:text-blue-400 shrink-0 mt-0.5" />
+          {item}
+        </li>
+      ))}
+    </ul>
+    <p class="mt-6 text-sm text-gray-500 dark:text-slate-400 leading-relaxed">{page.compareBeforeBuying?.note}</p>
+  </div>
+</section>
+
+<!-- 07 FAQ -->
+<section class="px-4 sm:px-6 py-12 mx-auto max-w-4xl">
+  <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-8">
+    {page.faq?.title}
+  </h2>
+  <div class="space-y-3">
+    {(page.faq?.items ?? []).map((f: any) => (
+      <details class="group rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800/50 open:shadow-sm transition-shadow">
+        <summary class="flex items-center justify-between px-5 py-4 cursor-pointer text-sm font-semibold text-gray-900 dark:text-slate-200 list-none">
+          {f.q}
+          <span class="shrink-0 ml-2 text-gray-300 dark:text-slate-600 group-open:rotate-180 transition-transform text-xs">
+            &#9660;
+          </span>
+        </summary>
+        <div class="px-5 pb-4 text-sm text-gray-600 dark:text-slate-400 leading-relaxed border-t border-gray-100 dark:border-slate-700 pt-3 mt-0">
+          {f.a}
+        </div>
+      </details>
+    ))}
+  </div>
+  <div class="mt-8 text-center">
+    <a
+      href={lh('/faq/')}
+      class="inline-flex items-center gap-1.5 text-sm font-medium text-primary dark:text-blue-400 hover:underline"
+    >
+      {page.faq?.allLink}
+      <Icon name="tabler:arrow-right" class="w-4 h-4" />
+    </a>
+  </div>
+</section>
+
+<!-- 08 Buy entry -->
+<section class="bg-gray-900 dark:bg-slate-800">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 py-14 text-center">
+    <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-white font-heading">{page.buy?.title}</h2>
+    <p class="mt-4 text-lg text-gray-300 leading-relaxed">{page.buy?.text}</p>
+    <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
+      <a
+        href={lh(BUY_BUTTON_HREFS[0])}
+        class="inline-flex items-center gap-2 px-6 py-3 bg-primary text-white font-semibold rounded-full hover:bg-primary/90 transition-colors"
+      >
+        <Icon name="tabler:pool" class="w-4 h-4" /> {page.buy?.buttons?.[0]}
+      </a>
+      <a
+        href={lh(BUY_BUTTON_HREFS[1])}
+        class="inline-flex items-center gap-2 px-6 py-3 border-2 border-gray-600 text-gray-100 font-medium rounded-full hover:border-gray-400 hover:bg-white/5 transition-colors"
+      >
+        <Icon name="tabler:compass" class="w-4 h-4" /> {page.buy?.buttons?.[1]}
+      </a>
+      <a
+        href={lh(BUY_BUTTON_HREFS[2])}
+        class="inline-flex items-center gap-2 px-6 py-3 border-2 border-gray-600 text-gray-100 font-medium rounded-full hover:border-gray-400 hover:bg-white/5 transition-colors"
+      >
+        <Icon name="tabler:mail" class="w-4 h-4" /> {page.buy?.buttons?.[2]}
+      </a>
+    </div>
+    <p class="mt-6 text-sm text-gray-400">
+      {page.buy?.businessPre}{' '}
+      <a href={lh('/for-businesses/')} class="underline hover:text-gray-200">
+        {page.buy?.businessLink}
+      </a>
+      {page.buy?.businessPost}
+    </p>
+  </div>
+</section>

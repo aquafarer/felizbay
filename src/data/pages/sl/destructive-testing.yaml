@@ -1,0 +1,242 @@
+metadata:
+  title: Poročila o uničevalnem testiranju
+  crumb: Poročila o uničevalnem testiranju
+  description: >-
+    Felizbay poročila o destruktivnem preskusu v celoti: laboratorijsko preverjanje proizvodne serije na PO
+    FL-RS50301T15 — natezna trdnost 3,212.9 N, luščenje šiva 319.1 N z varjenimi 100% nepoškodovanimi, poči pri 18,5 PSI
+    (3.70× delovni tlak) — plus tipski preskus celotnega postopka: meja poka zvara pri 25,4 PSI (3.18×), 10,810 L
+    72-urno zadržanje pri polni obremenitvi s 500 udarci nihala in zaključek končne izdaje. Vsa PDF poročila in video
+    posnetke laboratorijskih testov, ki jih je mogoče prenesti.
+header:
+  eyebrow: Destruktivno testiranje
+  title: Poročila o destruktivnih preskusih celotnega postopka
+  subtitle: >-
+    Vsak Felizbay bazen je pred odpremo testiran pod pritiskom – to je rutinski QC. Ta poročila gredo še dlje: celoten
+    bazen je bil namerno preizkušen do uničenja, korak za korakom, da bi izmerili, koliko razlike je med običajnim
+    delovanjem in napako. Poleg tipskega preizkusa je vsaka proizvodna serija pred sprostitvijo laboratorijsko
+    preverjena — tukaj so objavljeni tudi poročila o serijah, fotografije vzorcev in laboratorijski videoposnetki.
+  ctaPrimary: Končno zaključno poročilo (PDF)
+  ctaSecondary: Rutinska kontrola kakovosti
+specimen:
+  title: Testni vzorec
+  text: >-
+    Ena reprezentativna specifikacija bazena je bila preizkušena od konca do konca: bazen 400 × 300 × 120 cm drop-stitch
+    s stenami 20 cm drop-stitch, spojenimi z HF / varjenjem z vročim zrakom + dvokomponentnim PU hladnim lepilom.
+    Poročila nosijo ID-je RPT-FB-QC-20261113-S1/S2/S3/FINAL (datum testiranja 2026-11-13) in so bila izdana kot
+    enostopenjski program: najprej material, nato spoji, nazadnje celotna struktura.
+keyStats:
+  items:
+    - value: 25.4 PSI
+      label: Končni porušitveni tlak
+    - value: 3.18×
+      label: Varnostni faktor nad 8 PSI največji delovni tlak
+    - value: 10,810 L
+      label: 110% prostornina preobremenitve
+    - value: 72 h
+      label: Čas zadrževanja pri polni obremenitvi
+    - value: '500'
+      label: Udarci nihala
+    - value: 5.6°
+      label: Največji nagib stene navzven pod preobremenitvijo
+stages:
+  title: Tri preizkusne stopnje
+  subtitle: >-
+    Program se stopnjuje od vzorcev materiala do celotne strukture: tkanina, preizkušena do okvare, spoji, ki se držijo
+    čez meje lezenja in poka, nato sestavljeni bazen preobremenjen z vodo, težo in ponavljajočim udarcem.
+  items:
+    - stage: 1. stopnja
+      title: Destruktivni test surovin in tkanin
+      intro: >-
+        Tkanina sama je preizkušena do uničenja, preden se iz nje zgradi kakršna koli struktura: 1000D drop-stitch
+        vesoljska tkanina se vzorči iz proizvodnega materiala in se olupi, potegne in preluknja pod pritiskom.
+      items:
+        - 1000D drop-stitch vzorčenje vesoljske tkanine iz proizvodnega materiala
+        - 120 °C priprava pred lupljenjem z vročim zrakom
+        - 180° natezno testiranje luščenja
+        - Pregled kohezijske napake vmesnika ločenih ploskev
+        - 8,0 PSI tlačni enotočkovni preboj (zgornji zlom).
+      photos: 4 fotografije na kraju samem s popolnimi podatki o preskusu
+      download: Prenos poročila 1. stopnje (PDF, 3 strani)
+    - stage: 2. stopnja
+      title: Omejitev postopka varjenja in lepljenja ter izbruh nadtlaka
+      intro: >-
+        Spoji so potisnjeni čez vse meje delovanja: kompozitni zvarjeni in zlepljeni robovi se dva dni držijo pri visoki
+        temperaturi, nato pa se celotna struktura napihne, da poči v kletki za peskanje.
+      items:
+        - >-
+          W.A.L. (linija poravnave zvara) disalignment-line 48-urna meritev lezenja pri visoki temperaturi na
+          kompozitnem varjenem in zlepljenem robu
+        - Postopen nadtlak v razstrelni kletki
+        - Končni porušitveni tlak 25,4 PSI — 3.18× največji delovni tlak 8 PSI
+        - Podatki o tlaku po stopnjah, zabeleženi do okvare
+      photos: Merjenje lezenja in rafalne fotografije z razstrelitvijo s podatki o korakih
+      download: Prenesite poročilo 2. stopnje (PDF, 3 strani)
+    - stage: 3. stopnja
+      title: Validacija hidrostatičnega tlaka in dinamičnega udarca pri polni obremenitvi
+      intro: >-
+        Sestavljeni bazen je preobremenjen z vodo, obremenjen s težo in večkrat udarjen - struktura je validirana kot
+        celota, ne kot ločeni vzorci materiala.
+      items:
+        - '110% polnjenje preobremenitve: 10,810 L vode zadrževano za 72 uri'
+        - 20 cm spremljanje deformacije ob stranskem nagibu stene — največji nagib navzven 5.6°
+        - 150 kg stiskanje sedeža na steni
+        - 500 udarcev nihala ob konstrukcijo
+        - Preskus navora prirobnice ventila na steni 20 cm
+      photos: Strukturno preskusno območje z vodo in vrečo s peskom, fotografije nihalne naprave in navora ventila
+      download: Prenos poročila stopnje 3 (PDF, 3 strani)
+finalReport:
+  title: Povzetek destruktivnega preskusa celotnega postopka — končno zaključno poročilo
+  items:
+    - Konsolidiranih je vseh 8 meritev destruktivnega preverjanja iz treh stopenj
+    - Tehnična ocena varnostne meje glede na zasnovo, material in proces
+    - Mnenje o odobritvi izdaje za množično proizvodnjo
+  download: Prenesite končno zaključno poročilo (PDF, 2 strani)
+batch:
+  titlePre: Serijsko laboratorijsko preverjanje – PO
+  po: FL-RS50301T15
+  subtitle: >-
+    Zgornji tipski preskus enkrat meri meje ene referenčne specifikacije. Rutinsko preverjanje serije poteka v nasprotni
+    smeri: vzorci materiala, zvarov in razpok se vzamejo iz dejanske proizvodne serije in se odpeljejo na uničenje v
+    istem tovarniškem laboratoriju, preden se serija pošlje. Serija FL-RS50301T15 — 5 × 3 × 1 m bazeni z 15 cm stenami v
+    2700 g dvoslojni drop-stitch — je bila preverjena 2026-10-20 — 2026-10-26. Laboratorijski posnetki, fotografije
+    vzorcev in vsa tri PDF poročila so spodaj.
+  stats:
+    - value: 3, 212.9 N
+      label: Natezna trdnost šaržne osnove (spec. ≥ 2,500 N)
+    - value: 930.6 N
+      label: Drop-stitch omejitev preje (spec ≥ 700 N)
+    - value: 319.1 N
+      label: HF povprečno luščenje šiva — zvari 100% nedotaknjeni
+    - value: 18,5 PSI
+      label: Razpočni tlak serije — 3.70× delovni tlak
+labTests:
+  videoAriaSuffix: video laboratorijskih testov
+  items:
+    - title: Natezna in trgajoča odpornost
+      intro: >-
+        Tkanina za steno v proizvodni seriji, drop-stitch jedrne preje in zunanja PVC potegnjena do uničenja na WDW-5
+        univerzalnem preskusnem stroju pri 100 mm/min (23.0 °C / 50% RH) — simulacija obročaste napetosti več ton vode
+        in poškodbe zaradi prask.
+      items:
+        - Natezna trdnost osnove (obroča) 3, 212.9 N povprečje — specifikacija ≥ 2,500 N
+        - Natezna napetost votka 2, 917.8 N povprečje — spec ≥ 2,200 N
+        - >-
+          Drop-stitch jedrne preje se je enakomerno zlomilo pri 930.6 N povprečno brez PVC razslojevanja kože — spec ≥
+          700 N
+        - >-
+          Zunanji PVC trapezoidni raztrg (15 mm zareza) 399.1 N osnova / 361.1 N votek — poliestrska tkanina je
+          zaustavila vsako raztrganino
+      imagesAlts:
+        - WDW-5 univerzalni preskusni stroj, ki razteza proizvodno serijsko stensko tkanino
+        - 'Testni prikaz v živo med trapezoidnim trganjem: najvišja trgalna sila, metoda in ocena PASS'
+        - Natezni in trgalni vzorci po preskusu z natrganimi robovi, ki jih ustavi pletenica
+      download: Prenesite poročilo o odpornosti proti nateznosti in trganju (PDF)
+    - title: Trdnost šiva
+      intro: >-
+        Trakovi so razrezani po proizvodnih HF varjenih šivih in z vročim zrakom ojačenih robovih, luščeni pri 180°
+        (T-luščenje, 50 mm širina) do okvare. Kriterij zlatega prehoda: PVC substrat se raztrga, medtem ko zvarjeni
+        vmesnik ostane 100% zlit.
+      items:
+        - HF zvarjeni šivi 319.1 N povprečna največja sila (min. 312.7 N) — zvari 100% nedotaknjeni
+        - Robovi ojačani z vročim zrakom 286.5 N povprečno (min. 279.7 N) — robni trak nedotaknjen
+        - Vseh 6 vzorcev je odpovedalo osnovnemu materialu – brez luščenja na površini ali napak pri hladnem varjenju
+      imagesAlts:
+        - 180° T-peel test na proizvodnem HF traku varjenega šiva v napravi za natezno testiranje
+        - Prikaz največje sile med testiranjem luščenja šiva z oceno PASS
+      download: Prenesite poročilo o trdnosti luščenja šiva (PDF)
+    - title: Razpočni tlak
+      intro: >-
+        Končni bazen iz množične proizvodnje (serijsko FL-RS50301T15-001) je postopoma pod pritiskom znotraj
+        tovarniškega varnostnega prostora, dokler ne poči. Sprejem zahteva, da tlak porušitve doseže vsaj 3.0× delovni
+        tlak brez ločevanja šivov pred tem pragom.
+      items:
+        - Razpočni tlak 18,5 PSI (1.28 bar) — 3.70× delovni tlak, PREPUST (prejem K ≥ 3.0)
+        - >-
+          Raztrganje osnovnega materiala stranske stene drop-stitch: ~30 cm linearna raztrganina zaradi okvare natezne
+          preje
+        - Vsi HF zvari, vogali z vročim zrakom, spodnji šivi in ​​osnove ventilov nedotaknjeni – brez razslojevanja
+      download: Prenesite poročilo o porušitvenem tlaku (PDF)
+    - title: Statična obremenitev celotne vode in dinamični udarci
+      reportLabel: Video dokaz
+      intro: >-
+        Končni bazen iz iste serije, ki je poln vode: ravnost stene se preveri z laserskim nivojem čez polnilo, nato
+        stena prevzame obremenitev sedečega odraslega in ponavljajoče se dinamične udarce. Ekvivalent tega preskusa z
+        instrumenti je tipski preskus stopnje 3 zgoraj.
+      items:
+        - Večdnevno statično držanje v polni vodi z ravnostjo stene, preverjeno z laserskim nivojem – brez izboklin
+        - Sedeča obremenitev odrasle osebe na steno in ponavljajoči se dinamični udarci
+        - >-
+          Samo film — za instrumentirane 110% podatke o zadrževanju preobremenitve in udarcu nihala glejte 3. stopnjo
+          zgoraj
+      imagesAlts:
+        - Bazen poln vode z lasersko linijo, ki preverja ravnost stene
+howToRead:
+  title: Kako brati te rezultate
+  items:
+    - pre: >-
+        To so tovarniško uničujoči tipski preizkusi na eni reprezentativni specifikaciji (400 × 300 × 120 cm, 20 cm
+        drop-stitch stene). Merijo varnostne meje pri nadzorovani preobremenitvi — niso certificiranje izdelka;
+        dokumentacija o skladnosti je navedena ločeno na
+      link: stran o skladnosti
+      post: .
+    - >-
+      25,4 PSI meja izbruha in 3.18× meja sta višina in ne operativni cilj. Dnevna uporaba ostane pri priporočenih 4–6
+      PSI, razbremenilni ventil pa samodejno vzdržuje delovni tlak v območju.
+    - >-
+      Serijsko laboratorijsko preverjanje (PO FL-RS50301T15) je rutinsko preverjanje kakovosti proizvodnje: vzorci,
+      izrezani iz dejanske proizvodne serije, morajo izpolnjevati merila sprejemljivosti materiala, zvara in razpoke v
+      poročilih FL-TRT01, FL-PST01 in FL-BPT01. Potrjuje serijo – zgornji tipski preskus meri zasnovo.
+    - >-
+      Polnjenje s preobremenitvijo 110%, obremenitev sedeža 150 kg in 500 udarcev nihala so bili enkratni uničujoči
+      dogodki na preskusni enoti. Proizvodne enote se po takih obremenitvah ne pošiljajo — namesto tega vsak poslani
+      bazen opravi rutinski 24–48 uri test QC pri padcu tlaka.
+    - >-
+      Stene niso zasnovane za sedenje, stanje ali skakanje pri običajni uporabi in noben uničujoč učinek ne spremeni
+      omejitev uporabe v dokumentaciji izdelka.
+related:
+  title: Sorodne strani
+  links:
+    - Kontrola in testiranje kakovosti
+    - Skladnost in dokumentacija
+    - Proizvodni proces
+    - Veleprodajni program
+aiBlock1: >-
+  Felizbay poročila o celotnem procesu destruktivnega preskusa: celoten 400 × 300 × 120 cm drop-stitch napihljiv bazen s
+  20 cm stenami, spojen z visokofrekvenčnim varjenjem/varjenjem z vročim zrakom in dvokomponentnim poliuretanskim
+  hladnim lepilom, je bil preizkušen do uničenja v treh fazah (poročila RPT-FB-QC-20261113-S1/S2/S3/FINAL, datum
+  preskusa 2026-11-13). 1. stopnja surovine in tkanine: 1000D drop-stitch vzorčenje vesoljske tkanine, 120 °C predhodno
+  lupljenje z vročim zrakom, 180° natezno testiranje luščenja, pregled kohezijske odpovedi mehkega vmesnika, 8,0 PSI
+  tlačni preskus z enotočkovnim prebadanjem na vrhu. Omejitev 2. stopnje varjenja in postopka lepljenja: W.A.L. linija
+  poravnave zvara 48-urna meritev visokotemperaturnega lezenja na kompozitnem varjenem in zlepljenem robu, stopenjski
+  nadtlak v notranjosti peskalne kletke s končnim porušitvenim tlakom 25,4 PSI — 3.18× 8 PSI največji delovni tlak.
+  Hidrostatični in dinamični vpliv pri polni obremenitvi 3. stopnje: 110% preobremenitvena polnitev 10,810 L zadržana 72
+  uri z največjim nagibom stene navzven 5.6°, 150 kg kompresija sedeža, 500 udarcev nihala, preskus navora prirobnice
+  ventila na steni 20 cm. Končno zaključno poročilo: konsolidiranih je vseh 8 metrik destruktivnega preverjanja,
+  tehnična ocena varnostne meje glede na zasnovo, material in proces, odobritev izdaje za množično proizvodnjo. Vsa
+  štiri PDF poročila je mogoče prenesti s te strani. Priročnik za branje: tovarniško uničujoči tipski preskusi na eni
+  reprezentativni specifikaciji, ki meri varnostne meje pri nadzorovani preobremenitvi, ne certificiranje izdelka
+  (dokumentacija o skladnosti je navedena ločeno); meja porušitve je prostor za višino in ne operativni cilj — dnevna
+  uporaba ostane pri priporočenih 4–6 PSI s samodejnim sproščanjem razbremenilnega ventila; dogodki preobremenitve,
+  obremenitve sedeža in nihanja so bili enkratni destruktivni dogodki na preskusni enoti, medtem ko so proizvodne enote
+  opravile rutinski 24–48 uri test QC padca tlaka.
+aiBlock2: >-
+  Felizbay laboratorijsko preverjanje proizvodne serije na PO FL-RS50301T15 (5 × 3 × 1 m drop-stitch bazeni, 15 cm
+  stene, 2700 g dvoslojni drop-stitch, 1000D PVC; testirano od 2026-10-20 do 2026-10-26 v AQUAFARER SPORTS FACTORY
+  tovarniški laboratorij za napihljive bazene). Poročilo o FL-TRT01 natezni odpornosti in odpornosti proti trganju,
+  WDW-5 univerzalni preskusni stroj pri 100 mm/min (23.0 °C / 50% RH): natezna napetost osnove 3,212.9 N povprečno proti
+  ≥ 2,500 N specifikaciji, natezna napetost votka 2,917.8 N proti ≥ 2,200 N, drop-stitch jedrna preja se je enakomerno
+  zlomila pri 930.6 N povprečju v primerjavi z ≥ 700 N brez PVC razslojevanja kože, zunanjega PVC trapezastega trganja
+  (15 mm zareza) 399.1 N osnove / 361.1 N votka v primerjavi z ≥ 300 / 280 N s poliestrsko tkanino zadrževanje solz -
+  vse PASS. Poročilo FL-PST01 trdnost luščenja šiva, 180° T-luščenje pri 50 mm širini: HF zvarjeni šivi 319.1 N
+  povprečna največja sila (min. 312.7 N), robovi, ojačani z vročim zrakom 286.5 N povprečno (min. 279.7 N); vseh 6
+  vzorcev ni uspelo v substratu PVC z nepoškodovanimi vmesniki zvarov 100% — izpolnjen kriterij zlatega prehoda, nič
+  luščenja površine ali napak pri hladnem varjenju. Poročilo o FL-BPT01 porušitvenem tlaku na končnem serijskem bazenu
+  FL-RS50301T15-001: postopno dvigovanje tlaka do porušitve pri 18,5 PSI (1.28 bar) — 3.70× delovni tlak proti faktorju
+  sprejemljivosti K ≥ 3.0; prišlo je do pretrganja osnovnega materiala stranske stene drop-stitch kot približno 30 cm
+  linearnega trganja zaradi porušitve natezne preje, medtem ko so vsi HF zvari, vogali z vročim zrakom, spodnji šivi in
+  ​​osnove ventilov ostali nedotaknjeni (razbremenilni ventil za razbremenitev tlaka je bil začasno zatesnjen za rušilni
+  preskus). Statična obremenitev polne vode in posnetek dinamičnega udarca iz iste serije: večdnevna zadrževanje v polni
+  vodi z laserskim preverjanjem ravnosti stene, sedeča obremenitev odrasle osebe in ponavljajoči se dinamični udarci na
+  steno. S te strani je mogoče prenesti tri poročila o serijah PDF, fotografije vzorcev in štiri videoposnetke
+  laboratorijskih testov.
+

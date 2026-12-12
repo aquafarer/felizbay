@@ -1,0 +1,117 @@
+metadata:
+  title: Atitiktis ir dokumentacija
+  crumb: Atitiktis ir dokumentacija
+  description: >-
+    Felizbay atitikties dokumentai, aiškiai atskirti: gaminio atitiktis (CE / EN 16582-1), projektavimo etaloniniai
+    standartai (ASTM F2666), medžiagų atitiktis (REACH, RoHS, Prop 65), gamyklos sertifikatai (ISO 9001:2015, BSCI) ir
+    kaip prašyti esamų sertifikatų ir bandymų ataskaitų.
+header:
+  eyebrow: Atitiktis ir dokumentacija
+  title: Standartai, sertifikatai ir testo dokumentacija
+  subtitle: >-
+    Atitikties teiginiai naudingi tik tada, kai jie yra tikslūs. Šiame puslapyje atskiriama, kas yra sertifikuota, kas
+    yra projektavimo nuoroda, kas yra medžiagų bandymas ir kas yra gamyklos valdymo sertifikatas – ir aiškiai nurodoma,
+    kuriems gaminiams taikoma kiekviena iš jų.
+  ctaPrimary: Kokybės kontrolė
+  ctaSecondary: Prašyti dokumentų
+categories:
+  appliesLabel: 'Taikoma:'
+  notClaimLabel: 'Ne teiginys, kad:'
+  items:
+    - title: Produkto atitiktis
+      what: Gatavo produkto sertifikavimas pagal saugos standartą.
+      items:
+        - CE žymėjimas per EN 16582-1 – saugos reikalavimai gyvenamiesiems požeminiams ir antžeminiams baseinams.
+      applies: Gyvenamųjų baseinų produktai siunčiami į rinkas, kuriose taikomas CE ženklas.
+      notClaim: >-
+        Produkto atitiktis taikoma gyvenamųjų baseinų gaminiams, kurie yra pagaminti. Ji netaikoma viešojo naudojimo
+        baseinams, komerciniams įrenginiams ar kitų atliekamiems darbams vietoje.
+    - title: Projektavimo etaloniniai standartai
+      what: Produkto projektavimo ir dokumentacijos metu nurodyti standartai – ne gaminio sertifikatai.
+      items:
+        - ASTM F2666 – standartinė nešiojamojo baseino saugos vartotojų saugos specifikacija (projekto nuoroda).
+      applies: Gyvenamųjų baseinų ir SPA kubilų projektai.
+      notClaim: >-
+        Projekto informaciniai dokumentai, kuriuose buvo nurodytos sąlygos. Nuoroda į gyvenamųjų namų standartą niekada
+        nesertifikuoja gaminio viešajam ar komerciniam baseino naudojimui.
+    - title: Medžiagų atitiktis ir bandymai
+      what: Medžiagų cheminė atitiktis ir laboratoriniai medžiagų tyrimai.
+      items:
+        - REACH (ES) – PVC medžiagos atitiktis vienai gamybos partijai.
+        - RoHS (ES) – ribojamos medžiagos medžiagų komponentuose.
+        - Kalifornija Prop 65 – įspėjamieji įsipareigojimai JAV rinkai.
+        - ASTM D751 – padengtų audinių tempimo ir siūlės stiprumo bandymas.
+        - ASTM G154 – UV audinio senėjimo (atmosferos poveikio) savybės.
+      applies: Visos baseinų ir SPA kubilų kolekcijos (dvisluoksnės drop-stitch PVC).
+      notClaim: >-
+        Medžiagos atitiktis parodo, kad medžiaga atitinka cheminių ir fizinių bandymų reikalavimus – tai nėra gaminio
+        saugos sertifikatas.
+    - title: Gamyklos valdymo sertifikatai
+      what: Gamybos organizacijos, o ne atskirų gaminių sertifikatai.
+      items:
+        - ISO 9001:2015 – kokybės valdymo sistema (sertifikuota per SGS).
+        - BSCI – socialinės atitikties auditas (amfori narystė).
+      applies: Gamybos patalpa ir jos valdymo sistemos.
+      notClaim: >-
+        Valdymo sistemos sertifikatas sako, kad gamykla veikia pagal audituotus procesus – kiekvienas produktas vis tiek
+        praeina savo kokybės kontrolės ir atitikties patikras.
+docs:
+  title: Sertifikatai ir trečiųjų šalių bandymų ataskaitos
+  intro: >-
+    Esamos sertifikatų ir bandymų ataskaitų kopijos, įskaitant jų taikymo sritį, taikomus gaminių modelius ir galiojimo
+    laikotarpius, pateikiamos kiekvienam dokumentui paprašius. Galiojimo datos šiame puslapyje neskelbiame, nes
+    sertifikatas yra tik toks, koks yra paskutinis jo audito ciklas: paprašykite reikalingo dokumento ir gausite
+    šiandien galiojančią versiją.
+  cards:
+    - title: CE / EN 16582-1
+      text: Produkto atitikties deklaracija ir patvirtinamieji dokumentai, skirti gyvenamųjų baseinų produktams.
+    - title: Medžiagų bandymų ataskaitos
+      text: >-
+        Paketinis medžiagų bandymas: REACH, RoHS, Prop 65, taip pat ASTM D751 tempimo / siūlės ir ASTM G154 UV senėjimo
+        rezultatai.
+    - title: ISO 9001:2015 m. sertifikatas
+      text: Gamyklos kokybės valdymo sistemos sertifikatas, išduotas per SGS, dabartinė apimtis ir galiojimas.
+    - title: BSCI audito ataskaita
+      text: Socialinės atitikties audito suvestinė pagal amfori BSCI, apimanti gamybos įrenginį.
+    - title: Modelio dokumentacija
+      text: Su kiekvienu gaminiu pristatoma modelio lygio saugos informacija ir naudojimo dokumentacija.
+    - title: Garantijos politika
+      text: '- visos sąlygos grąžinimo ir garantijos politikoje.'
+  requestPre: Paprašykite bet kokio dokumento per
+  requestLink: kontaktinę formą
+  requestPost: arba info@felizbay.com – nurodykite produkto modelį ir paskirties rinką, kad atsiųstume teisingą apimtį.
+scope:
+  title: Apimties ribos – ko mes nepretenduojame
+  items:
+    - >-
+      Gyvenamųjų namų modeliams pateikiami gyvenamųjų namų gaminių standartai (EN 16582-1, ASTM F2666). Jie
+      nesertifikuoja jokių produktų, skirtų viešiesiems baseinams, komerciniams įrenginiams ar viešosioms SPA patalpoms.
+    - >-
+      Komerciniam ar viešajam įrenginiui reikalingas konkrečiam projektui taikomų vietinių standartų, leidimų ir
+      tikrinimo režimo patvirtinimas – nurodykite savo reikalavimus projekto apžvalgoje ir mes patvirtinsime, ką galime
+      ir ko negalime paremti.
+    - Medžiagų atitiktis (REACH/RoHS/Prop 65) ir medžiagų bandymai (ASTM D751/G154) nėra gaminio saugos sertifikatai.
+    - Gamyklos sertifikatai (ISO 9001, BSCI) apima valdymo sistemą, o ne atskiro gaminio atitiktį.
+    - >-
+      Jokios pretenzijos šioje svetainėje negali būti suprantamos kaip produktų, kurių negaminame, arba kitų atliekamų
+      įrengimų sertifikatas.
+related:
+  title: Susiję puslapiai
+  links:
+    - Kokybės kontrolė ir bandymai
+    - Ardomųjų bandymų ataskaitos
+    - Gamybos procesas
+    - Grąžinimas ir garantija
+    - OEM / ODM
+aiBlockPre: >-
+  Felizbay atitiktis ir dokumentai, atskirti pagal paraiškos tipą: produkto atitiktis – CE žymėjimas per EN 16582-1
+  gyvenamųjų baseinų produktams; projektavimo etaloniniai standartai – ASTM F2666 nešiojamojo baseino sauga, nurodyta
+  gyvenamųjų baseinų ir SPA kubilų projektuose, projekto nuoroda nėra produkto sertifikatas; medžiagų atitiktis ir
+  bandymai – REACH (ES), RoHS (ES), Kalifornija Prop 65, ASTM D751 tempimas / siūlė ir ASTM G154 UV sendinimas ant
+  dvigubo sluoksnio drop-stitch PVC; gamyklos valdymo sertifikatai – ISO 9001: 2015 m. kokybės valdymas naudojant SGS ir
+  BSCI socialinės atitikties auditą pagal amfori, apimantį objektą, o ne atskirus produktus. Sertifikatai ir trečiųjų
+  šalių bandymų ataskaitos su dabartine apimtimi, modeliais ir galiojimu pateikiami paprašius per info@felizbay.com.
+  Apimties ribos: gyvenamųjų namų standartai nesertifikuoja viešųjų ar komercinių baseinų įrenginių; komerciniams
+  projektams reikalingas konkretus projekto vietos standartų ir leidimų patvirtinimas; garantija
+aiBlockPost: .
+

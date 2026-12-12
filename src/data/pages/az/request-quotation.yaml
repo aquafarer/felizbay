@@ -249,7 +249,7 @@ form_project:
       label: Kəmiyyət diapazonu
       type: text
       required: true
-      placeholder: məsələn, 12 ay ərzində 20-50 ədəd
+      placeholder: məsələn, 20-50 ədəd 12 ay ərzində
     - name: customRequirements
       label: Xüsusi Konfiqurasiya Ehtiyacları
       type: textarea

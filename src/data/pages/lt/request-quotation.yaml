@@ -1,6 +1,6 @@
 hero_text:
   tagline: Gaukite citatą
-  title: Prašyti pasiūlymo{0}}užsakymui su kaupu
+  title: Prašyti pateikti kainos pasiūlymą<br />jūsų bendram užsakymui
   subtitle: Pasakykite mums apie savo poreikius ir mūsų komanda per 2 darbo dienas atsakys pateikdama išsamią citatą.
 steps2_process:
   title: Kaip tai veikia
@@ -79,7 +79,7 @@ content_form:
       placeholder: Įkelkite logotipą arba meno kūrinį tinkintam prekės ženklo kūrimui (AI, EPS, PNG)
 content_rfq_types:
   tagline: 3 pakopų RFQ sistema
-  title: Pasirinkite tinkamą{0}}užklausos lygį
+  title: Pasirinkite tinkamą<br />užklausos lygį
   subtitle: Skirtingiems užsakymams reikia skirtingo detalumo lygio. Pasirinkite formą, atitinkančią jūsų pirkimo etapą.
   items:
     - title: Greitas paklausimas
@@ -190,7 +190,7 @@ form_standard:
       required: true
       options:
         - Per 30 dienos
-        - 30-{0}}
+        - 30-60 dienos
         - 60-90 dienos
         - Planavimas į priekį (90 ir daugiau dienų)
         - Tik tyrinėja
@@ -249,7 +249,7 @@ form_project:
       label: Kiekių diapazonas
       type: text
       required: true
-      placeholder: pvz., 20–50 vienetai per 12 mėnesių
+      placeholder: pvz., 20-50 vienetai daugiau nei 12 mėnesių
     - name: customRequirements
       label: Pasirinktinės konfigūracijos poreikiai
       type: textarea
@@ -275,8 +275,8 @@ form_project:
       required: true
       options:
         - Skubu (per 30 dienos)
-        - Standartinis (30–60 dienos)
-        - Planuojama (60–90 dienos)
+        - Standartinis (30-60 dienos)
+        - Planuojama (60-90 dienos)
         - Ateities planavimas (90 ir daugiau dienų)
     - name: message
       label: Išsami projekto informacija ir reikalavimai

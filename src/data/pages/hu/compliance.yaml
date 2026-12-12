@@ -1,0 +1,127 @@
+metadata:
+  title: Megfelelőség és dokumentáció
+  crumb: Megfelelőség és dokumentáció
+  description: >-
+    Felizbay megfelelőségi dokumentáció, jól elkülönítve: termékmegfelelőség (CE / EN 16582-1), tervezési
+    referenciaszabványok (ASTM F2666), anyagmegfelelőség (REACH, RoHS, Prop 65), gyári tanúsítványok (ISO 9001:2015,
+    BSCI) és az aktuális tanúsítványok és tesztjelentések kérésének módja.
+header:
+  eyebrow: Megfelelőség és dokumentáció
+  title: Szabványok, tanúsítványok és vizsgálati dokumentáció
+  subtitle: >-
+    A megfelelőségi állítások csak akkor hasznosak, ha pontosak. Ez az oldal szétválasztja, hogy mi a tanúsított, mi a
+    tervezési referencia, mi az anyagvizsgálat, és mi a gyári vezetői tanúsítvány – és egyértelműen megadja, hogy
+    mindegyik melyik termékre vonatkozik.
+  ctaPrimary: Minőségellenőrzés
+  ctaSecondary: Dokumentumok kérése
+categories:
+  appliesLabel: 'A következőkre vonatkozik:'
+  notClaimLabel: 'Nem az az állítás, hogy:'
+  items:
+    - title: Termékmegfelelőség
+      what: A késztermék biztonsági szabvány szerinti tanúsítása.
+      items:
+        - CE jelölés per EN 16582-1 — lakossági föld alatti és föld feletti úszómedencék biztonsági követelményei.
+      applies: Lakossági medencetermékek olyan piacokra szállítva, ahol a CE jelölés vonatkozik.
+      notClaim: >-
+        A termékmegfelelőség a gyártás szerinti lakossági medencetermékekre vonatkozik. Nem terjed ki a nyilvános
+        használatú medencékre, kereskedelmi létesítményekre vagy mások által végzett helyszíni munkákra.
+    - title: Tervezési referenciaszabványok
+      what: A terméktervezés és a dokumentáció során hivatkozott szabványok – nem a terméktanúsítványok.
+      items:
+        - >-
+          ASTM F2666 – Szabványos fogyasztói biztonsági előírások a hordozható medence biztonságához (tervezési
+          hivatkozás).
+      applies: Lakossági medence és SPA kád kialakítása.
+      notClaim: >-
+        A tervezési referenciadokumentumok, amelyek záradékai tájékoztatták a tervezést. A lakossági szabványra való
+        hivatkozás soha nem igazolja a terméket nyilvános vagy kereskedelmi használatra.
+    - title: Anyagmegfelelőség és tesztelés
+      what: Anyagok kémiai megfelelősége és laboratóriumi anyagvizsgálatok.
+      items:
+        - REACH (EU) – PVC anyagmegfelelőség gyártási tételenként.
+        - RoHS (EU) – korlátozott anyagok az anyagkomponensekben.
+        - Kalifornia Prop 65 – figyelmeztetési kötelezettségek az Egyesült Államok piacára vonatkozóan.
+        - ASTM D751 – bevont szövetek szakító- és varratszilárdsági vizsgálata.
+        - ASTM G154 – UV a szövet öregedési (időjárási) teljesítménye.
+      applies: Minden medence és SPA kádgyűjtemény (kétrétegű drop-stitch PVC).
+      notClaim: >-
+        Az anyagmegfelelőség azt mutatja, hogy az anyag megfelel a kémiai és fizikai vizsgálati követelményeknek – ez
+        nem termékbiztonsági tanúsítvány.
+    - title: Gyárvezetői tanúsítványok
+      what: A gyártó szervezet tanúsítványai, nem az egyes termékeké.
+      items:
+        - 'ISO 9001:2015 – minőségirányítási rendszer (tanúsítvány: SGS).'
+        - BSCI – társadalmi megfelelőségi ellenőrzés (amfori tagság).
+      applies: A gyártó létesítmény és irányítási rendszerei.
+      notClaim: >-
+        Az irányítási rendszer tanúsítványa szerint a gyár auditált folyamatok szerint működik – minden termék továbbra
+        is átmegy a saját minőségellenőrzési és megfelelőségi ellenőrzésein.
+docs:
+  title: Tanúsítványok és harmadik féltől származó tesztjelentések
+  intro: >-
+    A tanúsítványok és a vizsgálati jegyzőkönyvek aktuális másolatait – ideértve a hatályukat, a lefedett
+    termékmodelleket és az érvényességi időszakokat – dokumentumonként kérésre biztosítjuk. Ezen az oldalon nem tesszük
+    közzé az érvényességi dátumokat, mert egy tanúsítvány csak annyira aktuális, mint a legutóbbi ellenőrzési ciklusa:
+    kérje a szükséges dokumentumot, és megkapja a ma hatályos verziót.
+  cards:
+    - title: CE / EN 16582-1
+      text: Termékmegfelelőségi nyilatkozat és alátámasztó dokumentáció lakossági medencetermékekhez.
+    - title: Anyagvizsgálati jegyzőkönyvek
+      text: 'Batch anyagteszt: REACH, RoHS, Prop 65, plusz ASTM D751 szakító/varrat és ASTM G154 UV öregedési eredmények.'
+    - title: ISO 9001:2015-ös tanúsítvány
+      text: >-
+        A(z) SGS címen kiállított gyári minőségirányítási rendszer tanúsítványa, jelenlegi hatályával és
+        érvényességével.
+    - title: BSCI ellenőrzési jelentés
+      text: >-
+        Társadalmi megfelelőségi ellenőrzési összefoglaló a(z) amfori BSCI alatt, amely a gyártó létesítményre
+        vonatkozik.
+    - title: Modell dokumentáció
+      text: Az egyes termékekhez mellékelt modellszintű biztonsági információk és használati dokumentáció.
+    - title: Jótállási politika
+      text: '- a teljes feltételek a visszaküldési és jótállási szabályzatban.'
+  requestPre: Kérjen bármilyen dokumentumot a következőn keresztül
+  requestLink: a kapcsolatfelvételi űrlapot
+  requestPost: vagy info@felizbay.com – adja meg a termékmodellt és a célpiacot, hogy a megfelelő hatókört küldjük el.
+scope:
+  title: Hatályhatárok – amit nem állítunk
+  items:
+    - >-
+      A lakossági termékszabványokra (EN 16582-1, ASTM F2666) hivatkozunk a lakossági modelleknél. Nem tanúsítanak
+      semmilyen terméket nyilvános uszodákhoz, kereskedelmi létesítményekhez vagy nyilvános használatú SPA
+      létesítményekhez.
+    - >-
+      Kereskedelmi vagy nyilvános telepítéshez projektspecifikus megerősítésre van szükség a vonatkozó helyi
+      szabványokról, engedélyekről és ellenőrzési rendszerről – hivatkozzon követelményeire a projekt áttekintésében, és
+      megerősítjük, hogy mit tudunk támogatni és mit nem.
+    - >-
+      Az anyagmegfelelőség (REACH/RoHS/Prop 65) és az anyagvizsgálatok (ASTM D751/G154) nem minősülnek termékbiztonsági
+      tanúsítványnak.
+    - >-
+      A gyári tanúsítványok (ISO 9001, BSCI) a felügyeleti rendszerre vonatkoznak, nem az egyes termékek
+      megfelelőségére.
+    - >-
+      Ezen az oldalon semmilyen állítás nem tekinthető olyan termékek tanúsításának, amelyeket nem mi gyártunk, vagy
+      mások által végzett telepítések tanúsítása.
+related:
+  title: Kapcsolódó oldalak
+  links:
+    - Minőségellenőrzés és tesztelés
+    - Romboló vizsgálati jelentések
+    - Gyártási folyamat
+    - Visszaküldés és garancia
+    - OEM / ODM
+aiBlockPre: >-
+  Felizbay megfelelőség és dokumentáció, igénytípus szerint elválasztva: termékmegfelelőség – CE jelölés per EN 16582-1
+  lakossági medencetermékek esetén; tervezési referenciaszabványok – ASTM F2666 hordozható medence biztonsági hivatkozás
+  a lakossági medencék és SPA kádak tervezésére, a tervezési hivatkozás nem terméktanúsítvány; anyagmegfelelőség és
+  tesztelés – REACH (EU), RoHS (EU), Kalifornia Prop 65, ASTM D751 szakító/varrat és ASTM G154 UV öregedés kétrétegű
+  drop-stitch PVC esetén; gyárvezetői tanúsítványok – ISO 9001:2015 minőségirányítás a(z) SGS és a BSCI társadalmi
+  megfelelőségi auditon keresztül a(z) amfori alatt, amely a létesítményre, nem pedig az egyes termékekre vonatkozik. Az
+  aktuális hatókörrel, lefedett modellekkel és érvényességgel rendelkező tanúsítványokat és harmadik féltől származó
+  tesztjelentéseket kérésre biztosítunk a(z) info@felizbay.com címen. Hatályhatárok: a lakossági szabványok nem
+  tanúsítják a nyilvános vagy kereskedelmi uszodák telepítését; a kereskedelmi projektekhez a helyi szabványok és
+  engedélyek projektspecifikus megerősítése szükséges; garancia
+aiBlockPost: .
+

@@ -82,8 +82,10 @@ const LANGS = [
 
 const PRESERVE_PATTERNS = [
   /<br\s*\/?>/gi,
-  // 客户端模板占位符（js.* 模板串）——绝不进翻译通道
-  /\{\w+\}/g,
+  // 客户端模板占位符（js.* 模板串）——绝不进翻译通道。
+  // §19.50 修复：lookaround 排除已插入令牌的内层 {N}（旧模式把先插入的
+  // {{0}} 二次包裹成 {{{2}}}，unprotect 后残留字面 {{N}}）
+  /(?<!\{)\{\w+\}(?!\})/g,
   // 型号代码 S2005 / SR230815 / RS2018 / SS181808 / FZ-SPA-RND
   /\b[A-Z]{1,3}\d{3,8}\b/g,
   /\bFZ-[A-Z-]+\b/g,
@@ -146,6 +148,29 @@ function protect(text) {
 
 function unprotect(text, map) {
   return text.replace(/\{\{(\d+)\}\}/g, (m, i) => map[Number(i)] ?? m);
+}
+
+// §19.50 移植（自 translate-support-yaml.mjs）：MT 偶发吞令牌括号
+// （"${{2}}" → "${2}}"，az/kk/uz find-your-pool modelLine 实测中招）
+// 或复制/丢失令牌。校验：剥离合法 {{N}} 后不得残留单括号形态；
+// 令牌多重集必须与源一致（允许重排，禁止复制/丢失/越界索引）。
+function tokenCounts(text) {
+  const m = new Map();
+  for (const mm of text.matchAll(/\{\{(\d+)\}\}/g)) m.set(mm[1], (m.get(mm[1]) || 0) + 1);
+  return m;
+}
+
+function tokensIntact(src, t) {
+  if (typeof t !== 'string') return false;
+  const stripped = t.replace(/\{\{\d+\}\}/g, '');
+  if (/\{\d+\}\}/.test(stripped) || /\{\{\d+\}(?!\})/.test(stripped)) return false;
+  const a = tokenCounts(src);
+  const b = tokenCounts(t);
+  if (a.size !== b.size) return false;
+  for (const [k, n] of a) {
+    if (b.get(k) !== n) return false;
+  }
+  return true;
 }
 
 async function fetchJson(url) {
@@ -235,7 +260,8 @@ async function fillDict(dict, lang, allSegments) {
     if (translated) {
       batch.forEach((item, i) => {
         const t = translated[i];
-        if (typeof t === 'string' && t && !isFossil(lang, item.preserved, t)) dict.set(item.preserved, t);
+        if (typeof t === 'string' && t && !isFossil(lang, item.preserved, t) && tokensIntact(item.preserved, t))
+          dict.set(item.preserved, t);
       });
     }
     // 批量失败/质量门拒绝的段 → 逐段回退 single + MyMemory（均过质量门）
@@ -246,7 +272,7 @@ async function fillDict(dict, lang, allSegments) {
         await sleep(RATE_MS);
         t = await googleSingle(item.preserved, lang);
         apiCalls++;
-        if (isFossil(lang, item.preserved, t)) t = null;
+        if (isFossil(lang, item.preserved, t) || !tokensIntact(item.preserved, t)) t = null;
       } catch {
         apiCalls++;
         t = null;
@@ -256,7 +282,7 @@ async function fillDict(dict, lang, allSegments) {
           await sleep(RATE_MS);
           t = await myMemory(item.preserved, lang);
           apiCalls++;
-          if (isFossil(lang, item.preserved, t)) t = null;
+          if (isFossil(lang, item.preserved, t) || !tokensIntact(item.preserved, t)) t = null;
         } catch {
           apiCalls++;
           t = null;
@@ -346,6 +372,27 @@ async function main() {
   }
 
   loadCache();
+
+  // §19.50 移植：清除令牌损坏的缓存条目（"${{2}}" → "${2}}" 类 MT 吞括号
+  // 历史污染 + 旧 \{\w+\} 双重包裹 {{{N}}} 条目，az/kk/uz find-your-pool
+  // modelLine 实测），剔除后由 fillDict 走 single + MyMemory 重译；
+  // 全通道失败安全回退 EN
+  let purged = 0;
+  for (const k of Object.keys(cache)) {
+    const v = String(cache[k]);
+    if (k.includes('{{{') || v.includes('{{{')) {
+      delete cache[k];
+      purged++;
+      continue;
+    }
+    const idx = k.indexOf('::');
+    if (idx < 0) continue;
+    if (!tokensIntact(k.slice(idx + 2), v)) {
+      delete cache[k];
+      purged++;
+    }
+  }
+  if (purged > 0) console.log(`cache: purged ${purged} token-corrupted entries`);
 
   let totalFailed = 0;
 

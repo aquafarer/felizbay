@@ -1,0 +1,117 @@
+metadata:
+  title: Overholdelse og dokumentation
+  crumb: Overholdelse og dokumentation
+  description: >-
+    Felizbay overensstemmelsesdokumentation, tydeligt adskilt: produktoverensstemmelse (CE / EN 16582-1),
+    designreferencestandarder (ASTM F2666), materialeoverensstemmelse (REACH, RoHS, Prop 65), fabrikscertificeringer
+    (ISO 9001:2015, BSCI) og hvordan man anmoder om aktuelle certifikater.
+header:
+  eyebrow: Overholdelse og dokumentation
+  title: Standarder, certifikater og testdokumentation
+  subtitle: >-
+    Overholdelseskrav er kun nyttige, når de er præcise. Denne side adskiller, hvad der er certificeret, hvad der er en
+    designreference, hvad der er materialeprøvning, og hvad der er et fabriksstyringscertifikat - og angiver klart,
+    hvilke produkter hver enkelt gælder for.
+  ctaPrimary: Kvalitetskontrol
+  ctaSecondary: Anmod om dokumenter
+categories:
+  appliesLabel: 'Gælder for:'
+  notClaimLabel: 'Ikke en påstand om, at:'
+  items:
+    - title: Produktets overensstemmelse
+      what: Certificering af det færdige produkt mod en sikkerhedsstandard.
+      items:
+        - CE-mærkning pr. EN 16582-1 — sikkerhedskrav til boligbassiner i jorden og over jorden.
+      applies: Residential pool-produkter, der sendes til markeder, hvor CE-mærkningen gælder.
+      notClaim: >-
+        Produktoverensstemmelse gælder for poolprodukterne til beboelse, som de er fremstillet. Det omfatter ikke
+        offentlige pools, kommercielle installationer eller byggepladsarbejde udført af andre.
+    - title: Design Reference Standards
+      what: Standarder, der henvises til under produktdesign og dokumentation - ikke produktcertificeringer.
+      items:
+        - ASTM F2666 — Standardforbrugersikkerhedsspecifikation for sikkerhed ved transportable pools (designreference).
+      applies: Design til boligpool og SPA badekar.
+      notClaim: >-
+        En designreference dokumenterer, hvilke klausuler der informerede designet. Henvisning til en boligstandard
+        certificerer aldrig produktet til offentlig eller kommerciel poolbrug.
+    - title: Materialeoverholdelse og test
+      what: Kemisk overensstemmelse af materialer og laboratoriematerialetests.
+      items:
+        - REACH (EU) — PVC materialeoverholdelse pr. produktionsbatch.
+        - RoHS (EU) — begrænsede stoffer i materialekomponenter.
+        - Californien Prop 65 – advarselsforpligtelser for det amerikanske marked.
+        - ASTM D751 — træk- og sømstyrketest af coatede stoffer.
+        - ASTM G154 — UV stoffets ældningsevne (forvitringsevne).
+      applies: Alle pool- og SPA karsamlinger (dobbeltlags drop-stitch PVC).
+      notClaim: >-
+        Materialeoverensstemmelse viser, at materialet opfylder kemiske og fysiske testkrav - det er ikke en
+        produktsikkerhedscertificering.
+    - title: Factory Management Certificeringer
+      what: Certificeringer af fremstillingsorganisationen, ikke af individuelle produkter.
+      items:
+        - ISO 9001:2015 — kvalitetsstyringssystem (certificeret via SGS).
+        - BSCI — social compliance audit (amfori medlemskab).
+      applies: Produktionsanlægget og dets ledelsessystemer.
+      notClaim: >-
+        Et ledelsessystemcertifikat siger, at fabrikken opererer under reviderede processer - hvert produkt består
+        stadig sit eget kvalitetskontrol- og overensstemmelsestjek.
+docs:
+  title: Certifikater og tredjepartstestrapporter
+  intro: >-
+    Aktuelle kopier af certifikater og testrapporter - inklusive deres omfang, dækkede produktmodeller og
+    gyldighedsperioder - leveres efter anmodning pr. dokument. Vi offentliggør ikke gyldighedsdatoer på denne side,
+    fordi et certifikat kun er så aktuelt som dets seneste revisionscyklus: anmod om det dokument, du har brug for, og
+    du modtager den version, der er gældende i dag.
+  cards:
+    - title: CE / EN 16582-1
+      text: Produktoverensstemmelseserklæring og understøttende dokumentation for poolprodukter til beboelse.
+    - title: Materiale test rapporter
+      text: 'Batchmaterialetestning: REACH, RoHS, Prop 65 plus ASTM D751 træk/søm og ASTM G154 UV ældningsresultater.'
+    - title: ISO 9001:2015-certifikat
+      text: Certifikat for fabrikskvalitetsstyringssystem udstedt via SGS med aktuelt omfang og gyldighed.
+    - title: BSCI revisionsrapport
+      text: Oversigt over revision af social overholdelse under amfori BSCI, der dækker produktionsfaciliteten.
+    - title: Model dokumentation
+      text: Sikkerhedsinformation og brugsdokumentation på modelniveau, der leveres med hvert produkt.
+    - title: Garantipolitik
+      text: — fulde vilkår i returnerings- og garantipolitikken.
+  requestPre: Anmod om ethvert dokument via
+  requestLink: kontaktformularen
+  requestPost: eller info@felizbay.com — angiv produktmodellen og destinationsmarkedet, så vi sender det korrekte omfang.
+scope:
+  title: Omfangsgrænser — hvad vi ikke påstår
+  items:
+    - >-
+      Der henvises til standarder for boligprodukter (EN 16582-1, ASTM F2666) for boligmodeller. De certificerer ikke
+      noget produkt til offentlige svømmebassiner, kommercielle installationer eller offentlige SPA-faciliteter.
+    - >-
+      En kommerciel eller offentlig installation kræver projektspecifik bekræftelse af de gældende lokale standarder,
+      tilladelser og inspektionsregimer - citer dine krav i din projektgennemgang, og vi bekræfter, hvad vi kan og ikke
+      kan understøtte.
+    - >-
+      Materialeoverholdelse (REACH/RoHS/Prop 65) og materialetest (ASTM D751/G154) er ikke
+      produktsikkerhedscertificeringer.
+    - Fabrikscertifikater (ISO 9001, BSCI) dækker administrationssystemet, ikke individuelt produktoverensstemmelse.
+    - >-
+      Intet krav på dette websted kan læses som certificering af produkter, vi ikke fremstiller, eller af installationer
+      udført af andre.
+related:
+  title: Relaterede sider
+  links:
+    - Kvalitetskontrol og test
+    - Destruktive testrapporter
+    - Fremstillingsproces
+    - Returnering og garanti
+    - OEM / ODM
+aiBlockPre: >-
+  Felizbay overholdelse og dokumentation, adskilt efter kravtype: produktoverensstemmelse — CE-mærkning pr. EN 16582-1
+  for poolprodukter til beboelse; designreferencestandarder — ASTM F2666 bærbar poolsikkerhed refereret til boligpool-
+  og SPA kardesigns, en designreference er ikke en produktcertificering; materialeoverensstemmelse og testning — REACH
+  (EU), RoHS (EU), Californien Prop 65, ASTM D751 træk/søm og ASTM G154 UV ældning på dobbeltlags drop-stitch PVC;
+  fabriksstyringscertificeringer — ISO 9001:2015 kvalitetsstyring via SGS og BSCI social compliance audit under amfori,
+  der dækker faciliteten og ikke individuelle produkter. Certifikater og tredjepartstestrapporter med aktuelt omfang,
+  dækkede modeller og gyldighed leveres på anmodning via info@felizbay.com. Anvendelsesgrænser: boligstandarder
+  certificerer ikke offentlige eller kommercielle poolinstallationer; kommercielle projekter kræver projektspecifik
+  bekræftelse af lokale standarder og tilladelser; garanti
+aiBlockPost: .
+

@@ -1,6 +1,6 @@
 hero_text:
   tagline: Saņemt citātu
-  title: Pieprasiet piedāvājumu{0}}jūsu pūla pasūtījumam
+  title: Pieprasiet piedāvājumu<br />savam kopīgajam pasūtījumam
   subtitle: Pastāstiet mums par savām prasībām, un mūsu komanda 2 darba dienu laikā atbildēs ar detalizētu piedāvājumu.
 steps2_process:
   title: Kā tas darbojas
@@ -79,7 +79,7 @@ content_form:
       placeholder: Augšupielādējiet savu logotipu vai mākslas darbu pielāgotam zīmola veidošanai (AI, EPS, PNG)
 content_rfq_types:
   tagline: 3 līmeņu RFQ sistēma
-  title: Izvēlieties pareizo{0}}pieprasījuma līmeni
+  title: Izvēlieties pareizo<br />pieprasījuma līmeni
   subtitle: >-
     Dažādiem pasūtījumiem ir nepieciešams atšķirīgs detalizācijas līmenis. Izvēlieties veidlapu, kas atbilst jūsu
     pirkšanas stadijai.
@@ -251,7 +251,7 @@ form_project:
       label: Daudzuma diapazons
       type: text
       required: true
-      placeholder: "piemēram, 20–50 vienības 12\_mēnešu laikā"
+      placeholder: "piemēram, 20-50 vienības vairāk nekā 12\_mēnešus"
     - name: customRequirements
       label: Nepieciešamas pielāgotas konfigurācijas
       type: textarea
@@ -276,7 +276,7 @@ form_project:
       type: select
       required: true
       options:
-        - Steidzami ({0}} laikā)
+        - Steidzami (30 dienas laikā)
         - Standarta (30-60 dienas)
         - Plānots (60-90 dienas)
         - "Nākotnes plānošana (90+\_dienas)"

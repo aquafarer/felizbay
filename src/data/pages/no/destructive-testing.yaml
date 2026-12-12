@@ -1,0 +1,229 @@
+metadata:
+  title: Destruktive testrapporter
+  crumb: Destruktive testrapporter
+  description: >-
+    Felizbay fullstendige destruktive testrapporter: produksjonsbatch-laboratorieverifisering på PO FL-RS50301T15 —
+    strekkfasthet 3,212.9 N, sømavskalling 319.1 N med sveiser 100% intakte, brudd ved 18,5 PSI (3.70× arbeidstrykk) —
+    pluss full prosesstypetest: sveisegrensebrudd ved 25,4 PSI (3.18×), en 10,810 L full belastning 72-timers hold med
+    500 pendelslag, og den endelige utgivelseskonklusjonen. Alle PDF rapporter og laboratorietestvideoer kan lastes ned.
+header:
+  eyebrow: Destruktiv testing
+  title: Destruktive testrapporter i full prosess
+  subtitle: >-
+    Hvert Felizbay basseng blir trykktestet før det sendes – det er rutinemessig kvalitetskontroll. Disse rapportene går
+    lenger: et komplett basseng ble bevisst testet til ødeleggelse, trinn for trinn, for å måle hvor stor margin som er
+    mellom normal drift og feil. Ved siden av typetesten blir hver produksjonsbatch laboratorieverifisert før utgivelse
+    - batchrapportene, prøvebilder og laboratorievideoer publiseres også her.
+  ctaPrimary: Endelig konklusjonsrapport (PDF)
+  ctaSecondary: Rutinemessig kvalitetskontroll
+specimen:
+  title: Testprøve
+  text: >-
+    En representativ bassengspesifikasjon ble testet fra ende til annen: et 400 × 300 × 120 cm drop-stitch basseng med
+    20 cm drop-stitch vegger, sammenføyd av HF / varmluftsveising + to-komponent PU kaldlim. Rapporter har ID-ene
+    RPT-FB-QC-20261113-S1/S2/S3/FINAL (testdato 2026-11-13) og ble utstedt som ett trinnvis program: først materiale,
+    etterfølgende ledd, sist hele strukturen.
+keyStats:
+  items:
+    - value: 25.4 PSI
+      label: Ultimativt sprengningstrykk
+    - value: 3.18×
+      label: Sikkerhetsfaktor over 8 PSI maks. arbeidstrykk
+    - value: 10,810 L
+      label: 110% overbelastningsfyllingsvolum
+    - value: 72 t
+      label: Holdetid for full last
+    - value: '500'
+      label: Pendelstøt
+    - value: 5.6°
+      label: Maks utvendig vegghelling under overbelastning
+stages:
+  title: De tre teststadiene
+  subtitle: >-
+    Programmet eskalerer fra materialprøver til hele strukturen: stoff testet til svikt, skjøter holdt forbi kryp- og
+    sprengningsgrensene, deretter er det sammensatte bassenget overbelastet med vann, vekt og gjentatt støt.
+  items:
+    - stage: Trinn 1
+      title: Råvare- og stoffdestruktiv test
+      intro: >-
+        Selve stoffet blir testet til destruksjon før noen struktur bygges av det: 1000D drop-stitch romstoff er samplet
+        fra produksjonsmateriale og skrellet, trukket og punktert under trykk.
+      items:
+        - 1000D drop-stitch romstoffprøvetaking fra produksjonsmateriale
+        - 120 °C pre-peeling i varmluft
+        - 180° strekktesting
+        - Interface fuzz cohesive-failure gjennomgang av de separerte ansiktene
+        - 8.0 PSI trykksatt enkeltpunkts punkteringstest (toppbrudd).
+      photos: 4 bilder på stedet med fullstendige testdata
+      download: Last ned trinn 1-rapport (PDF, 3 sider)
+    - stage: Trinn 2
+      title: Sveise- og limprosessgrense og overtrykksbrudd
+      intro: >-
+        Skjøtene skyves forbi hver driftsgrense: sammensatte sveisede og limte kanter holdes ved høy temperatur i to
+        dager, deretter blåses hele strukturen opp for å briste inne i et sprengningsbur.
+      items:
+        - >-
+          W.A.L. (sveisejusteringslinje) misalignment-line 48-timers høytemperatur-krypmåling på den sammensatte
+          sveisede og limte kanten
+        - Trinn-for-trinn overtrykk sprakk inne i et sprengningsbur
+        - Ultimativt sprengningstrykk 25,4 PSI — 3.18× det 8 PSI maksimale arbeidstrykket
+        - Trinnvise trykkdata registrert frem til feil
+      photos: Krypmåling og eksplosjonsburst-bilder med trinndata
+      download: Last ned trinn 2-rapport (PDF, 3 sider)
+    - stage: Trinn 3
+      title: Full-last hydrostatisk trykk og dynamisk effektvalidering
+      intro: >-
+        Det sammensatte bassenget er overbelastet med vann, belastet med vekt og slått gjentatte ganger - strukturen er
+        validert som en helhet, ikke som separate materialprøver.
+      items:
+        - '110% overbelastningsfylling: 10,810 L vann holdt i 72 timer'
+        - 20 cm overvåking av deformasjonsovervåking på veggen – maksimalt utover 5.6°
+        - 150 kg setekompresjon på veggen
+        - 500 pendelstøt mot konstruksjonen
+        - Dreiemomenttest av ventilflens på 20 cm-veggen
+      photos: Vann-og-sandsekk strukturell testsone, pendelrigg og ventilmomentbilder
+      download: Last ned trinn 3-rapport (PDF, 3 sider)
+finalReport:
+  title: Sammendrag av destruktiv test i full prosess — Endelig konklusjonsrapport
+  items:
+    - Alle de 8 destruktive verifiseringsverdiene fra de tre stadiene er konsolidert
+    - Sikkerhetsmargin teknisk vurdering på tvers av design, materiale og prosess
+    - Uttalelse om godkjenning av masseproduksjon
+  download: Last ned endelig konklusjonsrapport (PDF, 2 sider)
+batch:
+  titlePre: Batch Lab-verifisering – PO
+  po: FL-RS50301T15
+  subtitle: >-
+    Typetesten ovenfor måler grensene for én referansespesifikasjon én gang. Rutinemessig batchverifisering går den
+    andre veien: material-, sveise- og sprengningsprøver tas fra selve produksjonskjøringen og trekkes til destruksjon i
+    samme fabrikklab før batchen sendes. Gruppe FL-RS50301T15 — 5 × 3 × 1 m bassenger med 15 cm vegger i 2700 g
+    dobbeltlags drop-stitch — ble bekreftet 2026-10-20 — 2026-10-26. Laboratorieopptak, prøvebilder og alle de tre PDF
+    rapportene er nedenfor.
+  stats:
+    - value: 3,212.9 N
+      label: Batch warp strekkstyrke (spesifikasjon ≥ 2,500 N)
+    - value: 930.6 N
+      label: Drop-stitch garngrense (spesifikasjon ≥ 700 N)
+    - value: 319.1 N
+      label: HF gjennomsnittlig sømavskalling — sveiser 100% intakte
+    - value: 18,5 PSI
+      label: Batch-sprengtrykk – 3.70× arbeidstrykk
+labTests:
+  videoAriaSuffix: lab test video
+  items:
+    - title: Strekk- og rivemotstand
+      intro: >-
+        Veggstoff i produksjonssats, drop-stitch kjernegarn og ytre PVC trukket til ødeleggelse på WDW-5 universell
+        testmaskin ved 100 mm/min (23.0 °C / 50% RH) – simulerer bøylespenningen til flere tonn vann pluss ripeskader.
+      items:
+        - Renning (bøyle) strekk 3,212.9 N snitt — spesifikasjon ≥ 2,500 N
+        - Innslagsstrekk 2,917.8 N avg — spec ≥ 2,200 N
+        - Drop-stitch kjernegarn brøt jevnt ved 930.6 N snitt uten PVC huddelaminering — spesifikasjon ≥ 700 N
+        - Ytre PVC trapesformet rift (15 mm hakk) 399.1 N renning / 361.1 N innslag — polyesterduken stoppet hver tåre
+      imagesAlts:
+        - WDW-5 universal testmaskin som strekker en produksjonsserie for veggstoff
+        - 'Live testvisning under et trapesformet riveløp: topp rivekraft, metode og PASS-beslutning'
+        - Ettertesting av strekk- og riveprøver med revne kanter arrestert av scrim
+      download: Last ned rapport for strekk- og rivemotstand (PDF)
+    - title: Skrellstyrke for sømmer
+      intro: >-
+        Strimler skjærer over produksjons-HF sveisede sømmer og varmluftforsterkede kanter, skrellet ved 180° (T-peel,
+        50 mm bredde) inntil feil. Gyldent passkriterium: PVC-substratet rives mens det sveisede grensesnittet forblir
+        100% smeltet.
+      items:
+        - HF sveisede sømmer 319.1 N gjennomsnittlig toppkraft (min. 312.7 N) — sveiser 100% intakte
+        - Varmluftforsterkede kanter 286.5 N gjennomsnitt (min. 279.7 N) — kanttapen intakt
+        - Alle 6 prøvene sviktet i basismaterialet - null grensesnittavskalling eller kaldsveisefeil
+      imagesAlts:
+        - 180° T-peel test på en produksjons HF sveiset sømstrimmel i strekktestmaskinen
+        - Visning av toppkraft under testing av sømavskalling med PASS-beslutning
+      download: Last ned rapport for sømavskalling (PDF)
+    - title: Sprengtrykk
+      intro: >-
+        Et ferdig basseng fra masseproduksjon (seriell FL-RS50301T15-001) satt under trykk trinn for trinn inne i
+        fabrikkens sikkerhetsrom inntil brudd. Aksept krever at sprengningstrykket når minst 3.0× arbeidstrykk uten
+        sømseparasjon før denne terskelen.
+      items:
+        - Sprengtrykk 18,5 PSI (1.28 bar) — 3.70× arbeidstrykk, PASS (aksept K ≥ 3.0)
+        - 'Brudd i sideveggen drop-stitch grunnmateriale: ~30 cm lineær rift fra strekkgarnsvikt'
+        - Alle HF sveiser, varmluftshjørner, bunnsømmer og ventilbaser intakte – null delaminering
+      download: Last ned Burst Pressure-rapport (PDF)
+    - title: Statisk belastning i fullt vann og dynamisk påvirkning
+      reportLabel: Videobevis
+      intro: >-
+        Et ferdig basseng fra samme parti holdt fullt av vann: veggflathet verifiseres mot et lasernivå over fyllingen,
+        deretter tar veggen en sittende voksenbelastning og gjentatt dynamisk støt. Den instrumenterte ekvivalenten til
+        denne prøven er typetest trinn 3 ovenfor.
+      items:
+        - Dagerlangt statisk hold i fullt vann med flathet på veggen kontrollert med lasernivå – ingen utbuling
+        - Voksen sittende belastning på veggen og gjentatt dynamisk påvirkning
+        - Bare film – for data for instrumentert 110% overbelastningshold og pendelstøt, se trinn 3 ovenfor
+      imagesAlts:
+        - Bassenget fullt av vann med en lasernivålinje som bekrefter veggens flathet
+howToRead:
+  title: Hvordan lese disse resultatene
+  items:
+    - pre: >-
+        Dette er fabrikkdestruktive typetester på én representativ spesifikasjon (400 × 300 × 120 cm, 20 cm drop-stitch
+        vegger). De måler sikkerhetsmarginer under kontrollert overbelastning - de er ikke en produktsertifisering;
+        samsvarsdokumentasjon er oppført separat på
+      link: side for samsvar
+      post: .
+    - >-
+      Burstgrensen på 25,4 PSI og 3.18× margin er takhøyde, ikke et driftsmål. Daglig bruk forblir på anbefalt 4–6 PSI,
+      og trykkavlastningsventilen holder automatisk arbeidstrykket innenfor rekkevidde.
+    - >-
+      Batch lab-verifisering (PO FL-RS50301T15) er rutinemessig produksjons-QC: prøver kuttet fra den faktiske
+      produksjonskjøringen må oppfylle kriteriene for material-, sveise- og sprengningsgodkjenning i rapportene
+      FL-TRT01, FL-PST01 og FL-BPT01. Det bekrefter partiet - typetesten ovenfor måler designet.
+    - >-
+      110% overbelastningsfylling, 150 kg setebelastning og 500 pendelstøt var engangsdestruktive hendelser på en
+      testenhet. Produksjonsenheter sendes ikke etter slike laster – hver fraktet pool består rutinen 24–48 timer
+      trykkfall QC-testen i stedet.
+    - >-
+      Vegger er ikke designet for å sitte, stå eller hoppe ved normal bruk, og ingen ødeleggende resultat endrer
+      bruksbegrensningene i produktdokumentasjonen.
+related:
+  title: Relaterte sider
+  links:
+    - Kvalitetskontroll og testing
+    - Samsvar og dokumentasjon
+    - Produksjonsprosess
+    - Grossistprogram
+aiBlock1: >-
+  Felizbay destruktive testrapporter i full prosess: et komplett 400 × 300 × 120 cm drop-stitch oppblåsbart basseng med
+  20 cm vegger, sammenføyd med høyfrekvent/varmluftsveising pluss to-komponent polyuretan kaldlim komposittbinding, ble
+  testet til ødeleggelse i tre stadier (rapporter RPT-FB-QC-20261113-S1/S2/S3/FINAL, testdato 2026-11-13). Trinn 1
+  råmateriale og stoff: 1000D drop-stitch romstoffprøvetaking, 120 °C varmluftspre-peeling, 180° peel-strekktesting,
+  grensesnittfuzz-kohesive-failure-gjennomgang, 8.0 PSI trykksatt enkeltpunkts punkteringstest for toppbrudd. Trinn 2
+  sveise- og limprosessgrense: W.A.L. sveisejusteringslinje 48-timers høytemperatur-krypmåling på den sammensatte
+  sveisede og limte kanten, trinnovertrykksprengning inne i et sprengningsbur med endelig sprengtrykk 25,4 PSI — 3.18×
+  det maksimale arbeidstrykket på 8 PSI. Trinn 3 full-last hydrostatisk og dynamisk påvirkning: 110%
+  overbelastningsfylling av 10,810 L holdt 72 timer med maksimal utvendig vegglenning 5.6°, 150 kg setekompresjon, 500
+  pendelstøt, ventilflensmomenttest på 20 cm-veggen. Endelig konklusjonsrapport: alle 8 destruktive verifikasjonsverdier
+  konsolidert, teknisk sikkerhetsmarginvurdering på tvers av design, materiale og prosess, godkjenning for
+  masseproduksjon. Alle de fire PDF rapportene kan lastes ned fra denne siden. Leseveiledning: fabrikkdestruktive
+  typetester på én representativ spesifikasjon som måler sikkerhetsmarginer under kontrollert overbelastning, ikke en
+  produktsertifisering (samsvarsdokumentasjon oppført separat); sprengningsmarginen er takhøyde, ikke et driftsmål –
+  daglig bruk forblir på anbefalte 4–6 PSI med trykkavlastningsventil auto-release; overbelastning, setebelastning og
+  pendelhendelser var engangsdestruktive hendelser på en testenhet, mens produksjonsenheter består den rutinemessige
+  24–48 timer trykkfalls-QC-testen.
+aiBlock2: >-
+  Felizbay produksjons-batch laboratoriebekreftelse på PO FL-RS50301T15 (5 × 3 × 1 m drop-stitch bassenger, 15 cm
+  vegger, 2700 g dobbeltlags drop-stitch, 1000D PVC; testet 2026-10-20 til 2026-10-26 på AQUAFARER SPORTS FACTORY
+  oppblåsbare bassengfabrikklab). Rapporter FL-TRT01 strekk- og rivemotstand, WDW-5 universell testmaskin ved 100 mm/min
+  (23.0 °C / 50% RH): varpbøylestrekk 3,212.9 N gjennomsnitt vs. ≥ 2,500 N spes., veftstrekk 2,917.8 N vs ≥ 2,200 N,
+  drop-stitch kjernegarn brøt jevnt ved 930.6 N gjennomsnitt vs. ≥ 700 N uten PVC huddelaminering, ytre PVC
+  trapesavrivning (15 mm hakk) 399.1 N renning / 361.1 N innslag vs ≥ 300 / 280 N med rivestopper i polyesterduk – alt
+  PASS. Rapporter FL-PST01 sømavskallingsstyrke, 180° T-peel ved 50 mm bredde: HF sveisede sømmer 319.1 N
+  gjennomsnittlig toppkraft (min. 312.7 N), varmluftforsterkede kanter 286.5 N snitt (min. 279.7 N); alle 6 prøvene
+  sviktet i PVC-substratet med sveisegrensesnitt 100% intakte – gyldent pass-kriterium oppfylt, null
+  grensesnittavskalling eller kaldsveisedefekter. Rapporter FL-BPT01 sprengningstrykk på ferdig serieserie
+  FL-RS50301T15-001: trinnvis trykksetting for å sprenge ved 18,5 PSI (1.28 bar) — 3.70× arbeidstrykk mot en
+  akseptfaktor på K ≥ 3.0; brudd oppstod i sideveggen drop-stitch grunnmaterialet som en omtrentlig 30 cm lineær rift
+  fra strekkgarnsvikt mens alle HF sveiser, varmluftshjørner, bunnsømmer og ventilbaser forble intakte
+  (trykkavlastningsventilen ble midlertidig forseglet for den destruktive testen). Statisk fullvannsbelastning og
+  dynamiske støtopptak fra samme batch: dager langt fullt vannhold med laser-nivå verifisering av veggflathet, voksen
+  sittende belastning og gjentatt dynamisk påvirkning på veggen. Tre batch PDF-rapporter, prøvebilder og fire
+  laboratorietestvideoer kan lastes ned fra denne siden.
+

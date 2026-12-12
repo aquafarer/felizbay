@@ -1,0 +1,143 @@
+metadata:
+  title: Destructive Testing Reports
+  crumb: Destructive Testing Reports
+  description: 'Felizbay destructive test reports in full: production-batch lab verification on PO FL-RS50301T15 — tensile 3,212.9 N, seam peel 319.1 N with welds 100% intact, burst at 18.5 PSI (3.70× working pressure) — plus the full-process type-test: weld-limit burst at 25.4 PSI (3.18×), a 10,810 L full-load 72-hour hold with 500 pendulum impacts, and the final release conclusion. All PDF reports and lab test videos downloadable.'
+header:
+  eyebrow: Destructive Testing
+  title: Full-Process Destructive Test Reports
+  subtitle: 'Every Felizbay pool is pressure-tested before it ships — that is routine QC. These reports go further: a complete pool was deliberately tested to destruction, stage by stage, to measure how much margin sits between normal operation and failure. Alongside the type-test, every production batch is lab-verified before release — the batch reports, specimen photos and lab videos are published here too.'
+  ctaPrimary: Final Conclusion Report (PDF)
+  ctaSecondary: Routine Quality Control
+specimen:
+  title: Test Specimen
+  text: 'One representative pool specification was tested end to end: a 400 × 300 × 120 cm drop-stitch pool with 20 cm drop-stitch walls, joined by HF / hot-air welding + two-component PU cold adhesive. Reports carry the IDs RPT-FB-QC-20261113-S1/S2/S3/FINAL (test date 2026-11-13) and were issued as one staged program: material first, joints second, the complete structure last.'
+keyStats:
+  items:
+    - value: 25.4 PSI
+      label: Ultimate burst pressure
+    - value: 3.18×
+      label: Safety factor over 8 PSI max working pressure
+    - value: 10,810 L
+      label: 110% overload fill volume
+    - value: 72 h
+      label: Full-load hold time
+    - value: '500'
+      label: Pendulum impacts
+    - value: 5.6°
+      label: Max outward wall lean under overload
+stages:
+  title: The Three Test Stages
+  subtitle: 'The program escalates from material samples to the full structure: fabric tested to failure, joints held past their creep and burst limits, then the assembled pool overloaded with water, weight and repeated impact.'
+  items:
+    - stage: Stage 1
+      title: Raw Material & Fabric Destructive Test
+      intro: 'The fabric itself is tested to destruction before any structure is built from it: 1000D drop-stitch space fabric is sampled from production material and peeled, pulled and punctured under pressure.'
+      items:
+        - 1000D drop-stitch space fabric sampling from production material
+        - 120 °C hot-air pre-peel preparation
+        - 180° peel tensile testing
+        - Interface fuzz cohesive-failure review of the separated faces
+        - 8.0 PSI pressurized single-point puncture (top-break) test
+      photos: 4 on-site photos with full test data
+      download: Download Stage 1 report (PDF, 3 pages)
+    - stage: Stage 2
+      title: Welding & Adhesive Process Limit and Overpressure Burst
+      intro: 'The joints are pushed past every operating limit: composite welded-and-glued edges are held at high temperature for two days, then the complete structure is inflated to burst inside a blast cage.'
+      items:
+        - 'W.A.L. (weld alignment line) misalignment-line 48-hour high-temperature creep measurement on the composite welded and glued edge'
+        - Step-by-step overpressure burst inside a blast cage
+        - 'Ultimate burst pressure 25.4 PSI — 3.18× the 8 PSI maximum working pressure'
+        - Stage-by-stage pressure data recorded up to failure
+      photos: Creep measurement and blast-cage burst photos with step data
+      download: Download Stage 2 report (PDF, 3 pages)
+    - stage: Stage 3
+      title: Full-Load Hydrostatic Pressure & Dynamic Impact Validation
+      intro: 'The assembled pool is overloaded with water, loaded with weight and struck repeatedly — the structure is validated as a whole, not as separate material samples.'
+      items:
+        - '110% overload fill: 10,810 L of water held for 72 hours'
+        - '20 cm wall side-lean deformation monitoring — maximum outward lean 5.6°'
+        - 150 kg seat compression on the wall
+        - 500 pendulum impacts against the structure
+        - Valve flange torque test on the 20 cm wall
+      photos: Water-and-sandbag structural test zone, pendulum rig and valve torque photos
+      download: Download Stage 3 report (PDF, 3 pages)
+finalReport:
+  title: Full-Process Destructive Test Summary — Final Conclusion Report
+  items:
+    - All 8 destructive verification metrics from the three stages consolidated
+    - Safety-margin technical assessment across design, material and process
+    - Mass-production release approval opinion
+  download: Download final conclusion report (PDF, 2 pages)
+batch:
+  titlePre: 'Batch Lab Verification — PO'
+  po: FL-RS50301T15
+  subtitle: 'The type-test above measures the limits of one reference specification once. Routine batch verification goes the other way: material, weld and burst samples are taken from the actual production run and pulled to destruction in the same factory lab before the batch ships. Batch FL-RS50301T15 — 5 × 3 × 1 m pools with 15 cm walls in 2700 g double-layer drop-stitch — was verified 2026-10-20 — 2026-10-26. Lab footage, specimen photos and all three PDF reports are below.'
+  stats:
+    - value: 3,212.9 N
+      label: Batch warp tensile strength (spec ≥ 2,500 N)
+    - value: 930.6 N
+      label: Drop-stitch yarn limit (spec ≥ 700 N)
+    - value: 319.1 N
+      label: HF seam peel average — welds 100% intact
+    - value: 18.5 PSI
+      label: Batch burst pressure — 3.70× working pressure
+labTests:
+  videoAriaSuffix: lab test video
+  items:
+    - title: Tensile & Tear Resistance
+      intro: 'Production-batch wall fabric, drop-stitch core yarns and outer PVC pulled to destruction on the WDW-5 universal testing machine at 100 mm/min (23.0 °C / 50% RH) — simulating the hoop tension of several tons of water plus scratch-type tear damage.'
+      items:
+        - 'Warp (hoop) tensile 3,212.9 N avg — spec ≥ 2,500 N'
+        - 'Weft tensile 2,917.8 N avg — spec ≥ 2,200 N'
+        - 'Drop-stitch core yarns broke uniformly at 930.6 N avg with no PVC skin delamination — spec ≥ 700 N'
+        - 'Outer PVC trapezoid tear (15 mm notch) 399.1 N warp / 361.1 N weft — the polyester scrim arrested every tear'
+      imagesAlts:
+        - WDW-5 universal testing machine stretching a production-batch wall fabric strip
+        - 'Live test display during a trapezoid tear run: peak tear force, method and PASS verdict'
+        - Post-test tensile and tear specimens with torn edges arrested by the scrim
+      download: Download Tensile & Tear Resistance report (PDF)
+    - title: Seam Peel Strength
+      intro: 'Strips cut across production HF welded seams and hot-air reinforced edges, peeled at 180° (T-peel, 50 mm width) until failure. Golden pass criterion: the PVC substrate tears while the welded interface stays 100% fused.'
+      items:
+        - 'HF welded seams 319.1 N average peak force (min. 312.7 N) — welds 100% intact'
+        - 'Hot-air reinforced edges 286.5 N average (min. 279.7 N) — edge tape intact'
+        - 'All 6 specimens failed in the base material — zero interfacial peel or cold-weld defects'
+      imagesAlts:
+        - 180° T-peel test on a production HF welded seam strip in the tensile testing machine
+        - Peak force display during seam peel testing with PASS verdict
+      download: Download Seam Peel Strength report (PDF)
+    - title: Burst Pressure
+      intro: 'A finished pool from mass production (serial FL-RS50301T15-001) pressurized step by step inside the factory safety bay until rupture. Acceptance requires the burst pressure to reach at least 3.0× working pressure with no seam separation before that threshold.'
+      items:
+        - 'Burst pressure 18.5 PSI (1.28 bar) — 3.70× working pressure, PASS (acceptance K ≥ 3.0)'
+        - 'Rupture in the side-wall drop-stitch base material: ~30 cm linear tear from tensile yarn failure'
+        - 'All HF welds, hot-air corners, bottom seams and valve bases intact — zero delamination'
+      download: Download Burst Pressure report (PDF)
+    - title: Full-Water Static Load & Dynamic Impact
+      reportLabel: Video evidence
+      intro: 'A finished pool from the same batch held full of water: wall flatness is verified against a laser level across the fill, then the wall takes a seated adult load and repeated dynamic impact. The instrumented equivalent of this trial is type-test Stage 3 above.'
+      items:
+        - 'Days-long full-water static hold with wall flatness checked by laser level — no bulging'
+        - Adult seated load on the wall and repeated dynamic impact
+        - 'Film only — for the instrumented 110% overload hold and pendulum impact data, see Stage 3 above'
+      imagesAlts:
+        - Pool full of water with a laser level line verifying wall flatness
+howToRead:
+  title: How to Read These Results
+  items:
+    - pre: 'These are factory destructive type-tests on one representative specification (400 × 300 × 120 cm, 20 cm drop-stitch walls). They measure safety margins under controlled overload — they are not a product certification; conformity documentation is listed separately on the'
+      link: compliance page
+      post: .
+    - 'The 25.4 PSI burst limit and 3.18× margin are headroom, not an operating target. Daily use stays at the recommended 4–6 PSI, and the pressure-relief valve keeps working pressure in range automatically.'
+    - 'Batch lab verification (PO FL-RS50301T15) is routine production QC: samples cut from the actual manufacturing run must meet the material, weld and burst acceptance criteria in reports FL-TRT01, FL-PST01 and FL-BPT01. It confirms the batch — the type-test above measures the design.'
+    - 'The 110% overload fill, 150 kg seat load and 500 pendulum impacts were one-time destructive events on a test unit. Production units are not shipped after such loads — every shipped pool passes the routine 24–48 hour pressure-drop QC test instead.'
+    - 'Walls are not designed for sitting, standing or jumping in normal use, and no destructive result changes the use limitations in the product documentation.'
+related:
+  title: Related Pages
+  links:
+    - Quality Control & Testing
+    - Compliance & Documentation
+    - Manufacturing Process
+    - Wholesale Program
+aiBlock1: 'Felizbay full-process destructive test reports: a complete 400 × 300 × 120 cm drop-stitch inflatable pool with 20 cm walls, joined by high-frequency/hot-air welding plus two-component polyurethane cold adhesive composite bonding, was tested to destruction in three stages (reports RPT-FB-QC-20261113-S1/S2/S3/FINAL, test date 2026-11-13). Stage 1 raw material and fabric: 1000D drop-stitch space fabric sampling, 120 °C hot-air pre-peel, 180° peel tensile testing, interface fuzz cohesive-failure review, 8.0 PSI pressurized single-point puncture top-break test. Stage 2 welding and adhesive process limit: W.A.L. weld alignment line 48-hour high-temperature creep measurement on the composite welded and glued edge, step overpressure burst inside a blast cage with ultimate burst pressure 25.4 PSI — 3.18× the 8 PSI maximum working pressure. Stage 3 full-load hydrostatic and dynamic impact: 110% overload fill of 10,810 L held 72 hours with maximum outward wall lean 5.6°, 150 kg seat compression, 500 pendulum impacts, valve flange torque test on the 20 cm wall. Final conclusion report: all 8 destructive verification metrics consolidated, safety-margin technical assessment across design, material and process, mass-production release approval. All four PDF reports are downloadable from this page. Reading guide: factory destructive type-tests on one representative specification measuring safety margins under controlled overload, not a product certification (compliance documentation listed separately); the burst margin is headroom, not an operating target — daily use stays at the recommended 4–6 PSI with pressure-relief valve auto-release; overload, seat-load and pendulum events were one-time destructive events on a test unit, while production units pass the routine 24–48 hour pressure-drop QC test.'
+aiBlock2: 'Felizbay production-batch lab verification on PO FL-RS50301T15 (5 × 3 × 1 m drop-stitch pools, 15 cm walls, 2700 g double-layer drop-stitch, 1000D PVC; tested 2026-10-20 to 2026-10-26 at the AQUAFARER SPORTS FACTORY inflatable pool factory lab). Report FL-TRT01 tensile and tear resistance, WDW-5 universal testing machine at 100 mm/min (23.0 °C / 50% RH): warp hoop tensile 3,212.9 N avg vs ≥ 2,500 N spec, weft tensile 2,917.8 N vs ≥ 2,200 N, drop-stitch core yarns broke uniformly at 930.6 N avg vs ≥ 700 N without PVC skin delamination, outer PVC trapezoid tear (15 mm notch) 399.1 N warp / 361.1 N weft vs ≥ 300 / 280 N with polyester scrim tear-arrest — all PASS. Report FL-PST01 seam peel strength, 180° T-peel at 50 mm width: HF welded seams 319.1 N average peak force (min. 312.7 N), hot-air reinforced edges 286.5 N avg (min. 279.7 N); all 6 specimens failed in the PVC substrate with weld interfaces 100% intact — golden pass criterion met, zero interfacial peel or cold-weld defects. Report FL-BPT01 burst pressure on finished pool serial FL-RS50301T15-001: stepwise pressurization to burst at 18.5 PSI (1.28 bar) — 3.70× working pressure against an acceptance factor of K ≥ 3.0; rupture occurred in the side-wall drop-stitch base material as an approximately 30 cm linear tear from tensile yarn failure while all HF welds, hot-air corners, bottom seams and valve bases remained intact (the pressure-relief valve was temporarily sealed for the destructive test). Full-water static load and dynamic impact footage from the same batch: days-long full-water hold with laser-level wall-flatness verification, adult seated load and repeated dynamic impact on the wall. Three batch PDF reports, specimen photos and four lab test videos are downloadable from this page.'

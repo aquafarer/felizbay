@@ -1,0 +1,250 @@
+metadata:
+  title: Rapoarte de testare distructivă
+  crumb: Rapoarte de testare distructivă
+  description: >-
+    Felizbay rapoarte complete ale încercărilor distructive: verificarea în laborator a lotului de producție pentru
+    comanda de achiziție FL-RS50301T15 — tracțiune 3,212.9 N, desprindere a îmbinării 319.1 N cu suduri 100% intacte,
+    spargere la 18,5 PSI (3.70× presiune de lucru) — plus încercarea de tip pentru întregul proces: spargere la limita
+    de sudură la 25,4 PSI (3.18×), o menținere de 72 de ore la 10,810 L sarcină maximă cu 500 de impacturi ale
+    pendulului și concluzia finală de aprobare. Toate cele PDF rapoarte și videoclipurile cu testele de laborator pot fi
+    descărcate.
+header:
+  eyebrow: Testare distructivă
+  title: Rapoarte de testare distructivă cu proces complet
+  subtitle: >-
+    Fiecare bazin Felizbay este testat la presiune înainte de a fi expediat - acesta este controlul de rutină. Aceste
+    rapoarte merg mai departe: un bazin complet a fost testat în mod deliberat până la distrugere, etapă cu etapă,
+    pentru a măsura cât de multă marjă se află între funcționarea normală și defecțiune. Pe lângă testul de tip, fiecare
+    lot de producție este verificat în laborator înainte de lansare - rapoartele lotului, fotografiile specimenelor și
+    videoclipurile de laborator sunt și ele publicate aici.
+  ctaPrimary: Raportul final de concluzie (PDF)
+  ctaSecondary: Controlul de rutină al calității
+specimen:
+  title: Probă de testare
+  text: >-
+    O specificație reprezentativă a piscinei a fost testată cap la cap: o piscină 400 × 300 × 120 cm drop-stitch cu
+    pereți 20 cm drop-stitch, unite prin HF / sudare cu aer cald + adeziv bicomponent PU la rece. Rapoartele poartă
+    ID-urile RPT-FB-QC-20261113-S1/S2/S3/FINAL (data testului 2026-11-13) și au fost emise ca un program în etape:
+    materialul mai întâi, îmbinările în al doilea rând, ultima structură completă.
+keyStats:
+  items:
+    - value: 25.4 PSI
+      label: Presiune maximă de spargere
+    - value: 3.18×
+      label: Factor de siguranță peste 8 PSI presiune maximă de lucru
+    - value: 10,810 L
+      label: 110% supraîncărcare volum de umplere
+    - value: 72 h
+      label: Timp de reținere la încărcare completă
+    - value: '500'
+      label: Impactul pendulului
+    - value: 5.6°
+      label: Înclinarea maximă a peretelui exterior la suprasarcină
+stages:
+  title: Cele trei etape de testare
+  subtitle: >-
+    Programul escaladează de la mostre de material la structura completă: țesătură testată până la defecțiune, îmbinări
+    ținute peste limitele de curgere și spargere, apoi piscina asamblată supraîncărcată cu apă, greutate și impact
+    repetat.
+  items:
+    - stage: Etapa 1
+      title: Test distructiv de materie primă și țesătură
+      intro: >-
+        Materialul în sine este testat până la distrugere înainte ca orice structură să fie construită din ea: 1000D
+        drop-stitch material spațial este prelevat din materialul de producție și decojit, tras și perforat sub
+        presiune.
+      items:
+        - 1000D drop-stitch eșantionare de material spațial din material de producție
+        - 120 °C pregătire pre-peeling cu aer cald
+        - 180° încercare de tracțiune la exfoliere
+        - Revizuirea eșecului coeziv al interfeței fuzz a fețelor separate
+        - 8.0 PSI test de puncție sub presiune (rupere de sus) într-un singur punct
+      photos: 4 fotografii la fața locului cu date complete de testare
+      download: Descărcați raportul Etapa 1 (PDF, 3 pagini)
+    - stage: Etapa 2
+      title: Limita procesului de sudare și adeziv și explozie de suprapresiune
+      intro: >-
+        Îmbinările sunt împinse peste fiecare limită de funcționare: marginile compozite sudate și lipite sunt menținute
+        la temperatură ridicată timp de două zile, apoi structura completă este umflată pentru a sparge în interiorul
+        unei cuști de explozie.
+      items:
+        - >-
+          W.A.L. (linie de aliniere a sudurii) linie de aliniere greșită Măsurarea fluajului la temperatură înaltă de 48
+          de ore pe marginea compozită sudată și lipită
+        - Suprapresiunea a izbucnit pas cu pas în interiorul unei cuști de explozie
+        - Presiune maximă de spargere 25,4 PSI — 3.18× 8 PSI presiunea maximă de lucru
+        - Datele de presiune pas cu pas înregistrate până la defecțiune
+      photos: Fotografii de măsurare a fluajului și explozie cu explozie cu date despre pași
+      download: Descărcați raportul Etapa 2 (PDF, 3 pagini)
+    - stage: Etapa 3
+      title: Validare a presiunii hidrostatice la sarcină completă și a impactului dinamic
+      intro: >-
+        Piscina asamblată este supraîncărcată cu apă, încărcată cu greutate și lovită în mod repetat - structura este
+        validată ca întreg, nu ca mostre de material separate.
+      items:
+        - '110% umplere la suprasarcină: 10,810 L apă reținută pentru 72 ore'
+        - 20 cm monitorizarea deformării laterale a peretelui — înclinare maximă spre exterior 5.6°
+        - 150 kg comprimare a scaunului pe perete
+        - 500 de impacturi pendulului asupra structurii
+        - Testarea cuplului flanșei supapei pe peretele 20 cm
+      photos: Zona de testare structurală cu apă și saci de nisip, fotografii pendul și cuplul supapelor
+      download: Descărcați raportul Etapa 3 (PDF, 3 pagini)
+finalReport:
+  title: Rezumatul testului distructiv cu proces complet — Raportul final de concluzie
+  items:
+    - Toate cele 8 metrici de verificare distructivă din cele trei etape consolidate
+    - Evaluare tehnică a marjei de siguranță în proiectare, material și proces
+    - Aviz de aprobare a lansării în producție în masă
+  download: Descărcați raportul final de concluzie (PDF, 2 pagini)
+batch:
+  titlePre: Verificare lot de laborator - PO
+  po: FL-RS50301T15
+  subtitle: >-
+    Testul de tip de mai sus măsoară limitele unei specificații de referință o dată. Verificarea de rutină a lotului
+    merge în sens invers: probele de material, sudură și spargere sunt prelevate din ciclul de producție real și trase
+    spre distrugere în același laborator din fabrică înainte de expedierea lotului. Lotul FL-RS50301T15 — 5 × 3 × 1 m
+    piscine cu 15 cm pereți în 2700 g strat dublu drop-stitch — a fost verificat 2026-10-20 — 2026-10-26. Înregistrările
+    de laborator, fotografiile specimene și toate cele trei rapoarte PDF sunt mai jos.
+  stats:
+    - value: 3,212.9 N
+      label: Rezistența la tracțiune la urzeală (spec ≥ 2,500 N)
+    - value: 930.6 N
+      label: Drop-stitch limită de fire (spec ≥ 700 N)
+    - value: 319.1 N
+      label: HF decojire medie a cusăturii — suduri 100% intacte
+    - value: 18.5 PSI
+      label: Presiune de explozie a lotului — 3.70× presiune de lucru
+labTests:
+  videoAriaSuffix: video test de laborator
+  items:
+    - title: Rezistenta la tractiune si la rupere
+      intro: >-
+        Țesătură pentru pereți din lotul de producție, drop-stitch fire de miez și PVC exterior trase spre distrugere pe
+        WDW-5 mașina universală de testare la 100 mm/min (23.0 °C / 50% RH) — simulând tensiunea inelului a mai multor
+        tone de apă plus deteriorarea ruperii de tip zgârietură.
+      items:
+        - Urzeală (cerc) tracțiune 3,212.9 N medie — specificație ≥ 2,500 N
+        - Întinderea bătăturii 2,917.8 N medie — specificație ≥ 2,200 N
+        - >-
+          Drop-stitch fire de miez s-au rupt uniform la 930.6 N medie fără PVC delaminare a pielii — specificație ≥ 700
+          N
+        - >-
+          Ruptură exterioară PVC trapezoidală (15 mm crestătură) 399.1 N urzeală / 361.1 N bătătură — țesătura din
+          poliester a oprit fiecare ruptură
+      imagesAlts:
+        - WDW-5 mașină universală de testare care întinde o bandă de țesătură de perete de producție
+        - 'Afișaj de testare live în timpul unei rupere trapezoidală: forță de rupere maximă, metodă și verdict PASS'
+        - Exemplare post-test de tracțiune și rupere cu margini rupte oprite de scrim
+      download: Descărcați raportul de rezistență la tracțiune și la rupere (PDF)
+    - title: Rezistența la exfoliere a cusăturii
+      intro: >-
+        Fâșii tăiate peste cusături sudate de producție HF și margini armate cu aer cald, decojite la 180° (coajă în T,
+        50 mm lățime) până la defectare. Criteriul de trecere de aur: substratul PVC se rupe în timp ce interfața sudată
+        rămâne 100% topită.
+      items:
+        - HF cusături sudate 319.1 N forță maximă medie (min. 312.7 N) — suduri 100% intacte
+        - Margini armate cu aer cald 286.5 N medie (min. 279.7 N) — bandă de margine intactă
+        - Toate cele 6 specimene au eșuat în materialul de bază - zero defecte interfațale de coajă sau sudură la rece
+      imagesAlts:
+        - 180° Test de exfoliere în T pe o bandă de cusături sudate HF de producție în mașina de testare la tracțiune
+        - Afișarea forței maxime în timpul testării cusăturii cu verdict PASS
+      download: Descărcați raportul privind rezistența la exfoliere a cusăturilor (PDF)
+    - title: Presiune de spargere
+      intro: >-
+        Un bazin finit de la producția de masă (serie FL-RS50301T15-001) presurizat pas cu pas în interiorul
+        compartimentului de siguranță din fabrică până la ruptură. Acceptarea necesită ca presiunea de spargere să
+        atingă cel puțin 3.0× presiune de lucru fără separarea cusăturilor înainte de acel prag.
+      items:
+        - Presiune de explozie 18,5 PSI (1.28 bar) — 3.70× presiune de lucru, PASS (acceptare K ≥ 3.0)
+        - >-
+          Rupere în materialul de bază al peretelui lateral drop-stitch: ~30 cm ruptură liniară din cauza rupturii
+          firului de tracțiune
+        - Toate sudurile HF, colțurile cu aer cald, cusăturile inferioare și bazele supapelor intacte — delaminare zero
+      download: Descărcați raportul de presiune de explozie (PDF)
+    - title: Sarcină statică completă cu apă și impact dinamic
+      reportLabel: Dovezi video
+      intro: >-
+        O piscină finită din același lot ținută plină cu apă: planeitatea peretelui este verificată în raport cu un
+        nivel laser peste umplere, apoi peretele preia o încărcătură adultă așezată și un impact dinamic repetat.
+        Echivalentul instrumentat al acestui studiu este testul de tip Etapa 3 de mai sus.
+      items:
+        - Reținere statică cu apă plină de zile, cu planeitatea peretelui verificată prin nivel laser - fără bombare
+        - Sarcina adultă așezată pe perete și impact dinamic repetat
+        - >-
+          Numai film — pentru datele instrumentate de reținere la suprasarcină 110% și impactul pendulului, consultați
+          etapa 3 de mai sus
+      imagesAlts:
+        - Piscina plină cu apă cu o linie de nivel laser care verifică planeitatea peretelui
+howToRead:
+  title: Cum să citiți aceste rezultate
+  items:
+    - pre: >-
+        Acestea sunt teste de tip distructive din fabrică pe o specificație reprezentativă (400 × 300 × 120 cm, 20 cm
+        drop-stitch pereți). Măsoară marjele de siguranță în condiții de suprasarcină controlată — nu reprezintă o
+        certificare de produs; documentația de conformitate este listată separat pe
+      link: pagina de conformitate
+      post: .
+    - >-
+      Limita de explozie de 25,4 PSI și marja de 3.18× reprezintă spațiu liber, nu o țintă operațională. Utilizarea
+      zilnică rămâne la 4–6 PSI recomandate, iar supapa de reducere a presiunii menține automat presiunea de lucru în
+      interval.
+    - >-
+      Verificarea lotului de laborator (PO FL-RS50301T15) este un control de calitate al producției de rutină: mostrele
+      tăiate din ciclul de producție real trebuie să îndeplinească criteriile de acceptare a materialului, sudură și
+      spargere din rapoartele FL-TRT01, FL-PST01 și FL-BPT01. Acesta confirmă lotul - testul de tip de mai sus măsoară
+      designul.
+    - >-
+      110% suprasarcină de umplere, 150 kg încărcare pe scaun și 500 de impacturi cu pendul au fost evenimente
+      distructive o singură dată pe o unitate de testare. Unitățile de producție nu sunt expediate după astfel de
+      încărcări — fiecare grup expediat trece testul QC de rutină 24–48 ore pentru căderea presiunii.
+    - >-
+      Pereții nu sunt proiectați pentru a sta în picioare, în picioare sau pentru a sări în condiții normale de
+      utilizare și niciun rezultat distructiv nu modifică limitările de utilizare din documentația produsului.
+related:
+  title: Pagini înrudite
+  links:
+    - Controlul calității și testarea
+    - Conformitate și documentare
+    - Procesul de fabricație
+    - Programul de vânzare cu ridicata
+aiBlock1: >-
+  Felizbay rapoarte de testare distructivă completă: o 400 × 300 × 120 cm drop-stitch piscină gonflabilă completă cu 20
+  cm pereți, unite prin sudare de înaltă frecvență/aer cald plus lipire compozită cu adeziv poliuretanic bicomponent, la
+  rece, a fost testat până la distrugere în trei etape (rapoarte RPT-FB-QC-20261113-S1/S2/S3/FINAL, data testului
+  2026-11-13). Etapa 1 materie primă și țesătură: 1000D drop-stitch eșantionare de țesătură spațială, 120 °C
+  pre-decojire cu aer cald, 180° testare la tracțiune la exfoliere, examinare a eșecului de coeziune a interfeței fuzz,
+  8,0 PSI test de rupere de top prin perforare sub presiune într-un singur punct. Limita procesului de sudare și adeziv
+  pentru etapa 2: W.A.L. linia de aliniere a sudurii Măsurarea fluajului la temperatură înaltă de 48 de ore pe marginea
+  compozită sudată și lipită, explozie de suprapresiune în trepte în interiorul unei cuști de explozie cu presiunea de
+  explozie finală 25,4 PSI — 3.18× 8 PSI presiune de lucru maximă. Etapa 3, impact hidrostatic și dinamic la sarcină
+  maximă: 110% umplere la suprasarcină a 10,810 L ținută 72 ore cu înclinare maximă a peretelui exterior 5.6°, compresie
+  150 kg scaun, 500 de impacturi pendulului, test de cuplu a flanșei supapei pe peretele 20 cm. Raport de concluzie
+  finală: toate cele 8 metrici de verificare distructivă consolidate, evaluare tehnică a marjei de siguranță în proiect,
+  material și proces, aprobarea lansării în producție în masă. Toate cele patru rapoarte PDF pot fi descărcate de pe
+  această pagină. Ghid de lectură: teste de tip distructive din fabrică pe o specificație reprezentativă care măsoară
+  marjele de siguranță în caz de suprasarcină controlată, nu o certificare a produsului (documentația de conformitate
+  listată separat); marginea de explozie este spațiul liber, nu o țintă de operare — utilizarea zilnică rămâne la 4–6
+  PSI recomandată cu eliberarea automată a supapei de reducere a presiunii; evenimentele de supraîncărcare, încărcare pe
+  scaun și pendul au fost evenimente distructive o singură dată pe o unitate de testare, în timp ce unitățile de
+  producție trec testul QC de rutină 24–48 ore pentru căderea presiunii.
+aiBlock2: >-
+  Felizbay verificare de laborator de producție pe lot FL-RS50301T15 (5 × 3 × 1 m drop-stitch bazine, 15 cm pereți, 2700
+  g strat dublu drop-stitch, 1000D PVC; testat de la 2026-10-20 la 2026-10-26 la laboratorul fabricii de piscine
+  gonflabile AQUAFARER SPORTS FACTORY). Raportați FL-TRT01 rezistența la tracțiune și la rupere, WDW-5 mașină de testare
+  universală la 100 mm/min (23.0 °C / 50% RH): întinderea cercului de urzeală 3,212.9 N medie vs ≥ 2,500 N spec.,
+  întinderea bătăturii 2,917.8 N vs ≥ 2,200 N, drop-stitch fire de miez s-au rupt uniform la 930.6 N medie față de ≥ 700
+  N fără PVC delaminare a pielii, exterioară PVC ruptură trapezoidală (15 mm crestătură) 399.1 N urzeală / 361.1 N
+  bătătură vs ≥ 300 / 280 N cu oprire a ruperii din țesătură din poliester — toate PASS. Raportați FL-PST01 rezistența
+  la decojirea cusăturii, 180° T-peel la 50 mm lățime: HF cusături sudate 319.1 N forța maximă medie (min. 312.7 N),
+  margini armate cu aer cald 286.5 N medie (min. 279.7 N); toate cele 6 eșantioane au eșuat în substratul PVC cu
+  interfețele de sudură 100% intacte — criteriul de trecere de aur îndeplinit, decojirea interfațală sau defecte de
+  sudură la rece nu au fost îndeplinite. Raportați FL-BPT01 presiunea de explozie pe seria de piscine terminată
+  FL-RS50301T15-001: presurizare treptată pentru a exploda la 18,5 PSI (1.28 bar) — 3.70× presiune de lucru față de un
+  factor de acceptare de K ≥ 3.0; ruptura a avut loc în materialul de bază al peretelui lateral drop-stitch ca o ruptură
+  liniară de aproximativ 30 cm de la cedarea firului de tracțiune, în timp ce toate HF sudurile, colțurile cu aer cald,
+  cusăturile inferioare și bazele supapelor au rămas intacte (supapa de reducere a presiunii a fost sigilată temporar
+  pentru testul distructiv). Încărcătură statică cu apă plină și înregistrări dinamice de impact din același lot:
+  Reținere cu apă plină de zile cu verificarea nivelului de planeitate a peretelui la nivel cu laser, încărcătură adulți
+  așezat și impact dinamic repetat asupra peretelui. Trei rapoarte de loturi PDF, fotografii cu specimene și patru
+  videoclipuri cu teste de laborator pot fi descărcate de pe această pagină.
+

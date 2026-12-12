@@ -275,7 +275,7 @@ form_project:
       required: true
       options:
         - Haster (inden for 30 dage)
-        - Standard (30-{0}})
+        - Standard (30-60 dage)
         - Planlagt (60-90 dage)
         - Fremtidig planlægning (90+ dage)
     - name: message

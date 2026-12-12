@@ -249,7 +249,7 @@ form_project:
       label: Adet Aralığı
       type: text
       required: true
-      placeholder: ör. 12 aydan fazla 20-50 adet
+      placeholder: ör., 12 aydan fazla 20-50 adet
     - name: customRequirements
       label: Özel Yapılandırma İhtiyaçları
       type: textarea

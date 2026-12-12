@@ -251,7 +251,7 @@ form_project:
       label: Faixa de quantidade
       type: text
       required: true
-      placeholder: por exemplo, 20-50 unidades em 12 meses
+      placeholder: por exemplo, 20-50 unidades mais de 12 meses
     - name: customRequirements
       label: Necessidades de configuração personalizada
       type: textarea

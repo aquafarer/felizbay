@@ -1,0 +1,122 @@
+metadata:
+  title: Conformidade e Documentação
+  crumb: Conformidade e Documentação
+  description: >-
+    Felizbay documentação de conformidade, claramente separada: conformidade do produto (CE / EN 16582-1), padrões de
+    referência de projeto (ASTM F2666), conformidade de material (REACH, RoHS, Prop 65), certificações de fábrica (ISO
+    9001:2015, BSCI) e como solicitar certificados atuais e relatórios de teste.
+header:
+  eyebrow: Conformidade e Documentação
+  title: Padrões, certificados e documentação de teste
+  subtitle: >-
+    As declarações de conformidade só são úteis quando são precisas. Esta página separa o que é certificado, o que é uma
+    referência de design, o que é teste de material e o que é um certificado de gerenciamento de fábrica – e indica
+    claramente a quais produtos cada um se aplica.
+  ctaPrimary: Controle de qualidade
+  ctaSecondary: Solicitar Documentos
+categories:
+  appliesLabel: 'Aplica-se a:'
+  notClaimLabel: 'Não é uma afirmação de que:'
+  items:
+    - title: Conformidade do Produto
+      what: Certificação do produto acabado em relação a um padrão de segurança.
+      items:
+        - CE marcação por EN 16582-1 — requisitos de segurança para piscinas residenciais subterrâneas e acima do solo.
+      applies: Produtos de piscinas residenciais enviados para mercados onde a marcação CE se aplica.
+      notClaim: >-
+        A conformidade do produto aplica-se aos produtos de piscinas residenciais conforme fabricados. Não se estende a
+        piscinas de uso público, instalações comerciais ou obras realizadas por terceiros.
+    - title: Padrões de referência de projeto
+      what: Padrões referenciados durante o projeto e documentação do produto — não certificações de produtos.
+      items:
+        - >-
+          ASTM F2666 — Especificação padrão de segurança do consumidor para segurança de piscinas portáteis (referência
+          de projeto).
+      applies: Projetos de piscinas residenciais e SPA banheiras.
+      notClaim: >-
+        Uma referência de projeto documenta quais cláusulas informaram o projeto. Fazer referência a um padrão
+        residencial nunca certifica o produto para uso em piscinas públicas ou comerciais.
+    - title: Conformidade e testes de materiais
+      what: Conformidade química de materiais e testes de materiais laboratoriais.
+      items:
+        - REACH (UE) — PVC conformidade de material por lote de produção.
+        - RoHS (UE) — substâncias restritas em componentes materiais.
+        - Califórnia Prop 65 — obrigações de alerta para o mercado dos EUA.
+        - ASTM D751 — testes de resistência à tração e costura de tecidos revestidos.
+        - ASTM G154 — UV desempenho de envelhecimento (intemperismo) do tecido.
+      applies: Todas as coleções de piscinas e SPA banheiras (camada dupla drop-stitch PVC).
+      notClaim: >-
+        A conformidade do material demonstra que o material atende aos requisitos de testes químicos e físicos — não é
+        uma certificação de segurança do produto.
+    - title: Certificações de gerenciamento de fábrica
+      what: Certificações da organização fabricante, não de produtos individuais.
+      items:
+        - ISO 9001:2015 — sistema de gestão de qualidade (certificado via SGS).
+        - BSCI — auditoria de conformidade social (amfori associação).
+      applies: A instalação fabril e seus sistemas de gestão.
+      notClaim: >-
+        Um certificado do sistema de gestão afirma que a fábrica opera sob processos auditados – cada produto ainda
+        passa pelas suas próprias verificações de controle de qualidade e conformidade.
+docs:
+  title: Certificados e relatórios de testes de terceiros
+  intro: >-
+    Cópias atuais de certificados e relatórios de testes — incluindo seu escopo, modelos de produtos cobertos e períodos
+    de validade — são fornecidas mediante solicitação, por documento. Não publicamos datas de validade nesta página
+    porque um certificado só é tão atual quanto o seu último ciclo de auditoria: solicite o documento que você precisa e
+    você receberá a versão em vigor hoje.
+  cards:
+    - title: CE / EN 16582-1
+      text: Declaração de conformidade do produto e documentação de apoio para produtos de piscinas residenciais.
+    - title: Relatórios de teste de materiais
+      text: 'Teste de materiais em lote: REACH, RoHS, Prop 65, além de resultados de tração/costura ASTM D751 e ASTM G154 UV.'
+    - title: ISO 9001:certificado de 2015
+      text: Certificado do sistema de gerenciamento de qualidade de fábrica emitido via SGS, com escopo e validade atuais.
+    - title: BSCI relatório de auditoria
+      text: Resumo da auditoria de conformidade social em amfori BSCI, abrangendo a instalação de fabricação.
+    - title: Documentação do modelo
+      text: Informações de segurança em nível de modelo e documentação de uso enviadas com cada produto.
+    - title: Política de garantia
+      text: '- termos completos na política de devolução e garantia.'
+  requestPre: Solicite qualquer documento via
+  requestLink: o formulário de contato
+  requestPost: ou info@felizbay.com — indique o modelo do produto e o mercado de destino para enviarmos o escopo correto.
+scope:
+  title: Limites do escopo — O que não reivindicamos
+  items:
+    - >-
+      Os padrões de produtos residenciais (EN 16582-1, ASTM F2666) são referenciados para modelos residenciais. Eles não
+      certificam nenhum produto para piscinas públicas, instalações comerciais ou instalações de uso público SPA.
+    - >-
+      Uma instalação comercial ou pública exige a confirmação específica do projeto das normas locais aplicáveis,
+      licenças e regime de inspeção — cite seus requisitos na análise do projeto e confirmaremos o que podemos ou não
+      apoiar.
+    - >-
+      Conformidade de materiais (REACH/RoHS/Prop 65) e testes de materiais (ASTM D751/G154) não são certificações de
+      segurança de produtos.
+    - >-
+      Os certificados de fábrica (ISO 9001, BSCI) cobrem o sistema de gerenciamento, não a conformidade individual do
+      produto.
+    - >-
+      Nenhuma reivindicação neste site pode ser interpretada como certificação de produtos que não fabricamos ou de
+      instalações realizadas por terceiros.
+related:
+  title: Páginas relacionadas
+  links:
+    - Controle e testes de qualidade
+    - Relatórios de testes destrutivos
+    - Processo de Fabricação
+    - Devoluções e garantia
+    - OEM / ODM
+aiBlockPre: >-
+  Felizbay conformidade e documentação, separadas por tipo de reivindicação: conformidade do produto — CE marcação por
+  EN 16582-1 para produtos de piscinas residenciais; padrões de referência de projeto — ASTM F2666 segurança de piscina
+  portátil referenciada para projetos de piscinas residenciais e SPA banheiras, uma referência de projeto não é uma
+  certificação de produto; conformidade e testes de materiais — REACH (UE), RoHS (UE), Califórnia Prop 65, ASTM D751
+  tração/costura e ASTM G154 UV envelhecimento em camada dupla drop-stitch PVC; certificações de gerenciamento de
+  fábrica — ISO 9001: gerenciamento de qualidade de 2015 por meio de SGS e BSCI auditoria de conformidade social sob
+  amfori, cobrindo a instalação e não produtos individuais. Certificados e relatórios de testes de terceiros com escopo
+  atual, modelos cobertos e validade são fornecidos mediante solicitação via info@felizbay.com. Limites do escopo: os
+  padrões residenciais não certificam instalações de piscinas públicas ou comerciais; projetos comerciais exigem
+  confirmação específica de padrões e licenças locais; garantia
+aiBlockPost: .
+

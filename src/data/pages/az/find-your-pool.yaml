@@ -289,7 +289,7 @@ js:
   footprintRound: Ø {d} m ayaq izi
   footprintRect: '{l} × {w} m ayaq izi'
   fitsLine: '{models} sizin {L} × {W} m təmiz sahənizə uyğundur'
-  modelLine: '{id} — {size} m, FOB ${2}}/pc @ 20 pcs'
+  modelLine: '{id} — {size} m, FOB {fob}$/əd. @ 20 pcs'
   notices:
     partial: >-
       Dəqiq uyğunluğu yoxlamaq üçün həm uzunluq, həm də eni daxil edin - o vaxta qədər kobud sahə vedrələri tətbiq

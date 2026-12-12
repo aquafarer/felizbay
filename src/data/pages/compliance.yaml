@@ -1,0 +1,80 @@
+metadata:
+  title: Compliance & Documentation
+  crumb: Compliance & Documentation
+  description: 'Felizbay compliance documentation, clearly separated: product conformity (CE / EN 16582-1), design reference standards (ASTM F2666), material compliance (REACH, RoHS, Prop 65), factory certifications (ISO 9001:2015, BSCI) and how to request current certificates and test reports.'
+header:
+  eyebrow: Compliance & Documentation
+  title: Standards, Certificates & Test Documentation
+  subtitle: 'Compliance claims are only useful when they are precise. This page separates what is certified, what is a design reference, what is material testing, and what is a factory management certificate — and states plainly which products each one applies to.'
+  ctaPrimary: Quality Control
+  ctaSecondary: Request Documents
+categories:
+  appliesLabel: 'Applies to:'
+  notClaimLabel: 'Not a claim that:'
+  items:
+    - title: Product Conformity
+      what: Certification of the finished product against a safety standard.
+      items:
+        - 'CE marking per EN 16582-1 — safety requirements for residential in-ground and above-ground swimming pools.'
+      applies: 'Residential pool products shipped into markets where CE marking applies.'
+      notClaim: 'Product conformity applies to the residential pool products as manufactured. It does not extend to public-use pools, commercial installations, or site work done by others.'
+    - title: Design Reference Standards
+      what: 'Standards referenced during product design and documentation — not product certifications.'
+      items:
+        - 'ASTM F2666 — Standard Consumer Safety Specification for Portable Pool Safety (design reference).'
+      applies: Residential pool and SPA tub designs.
+      notClaim: 'A design reference documents which clauses informed the design. Referencing a residential standard never certifies the product for public or commercial pool use.'
+    - title: Material Compliance & Testing
+      what: Chemical compliance of materials and laboratory material tests.
+      items:
+        - 'REACH (EU) — PVC material compliance per production batch.'
+        - 'RoHS (EU) — restricted substances in material components.'
+        - 'California Prop 65 — warning obligations for the US market.'
+        - 'ASTM D751 — tensile and seam strength testing of coated fabrics.'
+        - 'ASTM G154 — UV aging (weathering) performance of the fabric.'
+      applies: 'All pool and SPA tub collections (double-layer drop-stitch PVC).'
+      notClaim: 'Material compliance demonstrates the material meets chemical and physical test requirements — it is not a product safety certification.'
+    - title: Factory Management Certifications
+      what: 'Certifications of the manufacturing organization, not of individual products.'
+      items:
+        - 'ISO 9001:2015 — quality management system (certified via SGS).'
+        - 'BSCI — social compliance audit (amfori membership).'
+      applies: The manufacturing facility and its management systems.
+      notClaim: 'A management-system certificate says the factory operates under audited processes — every product still passes its own QC and conformity checks.'
+docs:
+  title: Certificates & Third-Party Test Reports
+  intro: 'Current copies of certificates and test reports — including their scope, covered product models and validity periods — are provided on request, per document. We do not publish validity dates on this page because a certificate is only as current as its latest audit cycle: request the document you need and you receive the version in force today.'
+  cards:
+    - title: CE / EN 16582-1
+      text: Product conformity declaration and supporting documentation for residential pool products.
+    - title: Material test reports
+      text: 'Batch material testing: REACH, RoHS, Prop 65, plus ASTM D751 tensile/seam and ASTM G154 UV aging results.'
+    - title: ISO 9001:2015 certificate
+      text: 'Factory quality management system certificate issued via SGS, with current scope and validity.'
+    - title: BSCI audit report
+      text: 'Social compliance audit summary under amfori BSCI, covering the manufacturing facility.'
+    - title: Model documentation
+      text: Model-level safety information and use documentation shipped with each product.
+    - title: Warranty policy
+      text: '— full terms in the returns & warranty policy.'
+  requestPre: 'Request any document via'
+  requestLink: the contact form
+  requestPost: 'or info@felizbay.com — state the product model and destination market so we send the correct scope.'
+scope:
+  title: Scope Boundaries — What We Do Not Claim
+  items:
+    - 'Residential product standards (EN 16582-1, ASTM F2666) are referenced for residential models. They do not certify any product for public swimming pools, commercial installations, or public-use SPA facilities.'
+    - 'A commercial or public installation requires project-specific confirmation of the applicable local standards, permits and inspection regime — cite your requirements in your project review and we confirm what we can and cannot support.'
+    - 'Material compliance (REACH/RoHS/Prop 65) and material tests (ASTM D751/G154) are not product safety certifications.'
+    - 'Factory certificates (ISO 9001, BSCI) cover the management system, not individual product conformity.'
+    - 'No claim on this site may be read as certification of products we do not manufacture, or of installations performed by others.'
+related:
+  title: Related Pages
+  links:
+    - Quality Control & Testing
+    - Destructive Testing Reports
+    - Manufacturing Process
+    - Returns & Warranty
+    - OEM / ODM
+aiBlockPre: 'Felizbay compliance and documentation, separated by claim type: product conformity — CE marking per EN 16582-1 for residential pool products; design reference standards — ASTM F2666 portable pool safety referenced for residential pool and SPA tub designs, a design reference is not a product certification; material compliance and testing — REACH (EU), RoHS (EU), California Prop 65, ASTM D751 tensile/seam and ASTM G154 UV aging on double-layer drop-stitch PVC; factory management certifications — ISO 9001:2015 quality management via SGS and BSCI social compliance audit under amfori, covering the facility not individual products. Certificates and third-party test reports with current scope, covered models and validity are provided on request via info@felizbay.com. Scope boundaries: residential standards do not certify public or commercial pool installations; commercial projects require project-specific confirmation of local standards and permits; warranty '
+aiBlockPost: .

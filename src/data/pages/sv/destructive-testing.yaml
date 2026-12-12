@@ -1,0 +1,229 @@
+metadata:
+  title: Destruktiva testrapporter
+  crumb: Destruktiva testrapporter
+  description: >-
+    Felizbay fullständiga rapporter från destruktiva tester: laboratorieverifiering av produktionsparti på inköpsorder
+    FL-RS50301T15 – draghållfasthet 3,212.9 N, sömskalning 319.1 N med intakta svetsar 100%, sprängning vid 18,5 PSI
+    (3.70× arbetstryck) – plus typprovning av hela processen: sprängning vid svetsgränsen vid 25,4 PSI (3.18×), en
+    10,810 L 72-timmars hålltid med full belastning och 500 pendelslag, samt det slutliga godkännandet. Alla PDF
+    rapporter och videor från laboratorietester kan laddas ner.
+header:
+  eyebrow: Destruktiv testning
+  title: Destruktiva testrapporter i hela processen
+  subtitle: >-
+    Varje Felizbay pool trycktestas innan den skickas – det är rutinmässig kvalitetskontroll. Dessa rapporter går
+    längre: en komplett pool testades medvetet till förstörelse, steg för steg, för att mäta hur stor marginal som finns
+    mellan normal drift och fel. Vid sidan av typtestet labbverifieras varje produktionsbatch före release -
+    batchrapporterna, provfoton och labbvideor publiceras också här.
+  ctaPrimary: Slutlig slutrapport (PDF)
+  ctaSecondary: Rutinmässig kvalitetskontroll
+specimen:
+  title: Testexemplar
+  text: >-
+    En representativ poolspecifikation testades från början till slut: en 400 × 300 × 120 cm drop-stitch pool med 20 cm
+    drop-stitch väggar, sammanfogade av HF / varmluftssvetsning + tvåkomponents PU kalllim. Rapporter har ID:n
+    RPT-FB-QC-20261113-S1/S2/S3/FINAL (testdatum 2026-11-13) och utfärdades som ett steg i ett program: först material,
+    andra sammanfogningar, sist hela strukturen.
+keyStats:
+  items:
+    - value: 25.4 PSI
+      label: Ultimat sprängtryck
+    - value: 3.18×
+      label: Säkerhetsfaktor över 8 PSI max arbetstryck
+    - value: 10,810 L
+      label: 110% överbelastningsvolym
+    - value: 72 h
+      label: Hålltid för full last
+    - value: '500'
+      label: Pendelstötar
+    - value: 5.6°
+      label: Max utvändig vägglutning vid överbelastning
+stages:
+  title: De tre teststadierna
+  subtitle: >-
+    Programmet eskalerar från materialprover till hela strukturen: tyget testas till brott, fogar hålls förbi deras
+    kryp- och spränggränser, sedan överbelastas den sammansatta poolen med vatten, vikt och upprepade stötar.
+  items:
+    - stage: Steg 1
+      title: Råmaterial & Tyg destruktivt test
+      intro: >-
+        Själva tyget testas till förstörelse innan någon struktur byggs av det: 1000D drop-stitch rymdtyg provtas från
+        produktionsmaterial och skalas, dras och punkteras under tryck.
+      items:
+        - 1000D drop-stitch rymdtygsprovtagning från produktionsmaterial
+        - 120 °C varmluftspre-peeling
+        - 180° avdragningsprovning
+        - Gränssnitt fuzz kohesiv-fel granskning av de separerade ansikten
+        - 8.0 PSI trycksatt enpunktspunktionstest (top-break).
+      photos: 4 foton på plats med fullständiga testdata
+      download: Ladda ned steg 1-rapport (PDF, 3 sidor)
+    - stage: Steg 2
+      title: Svets- och limprocessgräns och övertryckssprängning
+      intro: >-
+        Fogarna skjuts förbi varje driftsgräns: sammansatta svetsade och limmade kanter hålls vid hög temperatur i två
+        dagar, sedan blåses hela strukturen upp för att brista inuti en sprängbur.
+      items:
+        - >-
+          W.A.L. (svetsjusteringslinje) misalignment-line 48-timmars högtemperaturkrypmätning på den sammansatta
+          svetsade och limmade kanten
+        - Steg-för-steg övertryck sprack inuti en sprängbur
+        - Slutligt sprängtryck 25,4 PSI — 3.18× det 8 PSI maximala arbetstrycket
+        - Steg-för-steg tryckdata registreras fram till fel
+      photos: Krypmätning och sprängbursfoton med stegdata
+      download: Ladda ned steg 2-rapport (PDF, 3 sidor)
+    - stage: Steg 3
+      title: Fulllast hydrostatiskt tryck och dynamisk effektvalidering
+      intro: >-
+        Den sammansatta poolen överbelastas med vatten, belastas med vikt och slås upprepade gånger - strukturen
+        valideras som en helhet, inte som separata materialprover.
+      items:
+        - '110% överbelastningsfyllning: 10,810 L vatten kvar i 72 timmar'
+        - 20 cm övervakning av deformation av väggen i sidled — maximal utåtlutning 5.6°
+        - 150 kg säteskompression på väggen
+        - 500 pendel slår mot strukturen
+        - Ventilflänsens vridmomenttest på 20 cm-väggen
+      photos: Vatten-och-sandsäcks strukturella testzon, pendelrigg och ventilmomentfoton
+      download: Ladda ned steg 3-rapport (PDF, 3 sidor)
+finalReport:
+  title: Sammanfattning av destruktiva tester i hela processen — Slutlig slutrapport
+  items:
+    - Alla 8 destruktiva verifieringsmåtten från de tre stegen konsolideras
+    - Teknisk bedömning av säkerhetsmarginal över design, material och process
+    - Åsikt om godkännande för massproduktion
+  download: Ladda ner slutrapport (PDF, 2 sidor)
+batch:
+  titlePre: Batch Lab Verification — PO
+  po: FL-RS50301T15
+  subtitle: >-
+    Typprovet ovan mäter gränserna för en referensspecifikation en gång. Rutinmässig batchverifiering går åt andra
+    hållet: material-, svets- och sprängprover tas från själva produktionskörningen och dras till destruktion i samma
+    fabrikslabb innan batchen skickas. Batch FL-RS50301T15 — 5 × 3 × 1 m pooler med 15 cm väggar i 2700 g dubbellager
+    drop-stitch — verifierades 2026-10-20 — 2026-10-26. Labbfilmer, provfoton och alla tre PDF-rapporterna finns nedan.
+  stats:
+    - value: 3,212.9 N
+      label: Batchvarp draghållfasthet (spec ≥ 2,500 N)
+    - value: 930.6 N
+      label: Drop-stitch garngräns (spec ≥ 700 N)
+    - value: 319.1 N
+      label: HF sömavskalning genomsnitt — svetsar 100% intakta
+    - value: 18,5 PSI
+      label: Batch-sprängtryck — 3.70× arbetstryck
+labTests:
+  videoAriaSuffix: labbtest video
+  items:
+    - title: Drag- och rivmotstånd
+      intro: >-
+        Väggtyg i produktionssats, drop-stitch kärngarn och yttre PVC drogs till förstörelse på WDW-5 universella
+        testmaskinen vid 100 mm/min (23.0 °C / 50% RH) – simulerar bågspänningen för flera ton vatten plus rivskador av
+        repor.
+      items:
+        - Varp (båge) dragstyrka 3,212.9 N avg — spec ≥ 2,500 N
+        - Inslagsdrag 2,917.8 N avg — spec ≥ 2,200 N
+        - Drop-stitch kärngarn bröts jämnt vid 930.6 N medel utan PVC huddelaminering — spec ≥ 700 N
+        - Yttre PVC trapetsformad reva (15 mm skåra) 399.1 N varp / 361.1 N inslag — polyesterduken stoppade varje tår
+      imagesAlts:
+        - WDW-5 universell testmaskin som sträcker en produktionssats av väggtygremsa
+        - 'Live testvisning under en trapetsformad rivning: maximal rivkraft, metod och PASS-beslut'
+        - Drag- och rivprover efter test med rivna kanter som stoppas av nätduken
+      download: Ladda ned drag- och rivhållfasthetsrapport (PDF)
+    - title: Skalstyrka för sömmar
+      intro: >-
+        Remsor skär över produktionssvetsade HF sömmar och varmluftsförstärkta kanter, skalade vid 180° (T-peeling, 50
+        mm bredd) tills fel. Gyllene passkriterium: PVC-substratet rivs sönder medan det svetsade gränssnittet förblir
+        100% smält.
+      items:
+        - HF svetsade sömmar 319.1 N genomsnittlig toppkraft (min. 312.7 N) — svetsar 100% intakta
+        - Varmluftsförstärkta kanter 286.5 N medel (min. 279.7 N) — kanttejpen intakt
+        - Alla 6 proverna misslyckades i basmaterialet - noll gränssnittsavskalning eller kallsvetsdefekter
+      imagesAlts:
+        - 180° T-peel-test på en produktions-HF svetsad sömremsa i dragprovningsmaskinen
+        - Visning av toppkraft under sömavskalningstestning med PASS-beslut
+      download: Hämta rapport för sömavskalningsstyrka (PDF)
+    - title: Sprängtryck
+      intro: >-
+        En färdig pool från massproduktion (seriell FL-RS50301T15-001) trycksatt steg för steg inne i fabrikens
+        säkerhetsfack tills bristning. Acceptans kräver att sprängtrycket når minst 3.0× arbetstryck utan sömseparation
+        före den tröskeln.
+      items:
+        - Sprängtryck 18,5 PSI (1.28 bar) — 3.70× arbetstryck, PASS (acceptans K ≥ 3.0)
+        - 'Spricka i sidoväggen drop-stitch basmaterial: ~30 cm linjär rivning från brott på draggarn'
+        - Alla HF svetsar, varmluftshörn, bottensömmar och ventilbaser intakta – noll delaminering
+      download: Ladda ned Burst Pressure-rapport (PDF)
+    - title: Statisk belastning i fullt vatten och dynamisk påverkan
+      reportLabel: Videobevis
+      intro: >-
+        En färdig pool från samma parti hålls full med vatten: väggens planhet verifieras mot en lasernivå över
+        fyllningen, sedan tar väggen en sittande vuxenbelastning och upprepade dynamiska stötar. Den instrumenterade
+        motsvarigheten till detta försök är typtest Steg 3 ovan.
+      items:
+        - Dagslång statisk hållning i fullt vatten med väggens planhet kontrollerad med lasernivå – ingen utbuktning
+        - Vuxen sittande belastning på väggen och upprepad dynamisk påverkan
+        - Endast film — för instrumenterad 110% överbelastningshållning och pendelkollisionsdata, se steg 3 ovan
+      imagesAlts:
+        - Poolen full av vatten med en lasernivålinje som verifierar väggens planhet
+howToRead:
+  title: Hur man läser dessa resultat
+  items:
+    - pre: >-
+        Dessa är fabriksförstörande typtester på en representativ specifikation (400 × 300 × 120 cm, 20 cm drop-stitch
+        väggar). De mäter säkerhetsmarginaler under kontrollerad överbelastning — de är inte en produktcertifiering;
+        överensstämmelsedokumentation listas separat på
+      link: sida för efterlevnad
+      post: .
+    - >-
+      Burstgränsen på 25,4 PSI och 3.18×-marginalen är utrymme, inte ett operativt mål. Daglig användning stannar vid de
+      rekommenderade 4–6 PSI, och övertrycksventilen håller arbetstrycket inom området automatiskt.
+    - >-
+      Batch-labbverifiering (PO FL-RS50301T15) är rutinmässig produktions-QC: prover som klipps från den faktiska
+      tillverkningskörningen måste uppfylla kriterierna för material, svets- och sprängacceptans i rapporterna FL-TRT01,
+      FL-PST01 och FL-BPT01. Det bekräftar partiet - typtestet ovan mäter designen.
+    - >-
+      Överbelastningsfyllningen 110%, 150 kg sätesbelastning och 500 pendelkrockar var engångsförstörande händelser på
+      en testenhet. Produktionsenheter skickas inte efter sådana laster – varje levererad pool klarar det rutinmässiga
+      24–48 timmar tryckfalls-QC-testet istället.
+    - >-
+      Väggar är inte designade för att sitta, stå eller hoppa vid normal användning, och inget destruktivt resultat
+      ändrar användningsbegränsningarna i produktdokumentationen.
+related:
+  title: Relaterade sidor
+  links:
+    - Kvalitetskontroll och testning
+    - Efterlevnad och dokumentation
+    - Tillverkningsprocess
+    - Grossistprogram
+aiBlock1: >-
+  Felizbay destruktiva testrapporter i hela processen: en komplett 400 × 300 × 120 cm drop-stitch uppblåsbar pool med 20
+  cm väggar, sammanfogad av högfrekvent/varmluftssvetsning plus tvåkomponents polyuretan kalllim kompositbindning,
+  testades till förstörelse i tre steg (rapporter RPT-FB-QC-20261113-S1/S2/S3/FINAL, testdatum 2026-11-13). Steg 1
+  råmaterial och tyg: 1000D drop-stitch provtagning av rymdtyg, 120 °C varmluftspre-peeling, 180° avdragningstestning,
+  granskning av gränssnitt fuzz kohesiv-fel, 8.0 PSI trycksatt enpunkts punktering toppbrottstest. Steg 2 svets- och
+  limprocessgräns: W.A.L. svetsjusteringslinje 48-timmars högtemperaturkrypmätning på den sammansatta svetsade och
+  limmade kanten, stegövertryckssprängning inuti en sprängbur med slutligt sprängtryck 25,4 PSI — 3.18× det 8 PSI
+  maximala arbetstrycket. Steg 3 fulllast hydrostatisk och dynamisk påverkan: 110% överbelastningsfyllning av 10,810 L
+  höll 72 timmar med maximal utåtriktad vägglutning 5.6°, 150 kg säteskompression, 500 pendelstötar, ventilflänsens
+  vridmomenttest på 20 cm-väggen. Slutlig slutrapport: alla 8 destruktiva verifieringsmåtten konsoliderade, teknisk
+  bedömning av säkerhetsmarginaler över design, material och process, godkännande för massproduktion. Alla fyra
+  PDF-rapporterna kan laddas ned från den här sidan. Läsguide: fabriksförstörande typtester på en representativ
+  specifikation som mäter säkerhetsmarginaler under kontrollerad överbelastning, inte en produktcertifiering
+  (överensstämmelsedokumentation listad separat); sprängningsmarginalen är höjd, inte ett driftmål — daglig användning
+  förblir vid de rekommenderade 4–6 PSI med övertrycksventil auto-release; överbelastning, sätesbelastning och
+  pendelhändelser var engångshändelser destruktiva händelser på en testenhet, medan produktionsenheter klarar det
+  rutinmässiga 24–48 timmar tryckfalls-QC-testet.
+aiBlock2: >-
+  Felizbay labbverifiering av produktionsbatch på PO FL-RS50301T15 (5 × 3 × 1 m drop-stitch pooler, 15 cm väggar, 2700 g
+  dubbellager drop-stitch, 1000D PVC; testade 2026-10-20 till 2026-10-26 på AQUAFARER SPORTS FACTORY uppblåsbar
+  poolfabrikslab). Rapportera FL-TRT01 drag- och rivhållfasthet, WDW-5 universell testmaskin vid 100 mm/min (23.0 °C /
+  50% RH): varpbågedrag 3,212.9 N avg vs ≥ 2,500 N spec, väftdrag 2,917.8 N vs ≥ 2,200 N, drop-stitch kärngarn bröts
+  jämnt vid 930.6 N medel vs ≥ 700 N utan PVC huddelaminering, yttre PVC trapetsformad rivning (15 mm skåra) 399.1 N
+  varp / 361.1 N inslag vs ≥ 300 / 280 N med rivskydd av polyesterväv – allt PASS. Rapportera FL-PST01
+  sömavdragningshållfasthet, 180° T-avdragning vid 50 mm bredd: HF svetsade sömmar 319.1 N genomsnittlig toppkraft (min.
+  312.7 N), varmluftsförstärkta kanter 286.5 N medel (min. 279.7 N); alla 6 proverna misslyckades i PVC-substratet med
+  svetsgränssnitt 100% intakta – gyllene passkriterium uppfyllt, noll gränssnittsavskalning eller kallsvetsdefekter.
+  Rapportera FL-BPT01 sprängtryck på färdig poolserie FL-RS50301T15-001: stegvis trycksättning till bristning vid 18,5
+  PSI (1.28 bar) — 3.70× arbetstryck mot en acceptansfaktor på K ≥ 3.0; brott inträffade i sidoväggens drop-stitch
+  basmaterial som en ungefärlig 30 cm linjär rivning från brott på draggarn medan alla HF svetsar, varmluftshörn,
+  bottensömmar och ventilbaser förblev intakta (tryckavlastningsventilen förseglades tillfälligt för det destruktiva
+  testet). Statisk fullvattenbelastning och dynamiskt slagfilmer från samma sats: dagar lång vattenhållning med
+  lasernivå-verifiering av väggens planhet, belastning på sittande vuxen och upprepad dynamisk påverkan på väggen. Tre
+  batch PDF-rapporter, provfoton och fyra labbtestvideor kan laddas ned från den här sidan.
+

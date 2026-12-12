@@ -1,0 +1,178 @@
+metadata:
+  title: Kullanım Kılavuzu ve Kurulum Kılavuzu
+  crumb: Kullanım Kılavuzu
+  description: >-
+    Resmi Felizbay drop stitch havuz kullanım kılavuzu: altı kurulum ve şişirme adımı, zorunlu güvenlik uyarıları,
+    boşaltma ve sezonluk depolama ve yama onarımlarıyla sızıntı tespiti.
+hero:
+  eyebrow: Resmi Belgeler
+  title: Kullanım Kılavuzu ve Kurulum Kılavuzu
+  subtitle: >-
+    Felizbay drop-stitch havuzunuz için tam kılavuz: valf hazırlığı, kontrollü şişirme, doldurma, zorunlu güvenlik
+    uyarıları, sezon sonu boşaltma ve depolama ve yama onarımlarıyla sızıntı tespiti.
+  ctaPrimary: PDF kılavuzunu indirin
+  ctaSecondary: Destek Merkezi
+  coverAlt: Aile, arka bahçede Felizbay drop-stitch şişme havuzun keyfini çıkarıyor
+pressureNote:
+  title: Basılı PDF'daki enflasyon rakamlarına ilişkin not
+  text: >-
+    Yukarıdan indirilebilecek fabrikada basılmış kılavuzda 5–8 PSI çalışma aralığı ve 15 PSI sınırı belirtilmektedir.
+    Fabrika doğru rakamları doğruladı: 4–6 PSI çalışma basıncı, 6 PSI üzerinde serbest bırakan bir basınç tahliye vanası
+    ve 8 PSI maksimum değer — havuzun yazdırılan aralık içinde çalıştırılması, normal kullanım sırasında 6 PSI tahliye
+    vanasının havalandırmasını sağlar. Bu sayfada teyit edilen rakamlar yer almaktadır; orijinal PDF referans amacıyla
+    değiştirilmeden barındırılır.
+safety:
+  title: Zorunlu Güvenlik Uyarıları
+  subtitle: Kurulumdan önce bunları okuyun. Aşağıdaki her uyarı tüm drop-stitch havuzlar ve SPA küvetler için zorunludur.
+  items:
+    - title: Önce Talimatları Okuyun
+      text: Havuzu kurmadan önce bu kılavuzu ve ürün sayfanızdaki Dahil edilenler listesini tamamen okuyun.
+      alt: 'Piktogram: kullanmadan önce kullanım kılavuzunu okuyun'
+    - title: Aktif Yetişkin Denetimi
+      text: >-
+        Çocuklar ve yüzme bilmeyenler, her zaman yetkin bir yetişkinin sürekli ve aktif gözetimine ihtiyaç duyarlar.
+        Küçükleri asla gözetimsiz bırakmayın.
+      alt: 'Piktogram: suda bir çocuğu aktif olarak denetleyen bir yetişkin'
+    - title: DALIŞ YOK – ATLAMA YOK
+      text: >-
+        Bu sığ, yer üstü bir havuzdur. Havuza dalmayın, atlamayın veya kaymayın; bunu yapmak ciddi omurga
+        yaralanmalarına, felce veya ölüme yol açabilir.
+      alt: 'Piktogram: dalmak yasaktır ve havuza atlamak yasaktır'
+    - title: Duvarlarda Yürümeyin
+      text: drop-stitch havuzun duvarlarında asla ayakta durmayın, oturmayın, yürümeyin, tırmanmayın veya zıplamayın.
+      alt: 'Piktogram: havuz duvarlarının üzerinde yürümeyin veya durmayın'
+    - title: Merdivenleri ve Oyuncakları Kaldır
+      text: >-
+        Küçük çocukların ilgisini çekmemek için kullanımdan sonra tüm yüzen oyuncakları havuzdan çıkarın. Havuz boş
+        olduğunda merdiveni çıkarın veya sabitleyin.
+    - title: Elektrik Güvenliği
+      text: >-
+        Havuzun etrafında güvenli bir elektrik mesafesi bırakın ve temizlik veya bakım yapmadan önce tüm pompa
+        ekipmanının elektrik bağlantısını kesin.
+setup:
+  title: Kurulum Kılavuzu - Altı Adım
+  subtitle: >-
+    Kapalı kutudan dolu havuza. Birlikte verilen elektrikli pompayla kurulum yaklaşık 15 dakika sürer; duvarlar çalışma
+    basıncına kabaca 10 dakika içinde ulaşır.
+  steps:
+    - title: Adım 1 – Valf Hazırlığı
+      alt: Dış valf kapağının sökülmesi ve orta raptiye konumunun kontrol edilmesi
+      paragraphs:
+        - >-
+          Dış valf kapağını saat yönünün tersine çevirerek çıkarın. Hortumu çıkardığınızda havanın kaçmaması için orta
+          valf itme piminin YUKARI konumda (kapalı / şişirme modu) olduğunu kontrol edin.
+    - title: Adım 2 — Bağlantı ve Kontrollü Enflasyon
+      alt: Hava pompası hortumunu çeyrek tur çevirerek şişirme valfine bağlama
+      paragraphs:
+        - >-
+          Hava pompası hortumunu şişirme valfine bağlayın ve sıkıca kilitlenene kadar saat yönünde çeyrek tur çevirin.
+          Pompayı çalıştırın: drop-stitch duvarları şekil alır ve basınç arttıkça sertleşir. Bir basınç göstergesini
+          izleyin ve önerilen 4–6 PSI (0.28–0.41 bar) çalışma basıncına kadar kademeli olarak şişirin.
+      warningLabel: Basınç sınırları
+      warningText: >-
+        Hiçbir zaman 8 PSI (0.55 bar) değerini aşmayın; bu, enflasyon hedefi değil, maksimum yapısal derecelendirmedir.
+        Duvarlardaki basınç tahliye vanası otomatik olarak 6 PSI üzerindeki havayı tahliye eder. Doğrudan güneş ışığı
+        duvarların içindeki havayı ısıtır ve basıncı artırır: Sıcak günlerde göstergeyi tekrar kontrol edin ve gerekirse
+        biraz hava boşaltın.
+    - title: Adım 3 — Sızdırmazlık ve Valf Sıkma
+      alt: Valfin valf anahtarıyla sıkılması ve koruyucu kapağın yeniden takılması
+      paragraphs:
+        - >-
+          Hortumu saat yönünün tersine çeyrek tur çevirerek ayırın. Valf portu çevresinde hafif bir sızıntı meydana
+          gelirse, valf anahtarını valf çentiklerine yerleştirin, valf gövdesini sıkıca tutun ve sabitlemek için saat
+          yönünde döndürün; aşırı sıkmayın. Koruyucu kapağı yeniden takın ve elle sıkın.
+    - title: Adım 4 — Filtrasyon Sistemi Bağlantısı
+      alt: Harici filtre hortumlarının giriş ve çıkış portlarına bağlanması
+      paragraphs:
+        - >-
+          Doldurmadan önce harici kum filtresi veya sirkülasyon pompası hortumlarını eşleşen Giriş ve Çıkış portlarına
+          sıkıca bağlayın. Havuzu filtreleme sistemi olmadan çalıştırıyorsanız, kullanılmayan tüm portları özel vidalı
+          kapaklarla sıkıca kapatın.
+    - title: Adım 5 – Doldurma ve Su Seviyesi Kontrolü
+      alt: Havuzun su seviyesini üst kenarın en az 10 cm altında tutarak doldurmak
+      paragraphs:
+        - Havuzu kademeli olarak doldurun, havuz gövdesinin düzgün ve dikey olarak sabit kaldığını sürekli kontrol edin.
+      warningLabel: Maksimum su seviyesi
+      warningText: >-
+        Su seviyesini her zaman havuzun üst kenarının en az 10 cm altında tutun. Asla aşırı doldurmayın; taşma yapıyı
+        eğebilir veya deforme edebilir.
+    - title: Adım 6 — Aksesuarlar ve Havuz Örtüsü
+      alt: Havuz merdiveninin sabitlenmesi ve koruyucu havuz örtüsünün takılması
+      paragraphs:
+        - >-
+          Havuz merdivenini sağlam, düz bir zemine dikin ve sabitleyin. Havuzun kullanılmadığı zamanlarda koruyucu
+          kapağı entegre askılarıyla birlikte takın ve havuza kimse girmeden kapağı tamamen çıkarın.
+        - >-
+          Merdivenler, kapaklar ve filtreleme pompaları isteğe bağlı aksesuarlardır ve her perakende setin parçası
+          değildir; ürün sayfanızdaki Dahil olanlar listesini kontrol edin.
+draining:
+  title: Boşaltma ve Mevsimsel Depolama
+  subtitle: >-
+    Sezon sonunda havuzu temiz bir şekilde paketlemek için dört adım: boşaltın, temizleyin ve kurulayın, havasını
+    söndürün, katlayın ve saklayın.
+  steps:
+    - title: 1. Boşaltma işlemini tamamlayın
+      alt: Kırmızı Su Çıkışı tahliye portuna takılı tahliye hortumu
+      text: >-
+        Suyu güvenli bir şekilde uzaklaştırmak için kırmızı "Su Çıkışı" tahliye portuna bir tahliye hortumu takın veya
+        bir dalgıç karter pompasıyla tahliye edin. İşiniz bittiğinde tüm harici hortumları ve bağlantı parçalarını
+        ayırın.
+    - title: 2. Temizleme ve Tam Kurutma
+      alt: Havuz iç ve dış yüzeylerinin kurumadan temizlenmesi
+      text: >-
+        Hem iç hem de dış yüzeyleri temizleyin. Paketlemeden önce havuzun tamamen kurumasını bekleyin; uygunsuz nemli
+        depolama, aşınmayı hızlandırır ve küf oluşumunu teşvik eder.
+    - title: 3. Deflasyonu Tamamlayın
+      text: >-
+        Valf kapağını açın, orta pime bastırın ve aşağı (söndürme) konumda kilitlemek için saat yönünde çevirin. Havuz
+        düzleşene kadar tüm kalan havayı çıkarmak için pompa hortumunu hava pompasının indirme portuna bağlayın.
+    - title: 4. Katlama ve Saklama
+      alt: Sönük havuzun düz bir şekilde katlanması ve saklama çantasına konulması
+      text: >-
+        Bağlantı portlarının karşısındaki kısmı içe doğru katlayın, ardından her iki yan kısmı da içe doğru katlayın ve
+        düz bir şekilde katlayın; sert vanalar ve bağlantı parçalarının kırışmasını önleyin. Kayışla sabitleyin, saklama
+        çantasına koyun ve serin, kuru bir yerde, ısı kaynaklarından ve keskin nesnelerden uzakta saklayın.
+leak:
+  title: Sızıntı Tespiti ve Yama Onarımları
+  findingTitle: Sızıntı bulma
+  findingText: >-
+    Havuz hava basıncını alışılmadık derecede hızlı kaybederse, dikişlerin ve valf çevrelerinin üzerine sabunlu su
+    sürün; hava kabarcıkları sızıntının kaynağını belirler.
+  patchTitle: Yama prosedürü
+  patchSteps:
+    - Hasarlı alanı tamamen boşaltın, söndürün, temizleyin ve kurutun.
+    - Delinme kenarının en az 2–3 cm ötesine uzanan dairesel veya yuvarlak bir PVC yamasını kesin.
+    - >-
+      Her iki yüzeye de eşit miktarda onarım yapıştırıcısı uygulayın, yamayı bölgeye sıkıca bastırın ve sıkışan tüm hava
+      kabarcıklarını düzeltin.
+    - >-
+      Yamayı kelepçeleyin veya ağırlıklandırın ve yeniden şişirmeden veya suyla doldurmadan önce en az 24 saat süreyle
+      rahatsız edilmeden kürlenmesini bekleyin.
+  notePre: >-
+    Her perakende yüzme havuzu seti, tam olarak bu amaç için bir tamir seti ile birlikte gönderilir. Yedek yamalara,
+    valflere veya yapıştırıcıya mı ihtiyacınız var? E-posta
+  notePost: .
+  imageAlt: Sabunlu suyla bir sızıntının yerini tespit etmek ve yuvarlak bir PVC yama uygulamak
+related:
+  title: İlgili Yardım
+  readMore: Daha fazlasını okuyun →
+  items:
+    - title: 8 Adımda Şişme Havuz Kurulumu
+      description: Tam resimli kurulum kılavuzu — ilk yüzmeye saha hazırlığı.
+    - title: Şişme Havuz Ne PSI Kullanmalı?
+      description: Çalışma aralığının neden 4–6 PSI olduğu, bunun nasıl ölçüleceği ve tahliye vanasının ne yaptığı.
+    - title: Havuz Sızıntıları Nasıl Önlenir ve Onarılır
+      description: Birlikte verilen tamir kitiyle sızıntı önleme ve sahada onarım.
+    - title: Drop Stitch Havuzu Nasıl Saklanır
+      description: Sezon sonunda boşaltma, kurutma, katlama ve kışlık depolama rutini.
+    - title: İade ve Garanti
+      description: 30 günlük iade ve üretim hatalarına karşı 2 yıllık sınırlı garanti.
+    - title: Destek Merkezi
+      description: Kurulum yardımı, su bakımı, sorun giderme ve doğrudan iletişim.
+cta:
+  title: Bir adımla ilgili sorunuz mu var?
+  text: >-
+    Bize sorunuzu, sipariş referansınızı veya sorunun fotoğrafını gönderin; destek ekibimiz bir iş günü içinde yanıt
+    verir.
+  buttonPrimary: Destek Ekibiyle İletişime Geçin
+

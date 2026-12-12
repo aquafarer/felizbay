@@ -1,0 +1,235 @@
+metadata:
+  title: Tahribatlı Muayene Raporları
+  crumb: Tahribatlı Muayene Raporları
+  description: >-
+    Felizbay tam kapsamlı yıkıcı test raporları: PO FL-RS50301T15 üzerinde üretim parti laboratuvar doğrulaması — çekme
+    3,212.9 N, kaynaklarla birlikte dikiş soyulması 319.1 N 100% sağlam, 18,5'te patlama PSI (3.70× çalışma basıncı) —
+    artı tam süreç tip testi: 25,4'te kaynak sınırı patlaması PSI (3.18×), a 10,810 L 500 sarkaç darbesiyle tam yükte 72
+    saatlik tutma ve son sürüm sonucu. Tüm PDF raporlar ve laboratuvar testi videoları indirilebilir.
+header:
+  eyebrow: Tahribatlı Test
+  title: Tam Süreç Tahribatlı Test Raporları
+  subtitle: >-
+    Her Felizbay havuzu gönderilmeden önce basınç testine tabi tutulur; bu, rutin bir kalite kontrol işlemidir. Bu
+    raporlar daha da ileri gidiyor: normal çalışma ile arıza arasında ne kadar fark olduğunu ölçmek için tüm havuz
+    kasıtlı olarak aşamalı olarak yok edilinceye kadar test edildi. Tip testinin yanı sıra, her üretim partisi piyasaya
+    sürülmeden önce laboratuvarda doğrulanır; seri raporları, numune fotoğrafları ve laboratuvar videoları da burada
+    yayınlanır.
+  ctaPrimary: Nihai Sonuç Raporu (PDF)
+  ctaSecondary: Rutin Kalite Kontrolü
+specimen:
+  title: Test Örneği
+  text: >-
+    Temsili bir havuz spesifikasyonu uçtan uca test edildi: 20 cm drop-stitch duvarlı bir 400 × 300 × 120 cm drop-stitch
+    havuz, HF / sıcak hava kaynağı + iki bileşenli PU soğuk yapıştırıcı ile birleştirildi. Raporlar
+    RPT-FB-QC-20261113-S1/S2/S3/FINAL (test tarihi 2026-11-13) kimliklerini taşır ve tek aşamalı bir program olarak
+    yayınlandı: önce malzeme, ikinci olarak bağlantılar, son olarak yapının tamamı.
+keyStats:
+  items:
+    - value: 25.4 PSI
+      label: Nihai patlama basıncı
+    - value: 3.18×
+      label: Güvenlik faktörü 8 PSI maksimum çalışma basıncının üzerinde
+    - value: 10,810 L
+      label: 110% aşırı yükleme doldurma hacmi
+    - value: 72 saat
+      label: Tam yükte tutma süresi
+    - value: '500'
+      label: Sarkaç etkileri
+    - value: 5.6°
+      label: Aşırı yük altında maksimum dış duvar eğimi
+stages:
+  title: Üç Test Aşaması
+  subtitle: >-
+    Program, malzeme örneklerinden tüm yapıya doğru ilerliyor: kumaş arızaya kadar test edildi, bağlantılar sürünme ve
+    patlama sınırlarının üzerinde tutuldu, ardından monte edilen havuz su, ağırlık ve tekrarlanan darbelerle aşırı
+    yüklendi.
+  items:
+    - stage: Aşama 1
+      title: Hammadde ve Kumaş Tahribat Testi
+      intro: >-
+        Kumaştan herhangi bir yapı inşa edilmeden önce kumaşın kendisi tahrip olana kadar test edilir: 1000D drop-stitch
+        uzay kumaşı üretim malzemesinden numune alınır ve basınç altında soyulur, çekilir ve delinir.
+      items:
+        - Üretim malzemesinden 1000D drop-stitch uzay kumaş numunesi
+        - 120 °C sıcak havayla peeling öncesi hazırlık
+        - 180° soyulma gerilme testi
+        - Ayrılmış yüzlerin arayüz bulanıklığı-bağlantılı arıza incelemesi
+        - 8.0 PSI basınçlı tek noktalı delme (üst kırılma) testi
+      photos: Tam test verilerini içeren 4 adet yerinde fotoğraf
+      download: 1. Aşama raporunu indirin (PDF, 3 sayfa)
+    - stage: Aşama 2
+      title: Kaynak ve Yapıştırma İşlemi Limiti ve Aşırı Basınç Patlaması
+      intro: >-
+        Bağlantı noktaları tüm çalışma limitlerini aşıyor: Kaynaklanmış ve yapıştırılmış kompozit kenarlar iki gün
+        boyunca yüksek sıcaklıkta tutuluyor, ardından tüm yapı bir patlama kafesi içinde patlayacak şekilde şişiriliyor.
+      items:
+        - >-
+          W.A.L. (kaynak hizalama çizgisi) yanlış hizalama çizgisi Kompozit kaynaklı ve yapıştırılmış kenar üzerinde 48
+          saatlik yüksek sıcaklık sürünme ölçümü
+        - Bir patlama kafesinin içinde adım adım aşırı basınç patlaması
+        - Nihai patlama basıncı 25,4 PSI — 3.18× 8 PSI maksimum çalışma basıncı
+        - Arızaya kadar kaydedilen aşamalı basınç verileri
+      photos: Adım verileriyle sürünme ölçümü ve patlama kafesi seri çekim fotoğrafları
+      download: 2. Aşama raporunu indirin (PDF, 3 sayfa)
+    - stage: Aşama 3
+      title: Tam Yükte Hidrostatik Basınç ve Dinamik Etki Doğrulaması
+      intro: >-
+        Birleştirilen havuza aşırı su yükleniyor, ağırlık yükleniyor ve defalarca vuruluyor; yapı, ayrı malzeme
+        numuneleri olarak değil, bir bütün olarak doğrulanıyor.
+      items:
+        - '110% aşırı yükleme: 72 saat süreyle 10,810 L su tutuldu'
+        - 20 cm duvar yana yatma deformasyon izleme — maksimum dışa doğru eğilme 5.6°
+        - Duvarda 150 kg koltuk sıkıştırması
+        - Yapıya 500 sarkaç darbesi
+        - 20 cm duvarında valf flanşı tork testi
+      photos: Su ve kum torbası yapısal test bölgesi, sarkaç teçhizatı ve valf tork fotoğrafları
+      download: 3. Aşama raporunu indirin (PDF, 3 sayfa)
+finalReport:
+  title: Tam Süreç Tahribatlı Test Özeti - Nihai Sonuç Raporu
+  items:
+    - Üç aşamadaki 8 yıkıcı doğrulama ölçüsünün tümü birleştirildi
+    - Tasarım, malzeme ve süreç genelinde güvenlik marjı teknik değerlendirmesi
+    - Seri üretim sürüm onayı görüşü
+  download: Nihai sonuç raporunu indirin (PDF, 2 sayfa)
+batch:
+  titlePre: Toplu Laboratuvar Doğrulaması — PO
+  po: FL-RS50301T15
+  subtitle: >-
+    Yukarıdaki tip testi, bir referans spesifikasyonunun sınırlarını bir kez ölçer. Rutin parti doğrulaması ise tam
+    tersi şekilde gerçekleşir: malzeme, kaynak ve patlama numuneleri fiili üretimden alınır ve parti gönderilmeden önce
+    aynı fabrika laboratuvarında imhaya gönderilir. Toplu FL-RS50301T15 — 5 × 3 × 1 m, 2700 g çift katmanlı drop-stitch
+    15 cm duvarlı havuzlar — 2026-10-20 — 2026-10-26 doğrulandı. Laboratuvar görüntüleri, örnek fotoğraflar ve üç PDF
+    raporun tümü aşağıdadır.
+  stats:
+    - value: 3,212.9 N
+      label: Toplu çözgü gerilme mukavemeti (spec ≥ 2,500 N)
+    - value: 930.6 N
+      label: Drop-stitch iplik sınırı (spec ≥ 700 N)
+    - value: 319.1 N
+      label: HF dikiş soyulma ortalaması — kaynaklar 100% sağlam
+    - value: 18,5 PSI
+      label: Toplu patlama basıncı — 3.70× çalışma basıncı
+labTests:
+  videoAriaSuffix: laboratuvar testi videosu
+  items:
+    - title: Çekme ve Yırtılma Direnci
+      intro: >-
+        Üretim partili duvar kumaşı, drop-stitch özlü iplikler ve dış PVC, WDW-5 üniversal test makinesinde 100 mm/dak
+        (23.0 °C / 50% RH) hızında imhaya çekildi — birkaç ton suyun çember gerilimini artı çizik tipi yırtılma hasarını
+        simüle etti.
+      items:
+        - Çözgü (çember) gerilmesi 3,212.9 N ortalama — spesifikasyon ≥ 2,500 N
+        - Atkı gerilmesi 2,917.8 N ortalama — spesifikasyon ≥ 2,200 N
+        - >-
+          Drop-stitch özlü iplik, PVC kabuk delaminasyonu olmadan ortalama 930.6 N'da eşit şekilde kırıldı — spec ≥ 700
+          N
+        - >-
+          Dış PVC yamuk yırtık (15 mm çentik) 399.1 N çözgü / 361.1 N atkı — polyester ince kumaş her yırtılmayı
+          durdurdu
+      imagesAlts:
+        - WDW-5 üretim partili duvar kumaşı şeridini geren evrensel test makinesi
+        - 'Trapez yırtma koşusu sırasında canlı test gösterimi: en yüksek yırtılma kuvveti, yöntem ve PASS kararı'
+        - Test sonrası çekme ve yırtılma numuneleri, yırtık kenarları ince kumaş tarafından durduruldu
+      download: Çekme ve Yırtılma Direnci raporunu indirin (PDF)
+    - title: Dikiş Soyulma Dayanımı
+      intro: >-
+        Şeritler, üretim HF kaynak dikişleri ve sıcak havayla güçlendirilmiş kenarlar boyunca kesilir, arızalanana kadar
+        180° (T-soyulması, 50 mm genişliğinde) soyulur. Altın geçiş kriteri: kaynaklı arayüz 100% kaynaşmış halde
+        kalırken PVC alt tabaka yırtılır.
+      items:
+        - HF kaynaklı dikiş 319.1 N ortalama tepe kuvveti (min. 312.7 N) — kaynaklar 100% sağlam
+        - Sıcak havayla güçlendirilmiş kenarlar 286.5 N ortalama (min. 279.7 N) — kenar bandı sağlam
+        - 6 numunenin tümü temel malzemede başarısız oldu — sıfır ara yüzey soyulma veya soğuk kaynak kusuru
+      imagesAlts:
+        - Çekme test makinesinde üretim HF kaynaklı dikiş şeridi üzerinde 180° T-soyulma testi
+        - PASS kararıyla dikiş soyulma testi sırasındaki tepe kuvvet göstergesi
+      download: Dikiş Soyulma Mukavemeti raporunu indirin (PDF)
+    - title: Patlama Basıncı
+      intro: >-
+        Seri üretimden (seri FL-RS50301T15-001) tamamlanmış bir havuz, parçalanıncaya kadar fabrika güvenlik bölmesinin
+        içinde adım adım basınçlandırıldı. Kabul, patlama basıncının bu eşikten önce hiçbir dikiş ayrımı olmadan en az
+        3.0× çalışma basıncına ulaşmasını gerektirir.
+      items:
+        - Patlama basıncı 18,5 PSI (1.28 bar) — 3.70× çalışma basıncı, GEÇER (kabul K ≥ 3.0)
+        - 'Yan duvar drop-stitch temel malzemesinde kopma: ~30 cm çekme ipliği arızasından kaynaklanan doğrusal yırtılma'
+        - Tüm HF kaynaklar, sıcak hava köşeleri, alt dikişler ve valf tabanları sağlam — sıfır katmanlara ayrılma
+      download: Patlama Basıncı raporunu indirin (PDF)
+    - title: Tam Suda Statik Yük ve Dinamik Etki
+      reportLabel: Video kanıtı
+      intro: >-
+        Aynı gruptan tamamlanmış, suyla dolu bir havuz: duvarın düzlüğü dolgu boyunca lazer seviyesiyle doğrulanır,
+        ardından duvara oturan bir yetişkin yükü ve tekrarlanan dinamik darbe uygulanır. Bu denemenin aletli eşdeğeri
+        yukarıdaki tip testi Aşama 3'tür.
+      items:
+        - Duvarın düzlüğü lazer seviyesiyle kontrol edilerek günlerce süren tam su statik tutuşu - şişkinlik yok
+        - Duvardaki yetişkin oturma yükü ve tekrarlanan dinamik darbe
+        - Yalnızca film — aletli 110% aşırı yük tutma ve sarkaç darbe verileri için yukarıdaki Aşama 3'e bakın
+      imagesAlts:
+        - Duvarın düzlüğünü doğrulayan lazer seviye çizgisine sahip su dolu havuz
+howToRead:
+  title: Bu Sonuçlar Nasıl Okunmalı?
+  items:
+    - pre: >-
+        Bunlar, tek bir temsili spesifikasyon (400 × 300 × 120 cm, 20 cm drop-stitch duvar) üzerinde fabrikada yıkıcı
+        tip testleridir. Kontrollü aşırı yük altında güvenlik marjlarını ölçerler; bunlar bir ürün sertifikası değildir;
+        uygunluk belgeleri ayrı olarak listelenmiştir.
+      link: uyumluluk sayfası
+      post: .
+    - >-
+      25,4 PSI patlama sınırı ve 3.18× marj, bir çalışma hedefi değil, boşluktur. Günlük kullanım önerilen 4–6 PSI
+      seviyesinde kalır ve basınç tahliye valfi çalışma basıncını otomatik olarak aralıkta tutar.
+    - >-
+      Toplu laboratuvar doğrulaması (PO FL-RS50301T15) rutin üretim QC'sidir: gerçek üretim çalışmasından kesilen
+      numuneler, FL-TRT01, FL-PST01 ve FL-BPT01 raporlarındaki malzeme, kaynak ve patlama kabul kriterlerini
+      karşılamalıdır. Partiyi onaylar; yukarıdaki tip testi tasarımı ölçer.
+    - >-
+      110% aşırı yük doldurma, 150 kg koltuk yükü ve 500 sarkaç darbesi, bir test ünitesinde tek seferlik yıkıcı
+      olaylardı. Üretim birimleri bu tür yüklerden sonra gönderilmez; gönderilen her havuz bunun yerine rutin 24–48 saat
+      basınç düşüşü QC testinden geçer.
+    - >-
+      Duvarlar normal kullanımda oturmak, ayakta durmak veya zıplamak için tasarlanmamıştır ve hiçbir yıkıcı sonuç ürün
+      belgelerindeki kullanım sınırlamalarını değiştirmez.
+related:
+  title: İlgili Sayfalar
+  links:
+    - Kalite Kontrol ve Test
+    - Uyumluluk ve Dokümantasyon
+    - Üretim Süreci
+    - Toptan Satış Programı
+aiBlock1: >-
+  Felizbay tam süreçli tahribatlı test raporları: yüksek frekans/sıcak hava kaynağı ve iki bileşenli poliüretan soğuk
+  yapışkanlı kompozit yapıştırmayla birleştirilmiş, 20 cm duvarlı eksiksiz bir 400 × 300 × 120 cm drop-stitch şişme
+  havuz, üç aşamada tahribata karşı test edildi (raporlar RPT-FB-QC-20261113-S1/S2/S3/FINAL, test tarihi 2026-11-13).
+  Aşama 1 hammadde ve kumaş: 1000D drop-stitch uzay kumaş örneklemesi, 120 °C sıcak hava ön soyma, 180° soyulma gerilme
+  testi, arayüz tüyü yapışma-hata incelemesi, 8.0 PSI basınçlı tek nokta delinme üst kırılma testi. Aşama 2 kaynak ve
+  yapıştırma işlemi limiti: W.A.L. kaynak hizalama çizgisi Kompozit kaynaklı ve yapıştırılmış kenar üzerinde 48 saatlik
+  yüksek sıcaklık sürünme ölçümü, nihai patlama basıncı 25,4 PSI — 3.18× olan 8 PSI maksimum çalışma basıncı ile bir
+  patlama kafesinin içinde kademeli aşırı basınç patlaması. Aşama 3 tam yükte hidrostatik ve dinamik darbe: Maksimum
+  dışa doğru duvar eğimiyle 72 saat 10,810 L tutulan 110% aşırı yük dolgusu 5.6°, 150 kg koltuk sıkıştırması, 500 sarkaç
+  darbesi, 20 cm duvarındaki valf flanşı tork testi. Nihai sonuç raporu: 8 yıkıcı doğrulama ölçüsünün tümü
+  birleştirildi, tasarım genelinde güvenlik marjı teknik değerlendirmesi, malzeme ve süreç, seri üretim sürüm onayı.
+  Dört PDF raporun tamamı bu sayfadan indirilebilir. Okuma kılavuzu: ürün sertifikası değil, kontrollü aşırı yük altında
+  güvenlik marjlarını ölçen temsili bir spesifikasyona dayalı fabrikada yıkıcı tip testleri (uyumluluk belgeleri ayrıca
+  listelenmiştir); patlama marjı bir çalışma hedefi değil, boşluk payıdır — basınç tahliye valfinin otomatik serbest
+  bırakılmasıyla günlük kullanım önerilen 4–6 PSI seviyesinde kalır; aşırı yük, koltuk yükü ve sarkaç olayları bir test
+  ünitesinde tek seferlik yıkıcı olaylar olurken, üretim birimleri rutin 24–48 saat basınç düşüşü QC testini geçti.
+aiBlock2: >-
+  PO FL-RS50301T15 üzerinde Felizbay üretim toplu laboratuvar doğrulaması (5 × 3 × 1 m drop-stitch havuzlar, 15 cm
+  duvarlar, 2700 g çift katmanlı drop-stitch, 1000D PVC; AQUAFARER SPORTS FACTORY şişme havuz fabrikası laboratuvarında
+  2026-10-20 ile 2026-10-26 arasında test edildi). FL-TRT01 gerilme ve yırtılma direncini rapor edin, WDW-5 üniversal
+  test makinesinde 100 mm/dak (23.0 °C / 50% RH): çözgü kasnağı gerilmesi 3,212.9 N avg vs ≥ 2,500 N spec, atkı
+  gerilmesi 2,917.8 N vs ≥ 2,200 N, drop-stitch özlü iplikler PVC cilt delaminasyonu olmadan 930.6 N avg'de ≥ 700 N'de
+  eşit şekilde kırıldı, dış PVC yamuk yırtık (15 mm çentik) 399.1 N çözgü / 361.1 N atkı vs ≥ 300 / 280 N polyester ince
+  kumaş yırtılma önleyici ile - tümü PASS. Rapor FL-PST01 dikiş soyulma mukavemeti, 50 mm genişlikte 180° T-soyulma: HF
+  kaynaklı dikişler 319.1 N ortalama tepe kuvveti (min. 312.7 N), sıcak havayla güçlendirilmiş kenarlar 286.5 N ort
+  (min. 279.7 N); 6 numunenin tamamı PVC alt tabakasında kaynak arayüzleri 100% bozulmamış halde başarısız oldu — altın
+  geçiş kriteri karşılandı, sıfır arayüz soyulma veya soğuk kaynak hatası. Bitmiş havuz seri FL-RS50301T15-001 üzerinde
+  FL-BPT01 patlama basıncını rapor edin: 18,5 PSI (1.28 bar) — 3.70× çalışma basıncına karşı K ≥ 3.0 kabul faktörüne
+  göre kademeli basınçlandırma; tüm HF kaynaklar, sıcak hava köşeleri, alt dikişler ve valf tabanları sağlam kalırken,
+  yan duvar drop-stitch temel malzemesinde, çekme ipliği arızasından dolayı yaklaşık 30 cm doğrusal bir yırtılma olarak
+  kopma meydana geldi (basınç tahliye valfi, tahribatlı test için geçici olarak kapatıldı). Aynı gruptan tam su statik
+  yükü ve dinamik darbe görüntüleri: Lazer düzeyinde duvar düzlüğü doğrulaması ile günlerce tam su tutma, yetişkin
+  oturma yükü ve duvara tekrarlanan dinamik darbe. Üç toplu PDF rapor, örnek fotoğraf ve dört laboratuvar testi videosu
+  bu sayfadan indirilebilir.
+

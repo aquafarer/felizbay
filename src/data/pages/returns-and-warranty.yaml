@@ -1,0 +1,41 @@
+metadata:
+  title: Returns & Warranty
+  crumb: Returns & Warranty
+  description: 'Felizbay return policy for online retail orders (30 days, unused, original packaging) and the 2-year limited warranty against manufacturing defects.'
+title: Returns & Warranty
+lastUpdated: 'Last updated: October 28, 2026'
+intro: 'This page explains how returns, refunds, and warranty claims work for Felizbay purchases. It covers two channels: single-piece online retail orders placed through this website''s checkout, and wholesale or project orders placed through written quotations.'
+returns:
+  title: Returns — Online Retail Orders
+  leadPre: 'If your online retail order (single-piece purchase through this website''s checkout) is not the right fit, you can return it within'
+  leadStrong: 30 days of delivery
+  leadPost: .
+  bullets:
+    - 'The pool must be <strong>unused</strong> — not inflated, not filled with water — and returned in its original packaging with all accessories originally supplied with your selected set (see the Included list on the product page).'
+    - Refunds are issued to your original payment method after the returned item passes inspection.
+    - 'Return shipping is paid by the buyer, except for defective or incorrect items — in those cases we cover the return cost or provide a prepaid label.'
+    - Custom or made-to-order items cannot be returned.
+  followUp: 'To start a return, email info@felizbay.com with your order reference and a short description of the reason. We reply within one business day with return instructions and the return address.'
+warranty:
+  title: Warranty — 2-Year Limited
+  leadPre: 'Felizbay pools and SPA tubs carry a'
+  leadStrong: 2-year limited warranty against manufacturing defects
+  leadPost: ', covering seams, valves, and drop-stitch fabric. The retail swim-pool sets ship with a repair kit for small field repairs, and spare parts — valves, patches, pumps, covers — remain available through info@felizbay.com for the life of the product. Model-specific warranty documentation is provided with each product; where that documentation differs from this section, it governs.'
+  notCoveredLead: 'The warranty does not cover:'
+  bullets:
+    - normal wear and abrasion from regular use;
+    - punctures or cuts from sharp objects, pets, or rough surfaces;
+    - 'damage from over-inflation above the recommended 4–6 PSI operating pressure;'
+    - 'damage from improper water chemistry, cleaning agents, or UV exposure against the care instructions;'
+    - unauthorized modifications or repairs;
+    - 'accidental damage, fire, or natural events.'
+  followUp: 'The first remedy for a warranty issue is repair — patch, valve, or spare-part replacement — followed by replacement of the defective component or of the unit. To make a warranty claim, email info@felizbay.com with your order reference, a description of the issue, and photos. Claims are answered within one business day.'
+wholesale:
+  title: Wholesale & Project Orders
+  text: 'Wholesale, OEM, and project orders are placed through written quotations and order confirmations. Your quotation specifies prices, delivery terms, lead times, and any order-specific conditions, including any return arrangements. The 2-year limited warranty above applies to manufacturing defects on wholesale orders as well; transit and handling terms follow the agreed Incoterms (typically FOB Qingdao).'
+statutory:
+  title: Your Statutory Rights
+  text: 'Nothing in this policy limits any mandatory consumer rights you have under the laws of your country or region.'
+contact:
+  title: Contact
+  text: 'For returns, warranty claims, or questions about this policy, contact us at info@felizbay.com — we reply within one business day.'

@@ -2856,6 +2856,29 @@ GROUP CO.,LTD` 等任意空白断点，通用正则 `/QINGDAO[ \t\r\n]+VATRAD[ \
 
 **已知限制（§19.50 候选）**：①66 段 EN 回退（aiBlock/meta description 为主，el/tl/fa/hu/kk 等语言质量门全通道拒绝）——机翻语义抽样轮或手工定点修复；②pool-idea-detail-l10n 37 语言 MD 内 /oem-odm/ 等链接维持 EN 根（正文内链本地化未做）；③§19.48 遗留 de "Führung"、ar MT 语义错仍在；④剩余 root-only：guides、support、returns-and-warranty、products/specs|compare、best-drop-stitch、user-manual。
 
+### 19.50 支持信任页 ×6 全量本地化 + 机翻管线令牌保护四项加固（37 语言） (2026-12-12)
+
+**背景**：§19.49 已知限制 ④ 的收尾——6 个售后信任页 root-only（/support/ /user-manual/ /returns-and-warranty/ /compliance/ /destructive-testing/ /best-drop-stitch-inflatable-pools/，原硬编码 105–314 行/页），prod-smoke 对其中 4 页有 marker 断言（L193/195-201/212/228-256：user-manual 'Mandatory Safety Warnings'/'4–6 PSI'/'relief valve'/manual PDF href/'factory has confirmed the correct figures'、returns 'accessories originally supplied with your selected set'、destructive-testing '25.4 PSI'/'10,810 L'/'RPT-FB-QC-20261113'+4 PDF href）。best-drop-stitch 页含 FAQPage + ItemList JSON-LD。
+
+**实现**：
+
+- **6 个 EN 源 SSOT** `src/data/pages/{support,user-manual,returns-and-warranty,compliance,destructive-testing,best-drop-stitch-inflatable-pools}.yaml`（新，合计 476 串）：metadata（title/crumb/description）、页面主体、FAQ items、aiBlock；**纯显示文本 SSOT**——链接 href、图标名、表格规格（PSI/容量/PDF 文件名）、程序字段全部留组件结构数组不进 YAML。
+- **6 个共享组件** `src/components/biz/{Support,UserManual,ReturnsAndWarranty,Compliance,DestructiveTesting,BestDropStitchPools}.astro`（新）：props `{page, lang}`，href 全走 localizeHref；best-drop-stitch 的 ItemList JSON-LD 程序生成（getProducts）+ FAQPage 用译后 faq.items；user-manual 相关页图标 fallback 修正 `tabler:circle-help`→`tabler:help-circle`（前者不在 VALID_ICON_NAMES，build 时被 gen-icon-svgs 打入 BROKEN 列表——dist 首轮审计发现后修复并重建）。
+- **12 个薄壳**：6 根页覆写 + 6 `pages/[lang]/{name}.astro`（quality-control.astro 先例逐行对照）；best-drop-stitch 面包屑 root=[Products, crumb]、[lang]=[t('nav.home'), Products, crumb]。
+- **路由接线**：`root-only.ts` LOCALIZED_ROUTE_STEMS（27 项）+ `routing.ts` LOCALIZED_ROUTES（24 项）各加 6 stem。
+- **翻译管线** `scripts/translate-support-yaml.mjs`（新）：6 页合并收集 + 三通道 + isFossil + keptFossil + applyUnitFix + tokensIntact + support-yaml-cache.json。**结果**：476 串 ×36 语言，apiCalls≈995，仅 tl 2 段 EN 回退（destructive-testing aiBlock×2，Taglish 技术复合词回声触发 isFossil 5-gram 误报——§19.48 tl 先例延续，可见内容不受影响）。
+- **管线四项加固**（本轮反复调试沉淀，均已回写到 translate-support-yaml.mjs）：
+  1. **范围令牌整体保护**（单值单位模式之前）：`/\d+(?:[.,]\d+)?\s*[–-]\s*\d+(?:[.,]\d+)?\s*(?:units…)(?![A-Za-z])/gi`——"24–48 hour"/"4–6 PSI"/"30-60 days" 整体成 {{N}}，否则残留 "24-{{N}}" 连字符邻接令牌被 MT 确定性吞括号（de aiBlock1 "{18}}"、cs/fa "30-{0}}" 根因）。
+  2. **dedupeTokens 重试**：Turkic SOV 词序重排复制令牌（kk "{{12}}"×2）——令牌全在位、无外来源、仅重复时去重重过门（protect() 保证每令牌在源恰好出现一次，安全）。
+  3. **translateLongBySentence 第 4 通道**：句切（≤450 字符/≤12 令牌/块）→ 仍败按 `/(?<=,)\s+/` 逗号子切（千分位 "3,{{N}}" 逗号后无空白不被切）→ 重组整体校验；单句长段退化逗号切。
+  4. **双重包裹 lookaround 修复**：protect 正则 `\{\w+\}` → `(?<!\{)\{\w+\}(?!\})`——旧模式把已插入的 {{0}} 内层 {0} 二次包裹成 {{{2}}}，unprotect 后残留字面 {{0}}（36 语言 returns <strong> 标签段 + 37 条缓存污染）；启动时清洗双括号损坏缓存条目。
+- **遗留泄漏顺带修复**（§19.49 补丁的 tokensIntact 未覆盖旧脚本）：request-quotation（20 语言 "30-{0}}" 类）+ find-your-pool（az/kk/uz modelLine "${2}}"）——`translate-rq-yaml.mjs`/`translate-fyp-yaml.mjs` 移植 tokensIntact 门 + 启动缓存清洗 + rq 补范围令牌模式；rq 清除 28 条、fyp 清除 4+7 条损坏缓存条目重译，两轮重跑 0 失败。sr "Choose the Right{{0}}Inquiry Level" MT 确定性合并（"прави{0}}"）——手工塞语译文 `Изаберите прави<br />ниво упита` + 缓存注入（§19.48/19.49 定点修复同模式）。
+- **YAML 引号修复**：returns-and-warranty.yaml EN `notCoveredLead: The warranty does not cover:` 尾冒号未引号（js-yaml "bad indentation"）——单引号包裹。
+
+**验证**：`npm run check` 0 errors（含 translation self-check）；build EXIT=0——**astro 1856 页（基线 1634+222=37×6 精确吻合）**、validate-dist PASS（1788 sitemap URLs，+216=36×6）、audit-links PASS（289,399 refs 0 断链）、fold-canonical folded=17 基线持平；**全局令牌泄漏扫描 src/data/pages/** 零命中**（rq/fyp 修复后连 llms-full.txt 里 fi/hu 等历史泄漏行也一并转正）**；216 译后 YAML 审计（.cache/audit-yaml.mjs）parseErr=0 mojibake=0 tokenLeak=0 keyMismatch=0；222 dist 新页 U+FFFD=0、令牌残留=0、222/222 落盘；dist 抽查——/de/support/ 德语、/ar/support/ RTL、/ru/destructive-testing/ 'RPT-FB-QC-20261113'+'25.4 PSI' 保留、/fr/returns-and-warranty/ self-canonical+38 hreflang、/en/ 镜像页存在、/kk/best-drop-stitch/ 对比表西里尔字母；**4 个根页 prod-smoke markers 全保留**（user-manual 6 markers+manual PDF、returns、destructive-testing 7 PDF href、support title）；best-drop-stitch @graph 断言仅适用首页（Layout 全局块覆盖本页，符合 JSON-LD 实体枢纽约定）。
+
+**已知限制（§19.51 候选）**：①tl 2 段 EN 回退（sr-only AI 块）+ §19.49 遗留 66 段 EN 回退存量——机翻语义抽样轮统一处理；②MD 正文内链（/guides/* 等）在 36 语言页维持 EN 根——localizeHref 自动保持，正文内链本地化未做；③§19.48/19.49 遗留 de "Führung"、ar MT 语义错仍在；④剩余 root-only 仅 guides 树、products/specs|compare 两页（预计下一增量收尾）。
+
 ---
 
 ## 20. 业务交接：询盘回访模板与待解锁清单 (2026-11-14)

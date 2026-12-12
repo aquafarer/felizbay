@@ -1,0 +1,243 @@
+metadata:
+  title: Mga Mapanirang Ulat sa Pagsubok
+  crumb: Mga Mapanirang Ulat sa Pagsubok
+  description: >-
+    Felizbay kumpletong ulat ng destructive test: pag-verify sa lab ng production batch sa PO FL-RS50301T15 — tensile
+    3,212.9 N, pag-peel ng seam 319.1 N nang hindi nasisira ang mga weld 100%, pag-burst sa 18.5 PSI (3.70× working
+    pressure) — pati na ang type test sa buong proseso: pag-burst sa limitasyon ng weld sa 25.4 PSI (3.18×), 10,810 L 72
+    oras na pag-hold sa full load na may 500 pendulum impact, at ang konklusyon sa panghuling pag-release. Mada-download
+    ang lahat ng PDF report at video ng lab test.
+header:
+  eyebrow: Mapanirang Pagsubok
+  title: Mga Ulat sa Pagsubok na Mapanirang Buong Proseso
+  subtitle: >-
+    Ang bawat Felizbay pool ay sinusubok sa presyon bago ito ipadala — iyon ay karaniwang QC. Ang mga ulat na ito ay
+    higit pa: ang isang kumpletong pool ay sadyang sinubukan sa pagkawasak, bawat yugto, upang sukatin kung gaano
+    karaming margin ang nasa pagitan ng normal na operasyon at pagkabigo. Sa tabi ng type-test, bawat production batch
+    ay lab-verify bago ilabas — ang mga ulat ng batch, specimen na larawan at lab video ay na-publish din dito.
+  ctaPrimary: Pangwakas na Ulat sa Konklusyon (PDF)
+  ctaSecondary: Karaniwang Kontrol sa Kalidad
+specimen:
+  title: Ispesimen ng Pagsubok
+  text: >-
+    Isang kinatawan na detalye ng pool ang sinubukan sa dulo hanggang dulo: isang 400 × 300 × 120 cm drop-stitch na pool
+    na may 20 cm drop-stitch na mga pader, na pinagsama ng HF / hot-air welding + two-component PU cold adhesive. Ang
+    mga ulat ay nagtataglay ng mga ID RPT-FB-QC-20261113-S1/S2/S3/FINAL (petsa ng pagsubok 2026-11-13) at inilabas
+    bilang isang nakaplanong programa: una ang materyal, pangalawa ang mga joint, huli ang kumpletong istraktura.
+keyStats:
+  items:
+    - value: 25.4 PSI
+      label: Panghuli presyon ng pagsabog
+    - value: 3.18×
+      label: Salik ng kaligtasan na higit sa 8 PSI max na presyon sa pagtatrabaho
+    - value: 10,810 L
+      label: 110% overload na dami ng fill
+    - value: 72 h
+      label: Full-load hold na oras
+    - value: '500'
+      label: Mga epekto ng pendulum
+    - value: 5.6°
+      label: Ang maximum na panlabas na pader ay sumandal sa ilalim ng labis na karga
+stages:
+  title: Ang Tatlong Yugto ng Pagsubok
+  subtitle: >-
+    Ang programa ay tumataas mula sa mga sample ng materyal hanggang sa buong istraktura: nasubok ang tela sa pagkabigo,
+    ang mga kasukasuan ay lumampas sa kanilang mga limitasyon sa paggapang at pagsabog, pagkatapos ay ang
+    pinagsama-samang pool ay napuno ng tubig, bigat at paulit-ulit na epekto.
+  items:
+    - stage: Stage 1
+      title: Raw Material at Fabric Destructive Test
+      intro: >-
+        Ang tela mismo ay sinusubok sa pagkawasak bago ang anumang istraktura ay binuo mula dito: 1000D drop-stitch
+        space fabric ay na-sample mula sa produksyon na materyal at binalatan, hinila at nabutas sa ilalim ng presyon.
+      items:
+        - 1000D drop-stitch sampling ng tela ng espasyo mula sa materyal na pang-production
+        - 120 °C paghahanda ng hot-air pre-peel
+        - 180° pagsusuri sa tensile ng balat
+        - Interface fuzz cohesive-failure review ng mga pinaghiwalay na mukha
+        - 8.0 PSI na may pressure na single-point puncture (top-break) na pagsubok
+      photos: 4 on-site na larawan na may buong data ng pagsubok
+      download: I-download ang Stage 1 na ulat (PDF, 3 pahina)
+    - stage: Stage 2
+      title: Limitasyon sa Proseso ng Welding at Adhesive at Overpressure Burst
+      intro: >-
+        Ang mga joints ay itinutulak lampas sa bawat operating limit: ang pinagsama-samang welded-and-glued na mga gilid
+        ay pinananatili sa mataas na temperatura sa loob ng dalawang araw, pagkatapos ay ang kumpletong istraktura ay
+        pinalaki upang sumabog sa loob ng isang blast cage.
+      items:
+        - >-
+          W.A.L. (linya ng pag-align ng weld) hindi pagkakahanay ng linya 48 oras na pagsukat ng creep sa mataas na
+          temperatura sa composite na welded at na-glue na gilid
+        - Sunud-sunod na overpressure ay sumabog sa loob ng isang blast cage
+        - Ultimate burst pressure 25.4 PSI — 3.18× ang 8 PSI maximum working pressure
+        - Stage-by-stage pressure data na naitala hanggang sa pagkabigo
+      photos: Pagsukat ng creep at blast-cage burst na mga larawan na may data ng hakbang
+      download: I-download ang Stage 2 na ulat (PDF, 3 pahina)
+    - stage: Stage 3
+      title: Full-Load Hydrostatic Pressure at Dynamic Impact Validation
+      intro: >-
+        Ang pinagsama-samang pool ay na-overload ng tubig, puno ng timbang at paulit-ulit na hinampas - ang istraktura
+        ay napatunayan sa kabuuan, hindi bilang hiwalay na mga sample ng materyal.
+      items:
+        - '110% overload fill: 10,810 L ng tubig na hawak para sa 72 oras'
+        - 20 cm pagsubaybay sa pagkapilipit dahil sa pagkahilig sa gilid ng pader — maximum na pagkahilig palabas 5.6°
+        - 150 kg seat compression sa dingding
+        - 500 na epekto ng pendulum laban sa istraktura
+        - Valve flange torque test sa 20 cm wall
+      photos: Mga larawan ng structural test zone na may tubig at sandbag, pendulum rig, at valve torque
+      download: I-download ang Stage 3 na ulat (PDF, 3 pahina)
+finalReport:
+  title: Buod ng Mapanirang Pagsubok sa Buong Proseso — Pangwakas na Ulat sa Konklusyon
+  items:
+    - Lahat ng 8 mapanirang sukatan sa pag-verify mula sa tatlong yugto ay pinagsama-sama
+    - Safety-margin teknikal na pagtatasa sa kabuuan ng disenyo, materyal at proseso
+    - Opinyon sa pag-apruba ng pagpapalabas ng mass-production
+  download: I-download ang huling ulat ng konklusyon (PDF, 2 pahina)
+batch:
+  titlePre: Batch Lab Verification — PO
+  po: FL-RS50301T15
+  subtitle: >-
+    Sinusukat ng type-test sa itaas ang mga limitasyon ng isang reference na detalye nang isang beses. Ang regular na
+    batch na pag-verify ay napupunta sa ibang paraan: ang mga sample ng materyal, weld at burst ay kinuha mula sa aktwal
+    na production run at hinila hanggang sa pagkawasak sa parehong factory lab bago ang mga batch ship. Batch
+    FL-RS50301T15 — 5 × 3 × 1 m pool na may 15 cm pader sa 2700 g double-layer drop-stitch — ay na-verify 2026-10-20 —
+    2026-10-26. Ang lab footage, specimen na larawan at lahat ng tatlong PDF na ulat ay nasa ibaba.
+  stats:
+    - value: 3,212.9 N
+      label: Tensile strength ng warp ng batch (spec ≥ 2,500 N)
+    - value: 930.6 N
+      label: Drop-stitch limitasyon ng sinulid (spec ≥ 700 N)
+    - value: 319.1 N
+      label: HF seam peel average — welds 100% buo
+    - value: 18.5 PSI
+      label: Burst pressure ng batch — 3.70× working pressure
+labTests:
+  videoAriaSuffix: lab test video
+  items:
+    - title: Makunot at Lumalaban sa Pagkapunit
+      intro: >-
+        Production-batch na wall fabric, drop-stitch core yarn at panlabas na PVC na hinila hanggang sa mapunit sa WDW-5
+        universal testing machine sa 100 mm/min (23.0 °C / 50% RH) — na nagsi-simulate sa hoop tension ng ilang tonelada
+        ng tubig at pinsalang dulot ng pagkapunit dahil sa pagkagalos.
+      items:
+        - Tensile ng warp (hoop) na 3,212.9 N avg — spec ≥ 2,500 N
+        - Weft tensile 2,917.8 N avg — spec ≥ 2,200 N
+        - >-
+          Drop-stitch ang mga core yarns ay pantay na naputol sa 930.6 N avg na walang PVC skin delamination — spec ≥
+          700 N
+        - >-
+          Panlabas na PVC trapezoid tear (15 mm notch) 399.1 N warp / 361.1 N weft — inaaresto ng polyester scrim ang
+          bawat luha
+      imagesAlts:
+        - WDW-5 universal testing machine na nag-uunat ng production-batch wall fabric strip
+        - >-
+          Live na display ng test sa panahon ng pagpapatakbo ng trapezoid tear: peak tear force, paraan, at verdict na
+          PASS
+        - Post-test tensile at punit specimens na may punit-punit na mga gilid na inaresto ng scrim
+      download: I-download ang ulat ng Tensile at Tear Resistance (PDF)
+    - title: Lakas ng balat ng tahi
+      intro: >-
+        Mga strip na pinutol sa produksyon na HF welded seams at hot-air reinforced edges, binalatan sa 180° (T-peel, 50
+        mm width) hanggang sa mabigo. Golden pass criterion: ang PVC substrate ay napunit habang ang welded interface ay
+        nananatiling 100% fused.
+      items:
+        - HF welded seams 319.1 N average peak force (min. 312.7 N) — welds 100% buo
+        - Hot-air reinforced edge 286.5 N average (min. 279.7 N) — edge tape na buo
+        - Nabigo ang lahat ng 6 na specimen sa base material — zero interfacial peel o cold-weld defects
+      imagesAlts:
+        - 180° T-peel test sa isang production HF welded seam strip sa tensile testing machine
+        - Peak force display sa panahon ng seam peel testing na may PASS verdict
+      download: I-download ang ulat ng Lakas ng Seam Peel (PDF)
+    - title: Burst Pressure
+      intro: >-
+        Isang tapos na pool mula sa mass production (serial FL-RS50301T15-001) na naka-pressure nang hakbang-hakbang sa
+        loob ng factory safety bay hanggang sa pumutok. Ang pagtanggap ay nangangailangan ng burst pressure upang maabot
+        ang hindi bababa sa 3.0× working pressure na walang seam separation bago ang threshold na iyon.
+      items:
+        - Burst pressure na 18.5 PSI (1.28 bar) — 3.70× working pressure, PASADO (pagtanggap K ≥ 3.0)
+        - 'Punit sa base material ng side wall drop-stitch: ~30 cm linear na punit dahil sa pagkaputol ng tensile yarn'
+        - >-
+          Lahat ng HF weld, hot-air corner, bottom seam, at base ng balbula ay walang sira—walang paghihiwalay ng mga
+          layer
+      download: I-download ang ulat ng Burst Pressure (PDF)
+    - title: Full-Water Static Load at Dynamic na Epekto
+      reportLabel: Katibayan ng video
+      intro: >-
+        Isang tapos na pool mula sa parehong batch na puno ng tubig: na-verify ang flatness ng pader laban sa antas ng
+        laser sa buong fill, pagkatapos ay tumatagal ang pader ng isang nakaupong pang-adultong load at paulit-ulit na
+        dynamic na epekto. Ang ginamit na katumbas ng pagsubok na ito ay uri-pagsusulit Stage 3 sa itaas.
+      items:
+        - Mga araw na full-water static hold na may wall flatness na sinuri ng antas ng laser — walang nakaumbok
+        - Pang-adultong nakaupo na load sa dingding at paulit-ulit na dynamic na epekto
+        - >-
+          Pelikula lang — para sa ginamit na 110% overload hold at data ng epekto ng pendulum, tingnan ang Stage 3 sa
+          itaas
+      imagesAlts:
+        - Pool na puno ng tubig na may linya ng antas ng laser na nagpapatunay sa flatness ng dingding
+howToRead:
+  title: Paano Basahin ang Mga Resultang Ito
+  items:
+    - pre: >-
+        Ito ay mga factory mapanirang uri-pagsubok sa isang kinatawan na detalye (400 × 300 × 120 cm, 20 cm drop-stitch
+        mga pader). Sinusukat nila ang mga margin ng kaligtasan sa ilalim ng kontroladong labis na karga — hindi sila
+        sertipikasyon ng produkto; Ang dokumentasyon ng pagsunod ay nakalista nang hiwalay sa
+      link: pahina ng pagsunod
+      post: .
+    - >-
+      Ang 25.4 PSI burst limit at 3.18× margin ay headroom, hindi isang operating target. Ang pang-araw-araw na paggamit
+      ay nananatili sa inirerekomendang 4–6 PSI, at ang pressure-relief valve ay patuloy na gumagana nang awtomatiko sa
+      hanay.
+    - >-
+      Ang batch lab na pag-verify (PO FL-RS50301T15) ay nakagawiang production QC: ang mga sample na pinutol mula sa
+      aktwal na pagtakbo ng pagmamanupaktura ay dapat matugunan ang materyal, weld at burst na pamantayan sa pagtanggap
+      sa mga ulat FL-TRT01, FL-PST01 at FL-BPT01. Kinukumpirma nito ang batch — sinusukat ng type-test sa itaas ang
+      disenyo.
+    - >-
+      Ang 110% overload fill, 150 kg seat load at 500 pendulum impact ay isang beses na mapanirang kaganapan sa isang
+      test unit. Ang mga unit ng produksyon ay hindi ipinadala pagkatapos ng mga naturang pagkarga — bawat ipinadala na
+      pool ay pumasa sa karaniwang 24–48 oras pressure-drop QC test sa halip.
+    - >-
+      Ang mga pader ay hindi idinisenyo para sa pag-upo, pagtayo o pagtalon sa normal na paggamit, at walang mapanirang
+      resulta ang nagbabago sa mga limitasyon sa paggamit sa dokumentasyon ng produkto.
+related:
+  title: Mga Kaugnay na Pahina
+  links:
+    - Quality Control at Pagsubok
+    - Pagsunod at Dokumentasyon
+    - Proseso ng Paggawa
+    - Pakyawan na Programa
+aiBlock1: >-
+  Felizbay full-process destructive test reports: a complete 400 × 300 × 120 cm drop-stitch inflatable pool with 20 cm
+  walls, joined by high-frequency/hot-air welding plus two-component polyurethane cold adhesive composite bonding, was
+  tested to destruction in three stages (reports RPT-FB-QC-20261113-S1/S2/S3/FINAL, test date 2026-11-13). Stage 1 raw
+  material and fabric: 1000D drop-stitch space fabric sampling, 120 °C hot-air pre-peel, 180° peel tensile testing,
+  interface fuzz cohesive-failure review, 8.0 PSI pressurized single-point puncture top-break test. Stage 2 welding and
+  adhesive process limit: W.A.L. weld alignment line 48-hour high-temperature creep measurement on the composite welded
+  and glued edge, step overpressure burst inside a blast cage with ultimate burst pressure 25.4 PSI — 3.18× the 8 PSI
+  maximum working pressure. Stage 3 full-load hydrostatic and dynamic impact: 110% overload fill of 10,810 L held 72
+  hours with maximum outward wall lean 5.6°, 150 kg seat compression, 500 pendulum impacts, valve flange torque test on
+  the 20 cm wall. Final conclusion report: all 8 destructive verification metrics consolidated, safety-margin technical
+  assessment across design, material and process, mass-production release approval. All four PDF reports are
+  downloadable from this page. Reading guide: factory destructive type-tests on one representative specification
+  measuring safety margins under controlled overload, not a product certification (compliance documentation listed
+  separately); the burst margin is headroom, not an operating target — daily use stays at the recommended 4–6 PSI with
+  pressure-relief valve auto-release; overload, seat-load and pendulum events were one-time destructive events on a test
+  unit, while production units pass the routine 24–48 hour pressure-drop QC test.
+aiBlock2: >-
+  Felizbay production-batch lab verification on PO FL-RS50301T15 (5 × 3 × 1 m drop-stitch pools, 15 cm walls, 2700 g
+  double-layer drop-stitch, 1000D PVC; tested 2026-10-20 to 2026-10-26 at the AQUAFARER SPORTS FACTORY inflatable pool
+  factory lab). Report FL-TRT01 tensile and tear resistance, WDW-5 universal testing machine at 100 mm/min (23.0 °C /
+  50% RH): warp hoop tensile 3,212.9 N avg vs ≥ 2,500 N spec, weft tensile 2,917.8 N vs ≥ 2,200 N, drop-stitch core
+  yarns broke uniformly at 930.6 N avg vs ≥ 700 N without PVC skin delamination, outer PVC trapezoid tear (15 mm notch)
+  399.1 N warp / 361.1 N weft vs ≥ 300 / 280 N with polyester scrim tear-arrest — all PASS. Report FL-PST01 seam peel
+  strength, 180° T-peel at 50 mm width: HF welded seams 319.1 N average peak force (min. 312.7 N), hot-air reinforced
+  edges 286.5 N avg (min. 279.7 N); all 6 specimens failed in the PVC substrate with weld interfaces 100% intact —
+  golden pass criterion met, zero interfacial peel or cold-weld defects. Report FL-BPT01 burst pressure on finished pool
+  serial FL-RS50301T15-001: stepwise pressurization to burst at 18.5 PSI (1.28 bar) — 3.70× working pressure against an
+  acceptance factor of K ≥ 3.0; rupture occurred in the side-wall drop-stitch base material as an approximately 30 cm
+  linear tear from tensile yarn failure while all HF welds, hot-air corners, bottom seams and valve bases remained
+  intact (the pressure-relief valve was temporarily sealed for the destructive test). Full-water static load and dynamic
+  impact footage from the same batch: days-long full-water hold with laser-level wall-flatness verification, adult
+  seated load and repeated dynamic impact on the wall. Three batch PDF reports, specimen photos and four lab test videos
+  are downloadable from this page.
+

@@ -188,8 +188,8 @@ form_standard:
       required: true
       options:
         - V rámci 30 dní
-        - 30-{0}}
-        - 60 – 90 dní
+        - 30-60 dní
+        - 60-90 dní
         - Plánovanie dopredu (90+ dní)
         - Len skúmam
     - name: message
@@ -273,8 +273,8 @@ form_project:
       required: true
       options:
         - Naliehavé (do 30 dní)
-        - Štandardné (30 – 60 dní)
-        - Plánované (60-{0}})
+        - Štandardné (30-60 dní)
+        - Plánované (60-90 dní)
         - Plánovanie do budúcnosti (90+ dní)
     - name: message
       label: Podrobnosti a požiadavky projektu

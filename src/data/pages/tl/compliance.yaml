@@ -1,0 +1,132 @@
+metadata:
+  title: Pagsunod at Dokumentasyon
+  crumb: Pagsunod at Dokumentasyon
+  description: >-
+    Dokumentasyon ng pagsunod sa Felizbay, malinaw na pinaghihiwalay: pagkakaayon ng produkto (CE / EN 16582-1), mga
+    pamantayan ng sanggunian sa disenyo (ASTM F2666), pagsunod sa materyal (REACH, RoHS, Prop 65), mga sertipikasyon ng
+    pabrika (ISO 9001:2015, BSCI) at kung paano humiling ng mga kasalukuyang certificate.
+header:
+  eyebrow: Pagsunod at Dokumentasyon
+  title: Mga Pamantayan, Sertipiko at Dokumentasyon ng Pagsubok
+  subtitle: >-
+    Ang mga claim sa pagsunod ay kapaki-pakinabang lamang kapag tumpak ang mga ito. Ang page na ito ay naghihiwalay sa
+    kung ano ang na-certify, ano ang isang sanggunian sa disenyo, ano ang materyal na pagsubok, at kung ano ang isang
+    factory management certificate — at malinaw na nagsasaad kung aling mga produkto ang nalalapat sa bawat isa.
+  ctaPrimary: Kontrol sa Kalidad
+  ctaSecondary: Humiling ng mga Dokumento
+categories:
+  appliesLabel: 'Nalalapat sa:'
+  notClaimLabel: 'Hindi isang claim na:'
+  items:
+    - title: Pagsunod sa Produkto
+      what: Sertipikasyon ng tapos na produkto laban sa isang pamantayan sa kaligtasan.
+      items:
+        - >-
+          CE pagmamarka sa bawat EN 16582-1 — mga kinakailangan sa kaligtasan para sa tirahan sa loob ng lupa at sa
+          itaas ng lupa na mga swimming pool.
+      applies: Ang mga produkto ng residential pool ay ipinadala sa mga merkado kung saan nalalapat ang pagmamarka ng CE.
+      notClaim: >-
+        Nalalapat ang pagkakatugma ng produkto sa mga produkto ng residential pool bilang ginawa. Hindi ito umaabot sa
+        mga pampublikong pool, komersyal na pag-install, o trabaho sa site na ginawa ng iba.
+    - title: Mga Pamantayan sa Sanggunian ng Disenyo
+      what: >-
+        Mga pamantayang isinangguni sa panahon ng disenyo at dokumentasyon ng produkto — hindi mga sertipikasyon ng
+        produkto.
+      items:
+        - ASTM F2666 — Standard Consumer Safety Specification para sa Portable Pool Safety (sanggunian sa disenyo).
+      applies: Mga disenyo ng residential pool at SPA tub.
+      notClaim: >-
+        Isang sangguniang dokumento ng disenyo na nagbibigay-alam sa disenyo. Ang pagtukoy sa pamantayan ng tirahan ay
+        hindi kailanman nagpapatunay sa produkto para sa pampubliko o komersyal na paggamit ng pool.
+    - title: Pagsunod sa Materyal at Pagsubok
+      what: Pagsunod sa kemikal ng mga materyales at mga pagsubok sa materyal sa laboratoryo.
+      items:
+        - REACH (EU) — PVC materyal na pagsunod sa bawat production batch.
+        - RoHS (EU) — mga pinaghihigpitang substance sa mga materyal na bahagi.
+        - California Prop 65 — nagbabala sa mga obligasyon para sa US market.
+        - ASTM D751 — pagsubok ng tensile at seam strength ng mga coated na tela.
+        - ASTM G154 — UV aging (weathering) performance ng tela.
+      applies: Lahat ng koleksyon ng pool at SPA tub (double-layer drop-stitch PVC).
+      notClaim: >-
+        Ang pagsunod sa materyal ay nagpapakita na ang materyal ay nakakatugon sa mga kinakailangan sa kemikal at
+        pisikal na pagsubok — hindi ito isang sertipikasyon sa kaligtasan ng produkto.
+    - title: Mga Sertipikasyon sa Pamamahala ng Pabrika
+      what: Mga sertipikasyon ng organisasyon sa pagmamanupaktura, hindi ng mga indibidwal na produkto.
+      items:
+        - ISO 9001:2015 — sistema ng pamamahala ng kalidad (na-certify sa pamamagitan ng SGS).
+        - BSCI — social compliance audit (amfori membership).
+      applies: Ang pasilidad ng pagmamanupaktura at ang mga sistema ng pamamahala nito.
+      notClaim: >-
+        Sinasabi ng isang sertipiko ng management-system na ang pabrika ay nagpapatakbo sa ilalim ng mga na-audit na
+        proseso — bawat produkto ay pumasa pa rin sa sarili nitong QC at mga pagsusuri sa pagsunod.
+docs:
+  title: Mga Sertipiko at Mga Ulat sa Pagsubok ng Third-Party
+  intro: >-
+    Ang mga kasalukuyang kopya ng mga sertipiko at ulat ng pagsubok — kasama ang saklaw ng mga ito, saklaw na modelo ng
+    produkto at panahon ng bisa — ay ibinibigay kapag hiniling, bawat dokumento. Hindi kami nag-publish ng mga petsa ng
+    validity sa page na ito dahil ang isang certificate ay kasing-kasalukuyan lamang ng pinakabagong cycle ng pag-audit
+    nito: hilingin ang dokumentong kailangan mo at matatanggap mo ang bersyon na ipinapatupad ngayon.
+  cards:
+    - title: CE / EN 16582-1
+      text: Deklarasyon ng pagsunod sa produkto at pagsuporta sa dokumentasyon para sa mga produkto ng residential pool.
+    - title: Mga ulat sa pagsubok ng materyal
+      text: >-
+        Batch material testing: REACH, RoHS, Prop 65, kasama ang ASTM D751 tensile/seam at ASTM G154 UV na mga resulta
+        ng pagtanda.
+    - title: ISO 9001:2015 na sertipiko
+      text: >-
+        Ang sertipiko ng sistema ng pamamahala ng kalidad ng pabrika na ibinigay sa pamamagitan ng SGS, na may
+        kasalukuyang saklaw at bisa.
+    - title: BSCI ulat sa pag-audit
+      text: Social compliance audit summary sa ilalim ng amfori BSCI, na sumasaklaw sa manufacturing facility.
+    - title: Dokumentasyon ng modelo
+      text: Impormasyon sa kaligtasan sa antas ng modelo at dokumentasyon ng paggamit na ipinadala kasama ng bawat produkto.
+    - title: Patakaran sa warranty
+      text: — buong mga tuntunin sa patakaran sa pagbabalik at warranty.
+  requestPre: Humiling ng anumang dokumento sa pamamagitan ng
+  requestLink: ang contact form
+  requestPost: >-
+    o info@felizbay.com — sabihin ang modelo ng produkto at patutunguhang merkado upang maipadala namin ang tamang
+    saklaw.
+scope:
+  title: Mga Hangganan ng Saklaw — Ang Hindi Namin Inaangkin
+  items:
+    - >-
+      Ang mga pamantayan ng produkto ng tirahan (EN 16582-1, ASTM F2666) ay isinangguni para sa mga modelo ng tirahan.
+      Hindi nila pinatutunayan ang anumang produkto para sa mga pampublikong swimming pool, komersyal na pag-install, o
+      pampublikong paggamit ng SPA pasilidad.
+    - >-
+      Ang isang komersyal o pampublikong pag-install ay nangangailangan ng kumpirmasyon na partikular sa proyekto ng mga
+      naaangkop na lokal na pamantayan, permit at rehimen ng inspeksyon — banggitin ang iyong mga kinakailangan sa iyong
+      pagsusuri sa proyekto at kinukumpirma namin kung ano ang maaari at hindi namin suportahan.
+    - >-
+      Ang pagsunod sa materyal (REACH/RoHS/Prop 65) at mga pagsubok sa materyal (ASTM D751/G154) ay hindi mga
+      certification sa kaligtasan ng produkto.
+    - >-
+      Sinasaklaw ng mga factory certificate (ISO 9001, BSCI) ang sistema ng pamamahala, hindi ang indibidwal na pagsunod
+      sa produkto.
+    - >-
+      Walang claim sa site na ito ang maaaring basahin bilang certification ng mga produktong hindi namin ginagawa, o ng
+      mga installation na ginawa ng iba.
+related:
+  title: Mga Kaugnay na Pahina
+  links:
+    - Quality Control at Pagsubok
+    - Mga Mapanirang Ulat sa Pagsubok
+    - Proseso ng Paggawa
+    - Mga Pagbabalik at Warranty
+    - OEM / ODM
+aiBlockPre: >-
+  Felizbay pagsunod at dokumentasyon, na pinaghihiwalay ayon sa uri ng claim: pagkakatugma ng produkto — CE pagmamarka
+  bawat EN 16582-1 para sa mga produkto ng residential pool; mga pamantayan sa sanggunian ng disenyo — ASTM F2666 na
+  portable na kaligtasan ng pool na isinangguni para sa residential pool at SPA mga disenyo ng tub, ang isang sanggunian
+  sa disenyo ay hindi isang sertipikasyon ng produkto; materyal na pagsunod at pagsubok — REACH (EU), RoHS (EU),
+  California Prop 65, ASTM D751 tensile/seam at ASTM G154 UV pagtanda sa double-layer drop-stitch PVC; mga certification
+  sa pamamahala ng pabrika — ISO 9001:2015 na pamamahala sa kalidad sa pamamagitan ng SGS at BSCI audit sa pagsunod sa
+  lipunan sa ilalim ng amfori, na sumasaklaw sa pasilidad hindi sa mga indibidwal na produkto. Ang mga certificate at
+  third-party na ulat sa pagsubok na may kasalukuyang saklaw, mga saklaw na modelo at validity ay ibinibigay kapag
+  hiniling sa pamamagitan ng info@felizbay.com. Mga hangganan ng saklaw: ang mga pamantayan ng tirahan ay hindi
+  nagpapatunay sa mga pampubliko o komersyal na pag-install ng pool; ang mga komersyal na proyekto ay nangangailangan ng
+  kumpirmasyon na partikular sa proyekto ng mga lokal na pamantayan at permit; warranty
+aiBlockPost: .
+

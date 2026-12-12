@@ -1,0 +1,121 @@
+metadata:
+  title: Sukladnost i dokumentacija
+  crumb: Sukladnost i dokumentacija
+  description: >-
+    Felizbay dokumentacija o sukladnosti, jasno razdvojena: sukladnost proizvoda (CE / EN 16582-1), referentni standardi
+    dizajna (ASTM F2666), usklađenost materijala (REACH, RoHS, Prop 65), tvorničke potvrde (ISO 9001:2015, BSCI) i kako
+    zatražiti aktualne certifikate i izvješća o ispitivanju.
+header:
+  eyebrow: Sukladnost i dokumentacija
+  title: Standardi, certifikati i ispitna dokumentacija
+  subtitle: >-
+    Tvrdnje o sukladnosti korisne su samo ako su precizne. Ova stranica odvaja što je certificirano, što je referenca
+    dizajna, što je ispitivanje materijala, a što je potvrda upravljanja tvornicom — i jasno navodi na koje se proizvode
+    svaki od njih odnosi.
+  ctaPrimary: Kontrola kvalitete
+  ctaSecondary: Dokumenti zahtjeva
+categories:
+  appliesLabel: 'Odnosi se na:'
+  notClaimLabel: 'Nije tvrdnja da:'
+  items:
+    - title: Sukladnost proizvoda
+      what: Certifikacija gotovog proizvoda prema sigurnosnom standardu.
+      items:
+        - CE oznaka prema EN 16582-1 — sigurnosni zahtjevi za stambene unutarzemne i nadzemne bazene.
+      applies: Proizvodi za stambene bazene isporučuju se na tržišta na kojima se primjenjuje oznaka CE.
+      notClaim: >-
+        Sukladnost proizvoda odnosi se na proizvode za stambene bazene onako kako su proizvedeni. Ne odnosi se na bazene
+        za javnu upotrebu, komercijalne instalacije ili radove na gradilištu koje su izvršili drugi.
+    - title: Referentni standardi dizajna
+      what: Standardi navedeni tijekom dizajna proizvoda i dokumentacije — ne certifikacije proizvoda.
+      items:
+        - >-
+          ASTM F2666 — Standardna specifikacija sigurnosti potrošača za sigurnost prijenosnih bazena (referenca
+          dizajna).
+      applies: Dizajni stambenih bazena i SPA kada.
+      notClaim: >-
+        Referentni dokumenti o dizajnu čije su klauzule informirale o dizajnu. Upućivanje na stambeni standard nikada ne
+        potvrđuje proizvod za javnu ili komercijalnu upotrebu u bazenu.
+    - title: Usklađenost materijala i testiranje
+      what: Kemijska sukladnost materijala i laboratorijska ispitivanja materijala.
+      items:
+        - REACH (EU) — PVC usklađenost materijala po proizvodnoj seriji.
+        - RoHS (EU) — zabranjene tvari u komponentama materijala.
+        - Kalifornija Prop 65 — obveze upozorenja za američko tržište.
+        - ASTM D751 — ispitivanje vlačne čvrstoće i čvrstoće šavova premazanih tkanina.
+        - ASTM G154 — UV učinak starenja (otpornosti na vremenske uvjete) tkanine.
+      applies: Sve kolekcije bazena i SPA kada (dvoslojni drop-stitch PVC).
+      notClaim: >-
+        Sukladnost materijala dokazuje da materijal zadovoljava zahtjeve kemijskih i fizičkih ispitivanja — to nije
+        potvrda o sigurnosti proizvoda.
+    - title: Certifikati uprave tvornice
+      what: Certifikati proizvodne organizacije, a ne pojedinačnih proizvoda.
+      items:
+        - ISO 9001:2015 — sustav upravljanja kvalitetom (certificiran putem SGS).
+        - BSCI — revizija društvene usklađenosti (amfori članstvo).
+      applies: Proizvodni pogon i njegovi sustavi upravljanja.
+      notClaim: >-
+        Certifikat sustava upravljanja kaže da tvornica radi prema revidiranim procesima — svaki proizvod i dalje
+        prolazi vlastiti QC i provjere sukladnosti.
+docs:
+  title: Certifikati i izvješća o ispitivanju trećih strana
+  intro: >-
+    Aktualne kopije certifikata i izvješća o ispitivanju — uključujući njihov opseg, pokrivene modele proizvoda i
+    razdoblja valjanosti — daju se na zahtjev, po dokumentu. Na ovoj stranici ne objavljujemo datume valjanosti jer je
+    certifikat aktualan onoliko koliko je aktualan njegov zadnji ciklus revizije: zatražite dokument koji vam je
+    potreban i dobit ćete verziju koja je na snazi ​​danas.
+  cards:
+    - title: CE / EN 16582-1
+      text: Izjava o sukladnosti proizvoda i popratna dokumentacija za proizvode za stambene bazene.
+    - title: Izvješća o ispitivanju materijala
+      text: >-
+        Ispitivanje šaržnog materijala: REACH, RoHS, Prop 65, plus rezultati ASTM D751 rastezanja/šava i ASTM G154 UV
+        rezultati starenja.
+    - title: ISO 9001:2015 certifikat
+      text: Certifikat tvorničkog sustava upravljanja kvalitetom izdan putem SGS, s trenutnim opsegom i valjanošću.
+    - title: BSCI revizijsko izvješće
+      text: Sažetak revizije socijalne usklađenosti pod amfori BSCI, koji pokriva proizvodni pogon.
+    - title: Dokumentacija modela
+      text: Sigurnosne informacije na razini modela i dokumentacija o korištenju isporučuju se uz svaki proizvod.
+    - title: Politika jamstva
+      text: — puni uvjeti u politici povrata i jamstva.
+  requestPre: Zatražite bilo koji dokument putem
+  requestLink: obrazac za kontakt
+  requestPost: ili info@felizbay.com — navedite model proizvoda i odredišno tržište kako bismo poslali točan opseg.
+scope:
+  title: Granice opsega — ono što ne polažemo
+  items:
+    - >-
+      Standardi za stambene proizvode (EN 16582-1, ASTM F2666) navedeni su za stambene modele. Oni ne certificiraju
+      nijedan proizvod za javne bazene, komercijalne instalacije ili SPA javne objekte.
+    - >-
+      Komercijalna ili javna instalacija zahtijeva potvrdu specifične za projekt primjenjivih lokalnih standarda,
+      dozvola i inspekcijskog režima — navedite svoje zahtjeve u pregledu projekta, a mi ćemo potvrditi što možemo, a
+      što ne možemo podržati.
+    - >-
+      Sukladnost materijala (REACH/RoHS/Prop 65) i ispitivanja materijala (ASTM D751/G154) nisu certifikati sigurnosti
+      proizvoda.
+    - Tvornički certifikati (ISO 9001, BSCI) pokrivaju sustav upravljanja, a ne sukladnost pojedinačnog proizvoda.
+    - >-
+      Nijedna tvrdnja na ovoj stranici ne može se tumačiti kao potvrda proizvoda koje mi ne proizvodimo ili instalacija
+      koje su izvršili drugi.
+related:
+  title: Povezane stranice
+  links:
+    - Kontrola i testiranje kvalitete
+    - Izvješća o destruktivnom ispitivanju
+    - Proces proizvodnje
+    - Povrati i jamstvo
+    - OEM / ODM
+aiBlockPre: >-
+  Felizbay usklađenost i dokumentacija, odvojeno prema vrsti tvrdnje: sukladnost proizvoda — CE oznaka prema EN 16582-1
+  za proizvode za stambene bazene; referentni standardi dizajna — ASTM F2666 sigurnost prijenosnog bazena navedena za
+  stambene bazene i SPA dizajne kada, referenca dizajna nije certifikacija proizvoda; sukladnost materijala i
+  ispitivanje — REACH (EU), RoHS (EU), Kalifornija Prop 65, ASTM D751 rastezanje/šav i ASTM G154 UV starenje na
+  dvostrukom sloju drop-stitch PVC; certifikati uprave tvornice — ISO 9001:2015 upravljanje kvalitetom putem SGS i BSCI
+  revizije društvene usklađenosti pod amfori, koja pokriva pogon, a ne pojedinačne proizvode. Certifikati i izvješća o
+  ispitivanju trećih strana s trenutnim opsegom, pokrivenim modelima i valjanošću dostavljaju se na zahtjev putem
+  info@felizbay.com. Granice opsega: stambeni standardi ne potvrđuju javne ili komercijalne instalacije bazena;
+  komercijalni projekti zahtijevaju potvrdu lokalnih standarda i dozvola specifičnu za projekt; jamstvo
+aiBlockPost: .
+

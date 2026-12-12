@@ -254,7 +254,7 @@ form_project:
       label: Plage de quantité
       type: text
       required: true
-      placeholder: "par exemple, 20\_-\_50 unités sur 12\_mois"
+      placeholder: "par exemple, 20-50 unités sur 12\_mois"
     - name: customRequirements
       label: Besoins de configuration personnalisée
       type: textarea

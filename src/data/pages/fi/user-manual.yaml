@@ -1,0 +1,173 @@
+metadata:
+  title: Käyttöopas ja asennusopas
+  crumb: Käyttöopas
+  description: >-
+    Virallinen Felizbay drop stitch altaan käyttöopas: kuusi asennus- ja täyttövaihetta, pakolliset
+    turvallisuusvaroitukset, tyhjennys ja kausisäilytys sekä vuotojen havaitseminen ja korjauspaikat.
+hero:
+  eyebrow: Virallinen dokumentaatio
+  title: Käyttöopas ja asennusopas
+  subtitle: >-
+    Täydellinen käsikirja Felizbay drop-stitch-altaallesi: venttiilien valmistelu, hallittu täyttö, täyttö, pakolliset
+    turvallisuusvaroitukset, kauden lopun tyhjennys ja varastointi sekä vuotojen havaitseminen ja korjauspaikat.
+  ctaPrimary: Lataa PDF-opas
+  ctaSecondary: Tukikeskus
+  coverAlt: Perhe nauttii Felizbay drop-stitch puhallettavasta uima-altaasta takapihalla
+pressureNote:
+  title: Huomautus inflaatioluvuista painetussa PDF
+  text: >-
+    Yllä olevassa tehdaspainetussa oppaassa, joka on ladattavissa, on 5–8 PSI käyttöalue ja 15 PSI raja. Tehdas on
+    vahvistanut oikeat luvut: 4–6 PSI käyttöpaine, paineenalennusventtiili, joka vapauttaa yli 6 PSI, ja 8 PSI
+    maksimiluokitus – uima-altaan käyttäminen painetun alueen sisällä pitäisi 6 PSI paineenalennusventtiilin ilmauksen
+    normaalikäytössä. Tämä sivu seuraa vahvistettuja lukuja; alkuperäinen PDF isännöi muuttumattomana viitteeksi.
+safety:
+  title: Pakolliset turvallisuusvaroitukset
+  subtitle: Lue nämä ennen asennusta. Jokainen alla oleva varoitus on pakollinen kaikille drop-stitch allasille ja SPA ammeille.
+  items:
+    - title: Lue ohjeet ensin
+      text: Lue tämä käsikirja – ja tuotesivullasi oleva Mukana oleva luettelo – kokonaan ennen altaan asentamista.
+      alt: 'Piktogrammi: lue käyttöohje ennen käyttöä'
+    - title: Aktiivinen aikuisten valvonta
+      text: >-
+        Lapset ja uimarit tarvitsevat jatkuvaa, aktiivista valvontaa pätevältä aikuiselta koko ajan. Älä koskaan jätä
+        alaikäisiä ilman valvontaa.
+      alt: 'Piktogrammi: aikuinen, joka valvoo aktiivisesti lasta vedessä'
+    - title: EI SUKELLUSTA – EI HYPPITÄ
+      text: >-
+        Tämä on matala, maanpäällinen allas. Älä sukeltaa, hyppää tai liukua altaaseen – se voi johtaa vakaviin
+        selkärangan vammoihin, halvaantumiseen tai kuolemaan.
+      alt: 'Piktogrammi: ei sukeltamista eikä uima-altaaseen hyppäämistä'
+    - title: Älä kävele seinillä
+      text: Älä koskaan seiso, istu, kävele, kiipeä tai pomppi drop-stitch altaan seinillä.
+      alt: 'Piktogrammi: älä kävele tai seiso altaan seinillä'
+    - title: Poista tikkaat ja lelut
+      text: >-
+        Poista kaikki kelluvat lelut uima-altaalta käytön jälkeen, jotta ne eivät houkuttele pieniä lapsia. Irrota tai
+        kiinnitä tikkaat aina, kun allas on vapaa.
+    - title: Sähköturvallisuus
+      text: >-
+        Säilytä turvallinen sähköetäisyys altaan ympärillä ja irrota kaikki pumppulaitteet virtalähteestä ennen
+        puhdistusta tai huoltoa.
+setup:
+  title: Asennusopas — kuusi vaihetta
+  subtitle: >-
+    Suljetusta laatikosta täyteen uima-altaaseen. Asennus kestää noin 15 minuuttia mukana tulevalla sähköpumpulla;
+    seinät saavuttavat käyttöpaineen noin 10 minuuttia.
+  steps:
+    - title: Vaihe 1 – Venttiilin valmistelu
+      alt: Ruuvaa ulkoventtiilin kansi irti ja tarkista keskimmäinen työntötapin asento
+      paragraphs:
+        - >-
+          Kierrä ulompi venttiilin kansi irti vastapäivään. Tarkista, että keskiventtiilin tappi on UP-asennossa
+          (suljettu / täyttötila), jotta ilma ei pääse ulos, kun irrotat letkun.
+    - title: Vaihe 2 – Yhteys ja hallittu inflaatio
+      alt: Ilmapumpun letkun liittäminen täyttöventtiiliin neljänneskierroksella
+      paragraphs:
+        - >-
+          Liitä ilmapumpun letku täyttöventtiiliin ja kierrä sitä neljänneskierros myötäpäivään, kunnes se lukittuu
+          tiukasti. Käytä pumppua: drop-stitch seinämät muotoutuvat ja jäykistyvät paineen kasvaessa. Katso
+          painemittaria ja täytä asteittain suositeltuun käyttöpaineeseen 4–6 PSI (0.28–0.41 bar).
+      warningLabel: Painerajat
+      warningText: >-
+        Älä koskaan ylitä arvoa 8 PSI (0.55 bar) – suurin rakenteellinen luokitus, ei inflaatiotavoite. Seinissä oleva
+        paineenalennusventtiili vapauttaa automaattisesti ilmaa yli 6 PSI. Suora auringonvalo lämmittää ilmaa seinien
+        sisällä ja nostaa painetta: tarkista mittari uudelleen kuumina päivinä ja vapauta tarvittaessa vähän ilmaa.
+    - title: Vaihe 3 – Tiivistys ja venttiilin kiristys
+      alt: Kiristä venttiili venttiiliavaimella ja asenna suojakansi takaisin
+      paragraphs:
+        - >-
+          Irrota letku neljänneskierros vastapäivään. Jos venttiiliaukon ympärillä tapahtuu pientä vuotoa, työnnä
+          venttiilin avain venttiilin loviin, pidä venttiilin rungosta lujasti kiinni ja kierrä myötäpäivään
+          kiinnittääksesi sen – älä kiristä liikaa. Asenna suojakorkki takaisin ja kiristä se käsin.
+    - title: Vaihe 4 — Suodatusjärjestelmän liittäminen
+      alt: Ulkoisten suodatinletkujen liittäminen tulo- ja ulostuloportteihin
+      paragraphs:
+        - >-
+          Ennen täyttöä liitä ulkoiset hiekkasuodattimen tai kiertovesipumpun letkut tiukasti vastaaviin tulo- ja
+          poistoportteihin. Jos käytät uima-allasta ilman suodatusjärjestelmää, sulje kaikki käyttämättömät portit
+          tiukasti niille tarkoitetuilla kierrekorkilla.
+    - title: Vaihe 5 – Täyttö ja vesitason säätö
+      alt: Täytä uima-allas ja pidä veden taso vähintään 10 cm yläreunan alapuolella
+      paragraphs:
+        - Täytä allas vähitellen ja tarkista jatkuvasti, että altaan runko pysyy tasaisena ja pystysuunnassa vakaana.
+      warningLabel: Veden enimmäistaso
+      warningText: >-
+        Pidä veden taso aina vähintään 10 cm altaan yläreunan alapuolella. Älä koskaan täytä liikaa – ylivuoto voi
+        kallistaa tai muuttaa rakennetta.
+    - title: Vaihe 6 – tarvikkeet ja uima-altaan kansi
+      alt: Uima-altaan tikkaiden kiinnitys ja suojakerroksen asentaminen
+      paragraphs:
+        - >-
+          Asenna ja kiinnitä allastikkaat vakaalle, tasaiselle alustalle. Asenna suojakansi sen integroiduilla hihnoilla
+          aina, kun allasta ei käytetä, ja poista kansi kokonaan ennen kuin kukaan menee uima-altaaseen.
+        - >-
+          Tikkaat, kannet ja suodatinpumput ovat valinnaisia ​​lisävarusteita, eivätkä ne kuulu kaikkiin
+          vähittäismyyntisarjoihin – tarkista tuotesivusi Mukana-luettelo.
+draining:
+  title: Tyhjennys ja kausivarastointi
+  subtitle: >-
+    Neljä vaihetta pakata uima-allas puhtaaksi kauden lopussa – tyhjennä, puhdista ja kuivaa, tyhjennä, taita ja
+    säilytä.
+  steps:
+    - title: 1. Täydellinen tyhjennys
+      alt: Poistoletku, joka on kiinnitetty punaiseen Water Out -tyhjennysaukkoon
+      text: >-
+        Kiinnitä poistoletku punaiseen "Water Out" -tyhjennysaukkoon ohjataksesi veden turvallisesti pois, tai tyhjennä
+        upotettavalla pohjapumpulla. Irrota kaikki ulkoiset letkut ja liittimet, kun olet valmis.
+    - title: 2. Puhdistus ja täydellinen kuivaus
+      alt: Puhdista altaan sisä- ja ulkopinnat ennen kuivaamista
+      text: >-
+        Puhdista sekä sisä- että ulkopinnat. Anna altaan kuivua kokonaan ennen pakkaamista – väärä kostea varastointi
+        nopeuttaa kulumista ja edistää homeen kasvua.
+    - title: 3. Täydellinen deflaatio
+      text: >-
+        Avaa venttiilin korkki, paina keskitappia ja käännä sitä myötäpäivään lukitaksesi sen alas (tyhjennys) asentoon.
+        Liitä pumpun letku ilmapumpun tyhjennysaukkoon poistaaksesi kaiken jäännösilman, kunnes allas on tasainen.
+    - title: 4. Taitto ja säilytys
+      alt: Tyhjennetyn uima-altaan taittaminen tasaiseksi ja pakkaaminen säilytyspussiin
+      text: >-
+        Taita liitosportteja vastapäätä oleva osa sisäänpäin, taita sitten molemmat sivuosat sisäänpäin ja taita
+        tasaiseksi – vältä rypistymistä kovien venttiilien ja liittimien päälle. Kiinnitä hihnalla, pakkaa
+        säilytyspussiin ja säilytä viileässä, kuivassa paikassa erillään lämmönlähteistä ja terävistä esineistä.
+leak:
+  title: Vuodon havaitseminen ja korjauspaikat
+  findingTitle: Vuodon löytäminen
+  findingText: >-
+    Jos allas menettää ilmanpaineen epätavallisen nopeasti, harjaa saippuavedellä saumat ja venttiilien kehät –
+    ilmakuplus tunnistaa vuodon syyn.
+  patchTitle: Paikkausmenettely
+  patchSteps:
+    - Tyhjennä, tyhjennä, puhdista ja kuivaa vaurioitunut alue kokonaan.
+    - Leikkaa pyöreä tai pyöristetty PVC paikka, joka ulottuu vähintään 2–3 cm pistoreunan yli.
+    - >-
+      Levitä tasainen kerros korjausliimaa molemmille pinnoille, paina laastari tiukasti alueelle ja tasoita kaikki
+      jääneet ilmakuplat.
+    - >-
+      Purista tai paina laastari alas ja anna sen kovettua häiriöttömästi vähintään 24 tuntia ennen kuin täytät
+      uudelleen tai täytät vedellä.
+  notePre: >-
+    Jokaisen vähittäiskaupan uima-allassetin mukana toimitetaan korjaussarja juuri tätä tarkoitusta varten. Tarvitsetko
+    vaihtolaastareita, venttiilejä tai liimaa? Sähköposti
+  notePost: .
+  imageAlt: Paikanna vuoto saippuavedellä ja kiinnitä pyöreä PVC laastari
+related:
+  title: Aiheeseen liittyvä ohje
+  readMore: Lue lisää →
+  items:
+    - title: Ilmatäytteisen uima-altaan asennus 8 vaiheessa
+      description: Täysi kuvitettu asennusohje – sivuston valmistelu ensimmäiseen uimiseen.
+    - title: Mitä PSI puhallettavassa uima-altaassa tulisi käyttää?
+      description: Miksi 4–6 PSI on toiminta-alue, kuinka se mitataan ja mitä varoventtiili tekee.
+    - title: Kuinka estää ja korjata allasvuodot
+      description: Vuodonesto ja kenttäkorjaus mukana tulevalla korjaussarjalla.
+    - title: Kuinka säilyttää Drop Stitch-allas
+      description: Kauden lopun tyhjennys-, kuivaus-, taitto- ja talvisäilytysrutiini.
+    - title: Palautukset & Takuu
+      description: 30 päivän palautusoikeus ja 2 vuoden rajoitettu takuu valmistusvirheiden varalta.
+    - title: Tukikeskus
+      description: Asennusapu, vesihuolto, vianetsintä ja suora yhteys.
+cta:
+  title: Kysymys askeleesta?
+  text: Lähetä meille kysymyksesi, tilausviittaus tai kuva ongelmasta – tukitiimimme vastaa yhden arkipäivän kuluessa.
+  buttonPrimary: Ota yhteyttä tukeen
+

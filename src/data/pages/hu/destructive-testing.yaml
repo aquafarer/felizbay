@@ -1,0 +1,241 @@
+metadata:
+  title: Romboló vizsgálati jelentések
+  crumb: Romboló vizsgálati jelentések
+  description: >-
+    Felizbay roncsolásos vizsgálati jelentések teljes terjedelmükben: gyártási tétel laboratóriumi ellenőrzése a(z)
+    FL-RS50301T15 számú megrendeléshez – szakítóvizsgálat 3,212.9 N, varratleválás 319.1 N sértetlen hegesztési
+    varratokkal 100%, felszakadás 18,5 PSI értéken (3.70× üzemi nyomás) – valamint a teljes folyamatra kiterjedő
+    típusvizsgálat: hegesztési varrat határértékén történő felszakadás 25,4 PSI értéken (3.18×), 10,810 L teljes
+    terhelés melletti 72 órás tartás 500 ingaütéssel, és a végleges forgalomba hozatali következtetés. Minden PDF
+    jelentés és laboratóriumi tesztvideó letölthető.
+header:
+  eyebrow: Pusztító tesztelés
+  title: Teljes folyamat roncsoló vizsgálati jelentések
+  subtitle: >-
+    Minden Felizbay készletet nyomáspróbának vetünk alá a szállítás előtt – ez a rutin minőségellenőrzés. Ezek a
+    jelentések tovább mennek: egy teljes készletet szándékosan megsemmisítésig teszteltek, lépésről lépésre, hogy
+    megmérjék, mekkora különbség van a normál működés és a meghibásodás között. A típusteszt mellett minden gyártási
+    tételt laborellenőrzésnek vetnek alá a kiadás előtt – a tételjelentéseket, mintafotókat és laborvideókat is itt
+    tesszük közzé.
+  ctaPrimary: Végső következtetési jelentés (PDF)
+  ctaSecondary: Rutin minőségellenőrzés
+specimen:
+  title: Tesztminta
+  text: >-
+    Egy reprezentatív medencespecifikációt teszteltek végpontokig: egy 400 × 300 × 120 cm drop-stitch medence 20 cm
+    drop-stitch falakkal, HF / meleglevegős hegesztéssel + kétkomponensű PU hidegragasztóval összekapcsolva. A
+    jelentések a(z) RPT-FB-QC-20261113-S1/S2/S3/FINAL azonosítót (teszt dátuma 2026-11-13) viselik, és egy szakaszos
+    programként készültek: először az anyag, a második a kötés, az utolsó a teljes szerkezet.
+keyStats:
+  items:
+    - value: 25.4 PSI
+      label: Végső robbanási nyomás
+    - value: 3.18×
+      label: Biztonsági tényező 8 PSI feletti maximális üzemi nyomás
+    - value: 10,810 L
+      label: 110% túlterhelt töltési mennyiség
+    - value: 72 óra
+      label: Teljes terhelés tartási ideje
+    - value: '500'
+      label: Inga ütések
+    - value: 5.6°
+      label: Maximális külső falhajlás túlterhelés alatt
+stages:
+  title: A három tesztszakasz
+  subtitle: >-
+    A program az anyagmintáktól a teljes szerkezetig terjed: a szövetet meghibásodásig tesztelték, az illesztéseket a
+    kúszási és repedési határokon túl tartják, majd az összeszerelt medencét túlterhelték vízzel, súllyal és ismétlődő
+    ütésekkel.
+  items:
+    - stage: 1. szakasz
+      title: Nyersanyag- és szövetroncsolási teszt
+      intro: >-
+        Magát a szövetet pusztulásig tesztelik, mielőtt bármilyen szerkezetet építenének belőle: 1000D drop-stitch
+        űrszövetből mintát vesznek a gyártási anyagból, és nyomás alatt lehántják, kihúzzák és kilyukasztják.
+      items:
+        - 1000D drop-stitch térszövet-mintavétel gyártási anyagból
+        - 120 °C forró levegős leválasztás előtti előkészítés
+        - 180° lehúzási szakítóvizsgálat
+        - Interfész fuzz kohéziós-hiba áttekintése az elválasztott lapok
+        - 8.0 PSI nyomás alatti egypontos lyukasztás (top-break) teszt
+      photos: 4 helyszíni fotó teljes tesztadatokkal
+      download: 1. szakasz jelentés letöltése (PDF, 3 oldal)
+    - stage: 2. szakasz
+      title: Hegesztési és ragasztási folyamat határértéke és túlnyomási robbanás
+      intro: >-
+        A kötések minden működési határon túl vannak tolva: a kompozit hegesztett és ragasztott éleket két napig magas
+        hőmérsékleten tartják, majd a teljes szerkezetet felfújják, hogy szétrobbanjon egy robbanóketrecben.
+      items:
+        - >-
+          W.A.L. (hegesztési vonal) misalignment-line 48 órás magas hőmérsékletű kúszásmérés a kompozit hegesztett és
+          ragasztott élen
+        - Lépésről lépésre felrobbant a túlnyomás egy robbantó ketrecben
+        - Végső felszakítási nyomás 25,4 PSI – 3.18× a 8 PSI maximális üzemi nyomás
+        - Fokozatonkénti nyomásadatok rögzítve a meghibásodásig
+      photos: Kúszásmérés és robbantási ketreces sorozatfelvételek lépésadatokkal
+      download: 2. szakasz jelentés letöltése (PDF, 3 oldal)
+    - stage: 3. szakasz
+      title: Teljes terhelésű hidrosztatikus nyomás és dinamikus ütésellenőrzés
+      intro: >-
+        Az összeszerelt medencét túlterhelték vízzel, megterhelték súllyal, és ismételten ütődtek – a szerkezet mint
+        egész, nem pedig különálló anyagmintaként kerül érvényesítésre.
+      items:
+        - '110% túlterhelési töltés: 10,810 L víz tartva 72 óra'
+        - 20 cm fal oldalsó dőlésszögű deformáció figyelése – maximális kifelé dőlés 5.6°
+        - 150 kg üléskompresszió a falon
+        - 500 ingaütés a szerkezetnek
+        - Szelepkarima nyomatékpróba a 20 cm falon
+      photos: Víz-homokzsák szerkezeti vizsgálati zóna, inga berendezés és szelepnyomaték fotók
+      download: 3. szakasz jelentés letöltése (PDF, 3 oldal)
+finalReport:
+  title: A teljes folyamat roncsoló vizsgálatának összefoglalása – Végső következtetési jelentés
+  items:
+    - A három szakaszból származó mind a 8 romboló ellenőrzési mérőszám összevonva
+    - Biztonsági határértékkel rendelkező műszaki értékelés a tervezés, az anyag és a folyamat tekintetében
+    - A tömeggyártás kiadását jóváhagyó vélemény
+  download: Végső következtetési jelentés letöltése (PDF, 2 oldal)
+batch:
+  titlePre: Batch Lab ellenőrzés – PO
+  po: FL-RS50301T15
+  subtitle: >-
+    A fenti típusvizsgálat egyszer méri meg egy referenciaspecifikáció határait. A rutin tételellenőrzés a másik irányba
+    megy: az anyag-, hegesztési és repedési mintákat a tényleges gyártási folyamatból veszik, és ugyanabban a gyári
+    laborban megsemmisítik a tétel szállítása előtt. FL-RS50301T15. köteg – 5 × 3 × 1 m készlet 15 cm falakkal 2700 g
+    kétrétegű drop-stitch-ban — 2026-10-20 - 2026-10-26 ellenőrzése megtörtént. A laboratóriumi felvételek, mintafotók
+    és mindhárom PDF jelentés alább található.
+  stats:
+    - value: 3,212.9 N
+      label: A kötegelt vetemedés szakítószilárdsága (specifikáció ≥ 2,500 N)
+    - value: 930.6 N
+      label: Drop-stitch fonalkorlát (specifikáció ≥ 700 N)
+    - value: 319.1 N
+      label: HF varrat hámlási átlaga – a varratok 100% épek
+    - value: 18,5 PSI
+      label: Tételszakadási nyomás – 3.70× üzemi nyomás
+labTests:
+  videoAriaSuffix: laborteszt videó
+  items:
+    - title: Szakító- és szakítószilárdság
+      intro: >-
+        Gyártási sorozatú falszövet, drop-stitch magfonal és külső PVC, amelyet a WDW-5 univerzális vizsgálógépen 100
+        mm/perc (23.0 °C / 50% RH) sebességgel tönkretesznek – szimulálják több tonna víz karikafeszülését, valamint a
+        karcolásos sérüléseket.
+      items:
+        - Vetítés (karika) szakítószilárdság 3, 212.9 N átlag – spec ≥ 2,500 N
+        - Vetülék szakítószilárdsága 2, 917.8 N átlag – specifikáció ≥ 2,200 N
+        - >-
+          A Drop-stitch magfonalak egyenletesen elszakadtak 930.6 N átlagnál, PVC bőrleválás nélkül – specifikáció ≥ 700
+          N
+        - >-
+          Külső PVC trapézszakadás (15 mm bevágás) 399.1 N lánc / 361.1 N vetülék – a poliészter szövet minden szakadást
+          megállít
+      imagesAlts:
+        - WDW-5 univerzális vizsgálógép, amely egy gyártási tételes falszövet szalagot nyújt
+        - 'Élő tesztkijelzés trapézszakadás közben: a szakítóerő csúcsa, a módszer és a PASS ítélet'
+        - Az utólagos húzó- és szakadási minták, szakadt élekkel, amelyeket a háló megfogott
+      download: Szakító- és szakítószilárdsági jelentés letöltése (PDF)
+    - title: Varrat lehúzási erőssége
+      intro: >-
+        Csíkok átvágva a gyártási HF hegesztett varratok és forró levegővel megerősített élek között, 180° (T-lehúzás,
+        50 mm szélesség) meghibásodásig lehántva. Golden pass kritérium: a PVC szubsztrátum elszakad, miközben a
+        hegesztett felület 100% összeforrva marad.
+      items:
+        - HF hegesztett varratok 319.1 N átlagos csúcserő (min. 312.7 N) – hegesztések 100% ép
+        - Forró levegővel megerősített élek 286.5 N átlagos (min. 279.7 N) – élszalag sértetlen
+        - Mind a 6 minta meghibásodott az alapanyagban – nulla felületi hámlás vagy hideghegesztési hiba
+      imagesAlts:
+        - 180° T-lehúzási teszt egy gyártási HF hegesztett varratcsíkon a szakítógépben
+        - Csúcserő kijelzése a varratleválasztási teszt során, PASS ítélettel
+      download: Varratlehúzódási szilárdsági jelentés letöltése (PDF)
+    - title: Feltörési nyomás
+      intro: >-
+        Egy kész medence tömeggyártásból (FL-RS50301T15-001 sorozat), amely lépésről lépésre nyomás alatt van a gyári
+        biztonsági rekeszben, egészen a szakadásig. Az elfogadáshoz a felszakítási nyomásnak el kell érnie legalább a
+        3.0× üzemi nyomást anélkül, hogy a küszöbérték előtt varratválás lenne.
+      items:
+        - Feltörési nyomás 18,5 PSI (1.28 bar) – 3.70× üzemi nyomás, ELÉRHETŐ (elfogadás K ≥ 3.0)
+        - 'Szakadás az oldalfalban drop-stitch alapanyag: ~30 cm lineáris szakadás a húzószál meghibásodásából'
+        - Az összes HF hegesztés, forró levegős sarkok, alsó varratok és szelepalapok sértetlenek – nulla rétegvesztés
+      download: Feltörési nyomás jelentés letöltése (PDF)
+    - title: Teljes víz statikus terhelés és dinamikus hatás
+      reportLabel: Videó bizonyíték
+      intro: >-
+        Egy kész medence ugyanabból a tételből tele van vízzel: a fal síkságát lézeres vízszinttel ellenőrzik a
+        tölteten, majd a fal ülő felnőtt terhelést és ismételt dinamikus hatást vesz fel. Ennek a kísérletnek a műszeres
+        megfelelője a fenti 3. típusvizsgálati szakasz.
+      items:
+        - Napokig tartó teljes víz statikus tartás lézerszinttel ellenőrzött falsimasággal – nincs kidudorodás
+        - Felnőtt ülő terhelés a falon és ismétlődő dinamikus hatás
+        - Csak film – a műszeres 110% túlterhelési tartás és az inga ütési adatait lásd a fenti 3. szakaszban
+      imagesAlts:
+        - Vízzel teli medence lézeres szintvonallal, amely ellenőrzi a fal síkságát
+howToRead:
+  title: Hogyan olvassa el ezeket az eredményeket
+  items:
+    - pre: >-
+        Ezek gyári roncsolásos típustesztek egyetlen reprezentatív specifikáción (400 × 300 × 120 cm, 20 cm drop-stitch
+        falak). Ellenőrzött túlterhelés mellett mérik a biztonsági határokat – ezek nem terméktanúsítványok; a
+        megfelelőségi dokumentáció külön szerepel a
+      link: megfelelőségi oldal
+      post: .
+    - >-
+      A 25.4-es PSI sorozatfelvételi korlát és a 3.18× árrés nagyobb mozgástér, nem pedig működési cél. A napi használat
+      az ajánlott 4–6 PSI értéken marad, és a nyomáscsökkentő szelep automatikusan a tartományban tartja az üzemi
+      nyomást.
+    - >-
+      A kötegelt laboratóriumi ellenőrzés (PO FL-RS50301T15) rutin gyártási minőségellenőrzés: a tényleges gyártási
+      folyamatból kivágott mintáknak meg kell felelniük a FL-TRT01, FL-PST01 és FL-BPT01 jelentésekben szereplő anyag-,
+      hegesztés- és robbanás-elfogadási kritériumoknak. Megerősíti a tételt – a fenti típusvizsgálat méri a tervezést.
+    - >-
+      A 110% túlterhelési töltés, a 150 kg ülésterhelés és az 500 inga ütközése egyszeri pusztító esemény volt egy
+      tesztegységen. Az ilyen betöltések után a gyártóegységeket nem szállítják ki – ehelyett minden szállított készlet
+      átmegy a rutin 24–48 óra nyomásesés minőségellenőrzési teszten.
+    - >-
+      A falakat normál használat mellett nem ülésre, állásra vagy ugrásra tervezték, és semmilyen roncsoló hatás nem
+      változtatja meg a termékdokumentációban szereplő használati korlátozásokat.
+related:
+  title: Kapcsolódó oldalak
+  links:
+    - Minőségellenőrzés és tesztelés
+    - Megfelelőség és dokumentáció
+    - Gyártási folyamat
+    - Nagykereskedelmi program
+aiBlock1: >-
+  Felizbay teljes folyamatot lefedő roncsolásos tesztjelentések: teljes 400 × 300 × 120 cm drop-stitch felfújható
+  medence 20 cm falakkal, nagyfrekvenciás/meleglevegős hegesztéssel, valamint kétkomponensű poliuretán hidegen ragasztó
+  kompozit ragasztással van összekötve, három szakaszban tesztelték a pusztulásig (jelentések
+  RPT-FB-QC-20261113-S1/S2/S3/FINAL, teszt dátuma 2026-11-13). 1. szakasz nyersanyag és szövet: 1000D drop-stitch
+  térszövet-mintavétel, 120 °C forró levegős előhámozás, 180° leválasztási szakítószilárdság-teszt, interfész fuzz
+  kohéziós meghibásodás felülvizsgálata, 8.0 PSI nyomás alatti egypontos szúrás felső-törési teszt. A 2. szakasz
+  hegesztési és ragasztási folyamatának határértéke: W.A.L. hegesztési beállítási vonal 48 órás magas hőmérsékletű
+  kúszásmérés a kompozit hegesztett és ragasztott élen, lépcsőzetes túlnyomási robbanás egy szórókerecben, 25,4 PSI
+  végső felszakítási nyomással – 3.18× a 8 PSI maximális üzemi nyomás. 3. szakasz teljes terhelésű hidrosztatikus és
+  dinamikus ütközés: 110% 10,810 L túlterhelési töltése megtartva 72 óra maximális kifelé dőléssel 5.6°, 150 kg
+  üléskompresszió, 500 ingaütés, szelepkarima nyomatékteszt a 20 cm falon. Végső következtetési jelentés: mind a 8
+  roncsolásos ellenőrzési mérőszám összevonva, biztonsági határérték műszaki értékelése a tervezésre, az anyagokra és a
+  folyamatra vonatkozóan, a sorozatgyártásra vonatkozó kiadás jóváhagyása. Mind a négy PDF jelentés letölthető erről az
+  oldalról. Olvasási útmutató: gyári roncsolásos típusvizsgálatok egyetlen reprezentatív specifikáción, amely
+  ellenőrzött túlterhelés mellett méri a biztonsági ráhagyást, nem pedig terméktanúsítványt (a megfelelőségi
+  dokumentáció külön felsorolva); a robbanási határ magasság, nem működési cél – a napi használat az ajánlott 4–6 PSI
+  értéken marad a nyomáscsökkentő szelep automatikus kioldásával; a túlterhelés, az ülésterhelés és az inga események
+  egyszeri destruktív események voltak egy tesztegységen, míg a gyártóegységek megfelelnek a rutin 24–48 óra nyomásesés
+  minőségellenőrzési tesztnek.
+aiBlock2: >-
+  Felizbay gyártási kötegelt laborellenőrzés a PO-n FL-RS50301T15 (5 × 3 × 1 m drop-stitch készletek, 15 cm falak, 2700
+  g kétrétegű drop-stitch, 1000D PVC; tesztelve 2026-10-20 és 2026-10-26 között a AQUAFARER SPORTS FACTORY felfújható
+  medence gyári laborjában). Jelentés FL-TRT01 szakító- és szakítószilárdságról, WDW-5 univerzális vizsgálógép 100
+  mm/percnél (23.0 °C / 50% RH): lánckarika szakítószilárdsága 3, 212.9 N átlag vs ≥ 2,500 N specifikáció, vetülék
+  szakítószilárdsága 2,917.8 N vs ≥ 2,200 N, A drop-stitch magfonalak egyenletesen szakadtak az 930.6 N avg vs ≥ 700 N
+  értéknél, PVC bőrleválás nélkül, külső PVC trapézszakadás (15 mm bevágás) 399.1 N lánc / 361.1 N vetülék vs ≥ 300 /
+  280 N poliészter szövetszál szakadásgátlóval – mind PASS. Jelentés FL-PST01 varratlehúzási szilárdság, 180° T-lehúzás
+  50 mm szélességnél: HF hegesztett varratok 319.1 N átlagos csúcserő (min. 312.7 N), forró levegővel megerősített élek
+  286.5 N átlag (min. 279.7 N); mind a 6 minta meghibásodott a PVC szubsztrátumon, a hegesztési felületek 100%
+  sértetlenek – a golden pass kritérium teljesül, nulla felületi leválás vagy hideghegesztési hiba. Jelentés FL-BPT01
+  felszakítási nyomás a kész készleten FL-RS50301T15-001: fokozatos nyomás a felszakadásig 18,5 PSI (1.28 bar) – 3.70×
+  üzemi nyomás a K ≥ 3.0 elfogadási tényező mellett; Szakadás történt az oldalfal drop-stitch alapanyagában, mintegy 30
+  cm lineáris szakadásként a szakítófonal meghibásodása miatt, miközben az összes HF hegesztés, forrólevegős sarok, alsó
+  varrat és szelepalap sértetlen maradt (a nyomáscsökkentő szelepet ideiglenesen lezárták a roncsolásos vizsgálathoz).
+  Teljes víz statikus terhelés és dinamikus ütközés felvételei ugyanabból a tételből: napokig tartó teljes víztartás
+  lézerszintű falsíkság-ellenőrzéssel, felnőtt ülőterheléssel és ismételt dinamikus hatásokkal a falra. Három kötegelt
+  PDF jelentés, mintafotók és négy laborvizsgálati videó letölthető erről az oldalról.
+

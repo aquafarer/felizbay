@@ -1,0 +1,242 @@
+metadata:
+  title: Berichte über zerstörende Tests
+  crumb: Berichte über zerstörende Tests
+  description: >-
+    Felizbay vollständige zerstörerische Prüfberichte: Produktionschargen-Laborverifizierung am PO FL-RS50301T15 –
+    Zugfestigkeit 3,212.9 N, Nahtablösung 319.1 N mit intakten Schweißnähten 100%, Bersten bei 18,5 PSI (3.70×
+    Arbeitsdruck) – plus Typprüfung für den gesamten Prozess: Schweißgrenzbersten bei 25,4 PSI (3.18×), einer 10,810 L
+    Volllast 72-stündiger Halt mit 500 Pendelschlägen und abschließender Release-Abschluss. Alle PDF Berichte und
+    Labortestvideos können heruntergeladen werden.
+header:
+  eyebrow: Zerstörende Prüfung
+  title: Vollständige zerstörende Prüfberichte
+  subtitle: >-
+    Jeder Felizbay-Pool wird vor dem Versand einem Drucktest unterzogen – das ist eine routinemäßige Qualitätskontrolle.
+    Diese Berichte gehen noch weiter: Ein kompletter Pool wurde bewusst Schritt für Schritt bis zur Zerstörung getestet,
+    um zu messen, wie viel Spielraum zwischen Normalbetrieb und Ausfall liegt. Neben der Typprüfung wird jede
+    Produktionscharge vor der Freigabe im Labor überprüft – hier werden auch die Chargenberichte, Musterfotos und
+    Laborvideos veröffentlicht.
+  ctaPrimary: Abschließender Abschlussbericht (PDF)
+  ctaSecondary: Routinemäßige Qualitätskontrolle
+specimen:
+  title: Testexemplar
+  text: >-
+    Eine repräsentative Poolspezifikation wurde End-to-End getestet: ein 400 × 300 × 120 cm drop-stitch-Pool mit 20 cm
+    drop-stitch-Wänden, verbunden durch HF / Heißluftschweißen + Zweikomponenten-PU-Kaltkleber. Die Berichte tragen die
+    IDs RPT-FB-QC-20261113-S1/S2/S3/FINAL (Testdatum 2026-11-13) und wurden als einstufiges Programm ausgegeben: zuerst
+    das Material, dann die Verbindungen und zuletzt die gesamte Struktur.
+keyStats:
+  items:
+    - value: 25,4 PSI
+      label: Ultimativer Berstdruck
+    - value: 3.18×
+      label: Sicherheitsfaktor über 8 PSI maximaler Arbeitsdruck
+    - value: 10,810 L
+      label: 110% Füllvolumen überladen
+    - value: 72 Std
+      label: Haltezeit bei Volllast
+    - value: '500'
+      label: Pendelschläge
+    - value: 5.6°
+      label: Max. Wandneigung nach außen bei Überlastung
+stages:
+  title: Die drei Teststufen
+  subtitle: >-
+    Das Programm steigert sich von Materialproben zur vollständigen Struktur: Stoff wird bis zum Versagen getestet,
+    Verbindungen werden über ihre Kriech- und Berstgrenzen hinaus gehalten, dann wird der zusammengebaute Pool mit
+    Wasser, Gewicht und wiederholten Stößen überlastet.
+  items:
+    - stage: Stufe 1
+      title: Zerstörungsprüfung für Rohstoffe und Stoffe
+      intro: >-
+        Der Stoff selbst wird auf Zerstörung geprüft, bevor daraus eine Struktur gebaut wird: 1000D drop-stitch
+        Weltraumstoff wird aus Produktionsmaterial entnommen und unter Druck abgezogen, gezogen und durchstochen.
+      items:
+        - 1000D drop-stitch Space Fabric-Probenahme aus Produktionsmaterial
+        - 120 °C Heißluft-Pre-Peeling-Vorbereitung
+        - 180° Schälzugprüfung
+        - Überprüfung der Schnittstellen-Fuzz-Kohäsionsfehler der getrennten Flächen
+        - 8,0 PSI Einzelpunkt-Einstichtest (Top-Break) unter Druck
+      photos: 4 Fotos vor Ort mit vollständigen Testdaten
+      download: Laden Sie den Bericht der Stufe 1 herunter (PDF, 3 Seiten)
+    - stage: Stufe 2
+      title: Grenzwerte für Schweiß- und Klebeprozesse und Überdruck-Berst
+      intro: >-
+        Die Verbindungen werden bis an ihre Grenzen ausgetestet: Geschweißte und geklebte Verbundkanten werden zwei Tage
+        lang einer hohen Temperatur ausgesetzt, dann wird die gesamte Struktur in einem Strahlkäfig aufgeblasen, bis sie
+        platzt.
+      items:
+        - >-
+          W.A.L. (Schweißausrichtungslinie) Fehlausrichtungslinie 48-Stunden-Hochtemperatur-Kriechmessung an der
+          geschweißten und geklebten Verbundkante
+        - Schrittweiser Überdruckausbruch in einem Explosionskäfig
+        - Endberstdruck 25,4 PSI – 3.18× der 8 PSI maximale Arbeitsdruck
+        - Stufenweise Aufzeichnung der Druckdaten bis zum Ausfall
+      photos: Kriechmessung und Explosionsfotos mit Schrittdaten
+      download: Laden Sie den Bericht der Stufe 2 herunter (PDF, 3 Seiten)
+    - stage: Stufe 3
+      title: Validierung des hydrostatischen Drucks und des dynamischen Aufpralls bei Volllast
+      intro: >-
+        Der zusammengebaute Pool wird mit Wasser überladen, mit Gewichten belastet und wiederholt geschlagen – die
+        Struktur wird als Ganzes validiert, nicht als einzelne Materialproben.
+      items:
+        - '110% Überlastfüllung: 10,810 L Wasser für 72 Stunden gehalten'
+        - 20 cm Überwachung der seitlichen Wandneigungsverformung – maximale Neigung nach außen 5.6°
+        - 150 kg Sitzkompression an der Wand
+        - 500 Pendelschläge gegen die Struktur
+        - Drehmomenttest des Ventilflansches an der 20 cm-Wand
+      photos: Fotos der Wasser- und Sandsack-Strukturtestzone, der Pendelanlage und des Ventildrehmoments
+      download: Laden Sie den Bericht der Stufe 3 herunter (PDF, 3 Seiten)
+finalReport:
+  title: Zusammenfassung des gesamten zerstörenden Tests – abschließender Abschlussbericht
+  items:
+    - Alle 8 destruktiven Verifizierungsmetriken aus den drei Phasen konsolidiert
+    - Technische Bewertung des Sicherheitsspielraums für Design, Material und Prozess
+    - Stellungnahme zur Freigabe der Massenproduktion
+  download: Endgültigen Abschlussbericht herunterladen (PDF, 2 Seiten)
+batch:
+  titlePre: Batch-Laborüberprüfung – PO
+  po: FL-RS50301T15
+  subtitle: >-
+    Der obige Typtest misst einmalig die Grenzen einer Referenzspezifikation. Die routinemäßige Chargenüberprüfung geht
+    in die andere Richtung: Material-, Schweißnaht- und Berstproben werden aus dem tatsächlichen Produktionslauf
+    entnommen und vor dem Versand der Charge im selben Fabriklabor der Zerstörung zugeführt. Charge FL-RS50301T15 – 5 ×
+    3 × 1 m Pools mit 15 cm Wänden in 2700 g Doppelschicht drop-stitch – wurde überprüft 2026-10-20 – 2026-10-26.
+    Labormaterial, Probenfotos und alle drei PDF-Berichte finden Sie unten.
+  stats:
+    - value: 3,212.9 N
+      label: Chargen-Kettzugfestigkeit (Spezifikation ≥ 2,500 N)
+    - value: 930.6 N
+      label: Drop-stitch Garnlimit (Spezifikation ≥ 700 N)
+    - value: 319.1 N
+      label: HF Nahtschäldurchschnitt – Schweißnähte 100% intakt
+    - value: 18,5 PSI
+      label: Chargenberstdruck – 3.70× Arbeitsdruck
+labTests:
+  videoAriaSuffix: Labortestvideo
+  items:
+    - title: Zug- und Reißfestigkeit
+      intro: >-
+        Wandgewebe aus Produktionscharge, drop-stitch Kerngarne und äußere PVC werden auf der
+        WDW-5-Universalprüfmaschine mit 100 mm/min (23.0 °C / 50% RH) bis zur Zerstörung gezogen – wodurch die
+        Reifenspannung von mehreren Tonnen Wasser und kratzartige Rissschäden simuliert werden.
+      items:
+        - Kette (Ring) Zug 3,212.9 N Durchschnitt – Spezifikation ≥ 2,500 N
+        - Schusszugkraft 2,917.8 N Durchschnitt – Spezifikation ≥ 2,200 N
+        - >-
+          Drop-stitch Kerngarne brachen gleichmäßig bei einem Durchschnitt von 930.6 N ohne PVC Hautablösung –
+          Spezifikation ≥ 700 N
+        - >-
+          Äußerer PVC trapezförmiger Riss (15 mm Kerbe) 399.1 N Kette / 361.1 N Schuss – der Polyester-Gitterstoff hielt
+          jeden Riss auf
+      imagesAlts:
+        - WDW-5 Universelle Prüfmaschine zum Dehnen eines serienmäßig hergestellten Wandstoffstreifens
+        - 'Live-Testanzeige während eines Trapezreißlaufs: Spitzenreißkraft, Methode und PASS-Urteil'
+        - Zug- und Reißproben nach dem Test mit eingerissenen Kanten, die durch das Gelege festgehalten werden
+      download: Laden Sie den Bericht zur Zug- und Reißfestigkeit herunter (PDF)
+    - title: Nahtschälfestigkeit
+      intro: >-
+        Streifen werden über Produktions-HF-Schweißnähte und heißluftverstärkte Kanten geschnitten und bei 180°
+        (T-Schälung, 50 mm-Breite) bis zum Versagen geschält. Golden-Pass-Kriterium: Das PVC-Substrat reißt, während die
+        Schweißschnittstelle 100% verschmolzen bleibt.
+      items:
+        - HF Schweißnähte 319.1 N durchschnittliche Spitzenkraft (min. 312.7 N) – Schweißnähte 100% intakt
+        - Heißluftverstärkte Kanten 286.5 N durchschnittlich (min. 279.7 N) – Kantenband intakt
+        - Alle 6 Proben versagten im Grundmaterial – keine Ablösung an der Grenzfläche oder Kaltschweißfehler
+      imagesAlts:
+        - 180° T-Peel-Test an einem produzierten HF Schweißnahtstreifen in der Zugprüfmaschine
+        - Spitzenkraftanzeige bei der Nahtschälprüfung mit PASS-Urteil
+      download: Laden Sie den Bericht zur Nahtschälfestigkeit herunter (PDF)
+    - title: Berstdruck
+      intro: >-
+        Ein fertiger Pool aus der Massenproduktion (Serie FL-RS50301T15-001) wird Schritt für Schritt in der
+        Sicherheitsbucht der Fabrik unter Druck gesetzt, bis er reißt. Für die Abnahme muss der Berstdruck mindestens
+        3.0× Arbeitsdruck erreichen, ohne dass sich die Naht vor diesem Schwellenwert löst.
+      items:
+        - Berstdruck 18,5 PSI (1.28 bar) – 3.70× Arbeitsdruck, PASS (Akzeptanz K ≥ 3.0)
+        - 'Bruch im Seitenwand-drop-stitch-Grundmaterial: ~30 cm linearer Riss aufgrund von Zuggarnbruch'
+        - Alle HF Schweißnähte, Heißluftecken, Bodennähte und Ventilbasen intakt – keine Delamination
+      download: Berstdruckbericht herunterladen (PDF)
+    - title: Statische Belastung und dynamischer Aufprall bei vollem Wasser
+      reportLabel: Videobeweis
+      intro: >-
+        Ein fertiges Becken aus derselben Charge wird mit Wasser gefüllt: Die Ebenheit der Wand wird anhand eines
+        Lasernivelliergeräts über die gesamte Füllung überprüft, dann nimmt die Wand eine sitzende Last eines
+        Erwachsenen und wiederholte dynamische Stöße auf. Das instrumentierte Äquivalent dieses Versuchs ist die obige
+        Typprüfung Stufe 3.
+      items:
+        - >-
+          Tagelanger statischer Halt bei vollem Wasser mit durch Lasernivellierung überprüfter Wandebenheit – keine
+          Ausbeulung
+        - Sitzender Erwachsener an der Wand und wiederholter dynamischer Aufprall
+        - Nur Film – für die instrumentierten 110%-Überlasthalte- und Pendelschlagdaten siehe Stufe 3 oben
+      imagesAlts:
+        - Mit Wasser gefülltes Becken mit einer Laser-Nivellierlinie, die die Ebenheit der Wand überprüft
+howToRead:
+  title: So lesen Sie diese Ergebnisse
+  items:
+    - pre: >-
+        Hierbei handelt es sich um werkszerstörende Typprüfungen an einer repräsentativen Spezifikation (400 × 300 × 120
+        cm, 20 cm drop-stitch Wände). Sie messen Sicherheitsmargen bei kontrollierter Überlastung – es handelt sich
+        nicht um eine Produktzertifizierung; Die Konformitätsdokumentation ist im gesondert aufgeführt
+      link: Compliance-Seite
+      post: .
+    - "Das Burst-Limit von 25,4\_PSI und die Marge von 3.18× sind Spielraum und kein Betriebsziel. Bei täglicher Nutzung bleiben die empfohlenen Werte von 4–6 PSI erhalten, und das Überdruckventil hält den Arbeitsdruck automatisch im zulässigen Bereich."
+    - >-
+      Bei der Batch-Laborüberprüfung (PO FL-RS50301T15) handelt es sich um eine routinemäßige Qualitätskontrolle in der
+      Produktion: Proben, die aus dem eigentlichen Fertigungslauf entnommen werden, müssen die Material-, Schweiß- und
+      Berst-Akzeptanzkriterien in den Berichten FL-TRT01, FL-PST01 und FL-BPT01 erfüllen. Es bestätigt die Charge – die
+      obige Typprüfung misst das Design.
+    - >-
+      Die 110% Überlastfüllung, die 150 kg Sitzbelastung und 500 Pendelschläge waren einmalige zerstörerische Ereignisse
+      an einer Testeinheit. Produktionseinheiten werden nach solchen Ladungen nicht versendet – stattdessen besteht
+      jeder versendete Pool den routinemäßigen 24–48 Stunden-Druckabfall-QC-Test.
+    - >-
+      Wände sind bei normaler Nutzung nicht zum Sitzen, Stehen oder Springen geeignet, und keine zerstörerischen
+      Auswirkungen ändern die Nutzungsbeschränkungen in der Produktdokumentation.
+related:
+  title: Verwandte Seiten
+  links:
+    - Qualitätskontrolle und Tests
+    - Compliance und Dokumentation
+    - Herstellungsprozess
+    - Großhandelsprogramm
+aiBlock1: >-
+  Felizbay Vollprozess-Zerstörungstestberichte: Ein vollständiger 400 × 300 × 120 cm drop-stitch aufblasbarer Pool mit
+  20 cm Wänden, verbunden durch Hochfrequenz-/Heißluftschweißen und
+  Zweikomponenten-Polyurethan-Kaltkleber-Verbundklebung, wurde in drei Stufen bis zur Zerstörung getestet (Berichte
+  RPT-FB-QC-20261113-S1/S2/S3/FINAL, Testdatum 2026-11-13). Rohmaterial und Stoff der Stufe 1: 1000D drop-stitch
+  Probenahme von Weltraumgewebe, 120 °C Heißluft-Vorschälung, 180° Schälzugprüfung, Überprüfung des Kohäsionsversagens
+  an der Grenzfläche, 8,0 PSI druckbeaufschlagter Einzelpunkt-Einstich-Top-Break-Test. Grenzwert des Schweiß- und
+  Klebeprozesses der Stufe 2: W.A.L. Schweißnahtausrichtungslinie 48-Stunden-Hochtemperatur-Kriechmessung an der
+  geschweißten und geklebten Verbundkante, Stufenüberdruckstoß in einem Strahlkäfig mit ultimativem Berstdruck 25,4 PSI
+  – 3.18× der 8 PSI maximale Arbeitsdruck. Hydrostatischer und dynamischer Volllaststoß der Stufe 3: 110%
+  Überlastfüllung von 10,810 L gehalten 72 Stunden mit maximaler Wandneigung nach außen 5.6°, 150 kg Sitzkompression,
+  500 Pendelschläge, Ventilflansch-Drehmomenttest an der 20 cm-Wand. Abschließender Abschlussbericht: Konsolidierung
+  aller 8 zerstörenden Verifizierungsmetriken, technische Bewertung des Sicherheitsspielraums für Design, Material und
+  Prozess, Freigabefreigabe für die Massenproduktion. Alle vier PDF-Berichte können auf dieser Seite heruntergeladen
+  werden. Lesehilfe: Zerstörende Typprüfungen im Werk anhand einer repräsentativen Spezifikation zur Messung der
+  Sicherheitsmargen bei kontrollierter Überlastung, keine Produktzertifizierung (Konformitätsdokumentation separat
+  aufgeführt); Bei der Berstspanne handelt es sich um den Spielraum und nicht um ein Betriebsziel. Der tägliche Gebrauch
+  bleibt bei den empfohlenen 4–6 PSI mit automatischer Freigabe des Überdruckventils. Überlast-, Sitzlast- und
+  Pendelereignisse waren einmalige zerstörerische Ereignisse bei einer Testeinheit, während Produktionseinheiten den
+  routinemäßigen 24–48 Stunden Druckabfall-QC-Test bestehen.
+aiBlock2: >-
+  Felizbay Produktions-Batch-Laborüberprüfung auf PO FL-RS50301T15 (5 × 3 × 1 m drop-stitch Pools, 15 cm Wände, 2700 g
+  Doppelschicht drop-stitch, 1000D PVC; getestet 2026-10-20 bis 2026-10-26 im AQUAFARER SPORTS FACTORY Fabriklabor für
+  aufblasbare Schwimmbecken). Bericht FL-TRT01 Zug- und Reißfestigkeit, WDW-5 Universalprüfmaschine bei 100 mm/min (23.0
+  °C / 50% RH): Kettbandzugfestigkeit 3,212.9 N Durchschnitt vs. ≥ 2,500 N Spezifikation, Schusszugfestigkeit 2,917.8 N
+  vs. ≥ 2,200 N, drop-stitch Kerngarne brachen gleichmäßig bei 930.6 N Durchschnitt vs. ≥ 700 N ohne PVC-Hautablösung,
+  äußerer PVC-Trapezriss (15 mm-Kerbe) 399.1 N-Kette / 361.1 N-Schuss vs. ≥ 300 / 280 N mit Reißfestigkeit aus
+  Polyester-Gelege – alle bestanden. Bericht FL-PST01 Nahtschälfestigkeit, 180° T-Peel bei 50 mm Breite: HF Schweißnähte
+  319.1 N durchschnittliche Spitzenkraft (min. 312.7 N), heißluftverstärkte Kanten 286.5 N durchschnittlich (min. 279.7
+  N); Alle 6 Proben versagten im PVC-Substrat mit intakten Schweißschnittstellen 100% – Golden-Pass-Kriterium erfüllt,
+  keine Grenzflächenablösung oder Kaltschweißfehler. Bericht FL-BPT01 Berstdruck bei fertiger Poolserie
+  FL-RS50301T15-001: schrittweise Druckbeaufschlagung bis zum Bersten bei 18,5 PSI (1.28 bar) – 3.70× Arbeitsdruck gegen
+  einen Akzeptanzfaktor von K ≥ 3.0; Im Seitenwand-drop-stitch-Basismaterial kam es zu einem Bruch in Form eines etwa 30
+  cm linearen Risses aufgrund von Zuggarnbruch, während alle HF-Schweißnähte, Heißluftecken, Bodennähte und Ventilbasen
+  intakt blieben (das Überdruckventil wurde für den Zerstörungstest vorübergehend versiegelt). Aufnahmen von statischer
+  Vollwasserbelastung und dynamischem Aufprall aus derselben Charge: tagelanger Vollwasserhalt mit Überprüfung der
+  Wandebenheit per Laser, Belastung durch Erwachsene im Sitzen und wiederholter dynamischer Aufprall auf die Wand. Auf
+  dieser Seite können drei Chargen-PDF-Berichte, Probenfotos und vier Labortestvideos heruntergeladen werden.
+

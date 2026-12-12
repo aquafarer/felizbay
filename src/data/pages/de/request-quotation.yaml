@@ -255,7 +255,7 @@ form_project:
       label: Mengenbereich
       type: text
       required: true
-      placeholder: z. B. 20-50 Einheiten über 12 Monate
+      placeholder: "z.\_B. 20-50 Einheiten über 12 Monate"
     - name: customRequirements
       label: Benutzerdefinierte Konfigurationsanforderungen
       type: textarea

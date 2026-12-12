@@ -77,7 +77,7 @@ content_form:
       placeholder: لوگو یا اثر هنری خود را برای برندسازی سفارشی آپلود کنید (AI، EPS، PNG)
 content_rfq_types:
   tagline: سیستم RFQ 3 لایه
-  title: سطح{0}استعلام درست را انتخاب کنید
+  title: سطح استعلام<br /> مناسب را انتخاب کنید
   subtitle: سفارشات مختلف به سطوح مختلفی از جزئیات نیاز دارند. فرمی را انتخاب کنید که با مرحله خرید شما مطابقت دارد.
   items:
     - title: استعلام سریع
@@ -184,8 +184,8 @@ form_standard:
       required: true
       options:
         - در محدوده 30 روز
-        - 30-{0}}
-        - 60-{0}}
+        - 30-60 روز
+        - 60-90 روز
         - برنامه ریزی از قبل (90+ روز)
         - فقط تحقیق کردن
     - name: message
@@ -243,7 +243,7 @@ form_project:
       label: محدوده کمیت
       type: text
       required: true
-      placeholder: به عنوان مثال، 20-{0}} بیش از 12 ماه
+      placeholder: به عنوان مثال، 20-50 واحد بیش از 12 ماه
     - name: customRequirements
       label: نیازهای پیکربندی سفارشی
       type: textarea

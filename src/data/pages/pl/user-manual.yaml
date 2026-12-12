@@ -1,0 +1,187 @@
+metadata:
+  title: Instrukcja obsługi i instrukcja konfiguracji
+  crumb: Instrukcja obsługi
+  description: >-
+    Oficjalna instrukcja obsługi basenu Felizbay drop stitch: sześć etapów konfiguracji i pompowania, obowiązkowe
+    ostrzeżenia dotyczące bezpieczeństwa, opróżnianie i sezonowe przechowywanie oraz wykrywanie wycieków z naprawami
+    łatowymi.
+hero:
+  eyebrow: Oficjalna dokumentacja
+  title: Instrukcja obsługi i instrukcja konfiguracji
+  subtitle: >-
+    Kompletna instrukcja obsługi Twojego basenu Felizbay drop-stitch: przygotowanie zaworu, kontrolowane napełnianie,
+    napełnianie, obowiązkowe ostrzeżenia dotyczące bezpieczeństwa, opróżnianie i przechowywanie na koniec sezonu oraz
+    wykrywanie nieszczelności i naprawy łatkowe.
+  ctaPrimary: Pobierz podręcznik PDF
+  ctaSecondary: Centrum wsparcia
+  coverAlt: Rodzina ciesząca się Felizbay drop-stitch nadmuchiwanym basenem na podwórku
+pressureNote:
+  title: Uwaga na temat danych dotyczących inflacji w drukowanym PDF
+  text: >-
+    W fabrycznie wydrukowanym podręczniku dostępnym do pobrania powyżej podano zakres operacyjny 5–8 PSI i limit 15 PSI.
+    Fabryka potwierdziła prawidłowe wartości: ciśnienie robocze 4–6 PSI, zawór bezpieczeństwa uwalniający ciśnienie
+    powyżej 6 PSI i maksymalna wartość znamionowa 8 PSI — praca basenu w wydrukowanym zakresie zapewniłaby wentylację
+    zaworu nadmiarowego 6 PSI podczas normalnego użytkowania. Ta strona opiera się na potwierdzonych liczbach;
+    oryginalny PDF jest hostowany w niezmienionej postaci w celach informacyjnych.
+safety:
+  title: Obowiązkowe ostrzeżenia dotyczące bezpieczeństwa
+  subtitle: >-
+    Przeczytaj je przed konfiguracją. Każde poniższe ostrzeżenie jest obowiązkowe w przypadku wszystkich basenów
+    drop-stitch i wanien SPA.
+  items:
+    - title: Najpierw przeczytaj instrukcje
+      text: >-
+        Przed przystąpieniem do konfiguracji basenu przeczytaj w całości niniejszą instrukcję oraz listę elementów
+        znajdujących się na stronie produktu.
+      alt: 'Piktogram: przed użyciem przeczytać instrukcję obsługi'
+    - title: Aktywny nadzór osoby dorosłej
+      text: >-
+        Dzieci i osoby nieumiejące pływać wymagają ciągłego, aktywnego nadzoru ze strony kompetentnej osoby dorosłej.
+        Nigdy nie zostawiaj nieletnich bez opieki.
+      alt: 'Piktogram: osoba dorosła aktywnie nadzorująca dziecko w wodzie'
+    - title: BEZ NURKOWANIA - BEZ SKOKÓW
+      text: >-
+        Jest to płytki, naziemny basen. Nie nurkuj, nie skacz ani nie wślizguj się do basenu – może to prowadzić do
+        poważnych obrażeń kręgosłupa, paraliżu lub śmierci.
+      alt: 'Piktogram: zakaz nurkowania i wskakiwania do basenu'
+    - title: Nie chodź po ścianach
+      text: Nigdy nie stój, nie siadaj, nie chodź, nie wspinaj się ani nie odbijaj po ścianach basenu drop-stitch.
+      alt: 'Piktogram: nie chodzić ani nie stawać na ścianach basenu'
+    - title: Usuń drabiny i zabawki
+      text: >-
+        Po użyciu usuń wszystkie pływające zabawki z basenu, aby nie przyciągać małych dzieci. Usuń lub zabezpiecz
+        drabinkę, gdy basen jest pusty.
+    - title: Bezpieczeństwo elektryczne
+      text: >-
+        Zachowaj bezpieczny odstęp elektryczny wokół basenu i odłącz wszystkie urządzenia pompujące od zasilania przed
+        przystąpieniem do czyszczenia lub konserwacji.
+setup:
+  title: Przewodnik konfiguracji — sześć kroków
+  subtitle: >-
+    Od zamkniętego pudełka po napełniony basen. Konfiguracja zajmuje około 15 minut przy użyciu dołączonej pompy
+    elektrycznej; ściany osiągają ciśnienie robocze po około 10 minut.
+  steps:
+    - title: Krok 1 — Przygotowanie zaworu
+      alt: Odkręcenie zewnętrznej pokrywy zaworów i sprawdzenie położenia środkowego sworznia
+      paragraphs:
+        - >-
+          Odkręcić zewnętrzną pokrywę zaworu w kierunku przeciwnym do ruchu wskazówek zegara. Sprawdź, czy trzpień
+          centralnego zaworu znajduje się w pozycji GÓRNEJ (tryb zamknięty / napełniany), aby powietrze nie mogło uciec
+          po odłączeniu węża.
+    - title: Krok 2 — Podłączenie i kontrolowana inflacja
+      alt: Podłączenie węża pompy powietrza do zaworu inflacyjnego o ćwierć obrotu
+      paragraphs:
+        - >-
+          Podłącz wąż pompy powietrza do zaworu inflacyjnego i przekręć go o ćwierć obrotu w kierunku zgodnym z ruchem
+          wskazówek zegara, aż do całkowitego zablokowania. Uruchom pompę: drop-stitch ściany nabierają kształtu i
+          sztywnieją w miarę wzrostu ciśnienia. Obserwuj manometr i napełniaj stopniowo do zalecanego ciśnienia
+          roboczego 4–6 PSI (0.28–0.41 bar).
+      warningLabel: Limity ciśnienia
+      warningText: >-
+        Nigdy nie przekraczaj 8 PSI (0.55 bar) – maksymalnej oceny strukturalnej, a nie celu inflacyjnego. Zawór
+        nadmiarowy ciśnienia na ścianach automatycznie uwalnia powietrze powyżej 6 PSI. Bezpośrednie światło słoneczne
+        podgrzewa powietrze wewnątrz ścian i podnosi ciśnienie: w upalne dni sprawdź ponownie manometr i w razie
+        potrzeby wypuść trochę powietrza.
+    - title: Krok 3 — Uszczelnienie i dokręcenie zaworu
+      alt: Dokręcić zawór kluczem do zaworu i ponownie założyć kołpak ochronny
+      paragraphs:
+        - >-
+          Odłączyć wąż o ćwierć obrotu w kierunku przeciwnym do ruchu wskazówek zegara. Jeśli wokół otworu zaworu pojawi
+          się niewielki wyciek, włóż klucz do zaworu w wycięcia zaworu, mocno przytrzymaj korpus zaworu i obróć w
+          kierunku zgodnym z ruchem wskazówek zegara, aby zabezpieczyć – nie dokręcaj zbyt mocno. Załóż ponownie i
+          dokręć ręcznie nasadkę ochronną.
+    - title: Krok 4 — Podłączenie systemu filtracyjnego
+      alt: Podłączanie zewnętrznych węży filtra do portów wlotowego i wylotowego
+      paragraphs:
+        - >-
+          Przed napełnieniem podłącz mocno węże zewnętrznego filtra piaskowego lub pompy obiegowej do odpowiednich
+          portów wlotowego i wylotowego. Jeśli uruchamiasz basen bez systemu filtracji, szczelnie zamknij wszystkie
+          nieużywane porty dedykowanymi zakrętkami.
+    - title: Krok 5 — Napełnianie i kontrola poziomu wody
+      alt: Napełnianie basenu przy utrzymywaniu poziomu wody co najmniej 10 cm poniżej górnej krawędzi
+      paragraphs:
+        - Napełniaj basen stopniowo, stale sprawdzając, czy korpus basenu pozostaje równy i stabilny w pionie.
+      warningLabel: Maksymalny poziom wody
+      warningText: >-
+        Utrzymuj przez cały czas poziom wody co najmniej 10 cm poniżej górnej krawędzi basenu. Nigdy nie przepełniaj —
+        przepełnienie może przechylić lub zdeformować konstrukcję.
+    - title: Krok 6 — Akcesoria i przykrycie basenu
+      alt: Zabezpieczenie drabinki basenowej i montaż pokrywy ochronnej basenu
+      paragraphs:
+        - >-
+          Ustaw i zabezpiecz drabinkę basenową na stabilnym, równym podłożu. Załóż pokrywę ochronną ze zintegrowanymi
+          paskami, gdy basen nie jest używany i całkowicie zdejmij pokrywę, zanim ktokolwiek wejdzie do basenu.
+        - >-
+          Drabiny, pokrywy i pompy filtracyjne są akcesoriami opcjonalnymi i nie są częścią każdego zestawu detalicznego
+          — sprawdź listę Zawarte na stronie produktu.
+draining:
+  title: Opróżnianie i sezonowe przechowywanie
+  subtitle: >-
+    Cztery kroki do czystego zapakowania basenu na koniec sezonu — osuszenie, oczyszczenie i osuszenie, wypuszczenie
+    powietrza, złożenie i przechowywanie.
+  steps:
+    - title: 1. Całkowite opróżnienie
+      alt: Wąż odprowadzający podłączony do czerwonego otworu spustowego wody
+      text: >-
+        Podłącz wąż odprowadzający do czerwonego otworu spustowego „Water Out”, aby bezpiecznie odprowadzać wodę, lub
+        spuść wodę za pomocą zanurzalnej pompy ściekowej. Po zakończeniu odłącz wszystkie zewnętrzne węże i złączki.
+    - title: 2. Czyszczenie i całkowite suszenie
+      alt: Czyszczenie wewnętrznych i zewnętrznych powierzchni basenu przed suszeniem
+      text: >-
+        Oczyść zarówno powierzchnie wewnętrzne, jak i zewnętrzne. Przed pakowaniem poczekaj, aż basen całkowicie
+        wyschnie — niewłaściwe przechowywanie w wilgoci przyspiesza zużycie i sprzyja rozwojowi pleśni.
+    - title: 3. Całkowita deflacja
+      text: >-
+        Otwórz pokrywę zaworu, wciśnij środkowy sworzeń i obróć go w kierunku zgodnym z ruchem wskazówek zegara, aby
+        zablokować go w pozycji dolnej (spuszczanie powietrza). Podłącz wąż pompy do portu deflacji pompy powietrza, aby
+        usunąć całe resztkowe powietrze, aż basen będzie płaski.
+    - title: 4. Składanie i przechowywanie
+      alt: Złóż opróżniony basen na płasko i zapakuj go do torby do przechowywania
+      text: >-
+        Złóż do wewnątrz część znajdującą się naprzeciwko portów połączeniowych, następnie obie części boczne złóż do
+        wewnątrz i złóż na płasko — unikaj zagnieceń na twardych zaworach i złączkach. Przymocuj paskiem, zapakuj do
+        torby do przechowywania i przechowuj w chłodnym, suchym miejscu, z dala od źródeł ciepła i ostrych przedmiotów.
+leak:
+  title: Wykrywanie nieszczelności i naprawy łatkowe
+  findingTitle: Znalezienie wycieku
+  findingText: >-
+    Jeśli w basenie niezwykle szybko traci się ciśnienie, spryskaj szwy i obwody zaworów wodą z mydłem — pęcherzyki
+    powietrza zidentyfikują źródło nieszczelności.
+  patchTitle: Procedura łatania
+  patchSteps:
+    - Całkowicie osusz, opróżnij, oczyść i wysusz uszkodzony obszar.
+    - Wytnij okrągłą lub zaokrągloną PVC łatkę wystającą co najmniej 2–3 cm poza krawędź nakłucia.
+    - >-
+      Nałóż równą warstwę kleju naprawczego na obie powierzchnie, mocno dociśnij plaster do obszaru i wygładź wszystkie
+      uwięzione pęcherzyki powietrza.
+    - >-
+      Zacisnąć lub obciążyć plaster i pozostawić do utwardzenia w nienaruszonym stanie przez co najmniej 24 godziny
+      przed ponownym nadmuchaniem lub napełnieniem wodą.
+  notePre: >-
+    Do każdego zestawu basenowego dostępnego w sprzedaży detalicznej dołączony jest zestaw naprawczy przeznaczony
+    dokładnie do tego celu. Potrzebujesz wymiennych łatek, zaworów lub kleju? E-mail
+  notePost: .
+  imageAlt: Zlokalizuj wyciek za pomocą wody z mydłem i nałóż zaokrągloną PVC łatkę
+related:
+  title: Powiązana pomoc
+  readMore: Czytaj więcej →
+  items:
+    - title: Konfiguracja nadmuchiwanego basenu w 8 krokach
+      description: W pełni ilustrowany przewodnik po konfiguracji — przygotowanie miejsca do pierwszego pływania.
+    - title: Do czego PSI powinien używać nadmuchiwany basen?
+      description: Dlaczego 4–6 PSI to zakres roboczy, jak go zmierzyć i do czego służy zawór nadmiarowy.
+    - title: Jak zapobiegać i naprawiać wycieki z basenu
+      description: Zapobieganie wyciekom i naprawa w terenie za pomocą dołączonego zestawu naprawczego.
+    - title: Jak przechowywać pulę Drop Stitch
+      description: Procedura opróżniania, suszenia, składania i przechowywania na zimę na koniec sezonu.
+    - title: Zwroty i gwarancja
+      description: 30-dniowy zwrot i 2-letnia ograniczona gwarancja na wady produkcyjne.
+    - title: Centrum wsparcia
+      description: Pomoc w konfiguracji, pielęgnacji wody, rozwiązywaniu problemów i bezpośredni kontakt.
+cta:
+  title: Pytanie o stopień?
+  text: >-
+    Wyślij nam swoje pytanie, numer zamówienia lub zdjęcie problemu — nasz zespół pomocy technicznej odpowie w ciągu
+    jednego dnia roboczego.
+  buttonPrimary: Skontaktuj się z pomocą techniczną
+

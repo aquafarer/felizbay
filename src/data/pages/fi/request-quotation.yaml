@@ -1,6 +1,6 @@
 hero_text:
   tagline: Pyydä tarjous
-  title: Pyydä tarjous{0}}poolitilauksellesi
+  title: Pyydä tarjous<br />altaan tilaustasi varten
   subtitle: Kerro meille tarpeistasi, niin tiimimme vastaa yksityiskohtaisella tarjouksella 2 arkipäivän kuluessa.
 steps2_process:
   title: Miten se toimii
@@ -81,7 +81,7 @@ content_form:
       placeholder: Lataa logosi tai kuvasi mukautettua brändäystä varten (AI, EPS, PNG)
 content_rfq_types:
   tagline: 3-tasoinen tarjouspyyntöjärjestelmä
-  title: Valitse oikea{0}}kyselytaso
+  title: Valitse oikea<br />kyselytaso
   subtitle: Eri tilaukset vaativat eri tasoisia yksityiskohtia. Valitse ostovaihettasi vastaava lomake.
   items:
     - title: Pikakysely
@@ -251,7 +251,7 @@ form_project:
       label: Määräalue
       type: text
       required: true
-      placeholder: esim. 20-50 yksikköä 12 kuukauden aikana
+      placeholder: esim. 20-50 yksikköä yli 12 kuukautta
     - name: customRequirements
       label: Mukautetut konfigurointitarpeet
       type: textarea

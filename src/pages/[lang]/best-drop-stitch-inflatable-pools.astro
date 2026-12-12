@@ -1,0 +1,36 @@
+---
+export const prerender = true;
+
+import Layout from '~/layouts/PageLayout.astro';
+import BestDropStitchPools from '~/components/biz/BestDropStitchPools.astro';
+import { SITE } from 'astrowind:config';
+import { getPageContent, setPageContentData } from '~/i18n/page-content';
+import __pageData from '~/i18n/generated/pages/best-drop-stitch-inflatable-pools.ts';
+import { languages, defaultLang } from '~/i18n/config';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+
+export async function getStaticPaths() {
+  return Object.keys(languages).map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const locale = lang || defaultLang;
+const t = (key: string) => getUiForLang(locale)?.[key] || '';
+
+setPageContentData(__pageData);
+const page = getPageContent(locale, 'best-drop-stitch-inflatable-pools');
+
+const metadata = {
+  title: `${page.metadata?.title ?? 'Best Drop Stitch Inflatable Pools: How to Choose'} | ${SITE.name}`,
+  description: page.metadata?.description ?? '',
+};
+const crumbs = [
+  { name: t('nav.home') || 'Home', href: `/${locale}/` },
+  { name: 'Products', href: `/${locale}/products/` },
+  { name: page.metadata?.crumb ?? 'Best Drop Stitch Inflatable Pools' },
+];
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <BestDropStitchPools page={page} lang={locale} />
+</Layout>

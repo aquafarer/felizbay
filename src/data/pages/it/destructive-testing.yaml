@@ -1,0 +1,263 @@
+metadata:
+  title: Rapporti sui test distruttivi
+  crumb: Rapporti sui test distruttivi
+  description: >-
+    Felizbay rapporti completi sui test distruttivi: verifica di laboratorio del lotto di produzione su PO FL-RS50301T15
+    — trazione 3,212.9 N, distacco della cucitura 319.1 N con saldature 100% intatte, scoppio a 18,5 PSI (3.70×
+    pressione di esercizio) — più il test di tipo dell'intero processo: scoppio del limite di saldatura a 25,4 PSI
+    (3.18×), a 10,810 L attesa a pieno carico di 72 ore con 500 impatti del pendolo e conclusione del rilascio finale.
+    Tutti i PDF report e i video dei test di laboratorio sono scaricabili.
+header:
+  eyebrow: Test distruttivi
+  title: Rapporti sui test distruttivi dell'intero processo
+  subtitle: >-
+    Ogni Felizbay pool viene sottoposto a test di pressione prima della spedizione: si tratta di un controllo di qualità
+    di routine. Questi rapporti vanno oltre: un pool completo è stato deliberatamente testato fino alla distruzione,
+    fase dopo fase, per misurare quanto margine si trova tra il normale funzionamento e il fallimento. Oltre al test di
+    tipo, ogni lotto di produzione viene verificato in laboratorio prima del rilascio: qui vengono pubblicati anche i
+    rapporti sui lotti, le foto dei campioni e i video di laboratorio.
+  ctaPrimary: Rapporto conclusivo finale (PDF)
+  ctaSecondary: Controllo di qualità di routine
+specimen:
+  title: Campione di prova
+  text: >-
+    Una specifica rappresentativa della piscina è stata testata dall'inizio alla fine: una piscina 400 × 300 × 120 cm
+    drop-stitch con pareti 20 cm drop-stitch, unite tramite HF / saldatura ad aria calda + adesivo a freddo PU
+    bicomponente. I report riportano gli ID RPT-FB-QC-20261113-S1/S2/S3/FINAL (data del test 2026-11-13) e sono stati
+    emessi come un programma in più fasi: prima il materiale, poi i giunti, infine la struttura completa.
+keyStats:
+  items:
+    - value: 25.4 PSI
+      label: Massima pressione di scoppio
+    - value: 3.18×
+      label: Fattore di sicurezza superiore a 8 PSI pressione di esercizio massima
+    - value: 10,810 L
+      label: 110% volume di riempimento sovraccarico
+    - value: 72 ore
+      label: Tempo di attesa a pieno carico
+    - value: '500'
+      label: Impatti del pendolo
+    - value: 5.6°
+      label: Inclinazione massima della parete esterna in caso di sovraccarico
+stages:
+  title: Le tre fasi del test
+  subtitle: >-
+    Il programma passa dai campioni dei materiali alla struttura completa: tessuto testato fino al cedimento, giunti
+    mantenuti oltre i limiti di scorrimento e scoppio, quindi la piscina assemblata sovraccarica di acqua, peso e
+    impatti ripetuti.
+  items:
+    - stage: Fase 1
+      title: Test distruttivo su materie prime e tessuti
+      intro: >-
+        Il tessuto stesso viene testato fino alla distruzione prima che ne venga costruita qualsiasi struttura: il
+        tessuto spaziale 1000D drop-stitch viene campionato dal materiale di produzione e staccato, tirato e forato
+        sotto pressione.
+      items:
+        - 1000D drop-stitch campionamento di tessuto spaziale dal materiale di produzione
+        - 120 °C preparazione pre-peeling ad aria calda
+        - 180° prove di trazione a strappo
+        - Revisione del cedimento coesivo del fuzz dell'interfaccia delle facce separate
+        - 8.0 PSI test di foratura a punto singolo pressurizzato (rottura superiore).
+      photos: 4 foto sul posto con dati di prova completi
+      download: Scarica il rapporto Fase 1 (PDF, 3 pagine)
+    - stage: Fase 2
+      title: Limite del processo di saldatura e adesivo e burst di sovrapressione
+      intro: >-
+        I giunti vengono spinti oltre ogni limite operativo: i bordi compositi saldati e incollati vengono mantenuti ad
+        alta temperatura per due giorni, quindi la struttura completa viene gonfiata fino a scoppiare all'interno di una
+        gabbia di scoppio.
+      items:
+        - >-
+          W.A.L. (linea di allineamento della saldatura) linea di disallineamento Misurazione dello scorrimento viscoso
+          ad alta temperatura per 48 ore sul bordo composito saldato e incollato
+        - La sovrapressione è esplosa gradualmente all'interno di una gabbia antiesplosione
+        - Pressione di scoppio massima 25,4 PSI — 3.18× l'8 PSI pressione di esercizio massima
+        - Dati di pressione fase per fase registrati fino al guasto
+      photos: Misurazione del creep e foto di raffiche di gabbie esplosive con dati sui passi
+      download: Scarica il rapporto Fase 2 (PDF, 3 pagine)
+    - stage: Fase 3
+      title: Convalida della pressione idrostatica e dell'impatto dinamico a pieno carico
+      intro: >-
+        La piscina assemblata viene sovraccaricata d'acqua, caricata di peso e colpita ripetutamente: la struttura viene
+        convalidata nel suo insieme, non come campioni di materiale separati.
+      items:
+        - '110% riempimento di sovraccarico: 10,810 L di acqua trattenuta per 72 ore'
+        - '20 cm monitoraggio della deformazione laterale della parete: massima inclinazione verso l''esterno 5.6°'
+        - 150 kg compressione del sedile sul muro
+        - 500 impatti del pendolo contro la struttura
+        - Test della coppia della flangia della valvola sulla parete 20 cm
+      photos: Zona di test strutturale con acqua e sacchi di sabbia, impianto a pendolo e foto della coppia di valvole
+      download: Scarica il rapporto Fase 3 (PDF, 3 pagine)
+finalReport:
+  title: 'Riepilogo del test distruttivo a processo completo: rapporto conclusivo finale'
+  items:
+    - Consolidate tutte le 8 metriche di verifica distruttiva delle tre fasi
+    - Valutazione tecnica del margine di sicurezza in termini di progettazione, materiale e processo
+    - Parere di approvazione del rilascio per la produzione in serie
+  download: Scarica il rapporto conclusivo finale (PDF, 2 pagine)
+batch:
+  titlePre: Verifica di laboratorio in batch - PO
+  po: FL-RS50301T15
+  subtitle: >-
+    La prova di tipo di cui sopra misura una volta i limiti di una specifica di riferimento. La verifica di routine dei
+    lotti va nella direzione opposta: i campioni di materiali, saldature e rotture vengono prelevati dal ciclo di
+    produzione effettivo e portati alla distruzione nello stesso laboratorio della fabbrica prima della spedizione del
+    lotto. Il batch FL-RS50301T15 — 5 × 3 × 1 m pool con 15 cm muri in 2700 g doppio strato drop-stitch — è stato
+    verificato 2026-10-20 — 2026-10-26. Di seguito sono riportati i filmati di laboratorio, le foto dei campioni e tutti
+    e tre i rapporti PDF.
+  stats:
+    - value: 3,212.9 N
+      label: Resistenza alla trazione di ordito in batch (specifiche ≥ 2,500 N)
+    - value: 930.6 N
+      label: Drop-stitch limite di filato (spec ≥ 700 N)
+    - value: 319.1 N
+      label: 'HF distacco medio della cucitura: saldature 100% intatte'
+    - value: 18:5 PSI
+      label: 'Pressione di scoppio batch: 3.70× pressione di esercizio'
+labTests:
+  videoAriaSuffix: video delle prove di laboratorio
+  items:
+    - title: Resistenza alla trazione e allo strappo
+      intro: >-
+        Tessuto da parete in lotti di produzione, drop-stitch filati centrali e PVC esterni tirati fino alla distruzione
+        sulla macchina di prova universale WDW-5 a 100 mm/min (23.0 °C / 50% RH) — simulando la tensione del telaio di
+        diverse tonnellate di acqua più danni da strappo di tipo graffio.
+      items:
+        - Trazione ordito (cerchio) 3,212.9 N media — specifica ≥ 2,500 N
+        - Trazione della trama 2,917.8 N media — spec ≥ 2,200 N
+        - >-
+          Drop-stitch fili centrali si sono rotti uniformemente a 930.6 N avg senza PVC delaminazione della pelle —
+          specifica ≥ 700 N
+        - >-
+          Esterno PVC strappo trapezoidale (15 mm tacca) 399.1 N ordito / 361.1 N trama: la tela di poliestere ha
+          arrestato ogni strappo
+      imagesAlts:
+        - WDW-5 macchina di prova universale che allunga una striscia di tessuto per pareti in batch di produzione
+        - >-
+          Visualizzazione del test dal vivo durante una corsa di strappo trapezoidale: forza di strappo di picco, metodo
+          e verdetto PASS
+        - Provini a trazione e lacerazione post-test con bordi strappati arrestati dalla tela
+      download: Scarica il rapporto sulla resistenza alla trazione e allo strappo (PDF)
+    - title: Resistenza alla pelatura della cucitura
+      intro: >-
+        Strisce tagliate lungo la produzione HF cuciture saldate e bordi rinforzati ad aria calda, spelate a 180° (peel
+        a T, larghezza 50 mm) fino al cedimento. Criterio Golden Pass: il substrato PVC si strappa mentre l'interfaccia
+        saldata rimane 100% fusa.
+      items:
+        - HF giunture saldate 319.1 N forza di picco media (min. 312.7 N) — saldature 100% intatte
+        - Bordi rinforzati con aria calda 286.5 N in media (min. 279.7 N) — nastro sui bordi intatto
+        - >-
+          Tutti e 6 i provini hanno fallito nel materiale di base: zero difetti di distacco dell'interfaccia o di
+          saldatura a freddo
+      imagesAlts:
+        - >-
+          180° Test di pelatura a T su una striscia di cucitura saldata di produzione HF nella macchina per prove di
+          trazione
+        - Visualizzazione della forza di picco durante il test di distacco della cucitura con verdetto PASS
+      download: Scarica il rapporto sulla resistenza alla pelatura della giuntura (PDF)
+    - title: Pressione di scoppio
+      intro: >-
+        Una piscina finita dalla produzione di massa (seriale FL-RS50301T15-001) pressurizzata passo dopo passo
+        all'interno del vano di sicurezza della fabbrica fino alla rottura. L'accettazione richiede che la pressione di
+        scoppio raggiunga almeno 3.0× pressione di esercizio senza separazione della cucitura prima di tale soglia.
+      items:
+        - Pressione di scoppio 18,5 PSI (1.28 bar) — 3.70× pressione di esercizio, PASS (accettazione K ≥ 3.0)
+        - >-
+          Rottura nel materiale di base della parete laterale drop-stitch: ~30 cm strappo lineare dovuto alla rottura
+          del filo di trazione
+        - >-
+          Tutte le HF saldature, gli angoli dell'aria calda, le giunture del fondo e le basi delle valvole intatte: zero
+          delaminazione
+      download: Scarica il rapporto sulla pressione di scoppio (PDF)
+    - title: Carico statico e impatto dinamico a piena acqua
+      reportLabel: Prove video
+      intro: >-
+        Una piscina finita dello stesso lotto tenuta piena d'acqua: la planarità della parete viene verificata rispetto
+        a un livello laser attraverso il riempimento, quindi la parete sopporta il carico di un adulto seduto e un
+        impatto dinamico ripetuto. L'equivalente strumentale di questa prova è la fase 3 della prova di tipo sopra
+        descritta.
+      items:
+        - >-
+          Tenuta statica a piena acqua per giorni con planarità delle pareti controllata tramite livella laser, senza
+          rigonfiamenti
+        - Carico seduto dell'adulto sulla parete e impatto dinamico ripetuto
+        - >-
+          Solo film: per i dati strumentati sul mantenimento del sovraccarico 110% e sull'impatto del pendolo, vedere la
+          Fase 3 sopra
+      imagesAlts:
+        - Piscina piena d'acqua con una linea di livello laser che verifica la planarità delle pareti
+howToRead:
+  title: Come leggere questi risultati
+  items:
+    - pre: >-
+        Si tratta di prove di tipo distruttive in fabbrica su una specifica rappresentativa (400 × 300 × 120 cm, 20 cm
+        drop-stitch pareti). Misurano i margini di sicurezza in condizioni di sovraccarico controllato: non
+        costituiscono una certificazione di prodotto; la documentazione di conformità è elencata separatamente sul
+      link: pagina di conformità
+      post: .
+    - >-
+      Il limite di burst di 25,4 PSI e il margine di 3.18× rappresentano un margine, non un obiettivo operativo. L'uso
+      quotidiano rimane al valore consigliato di 4-6 PSI e la valvola limitatrice di pressione mantiene automaticamente
+      la pressione di esercizio entro l'intervallo.
+    - >-
+      La verifica di laboratorio batch (PO FL-RS50301T15) è il controllo di qualità della produzione di routine: i
+      campioni tagliati dal ciclo di produzione effettivo devono soddisfare i criteri di accettazione del materiale,
+      della saldatura e dello scoppio nei rapporti FL-TRT01, FL-PST01 e FL-BPT01. Conferma il lotto: il test di tipo
+      sopra riportato misura il progetto.
+    - >-
+      Il 110% riempimento da sovraccarico, il 150 kg carico del sedile e 500 impatti del pendolo sono stati eventi
+      distruttivi una tantum su un'unità di prova. Le unità di produzione non vengono spedite dopo tali carichi: ogni
+      piscina spedita supera invece il test QC di caduta di pressione di routine 24–48 ore.
+    - >-
+      Le pareti non sono progettate per sedersi, stare in piedi o saltare durante l'uso normale e nessun risultato
+      distruttivo modifica le limitazioni d'uso nella documentazione del prodotto.
+related:
+  title: Pagine correlate
+  links:
+    - Controllo qualità e test
+    - Conformità e documentazione
+    - Processo di produzione
+    - Programma all'ingrosso
+aiBlock1: >-
+  Felizbay rapporti di test distruttivi a processo completo: una piscina gonfiabile completa 400 × 300 × 120 cm
+  drop-stitch con pareti 20 cm, unite mediante saldatura ad alta frequenza/aria calda e incollaggio composito con
+  adesivo a freddo poliuretanico bicomponente, è stata testata fino alla distruzione in tre fasi (rapporti
+  RPT-FB-QC-20261113-S1/S2/S3/FINAL, data del test 2026-11-13). Materie prime e tessuto della Fase 1: 1000D drop-stitch
+  campionamento del tessuto spaziale, 120 °C pre-peel ad aria calda, 180° test di trazione del peel, revisione del
+  cedimento coesivo della peluria dell'interfaccia, 8.0 PSI test di rottura superiore con foratura a punto singolo
+  pressurizzato. Limite del processo di saldatura e adesivo della fase 2: W.A.L. linea di allineamento della saldatura
+  Misurazione dello scorrimento viscoso ad alta temperatura di 48 ore sul bordo composito saldato e incollato, scoppio
+  di sovrapressione all'interno di una gabbia di scoppio con pressione di scoppio finale 25,4 PSI — 3.18× gli 8 PSI
+  pressione di esercizio massima. Impatto idrostatico e dinamico a pieno carico fase 3: 110% riempimento di sovraccarico
+  di 10,810 L mantenuto 72 ore con inclinazione massima della parete verso l'esterno 5.6°, 150 kg compressione del
+  sedile, 500 impatti del pendolo, test di coppia della flangia della valvola sulla parete 20 cm. Rapporto conclusivo
+  finale: consolidamento di tutte le 8 metriche di verifica distruttiva, valutazione tecnica del margine di sicurezza in
+  termini di progettazione, materiale e processo, approvazione del rilascio della produzione di massa. Tutti e quattro i
+  rapporti PDF sono scaricabili da questa pagina. Guida alla lettura: prove di tipo distruttive in fabbrica su una
+  specifica rappresentativa che misura i margini di sicurezza in condizioni di sovraccarico controllato, non una
+  certificazione del prodotto (documentazione di conformità elencata separatamente); il margine di scoppio è un margine,
+  non un obiettivo operativo: l'uso quotidiano rimane ai 4-6 PSI raccomandati con rilascio automatico della valvola
+  limitatrice della pressione; gli eventi di sovraccarico, carico del sedile e pendolo sono stati eventi distruttivi una
+  tantum su un'unità di prova, mentre le unità di produzione superano il test QC di caduta di pressione di routine 24–48
+  ore.
+aiBlock2: >-
+  Felizbay verifica di laboratorio del batch di produzione sul PO FL-RS50301T15 (5 × 3 × 1 m drop-stitch piscine, 15 cm
+  pareti, 2700 g doppio strato drop-stitch, 1000D PVC; testato dal 2026-10-20 al 2026-10-26 presso il laboratorio della
+  fabbrica di piscine gonfiabili di AQUAFARER SPORTS FACTORY). Rapporto su FL-TRT01 resistenza alla trazione e allo
+  strappo, WDW-5 macchina di prova universale a 100 mm/min (23.0 °C / 50% RH): trazione del telaio di ordito 3, 212.9 N
+  media rispetto a ≥ 2,500 N specifica, trazione di trama 2,917.8 N rispetto a ≥ 2,200 N, drop-stitch filati centrali si
+  sono rotti uniformemente a 930.6 N medio vs ≥ 700 N senza delaminazione della pelle PVC, strappo trapezoidale esterno
+  PVC (15 mm tacca) 399.1 N ordito / 361.1 N trama vs ≥ 300 / 280 N con rete in poliestere antistrappo — tutto PASS.
+  Riporta FL-PST01 resistenza alla pelatura della cucitura, 180° T-peel a 50 mm larghezza: HF cuciture saldate 319.1 N
+  forza di picco media (min. 312.7 N), bordi rinforzati ad aria calda 286.5 N media (min. 279.7 N); tutti e 6 i campioni
+  hanno fallito nel substrato PVC con le interfacce di saldatura 100% intatte: criterio Golden Pass soddisfatto, zero
+  distacchi interfacciali o difetti di saldatura a freddo. Riporta FL-BPT01 pressione di scoppio sul seriale della
+  piscina finita FL-RS50301T15-001: pressurizzazione graduale per scoppiare a 18,5 PSI (1.28 bar) — 3.70× pressione di
+  esercizio rispetto a un fattore di accettazione di K ≥ 3.0; si è verificata una rottura nel materiale di base della
+  parete laterale drop-stitch come uno strappo lineare di circa 30 cm dovuto alla rottura del filo di trazione mentre
+  tutte le HF saldature, gli angoli dell'aria calda, le cuciture del fondo e le basi delle valvole sono rimasti intatti
+  (la valvola limitatrice della pressione è stata temporaneamente sigillata per il test distruttivo). Carico statico a
+  piena acqua e filmati di impatto dinamico dallo stesso lotto: tenuta a piena acqua per giorni con verifica della
+  planarità della parete a livello laser, carico di adulti seduti e impatto dinamico ripetuto sulla parete. Da questa
+  pagina è possibile scaricare tre rapporti sui lotti PDF, foto dei campioni e quattro video di test di laboratorio.
+

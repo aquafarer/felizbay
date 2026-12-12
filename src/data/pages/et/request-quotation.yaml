@@ -81,7 +81,7 @@ content_form:
       placeholder: Laadige üles oma logo või kunstiteos kohandatud kaubamärgi loomiseks (AI, EPS, PNG)
 content_rfq_types:
   tagline: 3-astmeline RFQ süsteem
-  title: Valige õige{0}}päringu tase
+  title: Valige õige<br />päringu tase
   subtitle: Erinevad tellimused vajavad erinevat detailsuse taset. Valige oma ostuetapile sobiv vorm.
   items:
     - title: Kiire päring
@@ -251,7 +251,7 @@ form_project:
       label: Koguse vahemik
       type: text
       required: true
-      placeholder: nt 20–50 ühikut 12 kuu jooksul
+      placeholder: nt 20-50 ühikut üle 12 kuu
     - name: customRequirements
       label: Kohandatud konfiguratsiooni vajadused
       type: textarea
@@ -277,8 +277,8 @@ form_project:
       required: true
       options:
         - Kiireloomuline (30 päeva jooksul)
-        - Standardne (30–60 päeva)
-        - Plaanitud (60–90 päeva)
+        - Standardne (30-60 päeva)
+        - Plaanitud (60-90 päeva)
         - Tuleviku planeerimine (90+ päeva)
     - name: message
       label: Projekti üksikasjad ja nõuded

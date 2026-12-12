@@ -1,0 +1,236 @@
+metadata:
+  title: Laporan Ujian Memusnahkan
+  crumb: Laporan Ujian Memusnahkan
+  description: >-
+    Felizbay laporan ujian pemusnah secara penuh: pengesahan makmal kelompok pengeluaran pada PO FL-RS50301T15 —
+    tegangan 3,212.9 N, kupasan sambungan 319.1 N dengan kimpalan 100% utuh, pecah pada 18.5 PSI (3.70× tekanan kerja) —
+    serta ujian jenis proses penuh: pecah had kimpalan pada 25.4 PSI (3.18×), penahanan beban penuh 10,810 L selama 72
+    jam dengan 500 hentaman pendulum, dan kesimpulan pelepasan akhir. Semua PDF laporan dan video ujian makmal boleh
+    dimuat turun.
+header:
+  eyebrow: Ujian Memusnahkan
+  title: Laporan Ujian Memusnahkan Proses Penuh
+  subtitle: >-
+    Setiap Felizbay kolam diuji tekanan sebelum dihantar — itu adalah QC rutin. Laporan ini pergi lebih jauh: kumpulan
+    lengkap sengaja diuji untuk kemusnahan, peringkat demi peringkat, untuk mengukur jumlah margin antara operasi biasa
+    dan kegagalan. Di samping ujian jenis, setiap kumpulan pengeluaran disahkan makmal sebelum dikeluarkan - laporan
+    kelompok, foto spesimen dan video makmal diterbitkan di sini juga.
+  ctaPrimary: Laporan Kesimpulan Akhir (PDF)
+  ctaSecondary: Kawalan Kualiti Rutin
+specimen:
+  title: Spesimen Ujian
+  text: >-
+    Satu spesifikasi kolam perwakilan telah diuji hujung ke hujung: kolam 400 × 300 × 120 cm drop-stitch dengan dinding
+    20 cm drop-stitch, bercantum dengan HF / kimpalan udara panas + pelekat sejuk dua komponen PU. Laporan membawa ID
+    RPT-FB-QC-20261113-S1/S2/S3/FINAL (tarikh ujian 2026-11-13) dan dikeluarkan sebagai satu program berperingkat: bahan
+    pertama, sambungan kedua, struktur lengkap terakhir.
+keyStats:
+  items:
+    - value: 25.4 PSI
+      label: Tekanan pecah muktamad
+    - value: 3.18×
+      label: Faktor keselamatan melebihi 8 PSI tekanan kerja maks
+    - value: 10,810 L
+      label: 110% kelantangan isian terlebih beban
+    - value: 72 jam
+      label: Masa tahan beban penuh
+    - value: '500'
+      label: Kesan bandul
+    - value: 5.6°
+      label: Dinding luar maksimum bersandar di bawah beban berlebihan
+stages:
+  title: Tiga Peringkat Ujian
+  subtitle: >-
+    Program ini meningkat daripada sampel bahan kepada struktur penuh: fabrik diuji kepada kegagalan, sambungan ditahan
+    melepasi had rayapan dan pecahnya, kemudian kolam yang dipasang terbeban dengan air, berat dan hentaman berulang.
+  items:
+    - stage: Peringkat 1
+      title: Ujian Memusnahkan Bahan Mentah & Fabrik
+      intro: >-
+        Fabrik itu sendiri diuji kepada kemusnahan sebelum sebarang struktur dibina daripadanya: 1000D drop-stitch
+        fabrik angkasa diambil daripada bahan pengeluaran dan dikupas, ditarik dan ditebuk di bawah tekanan.
+      items:
+        - 1000D drop-stitch pensampelan fabrik angkasa daripada bahan pengeluaran
+        - 120 °C penyediaan pra-kupas udara panas
+        - 180° ujian tegangan kulit
+        - Kajian semula antara muka fuzz cohesive-failure bagi muka yang dipisahkan
+        - 8.0 PSI ujian tusukan titik tunggal (top-break) bertekanan
+      photos: 4 foto di tapak dengan data ujian penuh
+      download: Muat turun laporan Peringkat 1 (PDF, 3 halaman)
+    - stage: Peringkat 2
+      title: Had Proses Kimpalan & Pelekat dan Pecah Tekanan Terlebih
+      intro: >-
+        Sambungan ditolak melepasi setiap had operasi: tepi komposit yang dikimpal dan digam dipegang pada suhu tinggi
+        selama dua hari, kemudian struktur lengkap ditiupkan untuk pecah di dalam sangkar letupan.
+      items:
+        - >-
+          W.A.L. (garisan penjajaran kimpal) garisan salah jajaran Pengukuran rayapan suhu tinggi 48 jam pada tepi
+          komposit yang dikimpal dan digam
+        - Tekanan berlebihan langkah demi langkah meletup di dalam sangkar letupan
+        - Tekanan pecah muktamad 25.4 PSI — 3.18× tekanan kerja maksimum 8 PSI
+        - Data tekanan peringkat demi peringkat direkodkan sehingga kegagalan
+      photos: Ukuran rayapan dan foto letupan sangkar letupan dengan data langkah
+      download: Muat turun laporan Peringkat 2 (PDF, 3 halaman)
+    - stage: Peringkat 3
+      title: Tekanan Hidrostatik Beban Penuh & Pengesahan Kesan Dinamik
+      intro: >-
+        Kolam yang dipasang terlebih muatan dengan air, dimuatkan dengan berat dan dipukul berulang kali - struktur
+        disahkan secara keseluruhan, bukan sebagai sampel bahan yang berasingan.
+      items:
+        - '110% isian lebihan: 10,810 L air yang disimpan selama 72 jam'
+        - 20 cm pemantauan ubah bentuk bersandar sisi dinding — kurus luar maksimum 5.6°
+        - 150 kg mampatan tempat duduk di dinding
+        - 500 hentaman bandul terhadap struktur
+        - Ujian tork bebibir injap pada dinding 20 cm.
+      photos: Zon ujian struktur beg air dan beg pasir, foto pelantar bandul dan tork injap
+      download: Muat turun laporan Peringkat 3 (PDF, 3 halaman)
+finalReport:
+  title: Ringkasan Ujian Memusnahkan Proses Penuh — Laporan Kesimpulan Akhir
+  items:
+    - Kesemua 8 metrik pengesahan yang merosakkan daripada tiga peringkat disatukan
+    - Penilaian teknikal margin keselamatan merentas reka bentuk, bahan dan proses
+    - Pendapat kelulusan pengeluaran besar-besaran
+  download: Muat turun laporan kesimpulan akhir (PDF, 2 halaman)
+batch:
+  titlePre: Pengesahan Makmal Berkelompok — PO
+  po: FL-RS50301T15
+  subtitle: >-
+    Ujian jenis di atas mengukur had satu spesifikasi rujukan sekali. Pengesahan kelompok rutin berlaku sebaliknya:
+    sampel bahan, kimpalan dan pecah diambil daripada pengeluaran sebenar dan ditarik ke kemusnahan di makmal kilang
+    yang sama sebelum kumpulan dihantar. Kumpulan FL-RS50301T15 — 5 × 3 × 1 m kolam dengan 15 cm dinding dalam 2700 g
+    dwilapis drop-stitch — telah disahkan 2026-10-20 — 2026-10-26. Rakaman makmal, foto spesimen dan ketiga-tiga laporan
+    PDF ada di bawah.
+  stats:
+    - value: 3,212.9 N
+      label: Kekuatan tegangan ledingan kelompok (spesifikasi ≥ 2,500 N)
+    - value: 930.6 N
+      label: Drop-stitch had benang (spesifikasi ≥ 700 N)
+    - value: 319.1 N
+      label: HF purata kulit jahitan — kimpalan 100% utuh
+    - value: 18.5 PSI
+      label: Tekanan pecah kelompok — 3.70× tekanan kerja
+labTests:
+  videoAriaSuffix: video ujian makmal
+  items:
+    - title: Ketahanan Tegangan & Koyak
+      intro: >-
+        Fabrik dinding kelompok pengeluaran, drop-stitch benang teras dan luar PVC ditarik sehingga musnah pada WDW-5
+        mesin ujian universal pada 100 mm/min (23.0 °C / 50% RH) — mensimulasikan ketegangan gelung beberapa tan air
+        ditambah kerosakan koyakan jenis calar.
+      items:
+        - Tegangan meledingkan (gelung) 3,212.9 N purata — spesifikasi ≥ 2,500 N
+        - Tegangan pakan 2,917.8 N purata — spesifikasi ≥ 2,200 N
+        - Drop-stitch benang teras putus seragam pada 930.6 N purata tanpa PVC penembusan kulit — spesifikasi ≥ 700 N
+        - >-
+          Koyakan luar PVC trapezoid (15 mm takuk) 399.1 N ledingan / 361.1 N pakan — scrim poliester menahan setiap
+          koyakan
+      imagesAlts:
+        - WDW-5 mesin ujian universal meregangkan jalur fabrik dinding kelompok pengeluaran
+        - 'Paparan ujian langsung semasa larian koyakan trapezoid: daya koyakan puncak, kaedah dan keputusan LULUS'
+        - Spesimen tegangan dan koyakan pasca ujian dengan tepi koyak ditangkap oleh scrim
+      download: Muat turun laporan Ketahanan Tegangan & Koyak (PDF)
+    - title: Kekuatan Kulit Jahitan
+      intro: >-
+        Jalur memotong pengeluaran HF jahitan dikimpal dan tepi bertetulang udara panas, dikupas pada 180° (T-peel, 50
+        mm lebar) sehingga gagal. Kriteria pas emas: substrat PVC koyak manakala antara muka yang dikimpal kekal 100%
+        bercantum.
+      items:
+        - HF jahitan dikimpal 319.1 N daya puncak purata (min. 312.7 N) — kimpalan 100% utuh
+        - Purata tepi bertetulang udara panas 286.5 N (min. 279.7 N) — pita tepi utuh
+        - Kesemua 6 spesimen gagal dalam bahan asas — sifar kulit antara muka atau kecacatan kimpalan sejuk
+      imagesAlts:
+        - 180° Ujian T-peel pada pengeluaran HF jalur jahitan dikimpal dalam mesin ujian tegangan
+        - Paparan daya puncak semasa ujian kulit jahitan dengan keputusan LULUS
+      download: Muat turun laporan Kekuatan Kulit Jahitan (PDF)
+    - title: Tekanan Pecah
+      intro: >-
+        Kumpulan siap daripada pengeluaran besar-besaran (bersiri FL-RS50301T15-001) bertekanan langkah demi langkah di
+        dalam ruang keselamatan kilang sehingga pecah. Penerimaan memerlukan tekanan pecah untuk mencapai
+        sekurang-kurangnya 3.0× tekanan kerja tanpa pemisahan jahitan sebelum ambang itu.
+      items:
+        - Tekanan pecah 18.5 PSI (1.28 bar) — 3.70× tekanan kerja, LULUS (penerimaan K ≥ 3.0)
+        - 'Pecah pada bahan asas drop-stitch dinding sisi: ~30 cm koyakan linear akibat kegagalan benang tegangan'
+        - Semua HF kimpalan, penjuru udara panas, jahitan bawah dan tapak injap utuh — penenangan sifar
+      download: Muat turun laporan Tekanan Meletus (PDF)
+    - title: Beban Statik Air Penuh & Kesan Dinamik
+      reportLabel: Bukti video
+      intro: >-
+        Kolam siap dari kumpulan yang sama yang dipenuhi air: kerataan dinding disahkan terhadap paras laser di seluruh
+        isian, kemudian dinding mengambil beban dewasa duduk dan kesan dinamik berulang. Persamaan berinstrumen bagi
+        percubaan ini ialah ujian jenis Peringkat 3 di atas.
+      items:
+        - >-
+          Tahanan statik air penuh selama beberapa hari dengan kerataan dinding diperiksa oleh paras laser — tidak
+          membonjol
+        - Beban duduk dewasa di dinding dan impak dinamik berulang
+        - Filem sahaja — untuk data penahanan beban lampau dan kesan bandul 110% berinstrumen, lihat Peringkat 3 di atas
+      imagesAlts:
+        - Kolam penuh dengan air dengan garisan aras laser yang mengesahkan kerataan dinding
+howToRead:
+  title: Cara Membaca Keputusan Ini
+  items:
+    - pre: >-
+        Ini ialah ujian jenis pemusnah kilang pada satu spesifikasi perwakilan (400 × 300 × 120 cm, 20 cm drop-stitch
+        dinding). Mereka mengukur margin keselamatan di bawah beban lampau terkawal — ia bukan pensijilan produk;
+        dokumentasi pematuhan disenaraikan secara berasingan pada
+      link: halaman pematuhan
+      post: .
+    - >-
+      Had pecah 25.4 PSI dan jidar 3.18× ialah ruang utama, bukan sasaran operasi. Penggunaan harian kekal pada 4–6 PSI
+      yang disyorkan, dan injap pelepas tekanan mengekalkan tekanan dalam julat secara automatik.
+    - >-
+      Pengesahan makmal kelompok (PO FL-RS50301T15) ialah QC pengeluaran rutin: sampel yang dipotong daripada proses
+      pembuatan sebenar mesti memenuhi kriteria penerimaan bahan, kimpalan dan pecah dalam laporan FL-TRT01, FL-PST01
+      dan FL-BPT01. Ia mengesahkan kumpulan — ujian jenis di atas mengukur reka bentuk.
+    - >-
+      Isian lebihan 110%, beban tempat duduk 150 kg dan impak bandul 500 adalah peristiwa yang merosakkan satu kali pada
+      unit ujian. Unit pengeluaran tidak dihantar selepas beban sedemikian — setiap kumpulan yang dihantar melepasi
+      ujian QC penurunan tekanan 24–48 jam rutin.
+    - >-
+      Dinding tidak direka bentuk untuk duduk, berdiri atau melompat dalam penggunaan biasa, dan tiada hasil yang
+      merosakkan mengubah had penggunaan dalam dokumentasi produk.
+related:
+  title: Halaman Berkaitan
+  links:
+    - Kawalan Kualiti & Pengujian
+    - Pematuhan & Dokumentasi
+    - Proses Pembuatan
+    - Program Borong
+aiBlock1: >-
+  Felizbay laporan ujian merosakkan proses penuh: kolam kembung 400 × 300 × 120 cm drop-stitch lengkap dengan 20 cm
+  dinding, digabungkan dengan kimpalan frekuensi tinggi/udara panas ditambah dengan ikatan komposit pelekat sejuk
+  poliuretana dua komponen, telah diuji kepada kemusnahan dalam tiga peringkat (laporan
+  RPT-FB-QC-20261113-S1/S2/S3/FINAL, tarikh ujian 2026-11-13). Bahan mentah dan fabrik peringkat 1: 1000D drop-stitch
+  pensampelan fabrik angkasa, 120 °C pra-pengelupasan udara panas, 180° ujian tegangan kupas, semakan antara muka fuzz
+  cohesive-failure, 8.0 PSI ujian pecah atas tusukan titik tunggal bertekanan. Tahap 2 had proses kimpalan dan pelekat:
+  W.A.L. garis penjajaran kimpalan Pengukuran rayapan suhu tinggi 48 jam pada tepi komposit yang dikimpal dan terpaku,
+  tekanan lampau langkah pecah di dalam sangkar letupan dengan tekanan pecah muktamad 25.4 PSI — 3.18× tekanan kerja
+  maksimum 8 PSI. Tahap 3 beban penuh hidrostatik dan kesan dinamik: 110% isian terlebih beban 10,810 L dipegang 72 jam
+  dengan mampatan maksimum dinding luar 5.6°, 150 kg mampatan tempat duduk, 500 hentakan bandul, ujian tork bebibir
+  injap pada dinding 20 cm. Laporan kesimpulan akhir: kesemua 8 metrik pengesahan yang merosakkan disatukan, penilaian
+  teknikal margin keselamatan merentas reka bentuk, bahan dan proses, kelulusan keluaran pengeluaran besar-besaran.
+  Semua empat PDF laporan boleh dimuat turun dari halaman ini. Panduan membaca: ujian jenis pemusnah kilang pada satu
+  spesifikasi perwakilan yang mengukur margin keselamatan di bawah beban lampau terkawal, bukan pensijilan produk
+  (dokumentasi pematuhan disenaraikan secara berasingan); jidar pecah adalah ruang kepala, bukan sasaran operasi —
+  penggunaan harian kekal pada 4–6 PSI yang disyorkan dengan pelepas automatik injap pelega tekanan; peristiwa beban
+  lampau, beban tempat duduk dan bandul ialah peristiwa merosakkan sekali pada unit ujian, manakala unit pengeluaran
+  lulus ujian QC penurunan tekanan rutin 24–48 jam.
+aiBlock2: >-
+  Felizbay pengesahan makmal kumpulan pengeluaran pada PO FL-RS50301T15 (5 × 3 × 1 m drop-stitch kolam, 15 cm dinding,
+  2700 g dwilapis drop-stitch, 1000D PVC; diuji 2026-10-20 kepada 2026-10-26 di AQUAFARER makmal kilang kolam kembung
+  KILANG SUKAN). Laporkan FL-TRT01 rintangan tegangan dan koyakan, WDW-5 mesin ujian universal pada 100 mm/min (23.0 °C
+  / 50% RH): tegangan gelung meledingkan 3,212.9 N purata lwn ≥ 2,500 N spesifikasi, tegangan pakan 2,917.8 N lwn ≥
+  2,200 N, drop-stitch benang teras putus sama rata pada 930.6 N purata lwn ≥ 700 N tanpa PVC penembusan kulit, luar PVC
+  koyakan trapezoid (15 mm takuk) 399.1 N meledingkan / 361.1 N pakan lwn ≥ 300 / 280 N dengan penahan koyakan scrim
+  poliester — semua LULUS. Laporkan FL-PST01 kekuatan kulit jahitan, 180° T-kupas pada 50 mm lebar: HF jahitan dikimpal
+  319.1 N daya puncak purata (min. 312.7 N), tepi bertetulang udara panas 286.5 N purata (min. 279.7 N); kesemua 6
+  spesimen gagal dalam substrat PVC dengan antara muka kimpalan 100% utuh — kriteria lulus emas dipenuhi, pengelupasan
+  antara muka sifar atau kecacatan kimpalan sejuk. Laporkan FL-BPT01 tekanan letusan pada siri kolam siap
+  FL-RS50301T15-001: tekanan mengikut langkah untuk pecah pada 18.5 PSI (1.28 bar) — 3.70× tekanan kerja terhadap faktor
+  penerimaan K ≥ 3.0; pecah berlaku pada bahan asas drop-stitch dinding sisi sebagai koyak linear kira-kira 30 cm akibat
+  kegagalan benang tegangan manakala semua HF kimpalan, sudut udara panas, jahitan bawah dan tapak injap kekal utuh
+  (injap pelega tekanan dimeterai buat sementara waktu untuk ujian yang merosakkan). Muatan statik air penuh dan rakaman
+  kesan dinamik daripada kumpulan yang sama: tahan air penuh selama beberapa hari dengan pengesahan kerataan dinding
+  paras laser, beban duduk dewasa dan kesan dinamik berulang pada dinding. Tiga kumpulan PDF laporan, foto spesimen dan
+  empat video ujian makmal boleh dimuat turun dari halaman ini.
+

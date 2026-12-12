@@ -1,0 +1,59 @@
+---
+/**
+ * Returns & Warranty body — shared by src/pages/returns-and-warranty.astro
+ * (EN root) and src/pages/[lang]/returns-and-warranty.astro (37 locales,
+ * §19.50). Display text comes from the per-language page YAML; this file
+ * carries only structure. leadPre/leadStrong/leadPost and bullet strings may
+ * contain <strong> tags (tokenized by the translation pipeline).
+ */
+interface Props {
+  page: any;
+  lang?: string;
+}
+
+const { page } = Astro.props;
+---
+
+<section class="px-4 py-16 sm:px-6 mx-auto lg:px-8 lg:py-20 max-w-4xl">
+  <h1 class="font-bold font-heading text-4xl md:text-5xl leading-tighter tracking-tighter">{page.title}</h1>
+  <div class="mx-auto prose prose-lg max-w-4xl dark:prose-invert dark:prose-headings:text-slate-300 prose-md prose-headings:font-heading prose-headings:leading-tighter prose-headings:tracking-tighter prose-headings:font-bold prose-a:text-blue-600 dark:prose-a:text-blue-400 prose-img:rounded-md prose-img:shadow-lg mt-8">
+    <p>
+      <em>{page.lastUpdated}</em>
+    </p>
+    <p>{page.intro}</p>
+
+    <h2 id="returns">{page.returns?.title}</h2>
+    <p>
+      {page.returns?.leadPre} <strong>{page.returns?.leadStrong}</strong>
+      {page.returns?.leadPost}
+    </p>
+    <ul>
+      {(page.returns?.bullets ?? []).map((b: string) => (
+        <li set:html={b} />
+      ))}
+    </ul>
+    <p>{page.returns?.followUp}</p>
+
+    <h2 id="warranty">{page.warranty?.title}</h2>
+    <p>
+      {page.warranty?.leadPre} <strong>{page.warranty?.leadStrong}</strong>
+      {page.warranty?.leadPost}
+    </p>
+    <p>{page.warranty?.notCoveredLead}</p>
+    <ul>
+      {(page.warranty?.bullets ?? []).map((b: string) => (
+        <li set:html={b} />
+      ))}
+    </ul>
+    <p>{page.warranty?.followUp}</p>
+
+    <h2 id="wholesale">{page.wholesale?.title}</h2>
+    <p>{page.wholesale?.text}</p>
+
+    <h2 id="statutory-rights">{page.statutory?.title}</h2>
+    <p>{page.statutory?.text}</p>
+
+    <h2 id="contact">{page.contact?.title}</h2>
+    <p>{page.contact?.text}</p>
+  </div>
+</section>

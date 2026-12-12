@@ -1,0 +1,239 @@
+metadata:
+  title: Ardomųjų bandymų ataskaitos
+  crumb: Ardomųjų bandymų ataskaitos
+  description: "Felizbay išsamios ardymo bandymų ataskaitos: gamybos partijos laboratorinė patikra pagal užsakymą Nr.\_FL-RS50301T15\_– 3\_212.9 N tempimas, siūlės atplėšimas\_319.1 N su nepažeistomis suvirinimo siūlėmis\_100%, trūkimas esant 18,5\_PSI (3.70× darbinis slėgis)\_– taip pat viso proceso tipinis bandymas: trūkimas esant suvirinimo siūlės ribiniam slėgiui\_– 25,4\_PSI (3.18×), 10,810 L 72\_valandų išlaikymas esant pilnutinei apkrovai ir 500\_smūgių švytuokle, bei galutinė išleidimo išvada. Visas PDF ataskaitas ir laboratorinių bandymų vaizdo įrašus galima atsisiųsti."
+header:
+  eyebrow: Ardomasis bandymas
+  title: Viso proceso ardomųjų bandymų ataskaitos
+  subtitle: >-
+    Kiekvienas Felizbay telkinys prieš jį išsiunčiant yra patikrinamas pagal slėgį – tai įprastas kokybės tikrinimas.
+    Šios ataskaitos apima toliau: visas baseinas buvo sąmoningai išbandytas iki sunaikinimo, etapais po etapo, siekiant
+    įvertinti, kiek skirtumas yra tarp normalaus veikimo ir gedimo. Be tipo testo, kiekviena gamybos partija prieš
+    išleidžiant yra patikrinama laboratorijoje – čia taip pat skelbiamos partijų ataskaitos, pavyzdžių nuotraukos ir
+    laboratorijos vaizdo įrašai.
+  ctaPrimary: Galutinė išvadų ataskaita (PDF)
+  ctaSecondary: Įprasta kokybės kontrolė
+specimen:
+  title: Bandomasis pavyzdys
+  text: >-
+    Viena tipiška baseino specifikacija buvo išbandyta nuo galo: 400 × 300 × 120 cm drop-stitch baseinas su 20 cm
+    drop-stitch sienelėmis, sujungtomis HF / karšto oro suvirinimu + dviejų komponentų PU šaltais klijais. Ataskaitose
+    pateikiami ID RPT-FB-QC-20261113-S1/S2/S3/FINAL (bandymo data 2026-11-13) ir jos buvo išleistos kaip viena etapinė
+    programa: medžiaga pirmiausia, jungtys antra, visa konstrukcija paskutinė.
+keyStats:
+  items:
+    - value: 25.4 PSI
+      label: Galutinis sprogimo slėgis
+    - value: 3.18×
+      label: Saugos koeficientas didesnis nei 8 PSI maksimalus darbinis slėgis
+    - value: 10,810 L
+      label: 110% perkrovos užpildymo tūris
+    - value: 72 val
+      label: Pilnos apkrovos laikymo laikas
+    - value: '500'
+      label: Švytuoklės smūgiai
+    - value: 5.6°
+      label: Maksimalus išorinės sienos pasvirimas esant perkrovai
+stages:
+  title: Trys išbandymo etapai
+  subtitle: >-
+    Programa pereina nuo medžiagų pavyzdžių iki visos struktūros: audinys išbandytas iki gedimo, jungtys viršija
+    šliaužimo ir sprogimo ribas, tada surinktas baseinas perpildytas vandeniu, svoriu ir pakartotiniu smūgiu.
+  items:
+    - stage: 1 etapas
+      title: Žaliavų ir audinių ardomasis testas
+      intro: >-
+        Pats audinys išbandomas iki sunaikinimo prieš iš jo statant bet kokią konstrukciją: 1000D drop-stitch kosminis
+        audinys paimamas iš gamybinės medžiagos ir nulupamas, ištraukiamas ir pradurtas spaudžiant.
+      items:
+        - 1000D drop-stitch kosminio audinio mėginių ėmimas iš gamybos medžiagos
+        - 120 °C paruošimas karštu oru prieš lupimą
+        - 180° nulupimo tempimo bandymas
+        - Atskirtų veidų sąsajos susiliejimo ir gedimo peržiūra
+        - 8.0 PSI slėginis vieno taško pradūrimo (viršaus lūžio) bandymas
+      photos: 4 nuotraukos vietoje su visais bandymų duomenimis
+      download: Atsisiųsti 1 etapo ataskaitą (PDF, 3 puslapiai)
+    - stage: 2 etapas
+      title: Suvirinimo ir klijavimo proceso riba ir viršslėgio sprogimas
+      intro: >-
+        Jungtys išstumiamos per visas veikimo ribas: kompozitiniai suvirinti ir klijuoti kraštai dvi dienas laikomi
+        aukštoje temperatūroje, tada visa konstrukcija pripučiama, kad sprogtų sprogimo narvelyje.
+      items:
+        - >-
+          W.A.L. (suvirinimo išlyginimo linija) misalignment-line 48 valandų aukštos temperatūros valkšnumo matavimas
+          ant sudėtinio suvirinto ir klijuoto krašto
+        - Žingsnis po žingsnio viršslėgis sprogo sprogimo narvelyje
+        - Galutinis sprogimo slėgis 25,4 PSI – 3.18× 8 PSI maksimalus darbinis slėgis
+        - Pakopiniai slėgio duomenys įrašyti iki gedimo
+      photos: Šliaužimo matavimo ir sprogdinimo narvelio serijos nuotraukos su žingsnių duomenimis
+      download: Atsisiųsti 2 etapo ataskaitą (PDF, 3 puslapiai)
+    - stage: 3 etapas
+      title: Visos apkrovos hidrostatinis slėgis ir dinaminio smūgio patvirtinimas
+      intro: >-
+        Surinktas baseinas yra perpildytas vandeniu, apkrautas svoriu ir pakartotinai daužomas – konstrukcija
+        patvirtinama kaip visuma, o ne kaip atskiri medžiagų pavyzdžiai.
+      items:
+        - '110% perkrovos užpildymas: 10,810 L vandens sulaikoma 72 valandas'
+        - 20 cm sienos šoninės nuolydžio deformacijos stebėjimas – didžiausias nuokrypis į išorę 5.6°
+        - 150 kg sėdynės suspaudimas ant sienos
+        - 500 švytuoklės smūgių į konstrukciją
+        - Vožtuvo flanšo sukimo momento bandymas ant 20 cm sienos
+      photos: Vandens ir smėlio maišų konstrukcijos bandymo zona, švytuoklės ir vožtuvo sukimo momento nuotraukos
+      download: Atsisiųsti 3 etapo ataskaitą (PDF, 3 puslapiai)
+finalReport:
+  title: Viso proceso ardomojo bandymo santrauka – galutinės išvados ataskaita
+  items:
+    - Visos 8 destruktyvios patikros metrikos iš trijų etapų buvo sujungtos
+    - Saugos ribos techninis įvertinimas pagal dizainą, medžiagą ir procesą
+    - Masinės gamybos išleidimo patvirtinimo nuomonė
+  download: Atsisiųsti galutinę išvadų ataskaitą (PDF, 2 puslapiai)
+batch:
+  titlePre: Paketinis laboratorinis patikrinimas – PO
+  po: FL-RS50301T15
+  subtitle: >-
+    Pirmiau atliktas tipo bandymas matuoja vienos pamatinės specifikacijos ribas vieną kartą. Įprastas partijos
+    tikrinimas vyksta kitu būdu: medžiagos, suvirinimo ir plyšimo pavyzdžiai paimami iš tikrosios gamybos ir traukiami
+    sunaikinti toje pačioje gamyklos laboratorijoje prieš išsiunčiant partiją. Paketas FL-RS50301T15 – 5 × 3 × 1 m
+    baseinai su 15 cm sienomis 2700 g dvigubo sluoksnio drop-stitch - buvo patvirtinta 2026-10-20 - 2026-10-26.
+    Laboratorijos filmuota medžiaga, nuotraukų pavyzdžiai ir visos trys PDF ataskaitos pateikiamos žemiau.
+  stats:
+    - value: 3,212.9 N
+      label: Partijos metmenų tempiamasis stipris (spec ≥ 2,500 N)
+    - value: 930.6 N
+      label: Drop-stitch verpalų limitas (spec ≥ 700 N)
+    - value: 319.1 N
+      label: HF siūlės nulupimo vidurkis – suvirinimo siūlės 100% nepažeistos
+    - value: 18.5 PSI
+      label: Partijos sprogimo slėgis – 3.70× darbinis slėgis
+labTests:
+  videoAriaSuffix: laboratorinių tyrimų vaizdo įrašas
+  items:
+    - title: Atsparumas tempimui ir plyšimui
+      intro: >-
+        Gamybos serijos sieninis audinys, drop-stitch šerdies siūlai ir išorinis PVC ištrauktas iki sunaikinimo
+        naudojant WDW-5 universalų bandymo įrenginį 100 mm/min (23.0 °C / 50% RH) – imituojant kelių tonų vandens lanko
+        įtempimą ir įbrėžimų tipo pažeidimus.
+      items:
+        - Metimo (lanko) tempimas 3, 212.9 N vid. – spec ≥ 2,500 N
+        - Ataudų tempimas 2, 917.8 N vid. – specifikacija ≥ 2,200 N
+        - >-
+          Drop-stitch šerdies verpalai nutrūko tolygiai ties 930.6 N vid. be PVC odos išsisluoksniavimo – specifikacija
+          ≥ 700 N
+        - >-
+          Išorinis PVC trapecijos plyšimas (15 mm įpjova) 399.1 N metmenys / 361.1 N ataudai – poliesterio juostelė
+          sulaikė kiekvieną plyšimą
+      imagesAlts:
+        - WDW-5 universali bandymo mašina, ištempianti gamybinės serijos sienų audinio juostelę
+        - >-
+          Tiesioginis bandomasis ekranas trapecijos formos plyšimo metu: didžiausia plyšimo jėga, metodas ir PASS
+          verdiktas
+        - Po bandymo tempimo ir plyšimo bandiniai su suplyšusiais kraštais, sulaikyti juostele
+      download: Atsisiųskite atsparumo tempimui ir plyšimui ataskaitą (PDF)
+    - title: Siūlės nulupimo stiprumas
+      intro: >-
+        Juostelės perpjautos per gamybos HF suvirintas siūles ir karštu oru sutvirtintus kraštus, nuluptos 180° (T
+        formos atlupimas, 50 mm plotis) iki gedimo. Auksinio pralaidumo kriterijus: PVC substratas plyšta, o suvirintoji
+        sąsaja lieka 100% sulydyta.
+      items:
+        - HF suvirintos siūlės 319.1 N vidutinė didžiausia jėga (min. 312.7 N) – suvirinimo siūlės 100% nepažeistos
+        - Karšto oro sustiprinti kraštai 286.5 N vidutiniai (min. 279.7 N) – krašto juosta nepažeista
+        - Visi 6 bandiniai sugedo pagrindinėje medžiagoje – nulis paviršinio atlupimo ar šalto suvirinimo defektų
+      imagesAlts:
+        - 180° gamybos HF suvirintos siūlės juostos T formos atlupimo bandymas tempimo bandymo mašinoje
+        - Didžiausios jėgos rodymas atliekant siūlės nulupimo bandymą su PASS verdiktu
+      download: Atsisiųskite siūlės atsiplėšimo stiprumo ataskaitą (PDF)
+    - title: Plyšimo slėgis
+      intro: >-
+        Baigtas masinės gamybos baseinas (serijinis FL-RS50301T15-001), palaipsniui didinamas slėgis gamyklos saugos
+        skyriuje iki plyšimo. Priėmimas reikalauja, kad trūkimo slėgis pasiektų bent 3.0× darbinį slėgį be siūlės
+        atsiskyrimo iki šios slenksčio.
+      items:
+        - Plyšimo slėgis 18,5 PSI (1.28 bar) – 3.70× darbinis slėgis, PADARYTA (priimta K ≥ 3.0)
+        - >-
+          Plyšimas šoninėje sienelėje drop-stitch pagrindinė medžiaga: ~30 cm linijinis plyšimas dėl tempiamųjų siūlų
+          trūkimo
+        - >-
+          Visos HF suvirinimo siūlės, karšto oro kampai, apatinės siūlės ir vožtuvų pagrindai nepažeisti – nulinė
+          delaminacija
+      download: Atsisiųskite sprogimo slėgio ataskaitą (PDF)
+    - title: Viso vandens statinė apkrova ir dinaminis smūgis
+      reportLabel: Vaizdo įrašas
+      intro: >-
+        Baigtas baseinas iš tos pačios partijos, pilnas vandens: sienos lygumas patikrinamas lazerio lygiu per užpildą,
+        tada siena patiria sėdinčio suaugusiojo apkrovą ir pasikartojantį dinaminį poveikį. Šio bandymo instrumentinis
+        atitikmuo yra 3 tipo bandymo etapas.
+      items:
+        - Ištisas dienas trunkantis statinis laikymas, kai sienos lygumas patikrinamas lazeriu – nėra išsipūtimo
+        - Suaugusiųjų apkrova sėdint ant sienos ir pasikartojantis dinaminis poveikis
+        - Tik plėvelė – apie instrumentinius 110% perkrovos sulaikymo ir švytuoklės smūgio duomenis žr. 3 etapą aukščiau
+      imagesAlts:
+        - Baseinas pilnas vandens su lazerio lygio linija, tikrinančia sienos lygumą
+howToRead:
+  title: Kaip perskaityti šiuos rezultatus
+  items:
+    - pre: >-
+        Tai yra gamykliniai ardomieji tipo bandymai pagal vieną tipinę specifikaciją (400 × 300 × 120 cm, 20 cm
+        drop-stitch sienos). Jie matuoja saugos ribas esant kontroliuojamai perkrovai – tai nėra gaminio sertifikatas;
+        atitikties dokumentai yra išvardyti atskirai
+      link: atitikties puslapis
+      post: .
+    - >-
+      25,4 PSI serijos riba ir 3.18× riba yra atsargos, o ne veiklos tikslas. Kasdien naudojamas 4–6 PSI, o slėgio
+      mažinimo vožtuvas automatiškai palaiko darbinį slėgį.
+    - >-
+      Serijos laboratorinis patikrinimas (PO FL-RS50301T15) yra įprastas gamybos kokybės patikrinimas: iš faktinės
+      gamybos serijos atpjauti pavyzdžiai turi atitikti medžiagos, suvirinimo ir plyšimo priėmimo kriterijus ataskaitose
+      FL-TRT01, FL-PST01 ir FL-BPT01. Tai patvirtina partiją – pirmiau atliktas tipo bandymas matuoja dizainą.
+    - >-
+      110% perkrovos užpildymas, 150 kg sėdynės apkrova ir 500 švytuoklės smūgių buvo vienkartiniai destruktyvūs bandymo
+      bloko įvykiai. Gamybos vienetai po tokių pakrovimų neišsiunčiami – vietoj to kiekvienas išsiųstas telkinys praeina
+      įprastą 24–48 valandas slėgio kritimo kokybės kontrolės testą.
+    - >-
+      Sienos nėra skirtos sėdėti, stovėti ar šokinėti normaliai naudojant, ir joks destruktyvus rezultatas nekeičia
+      naudojimo apribojimų gaminio dokumentacijoje.
+related:
+  title: Susiję puslapiai
+  links:
+    - Kokybės kontrolė ir bandymai
+    - Atitiktis ir dokumentacija
+    - Gamybos procesas
+    - Didmeninės prekybos programa
+aiBlock1: >-
+  Felizbay viso proceso destruktyvių bandymų ataskaitos: visas 400 × 300 × 120 cm drop-stitch pripučiamas baseinas su 20
+  cm sienomis, sujungiamas aukšto dažnio / karšto oro suvirinimu ir dviejų komponentų poliuretano šalto klijų
+  kompozitiniu sujungimu, buvo išbandytas iki sunaikinimo trimis etapais (ataskaitos RPT-FB-QC-20261113-S1/S2/S3/FINAL,
+  bandymo data 2026-11-13). 1 etapo žaliava ir audinys: 1000D drop-stitch kosminio audinio mėginių ėmimas, 120 °C
+  išankstinis nulupimas karštu oru, 180° nulupimo tempimo bandymas, sąsajos pūkelių sanglaudos ir gedimo peržiūra, 8,0
+  PSI slėgio vieno taško pradūrimo viršutinio lūžio bandymas. 2 etapo suvirinimo ir klijavimo proceso riba: W.A.L.
+  suvirinimo išlyginimo linija 48 valandų aukštos temperatūros šliaužimo matavimas ant kompozito suvirinto ir klijuoto
+  krašto, laiptinio viršslėgio sprogimas sprogimo narvelyje, kurio didžiausias sprogimo slėgis yra 25,4 PSI – 3.18× 8
+  PSI maksimalus darbinis slėgis. 3 etapo visos apkrovos hidrostatinis ir dinaminis poveikis: 110% perkrovos užpildymas
+  iš 10,810 L laikomas 72 valandas su maksimaliu išorinės sienos pasvirimu 5.6°, 150 kg sėdynės suspaudimas, 500
+  švytuoklės smūgių, vožtuvo flanšo sukimo momento bandymas ant 20 cm sienos. Galutinės išvados ataskaita: visos 8
+  ardomosios patikros metrikos konsoliduotos, saugos ribos techninis įvertinimas pagal projektą, medžiagą ir procesą,
+  masinės gamybos išleidimo patvirtinimas. Visas keturias PDF ataskaitas galima atsisiųsti iš šio puslapio. Skaitymo
+  vadovas: gamykliniai ardomieji tipo bandymai pagal vieną tipinę specifikaciją, išmatuojant saugos ribas esant
+  kontroliuojamai perkrovai, o ne gaminio sertifikatą (atitikties dokumentai išvardyti atskirai); sprogimo riba yra
+  aukštis, o ne veikimo tikslas – kasdieninis naudojimas išlieka rekomenduojamomis 4–6 PSI su slėgio mažinimo vožtuvo
+  automatiniu atleidimu; perkrovos, sėdynės apkrovos ir švytuoklės įvykiai buvo vienkartiniai destruktyvūs bandymo bloko
+  įvykiai, o gamybos įrenginiai išlaiko įprastinį 24–48 valandas slėgio kritimo kokybės kontrolės testą.
+aiBlock2: >-
+  Felizbay gamybos partijos laboratorijos patvirtinimas PO FL-RS50301T15 (5 × 3 × 1 m drop-stitch telkiniai, 15 cm
+  sienos, 2700 g dvisluoksnis drop-stitch, 1000D PVC; išbandyta 2026-10-20–2026-10-26 AQUAFARER SPORTS FACTORY
+  pripučiamų baseinų gamyklos laboratorijoje). Pranešti apie FL-TRT01 atsparumą tempimui ir plyšimui, WDW-5 universalią
+  bandymo mašiną esant 100 mm/min (23.0 °C / 50% RH): metmenų lanko tempimas 3, 212.9 N vid. vs ≥ 2,500 N specifikacija,
+  ataudų tempimas 2, 917.8 N prieš ≥ 2,200 N, drop-stitch šerdies siūlai nutrūko tolygiai ties 930.6 N vid. vs ≥ 700 N
+  be PVC odos atsisluoksniavimo, išorinis PVC trapecijos plyšimas (15 mm įpjova) 399.1 N metmenys / 361.1 N ataudai,
+  palyginti su ≥ 300 / 280 N su poliesterio pluošto plyšimo stabdikliu – viskas PATEIKTA. Ataskaita FL-PST01 siūlės
+  atplėšimo stiprumas, 180° T formos atlupimas ties 50 mm plotis: HF suvirintos siūlės 319.1 N vidutinė didžiausia jėga
+  (min. 312.7 N), karštu oru sustiprinti kraštai 286.5 N vid. (min. 279.7 N); visi 6 bandiniai sugedo su PVC substratu,
+  suvirinimo sąsajos 100% nepažeistos – atitiko auksinio pralaidumo kriterijų, nulinis sąsajos nulupimas arba šalto
+  suvirinimo defektai. Pranešimas FL-BPT01 sprogimo slėgis baigtame baseino serijoje FL-RS50301T15-001: laipsniškas
+  slėgis iki sprogimo esant 18,5 PSI (1.28 bar) – 3.70× darbinis slėgis, palyginti su priėmimo koeficientu K ≥ 3.0;
+  šoninės sienelės drop-stitch pagrindinės medžiagos plyšimas įvyko dėl apytiksliai 30 cm linijinio plyšimo dėl tempimo
+  siūlų trūkimo, o visos HF suvirinimo siūlės, karšto oro kampai, apatinės siūlės ir vožtuvų pagrindai liko nepažeisti
+  (slėgio mažinimo vožtuvas buvo laikinai užsandarintas ardomajam bandymui). Viso vandens statinės apkrovos ir dinaminio
+  smūgio filmuota medžiaga iš tos pačios partijos: dienų trukmės pilnas vandens laikymas su lazerio lygio sienos lygumo
+  patikra, suaugusiojo sėdimos apkrova ir pakartotiniu dinaminiu poveikiu sienai. Iš šio puslapio galima atsisiųsti tris
+  paketų PDF ataskaitas, pavyzdines nuotraukas ir keturis laboratorinių tyrimų vaizdo įrašus.
+

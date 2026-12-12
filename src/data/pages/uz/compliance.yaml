@@ -1,0 +1,127 @@
+metadata:
+  title: Muvofiqlik va hujjatlar
+  crumb: Muvofiqlik va hujjatlar
+  description: >-
+    Felizbay muvofiqlik hujjatlari, aniq ajratilgan: mahsulot muvofiqligi (CE / EN 16582-1), dizayn maʼlumotnomalari
+    standartlari (ASTM F2666), materiallarga muvofiqligi (REACH, RoHS, Prop 65), zavod sertifikatlari (ISO 9001:2015,
+    BSCI) va joriy hisobotlarni soʻrash.
+header:
+  eyebrow: Muvofiqlik va hujjatlar
+  title: Standartlar, sertifikatlar va sinov hujjatlari
+  subtitle: >-
+    Muvofiqlik da'volari faqat aniq bo'lganda foydali bo'ladi. Ushbu sahifada sertifikatlangan narsa, dizayn
+    ma'lumotnomasi nima, material sinovi nima va zavod boshqaruvi sertifikati nima ekanligini ajratib turadi va ularning
+    har biri qaysi mahsulotlarga tegishli ekanligini aniq ko'rsatadi.
+  ctaPrimary: Sifat nazorati
+  ctaSecondary: Hujjatlarni so'rash
+categories:
+  appliesLabel: 'Qo''llaniladi:'
+  notClaimLabel: 'Da''vo emas:'
+  items:
+    - title: Mahsulotning muvofiqligi
+      what: Tayyor mahsulotni xavfsizlik standartlariga muvofiq sertifikatlash.
+      items:
+        - EN 16582-1 boʻyicha CE belgisi — turar-joy ichidagi va yer usti basseynlari uchun xavfsizlik talablari.
+      applies: CE belgisi qoʻllaniladigan bozorlarga joʻnatilgan turar joy hovuzlari mahsulotlari.
+      notClaim: >-
+        Mahsulot muvofiqligi ishlab chiqarilgan turar-joy hovuzi mahsulotlariga tegishli. Bu umumiy foydalanishdagi
+        basseynlarga, tijorat inshootlariga yoki boshqalar tomonidan bajariladigan sayt ishlariga taalluqli emas.
+    - title: Dizayn standartlari
+      what: >-
+        Mahsulotni loyihalash va hujjatlarni rasmiylashtirishda havola qilingan standartlar mahsulot sertifikatlari
+        emas.
+      items:
+        - >-
+          ASTM F2666 - Portativ hovuz xavfsizligi uchun standart iste'molchi xavfsizligi spetsifikatsiyasi (dizayn
+          ma'lumotnomasi).
+      applies: Uy-joy hovuzi va SPA vanna dizayni.
+      notClaim: >-
+        Dizayn haqida ma'lumot beruvchi hujjatlar. Turar joy standartiga havola hech qachon mahsulotni jamoat yoki
+        tijorat hovuzida foydalanish uchun sertifikatlamaydi.
+    - title: Materiallarga muvofiqlik va sinov
+      what: Materiallarning kimyoviy muvofiqligi va laboratoriya materiallari sinovlari.
+      items:
+        - REACH (EI) — har bir ishlab chiqarish partiyasi uchun PVC material muvofiqligi.
+        - RoHS (EI) — moddiy komponentlardagi cheklangan moddalar.
+        - Kaliforniya Prop 65 — AQSh bozori uchun ogohlantirish majburiyatlari.
+        - ASTM D751 - qoplangan matolarning cho'zilish va tikuv mustahkamligini tekshirish.
+        - ASTM G154 — UV matoning qarish (ob-havo) unumdorligi.
+      applies: Barcha basseyn va SPA vanna kolleksiyalari (ikki qavatli drop-stitch PVC).
+      notClaim: >-
+        Materialning muvofiqligi materialning kimyoviy va fizik sinov talablariga javob berishini ko'rsatadi - bu
+        mahsulot xavfsizligi sertifikati emas.
+    - title: Zavod boshqaruvi sertifikatlari
+      what: Shaxsiy mahsulotlarni emas, balki ishlab chiqaruvchi tashkilotning sertifikatlari.
+      items:
+        - ISO 9001:2015 — sifat menejmenti tizimi (SGS orqali sertifikatlangan).
+        - BSCI — ijtimoiy muvofiqlik auditi (amfori aʼzolik).
+      applies: Ishlab chiqarish ob'ekti va uning boshqaruv tizimlari.
+      notClaim: >-
+        Boshqaruv tizimi sertifikatida aytilishicha, zavod tekshirilgan jarayonlar ostida ishlaydi - har bir mahsulot
+        hali ham o'zining QC va muvofiqlik tekshiruvlaridan o'tadi.
+docs:
+  title: Sertifikatlar va uchinchi tomon sinov hisobotlari
+  intro: >-
+    Sertifikatlarning joriy nusxalari va sinov hisobotlari, jumladan, ularning ko'lami, qamrab olingan mahsulot
+    modellari va amal qilish muddatlari so'rov bo'yicha har bir hujjat uchun taqdim etiladi. Biz ushbu sahifada amal
+    qilish sanalarini e'lon qilmaymiz, chunki sertifikat faqat oxirgi audit davri kabi joriy bo'ladi: kerakli hujjatni
+    so'rang va siz bugun amaldagi versiyasini olasiz.
+  cards:
+    - title: CE / EN 16582-1
+      text: Mahsulotning muvofiqlik deklaratsiyasi va turar joy hovuzi mahsulotlari uchun qo'llab-quvvatlovchi hujjatlar.
+    - title: Materiallar sinovi hisobotlari
+      text: >-
+        Partiya materiallari sinovi: REACH, RoHS, Prop 65, shuningdek, ASTM D751 cho‘zilish/tikuv va ASTM G154 UV qarish
+        natijalari.
+    - title: ISO 9001:2015 sertifikati
+      text: Zavod sifat menejmenti tizimi sertifikati SGS orqali berilgan, amal qilish muddati va amal qilish muddati.
+    - title: BSCI audit hisoboti
+      text: Ishlab chiqarish ob'ektini qamrab oluvchi amfori BSCI ostidagi ijtimoiy muvofiqlik auditi xulosasi.
+    - title: Model hujjatlari
+      text: Model darajasidagi xavfsizlik ma'lumotlari va har bir mahsulot bilan birga kelgan hujjatlardan foydalanish.
+    - title: Kafolat siyosati
+      text: — qaytarib berish va kafolat siyosatidagi toʻliq shartlar.
+  requestPre: orqali istalgan hujjatni talab qiling
+  requestLink: aloqa shakli
+  requestPost: yoki info@felizbay.com — mahsulot modeli va maqsad bozorini ko'rsating, shunda biz to'g'ri qamrovni jo'natamiz.
+scope:
+  title: Qo'llash doirasi chegaralari - biz da'vo qilmaymiz
+  items:
+    - >-
+      Turar joy mahsuloti standartlari (EN 16582-1, ASTM F2666) turar joy modellari uchun havola qilinadi. Ular jamoat
+      suzish havzalari, tijorat inshootlari yoki umumiy foydalanishdagi SPA inshootlari uchun hech qanday mahsulotni
+      sertifikatlamaydi.
+    - >-
+      Tijorat yoki jamoat o'rnatish uchun tegishli mahalliy standartlar, ruxsatnomalar va tekshirish rejimining loyihaga
+      xos tasdiqlanishi talab qilinadi — loyihani ko'rib chiqishda talablaringizni keltiring va biz nimani
+      qo'llab-quvvatlashimiz va qo'llab-quvvatlay olmasligimizni tasdiqlaymiz.
+    - >-
+      Materiallarga muvofiqlik (REACH/RoHS/Prop 65) va materiallar sinovlari (ASTM D751/G154) mahsulot xavfsizligi
+      sertifikatlari emas.
+    - >-
+      Zavod sertifikatlari (ISO 9001, BSCI) mahsulotning individual muvofiqligini emas, balki boshqaruv tizimini qamrab
+      oladi.
+    - >-
+      Ushbu saytda hech qanday da'vo biz ishlab chiqarmaydigan mahsulotlar yoki boshqalar tomonidan amalga oshirilgan
+      o'rnatishlar sertifikati sifatida o'qilishi mumkin emas.
+related:
+  title: Aloqador sahifalar
+  links:
+    - Sifat nazorati va sinovi
+    - Buzg'unchi sinov hisobotlari
+    - Ishlab chiqarish jarayoni
+    - Qaytish va Kafolat
+    - OEM / ODM
+aiBlockPre: >-
+  Felizbay daʼvo turi boʻyicha ajratilgan muvofiqlik va hujjatlar: mahsulot muvofiqligi — turar joy hovuzi mahsulotlari
+  uchun CE har EN 16582-1 belgisi; dizayn ma'lumotnomasi standartlari — ASTM F2666 ko'chma basseyn xavfsizligi turar joy
+  hovuzi va SPA vannalar dizayni uchun havola qilingan, dizayn ma'lumotnomasi mahsulot sertifikati emas; materiallar
+  muvofiqligi va sinovi — REACH (EI), RoHS (EI), Kaliforniya Prop 65, ASTM D751 valentlik/tikuv va ASTM G154 UV ikki
+  qavatli drop-stitch PVC qarish; zavod boshqaruvi sertifikatlari — ISO 9001:2015 sifat menejmenti SGS va BSCI ijtimoiy
+  muvofiqlik auditi orqali amfori, alohida mahsulotlarni emas, ob'ektni qamrab oladi. Joriy qamrovi, qamrab olingan
+  modellari va amal qilish muddati bilan sertifikatlar va uchinchi tomon sinov hisobotlari info@felizbay.com orqali
+  soʻrov boʻyicha taqdim etiladi. Qo'llash doirasi chegaralari: turar-joy standartlari jamoat yoki tijorat hovuzlarini
+  o'rnatishni tasdiqlamaydi; tijorat loyihalari mahalliy standartlar va ruxsatnomalarni loyihaga xos tarzda tasdiqlashni
+  talab qiladi; kafolat
+aiBlockPost: .
+

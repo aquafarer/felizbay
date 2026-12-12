@@ -1,0 +1,238 @@
+metadata:
+  title: Destruktiivsete katsete aruanded
+  crumb: Destruktiivsete katsete aruanded
+  description: >-
+    Felizbay purustava katse aruanded täies mahus: tootmispartii laboratoorne kontroll ostutellimuse FL-RS50301T15
+    alusel — tõmbetugevus 3,212.9 N, õmbluse koorumine 319.1 N tervete keevisõmblustega 100%, purunemine rõhul 18,5 PSI
+    (3.70× töörõhk) — pluss täieliku protsessi tüübikatse: keevisõmbluse piirväärtuse purunemine rõhul 25,4 PSI (3.18×),
+    10,810 L 72-tunnine hoidmine täiskoormusel 500 pendellöögiga ja lõplik vabastamisotsus. Kõik PDF aruanded ja
+    laborikatsete videod on allalaaditavad.
+header:
+  eyebrow: Destruktiivne testimine
+  title: Täisprotsessi hävitavate katsete aruanded
+  subtitle: >-
+    Igat Felizbay kogumit testitakse enne tarnimist survega – see on rutiinne kvaliteedikontroll. Need aruanded lähevad
+    kaugemale: tervet kogumit testiti tahtlikult järk-järgult hävitamiseni, et mõõta, kui suur varu jääb normaalse töö
+    ja rikke vahele. Lisaks tüübitestile kontrollitakse iga tootmispartii enne vabastamist laboris — siin avaldatakse ka
+    partii aruanded, näidiste fotod ja laborivideod.
+  ctaPrimary: Lõplik järeldusaruanne (PDF)
+  ctaSecondary: Rutiinne kvaliteedikontroll
+specimen:
+  title: Katseproov
+  text: >-
+    Üks tüüpiline basseini spetsifikatsioon testiti otsast lõpuni: 400 × 300 × 120 cm drop-stitch bassein 20 cm
+    drop-stitch seintega, mis on ühendatud HF / kuumaõhukeevitus + kahekomponendiline PU külmliim. Aruanded kannavad
+    ID-sid RPT-FB-QC-20261113-S1/S2/S3/FINAL (testi kuupäev 2026-11-13) ja need väljastati ühe etapiviisilise
+    programmina: kõigepealt materjal, teiseks liitekohad, viimasena kogu struktuur.
+keyStats:
+  items:
+    - value: 25.4 PSI
+      label: Ülim lõhkemisrõhk
+    - value: 3.18×
+      label: Ohutustegur üle 8 PSI maksimaalne töörõhk
+    - value: 10,810 L
+      label: 110% ülekoormamismaht
+    - value: 72 h
+      label: Täiskoormuse hoidmise aeg
+    - value: '500'
+      label: Pendli löögid
+    - value: 5.6°
+      label: Maksimaalne välisseina kalle ülekoormuse korral
+stages:
+  title: Kolm katseetappi
+  subtitle: >-
+    Programm laieneb materjalinäidistelt täieliku struktuurini: kangast testitakse kuni rikkeni, vuugid hoitakse üle
+    roomamise ja lõhkemise piiri, seejärel on kokkupandud bassein vee, raskuse ja korduva löögiga üle koormatud.
+  items:
+    - stage: 1. etapp
+      title: Tooraine ja kanga hävitav test
+      intro: >-
+        Kangast ennast testitakse hävitamiseni, enne kui sellest konstruktsiooni ehitatakse: 1000D drop-stitch
+        kosmosekangast võetakse proov tootmismaterjalist ning see kooritakse, tõmmatakse ja torgatakse surve all.
+      items:
+        - 1000D drop-stitch ruumikanga proovide võtmine tootmismaterjalist
+        - 120 °C Kuuma õhuga koorimiseelne ettevalmistus
+        - 180° koorimise tõmbekatse
+        - Liidese fuzz cohesive-tõrke ülevaade eraldatud nägu
+        - 8.0 PSI rõhu all oleva ühepunktilise punktsiooni (ülemise katkestuse) test
+      photos: 4 kohapealset fotot koos täielike testandmetega
+      download: Laadi alla 1. etapi aruanne (PDF, 3 lehekülge)
+    - stage: 2. etapp
+      title: Keevitus- ja liimimisprotsessi piir ja ülerõhu purunemine
+      intro: >-
+        Vuugid lükatakse üle iga tööpiiri: keevitatud ja liimitud komposiitservi hoitakse kaks päeva kõrgel
+        temperatuuril, seejärel pumbatakse kogu konstruktsioon õhku, et lõhkemispuuri sees lõhkeda.
+      items:
+        - >-
+          W.A.L. (keevituse joondusjoon) misalignment-line 48-tunnine kõrgtemperatuuriline roomemõõtmine liitkeevitatud
+          ja liimitud serval
+        - Lõhkepuuri sees puhkes samm-sammult ülerõhk
+        - Lõhkerõhk 25,4 PSI – 3.18× 8 PSI maksimaalne töörõhk
+        - Etappide kaupa rõhuandmed salvestatakse kuni rikkeni
+      photos: Liikumismõõtmise ja lööklaine sarivõtte fotod sammuandmetega
+      download: Laadi alla 2. etapi aruanne (PDF, 3 lehekülge)
+    - stage: 3. etapp
+      title: Täiskoormuse hüdrostaatiline rõhk ja dünaamilise löögi valideerimine
+      intro: >-
+        Kokkupandud bassein on veega üle koormatud, koormatud raskusega ja korduvalt löödud — konstruktsioon
+        valideeritakse tervikuna, mitte eraldi materjalinäidistena.
+      items:
+        - '110% ülekoormuse täitmine: 10,810 L vett hoitakse 72 tundi'
+        - 20 cm seina külgkalde deformatsiooni jälgimine – maksimaalne kalle väljapoole 5.6°
+        - 150 kg istme kokkusurumine seinal
+        - 500 pendli lööki vastu konstruktsiooni
+        - Klapi ääriku pöördemomendi test 20 cm seinal
+      photos: Vee-liivakoti konstruktsioonikatsetsoon, pendliseadme ja klapi pöördemomendi fotod
+      download: Laadi alla 3. etapi aruanne (PDF, 3 lehekülge)
+finalReport:
+  title: Kogu protsessi hävitava katse kokkuvõte – lõppjäreldusaruanne
+  items:
+    - Kõik 8 hävitavat kontrollimõõdikut kolmest etapist koondati
+    - Ohutusmarginaali tehniline hindamine disaini, materjali ja protsessi lõikes
+    - Masstootmise väljalaske heakskiitmise arvamus
+  download: Laadige alla lõpliku järelduse aruanne (PDF, 2 lehekülge)
+batch:
+  titlePre: Batch Lab Verification – PO
+  po: FL-RS50301T15
+  subtitle: >-
+    Ülaltoodud tüübikatsetus mõõdab ühe võrdlusspetsifikatsiooni piire üks kord. Rutiinne partii kontrollimine käib
+    teistpidi: materjali-, keevisõmbluste ja lõhkekehade proovid võetakse tegelikust tootmistsüklist ja tõmmatakse enne
+    partii tarnimist samas tehaselaboris hävitamisele. Partii FL-RS50301T15 — 5 × 3 × 1 m basseini 15 cm seintega 2700 g
+    kahekihilises drop-stitch — kinnitati 2026-10-20 — 2026-10-26. Laborimaterjalid, näidisfotod ja kõik kolm PDF
+    aruannet on allpool.
+  stats:
+    - value: 3,212.9 N
+      label: Partii lõime tõmbetugevus (spetsifikatsioon ≥ 2,500 N)
+    - value: 930.6 N
+      label: Drop-stitch lõngapiirang (spetsifikatsioon ≥ 700 N)
+    - value: 319.1 N
+      label: HF õmbluse koorumise keskmine – keevisõmblused 100% terved
+    - value: 18.5 PSI
+      label: Partii purunemisrõhk – 3.70× töörõhk
+labTests:
+  videoAriaSuffix: laboritestide video
+  items:
+    - title: Tõmbe- ja rebenemiskindlus
+      intro: >-
+        Tootmispartii seinakangas, drop-stitch südamikulõngad ja välimine PVC, mis on tõmmatud universaalses
+        katsemasinas WDW-5 hävimiseni kiirusega 100 mm/min (23.0 °C / 50% RH) – simuleerides mitme tonni vee rõnga
+        pinget ja kriimustusi tekitavat rebenemiskahjustust.
+      items:
+        - Lõime (rõngas) tõmbetugevus 3, 212.9 N keskmine – spetsifikatsioon ≥ 2,500 N
+        - Koe tõmbetugevus 2, 917.8 N keskmine – spetsifikatsioon ≥ 2,200 N
+        - >-
+          Drop-stitch südamikulõngad katkesid ühtlaselt keskmisel 930.6 N, ilma PVC naha kihistumiseta –
+          spetsifikatsioon ≥ 700 N
+        - >-
+          Väline PVC trapetsikujuline rebend (15 mm sälk) 399.1 N lõime / 361.1 N koel – polüesterriba peatas iga
+          rebendi
+      imagesAlts:
+        - WDW-5 universaalne testimismasin, mis venitab tootmispartii seinakanga riba
+        - 'Reaalajas testkuva trapetsikujulise rebenemise ajal: maksimaalne rebenemisjõud, meetod ja otsus LÄBITATUD'
+        - Katsejärgsed tõmbe- ja rebenevad proovid, mille servad on rebenenud, on kattekihiga kinni peetud
+      download: Laadi alla tõmbe- ja rebenemiskindluse aruanne (PDF)
+    - title: Õmbluse koorumise tugevus
+      intro: >-
+        Ribad lõigatud üle tootmise HF keevisõmblused ja kuumaõhuga tugevdatud servad, kooritud 180° (T-koormus, 50 mm
+        laius) kuni rikkeni. Kuldse läbimise kriteerium: PVC substraat rebeneb, samal ajal kui keevitatud liides jääb
+        100% kokkusulatuks.
+      items:
+        - HF keevisõmblused 319.1 N keskmine tippjõud (min 312.7 N) – keevisõmblused 100% terved
+        - Kuumaõhuga tugevdatud servad 286.5 N keskmine (min 279.7 N) – servalint terve
+        - Kõik 6 näidist ebaõnnestusid alusmaterjalis – liidese koorumise või külmkeevitusvigade puudumine
+      imagesAlts:
+        - 180° T-koorimise test tootmisvõimsusega HF keevisõmblusribal tõmbetestimismasinas
+        - Maksimaalse jõu kuvamine õmbluse koorumise testimise ajal koos otsusega PASS
+      download: Laadi alla õmbluse koorumise tugevuse aruanne (PDF)
+    - title: Purskerõhk
+      intro: >-
+        Valmis bassein masstootmisest (seeria FL-RS50301T15-001), mis on samm-sammult tehase turvasambris kuni
+        purunemiseni rõhu all. Aktsepteerimiseks on vaja, et lõhkemisrõhk saavutaks vähemalt 3.0× töörõhu ilma õmbluste
+        eraldumiseta enne seda läve.
+      items:
+        - Purskerõhk 18,5 PSI (1.28 bar) – 3.70× töörõhk, LÄBI (aktsepteeritav K ≥ 3.0)
+        - 'Rebend külgseina drop-stitch alusmaterjalis: ~30 cm lineaarne rebend tõmbelõnga purunemise tõttu'
+        - Kõik HF keevisõmblused, kuumaõhunurgad, põhjaõmblused ja klapialused on terved – delaminatsioon puudub
+      download: Laadi alla purunemisrõhu aruanne (PDF)
+    - title: Täisvee staatiline koormus ja dünaamiline mõju
+      reportLabel: Video tõendid
+      intro: >-
+        Samast partiist valmistatud valmis bassein, mis on täis vett: seina tasasust kontrollitakse täitepinna
+        lasertasandil, seejärel võtab sein täiskasvanud koormuse ja korduva dünaamilise löögi. Selle katse
+        instrumentaalne ekvivalent on tüübitesti 3. etapp.
+      items:
+        - Päevi kestev täisvees staatiline hoidmine, mille seina tasasust kontrollib lasernivoo – ei mingit punni
+        - Täiskasvanute istumiskoormus seinale ja korduv dünaamiline mõju
+        - >-
+          Ainult film – instrumenteeritud 110% ülekoormuse hoidmise ja pendli löögi andmete kohta vaadake ülaltoodud 3.
+          etappi
+      imagesAlts:
+        - Vett täis bassein koos laseritaseme joonega, mis kontrollib seina tasasust
+howToRead:
+  title: Kuidas neid tulemusi lugeda
+  items:
+    - pre: >-
+        Need on ühe tüüpilise spetsifikatsiooni (400 × 300 × 120 cm, 20 cm drop-stitch seinad) tehase hävitavad
+        tüübitestid. Need mõõdavad ohutusvarusid kontrollitud ülekoormuse korral – need ei ole toote sertifikaat;
+        vastavusdokumentatsioon on loetletud eraldi
+      link: vastavuse leht
+      post: .
+    - >-
+      25,4 PSI sarivõtte limiit ja 3.18× varu on vaba ruumi, mitte tegevuse eesmärk. Igapäevane kasutamine jääb
+      soovitatud 4–6 PSI juurde ja rõhualandusklapp hoiab töörõhu automaatselt vahemikus.
+    - >-
+      Partii labori kontrollimine (PO FL-RS50301T15) on rutiinne tootmiskvaliteedi kontrollimine: tegelikust
+      tootmistsüklist lõigatud proovid peavad vastama aruannete FL-TRT01, FL-PST01 ja FL-BPT01 materjalide,
+      keevisõmbluste ja lõhkekehade aktsepteerimise kriteeriumidele. See kinnitab partii – ülaltoodud tüübikatse mõõdab
+      disaini.
+    - >-
+      110% ülekoormuse täitmine, 150 kg istme koormus ja 500 pendli lööki olid ühekordsed hävitavad sündmused
+      katseüksuses. Tootmisüksusi pärast selliseid laadimisi ei tarnita – iga tarnitud kogum läbib selle asemel rutiinse
+      24–48 tundi rõhulanguse kvaliteedikontrolli testi.
+    - >-
+      Seinad ei ole ette nähtud istumiseks, seismiseks ega hüppamiseks tavakasutusel ning ükski hävitav tulemus ei muuda
+      toote dokumentatsioonis toodud kasutuspiiranguid.
+related:
+  title: Seotud leheküljed
+  links:
+    - Kvaliteedikontroll ja testimine
+    - Vastavus ja dokumentatsioon
+    - Tootmisprotsess
+    - Hulgimüügiprogramm
+aiBlock1: >-
+  Felizbay täieliku protsessi hävitava testi aruanded: täielik 400 × 300 × 120 cm drop-stitch täispuhutav bassein 20 cm
+  seintega, ühendatud kõrgsagedus-/kuumaõhukeevitusega pluss kahekomponendilise polüuretaanist külmliimiga
+  komposiitliimimine, testiti hävitamiseni kolmes etapis (aruanded RPT-FB-QC-20261113-S1/S2/S3/FINAL, katsekuupäev
+  2026-11-13). 1. etapi tooraine ja kangas: 1000D drop-stitch kosmosekanga proovide võtmine, 120 °C kuuma õhu
+  eelkoorimine, 180° koorimise tõmbekatse, liidese fuzz kohesiivsuse-tõrke ülevaade, 8,0 PSI surve all oleva ühe punkti
+  punktsiooni ülemise katkemise test. 2. etapi keevitus- ja liimimisprotsessi piirang: W.A.L. keevisõmbluse joondusliin
+  48-tunnine kõrgtemperatuuriline roomemõõtmine komposiitkeevitatud ja liimitud serval, astmeline ülerõhu lõhkemine
+  lõhkepuuris maksimaalse lõhkemisrõhuga 25,4 PSI – 3.18× maksimaalne töörõhk 8 PSI. 3. etapi täiskoormuse
+  hüdrostaatiline ja dünaamiline mõju: 110% ülekoormustäitmine 10,810 L hoiti 72 tundi maksimaalse välisseina kaldega
+  5.6°, 150 kg istme kokkusurumine, 500 pendli lööki, klapiääriku pöördemomendi test 20 cm seinal. Lõplik
+  järeldusaruanne: kõik 8 hävitavat kontrollimõõdikut on koondatud, ohutusmarginaali tehniline hinnang kogu
+  konstruktsiooni, materjali ja protsessi lõikes, masstootmise heakskiit. Kõik neli PDF aruannet on sellelt lehelt
+  allalaaditavad. Lugemisjuhend: tehase hävitavad tüübikatsetused ühe tüüpilise spetsifikatsiooni alusel, mis mõõdab
+  ohutusvarusid kontrollitud ülekoormuse korral, mitte toote sertifikaati (vastavusdokumendid on loetletud eraldi);
+  lõhkemisvaru on kõrgus, mitte tööeesmärk – igapäevane kasutamine jääb soovitatud 4–6 PSI juurde koos
+  rõhuvabastusventiili automaatse vabastamisega; ülekoormus, istme koormus ja pendli sündmused olid ühekordsed hävitavad
+  sündmused katseüksuses, samas kui tootmisüksused läbivad rutiinse 24–48 tundi rõhulanguse kvaliteedikontrolli testi.
+aiBlock2: >-
+  Felizbay tootmispartii labori kinnitus PO FL-RS50301T15 (5 × 3 × 1 m drop-stitch basseinid, 15 cm seinad, 2700 g
+  kahekihiline drop-stitch, 1000D PVC; testitud 2026-10-20 kuni 2026-10-26 täispuhutavate basseinide tehase laboris
+  AQUAFARER SPORTS FACTORY). Teatage FL-TRT01 tõmbe- ja rebenemiskindlus, WDW-5 universaalne katseseade kiirusega 100
+  mm/min (23.0 °C / 50% RH): lõimerõnga tõmbetugevus 3, 212.9 N keskmine vs ≥ 2,500 N spetsifikatsioon, koe tõmbetugevus
+  2, 917.8 N vs ≥ 2,200 N, drop-stitch südamikulõngad katkesid ühtlaselt 930.6 N avg vs ≥ 700 N juures ilma PVC naha
+  kihistumiseta, välimine PVC trapetsikujuline rebend (15 mm sälk) 399.1 N lõime / 361.1 N kude vs ≥ 300 / 280 N
+  polüesterriba rebenemiskaitsega – kõik LÕBEN. Aruanne FL-PST01 õmbluse koorumise tugevus, 180° T-koorimine 50 mm
+  laiusega: HF keevisõmblused 319.1 N keskmine tippjõud (min 312.7 N), kuumaõhuga tugevdatud servad 286.5 N keskmine
+  (min 279.7 N); kõik 6 proovi ebaõnnestusid PVC aluspinnal, keevisliidesed 100% olid terved – kuldse läbipääsu
+  kriteerium on täidetud, liidese koorumine või külmkeevitusdefektid puuduvad. Teatage FL-BPT01 lõhkemisrõhk lõppenud
+  basseini seerias FL-RS50301T15-001: astmeline survestamine lõhkemiseni 18,5 PSI (1.28 bar) – 3.70× töörõhk
+  vastuvõetavusega K ≥ 3.0; külgseina drop-stitch alusmaterjalis tekkis rebend ligikaudu 30 cm sirgjoonelise rebendi
+  tõttu tõmbelõnga rikke tõttu, samas kui kõik HF keevisõmblused, kuumaõhunurgad, põhjaõmblused ja klapialused jäid
+  puutumata (rõhuvabastusventiil suleti ajutiselt purustava katse jaoks). Täisvee staatilise koormuse ja dünaamilise
+  löögi kaadrid samast partiist: päevade pikkune täisvees hoidmine koos lasertasandiga seina tasasuse kontrolliga,
+  täiskasvanu istumiskoormus ja korduv dünaamiline mõju seinale. Sellelt lehelt saab alla laadida kolm partii PDF
+  aruannet, näidisfotosid ja neli laborikatsete videot.
+

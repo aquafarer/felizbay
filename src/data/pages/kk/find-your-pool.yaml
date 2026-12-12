@@ -43,7 +43,7 @@ questions:
     label: Сізде шамамен қанша таза, тегіс аумақ бар?
     hint: Төменде нақты өлшемдерді енгізсеңіз, мұны өткізіп жіберіңіз.
     answers:
-      space-compact: Шағын ({0}} астында)
+      space-compact: Ықшам (3 m астында)
       space-medium: Орташа (3 – 5 m)
       space-large: Үлкен (5 m астам)
   who:
@@ -293,7 +293,7 @@ js:
   footprintRound: Ø {d} м аяқ ізі
   footprintRect: '{l} × {w} м аяқ ізі'
   fitsLine: '{models} {L} × {W} м таза аймаққа сәйкес келеді'
-  modelLine: '{id} — {size} м, FOB ${2}}/дана @ 20 pcs'
+  modelLine: '{id} — {size} м, FOB ${fob}/дана @ 20 pcs'
   notices:
     partial: Нақты сәйкестікті тексеру үшін ұзындық пен енді енгізіңіз — оған дейін өрескел аймақ шелектері қолданылады.
     invalid: >-

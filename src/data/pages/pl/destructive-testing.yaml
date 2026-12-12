@@ -1,0 +1,258 @@
+metadata:
+  title: Raporty z badań niszczących
+  crumb: Raporty z badań niszczących
+  description: >-
+    Felizbay pełne raporty z testów niszczących: weryfikacja laboratoryjna partii produkcyjnej na PO FL-RS50301T15 —
+    rozciąganie 3,212.9 N, odrywanie szwu 319.1 N ze spoinami 100% nienaruszonymi, rozrywanie przy 18,5 PSI (3.70×
+    ciśnienie robocze) — plus pełne badanie typu: rozerwanie graniczne spoiny przy 25,4 PSI (3.18×), a 10,810 L pełne
+    obciążenie przez 72 godziny, 500 uderzeń wahadłem i końcowe podsumowanie wersji. Wszystkie PDF raporty i filmy z
+    testów laboratoryjnych można pobrać.
+header:
+  eyebrow: Testy niszczące
+  title: Raporty z pełnych testów niszczących
+  subtitle: >-
+    Każda pula Felizbay jest poddawana testom ciśnieniowym przed wysyłką — jest to rutynowa kontrola jakości. Raporty te
+    idą dalej: kompletną pulę celowo poddano testom aż do zniszczenia, etap po etapie, aby zmierzyć, jaki margines
+    pozostaje pomiędzy normalnym działaniem a awarią. Oprócz testu typu każda partia produkcyjna jest przed
+    wypuszczeniem na rynek poddawana weryfikacji laboratoryjnej — tutaj publikowane są również raporty z partii, zdjęcia
+    próbek i filmy laboratoryjne.
+  ctaPrimary: Raport końcowy (PDF)
+  ctaSecondary: Rutynowa kontrola jakości
+specimen:
+  title: Próbka testowa
+  text: >-
+    Przetestowano kompleksowo jedną reprezentatywną specyfikację basenu: basen 400 × 300 × 120 cm drop-stitch ze
+    ścianami 20 cm drop-stitch, połączonymi za pomocą HF / zgrzewanie gorącym powietrzem + dwuskładnikowy PU klej na
+    zimno. Raporty mają identyfikatory RPT-FB-QC-20261113-S1/S2/S3/FINAL (data testu 2026-11-13) i zostały wydane w
+    ramach jednego programu etapowego: najpierw materiał, następnie złącza, na końcu cała konstrukcja.
+keyStats:
+  items:
+    - value: 25,4 PSI
+      label: Ostateczne ciśnienie rozrywające
+    - value: 3.18×
+      label: Współczynnik bezpieczeństwa powyżej 8 PSI maksymalnego ciśnienia roboczego
+    - value: 10,810 L
+      label: 110% objętość napełniania przeciążeniowego
+    - value: 72 godz
+      label: Czas utrzymywania pełnego obciążenia
+    - value: '500'
+      label: Uderzenia wahadła
+    - value: 5.6°
+      label: Maksymalne nachylenie ściany zewnętrznej pod obciążeniem
+stages:
+  title: Trzy etapy testu
+  subtitle: >-
+    Program obejmuje próbki materiałów i pełną konstrukcję: tkanina testowana pod kątem zniszczenia, złącza utrzymywane
+    powyżej granic pełzania i rozrywania, a następnie zmontowany basen przeciążany wodą, ciężarem i powtarzającymi się
+    uderzeniami.
+  items:
+    - stage: Etap 1
+      title: Test niszczenia surowców i tkanin
+      intro: >-
+        Sam materiał jest testowany pod kątem zniszczenia, zanim zostanie zbudowana z niego jakakolwiek konstrukcja:
+        1000D drop-stitch tkanina kosmiczna jest pobierana z materiału produkcyjnego, a następnie odrywana, rozciągana i
+        nakłuwana pod ciśnieniem.
+      items:
+        - 1000D drop-stitch Próbki tkanin kosmicznych z materiałów produkcyjnych
+        - 120 °C przygotowanie do wstępnego obierania gorącym powietrzem
+        - 180° próba rozciągania przez odrywanie
+        - Rozmyty interfejs, przegląd błędów spójności oddzielonych ścian
+        - 8,0 PSI test nakłucia jednopunktowego pod ciśnieniem (przebicie od góry).
+      photos: 4 zdjęcia na miejscu z pełnymi danymi testowymi
+      download: Pobierz raport z etapu 1 (PDF, 3 strony)
+    - stage: Etap 2
+      title: Limit procesu spawania i klejenia oraz rozerwanie nadciśnienia
+      intro: >-
+        Połączenia przekraczają wszelkie granice robocze: zespawane i sklejone krawędzie kompozytu przetrzymuje się w
+        wysokiej temperaturze przez dwa dni, a następnie całą konstrukcję nadmuchuje się w celu rozerwania w klatce
+        wybuchowej.
+      items:
+        - >-
+          W.A.L. (linia wyrównania spoiny) linia niewspółosiowości 48-godzinny pomiar pełzania w wysokiej temperaturze
+          na zespawanej i sklejonej krawędzi kompozytu
+        - Stopniowe pękanie nadciśnienia w klatce wybuchowej
+        - Ostateczne ciśnienie rozrywające 25,4 PSI — 3.18× 8 PSI maksymalne ciśnienie robocze
+        - Dane dotyczące ciśnienia etap po etapie rejestrowane aż do awarii
+      photos: Pomiary pełzania i zdjęcia wybuchów w klatce wybuchowej z danymi krokowymi
+      download: Pobierz raport z etapu 2 (PDF, 3 strony)
+    - stage: Etap 3
+      title: Walidacja ciśnienia hydrostatycznego i uderzenia dynamicznego przy pełnym obciążeniu
+      intro: >-
+        Zmontowany basen jest przeciążany wodą, obciążany i wielokrotnie uderzany – konstrukcja jest sprawdzana jako
+        całość, a nie jako oddzielne próbki materiału.
+      items:
+        - '110% napełnienie przeciążeniowe: 10,810 L wody zatrzymanej przez 72 godziny'
+        - 20 cm monitorowanie odkształcenia bocznego pochylenia ściany — maksymalne pochylenie na zewnątrz 5.6°
+        - 150 kg ucisk siedziska na ścianę
+        - 500 uderzeń wahadła w konstrukcję
+        - Test momentu obrotowego kołnierza zaworu na ścianie 20 cm
+      photos: Strefa testów strukturalnych worków z wodą i piaskiem, stanowisko wahadłowe i zdjęcia momentu obrotowego zaworu
+      download: Pobierz raport z etapu 3 (PDF, 3 strony)
+finalReport:
+  title: Podsumowanie pełnego procesu niszczącego badania — raport końcowy
+  items:
+    - Skonsolidowano wszystkie 8 wskaźników weryfikacji niszczącej z trzech etapów
+    - Ocena techniczna marginesu bezpieczeństwa w zakresie projektu, materiału i procesu
+    - Opinia o zatwierdzeniu wydania do masowej produkcji
+  download: Pobierz raport końcowy (PDF, 2 strony)
+batch:
+  titlePre: Weryfikacja laboratorium wsadowego — PO
+  po: FL-RS50301T15
+  subtitle: >-
+    Powyższe badanie typu mierzy raz granice jednej specyfikacji referencyjnej. Rutynowa weryfikacja partii przebiega w
+    drugą stronę: próbki materiałów, spoin i rozerwania są pobierane z rzeczywistej serii produkcyjnej i poddawane
+    zniszczeniu w tym samym laboratorium fabrycznym przed wysyłką partii. Partia FL-RS50301T15 — 5 × 3 × 1 m Baseny z 15
+    cm ścianami w 2700 g dwuwarstwowym drop-stitch — zostały zweryfikowane 2026-10-20 — 2026-10-26. Poniżej znajdują się
+    nagrania laboratoryjne, zdjęcia próbek i wszystkie trzy raporty PDF.
+  stats:
+    - value: 3,212.9 N
+      label: Wytrzymałość na rozciąganie osnowy partii (specyfikacja ≥ 2,500 N)
+    - value: 930.6 N
+      label: Limit przędzy Drop-stitch (specyfikacja ≥ 700 N)
+    - value: 319.1 N
+      label: HF średnie odrywanie szwów — spoiny 100% nienaruszone
+    - value: 18,5 PSI
+      label: Ciśnienie rozrywające wsadu — ciśnienie robocze 3.70×
+labTests:
+  videoAriaSuffix: film z testów laboratoryjnych
+  items:
+    - title: Odporność na rozciąganie i rozdarcie
+      intro: >-
+        Tkanina ścienna z partii produkcyjnej, drop-stitch przędza rdzeniowa i zewnętrzna PVC rozciągnięta do
+        zniszczenia na WDW-5 uniwersalnej maszynie testującej przy 100 mm/min (23.0 °C / 50% RH) — symuluje naprężenie
+        obręczy kilku ton wody oraz uszkodzenie spowodowane zarysowaniem.
+      items:
+        - Rozciągliwość osnowy (obręczy) 3,212.9 N śr. — spec ≥ 2,500 N
+        - Rozciągliwość wątku 2,917.8 N śr. — spec ≥ 2,200 N
+        - >-
+          Drop-stitch przędzy rdzeniowej pękała równomiernie przy 930.6 N średnio, bez PVC rozwarstwiania naskórka —
+          specyfikacja ≥ 700 N
+        - >-
+          Zewnętrzne PVC rozdarcie trapezowe (15 mm nacięcie) 399.1 N osnowa / 361.1 N wątek — poliestrowa siatka
+          zatrzymuje każde rozdarcie
+      imagesAlts:
+        - WDW-5 uniwersalna maszyna testująca rozciągająca pas tkaniny ściennej z partii produkcyjnej
+        - 'Pokaz testu na żywo podczas rozrywania trapezu: maksymalna siła rozdzierania, metoda i werdykt PASS'
+        - Próbki po badaniu na rozciąganie i rozdarcie z podartymi krawędziami zatrzymanymi przez siatkę
+      download: Pobierz raport dotyczący wytrzymałości na rozciąganie i rozdzieranie (PDF)
+    - title: Wytrzymałość na odrywanie szwów
+      intro: >-
+        Paski przecina się w poprzek produkcyjnych HF zgrzewanych szwów i wzmacnianych gorącym powietrzem krawędzi,
+        zdziera się przy grubości 180° (odrywanie w kształcie litery T, szerokość 50 mm) aż do uszkodzenia. Kryterium
+        złotego przejścia: podłoże PVC pęka, podczas gdy spawane złącze pozostaje 100% stopione.
+      items:
+        - HF szwy spawane 319.1 N średnia siła szczytowa (min. 312.7 N) — spoiny 100% nienaruszone
+        - Krawędzie wzmocnione gorącym powietrzem 286.5 N średnio (min. 279.7 N) — taśma krawędziowa nienaruszona
+        - >-
+          Wszystkie 6 próbek uległo uszkodzeniu w materiale podstawowym – zero uszkodzeń na granicy faz lub wady spawu
+          na zimno
+      imagesAlts:
+        - >-
+          180° Próba odrywania T na produkcyjnej HF taśmie ze szwem spawanym na maszynie wytrzymałościowej na
+          rozciąganie
+        - Wyświetlanie siły szczytowej podczas testu odrywania szwu z oceną PASS
+      download: Pobierz raport dotyczący wytrzymałości na odrywanie szwów (PDF)
+    - title: Ciśnienie rozrywające
+      intro: >-
+        Gotowy basen z produkcji masowej (seryjny FL-RS50301T15-001) poddawany jest krok po kroku działaniu ciśnienia w
+        fabrycznej komorze bezpieczeństwa, aż do pęknięcia. Akceptacja wymaga, aby ciśnienie rozrywające osiągnęło co
+        najmniej 3.0× ciśnienie robocze bez oddzielania się szwów przed tym progiem.
+      items:
+        - Ciśnienie rozrywające 18,5 PSI (1.28 bar) — 3.70× ciśnienie robocze, PASS (akceptacja K ≥ 3.0)
+        - >-
+          Pęknięcie drop-stitch materiału podstawowego ścianki bocznej: ~30 cm liniowe rozdarcie w wyniku uszkodzenia
+          przędzy rozciągającej
+        - >-
+          Wszystkie spoiny HF, narożniki ogrzewane gorącym powietrzem, dolne szwy i podstawy zaworów nienaruszone — zero
+          rozwarstwień
+      download: Pobierz raport ciśnienia rozrywającego (PDF)
+    - title: Obciążenie statyczne i uderzenie dynamiczne w pełnej wodzie
+      reportLabel: Dowody wideo
+      intro: >-
+        Gotowy basen z tej samej partii, napełniony wodą: płaskość ścian sprawdzana jest za pomocą poziomu lasera w
+        poprzek wypełnienia, następnie ściana przyjmuje obciążenie siedzącej osoby dorosłej i wielokrotne uderzenia
+        dynamiczne. Przyrządowym odpowiednikiem tej próby jest etap 3 testu typu powyżej.
+      items:
+        - >-
+          Całodniowe, całkowicie wodne utrwalenie statyczne, płaskość ścian sprawdzona poziomicą laserową – brak
+          wybrzuszeń
+        - Obciążenie ściany w pozycji siedzącej przez osobę dorosłą i powtarzające się uderzenia dynamiczne
+        - >-
+          Tylko klisza — dane dotyczące oprzyrządowania 110% zatrzymania przeciążenia i uderzenia wahadłem znajdują się
+          w etapie 3 powyżej
+      imagesAlts:
+        - Basen pełen wody z poziomicą laserową sprawdzającą płaskość ścian
+howToRead:
+  title: Jak czytać te wyniki
+  items:
+    - pre: >-
+        Są to fabryczne badania typu niszczącego na jednej reprezentatywnej specyfikacji (ściany 400 × 300 × 120 cm, 20
+        cm drop-stitch). Mierzą marginesy bezpieczeństwa przy kontrolowanym przeciążeniu — nie stanowią certyfikacji
+        produktu; dokumentacja zgodności jest wymieniona osobno na stronie
+      link: strona dotycząca zgodności
+      post: .
+    - >-
+      Limit serii 25,4 PSI i margines 3.18× to zapas, a nie cel operacyjny. Codzienne użytkowanie utrzymuje się na
+      zalecanym poziomie 4–6 PSI, a zawór bezpieczeństwa automatycznie utrzymuje ciśnienie robocze w odpowiednim
+      zakresie.
+    - >-
+      Weryfikacja w laboratorium seryjnym (PO FL-RS50301T15) to rutynowa kontrola jakości produkcji: próbki wycięte z
+      rzeczywistej serii produkcyjnej muszą spełniać kryteria akceptacji materiału, spoiny i rozerwania zawarte w
+      raportach FL-TRT01, FL-PST01 i FL-BPT01. Potwierdza partię – w powyższym badaniu typu sprawdzany jest projekt.
+    - >-
+      Wypełnienie przeciążeniowe 110%, obciążenie siedzenia 150 kg i 500 uderzeń wahadłem były jednorazowymi zdarzeniami
+      destrukcyjnymi w jednostce testowej. Jednostki produkcyjne nie są wysyłane po takim obciążeniu — zamiast tego
+      każda wysyłana pula przechodzi rutynowy test kontroli jakości 24–48 godziny spadku ciśnienia.
+    - >-
+      Ściany nie są przeznaczone do siedzenia, stania lub skakania podczas normalnego użytkowania, a żaden destrukcyjny
+      skutek nie zmienia ograniczeń użytkowania określonych w dokumentacji produktu.
+related:
+  title: Powiązane strony
+  links:
+    - Kontrola jakości i testowanie
+    - Zgodność i dokumentacja
+    - Proces produkcyjny
+    - Program hurtowy
+aiBlock1: >-
+  Felizbay raporty z pełnych testów niszczących: kompletny 400 × 300 × 120 cm drop-stitch nadmuchiwany basen ze ścianami
+  20 cm, połączony za pomocą spawania wysoką częstotliwością/gorącym powietrzem oraz dwuskładnikowego poliuretanowego
+  klejenia na zimno kompozytowego, został poddany testom na zniszczenie w trzech etapach (raporty
+  RPT-FB-QC-20261113-S1/S2/S3/FINAL, data testu 2026-11-13). Etap 1 Surowiec i tkanina: 1000D drop-stitch pobieranie
+  próbek tkaniny kosmicznej, 120 °C wstępne odrywanie gorącym powietrzem, 180° badanie rozciągania przez odrywanie,
+  ocena rozmytej spójności interfejsu, 8,0 PSI test przebicia od góry pod ciśnieniem w jednym punkcie. Etap 2. Limit
+  procesu spawania i klejenia: W.A.L. linia wyrównania spoiny. 48-godzinny pomiar pełzania w wysokiej temperaturze na
+  spawanej i sklejonej krawędzi kompozytu, skokowe nadciśnienie rozrywające wewnątrz klatki strzałowej z ostatecznym
+  ciśnieniem rozrywającym 25,4 PSI — 3.18× 8 PSI maksymalnego ciśnienia roboczego. Etap 3 uderzenie hydrostatyczne i
+  dynamiczne przy pełnym obciążeniu: 110% napełnienie przeciążeniowe 10,810 L utrzymane 72 godziny przy maksymalnym
+  pochyleniu ściany na zewnątrz 5.6°, 150 kg ściskanie gniazda, 500 uderzeń wahadłowych, próba momentu obrotowego
+  kołnierza zaworu na ścianie 20 cm. Raport końcowy: skonsolidowane wszystkie 8 wskaźników weryfikacji niszczącej, ocena
+  techniczna marginesu bezpieczeństwa w zakresie projektu, materiału i procesu, zatwierdzenie dopuszczenia do produkcji
+  masowej. Wszystkie cztery raporty PDF można pobrać z tej strony. Przewodnik po lekturze: fabryczne niszczące badania
+  typu na podstawie jednej reprezentatywnej specyfikacji mierzące marginesy bezpieczeństwa przy kontrolowanym
+  przeciążeniu, a nie certyfikacja produktu (dokumentacja zgodności wymieniona osobno); margines rozerwania to zapas, a
+  nie cel operacyjny — codzienne użytkowanie utrzymuje się na zalecanym poziomie 4–6 PSI przy automatycznym zwalnianiu
+  zaworu nadmiarowego ciśnienia; przeciążenia, obciążenia gniazda i wahadła były jednorazowymi zdarzeniami
+  destrukcyjnymi w jednostce testowej, podczas gdy jednostki produkcyjne przeszły rutynowy test kontroli jakości 24–48
+  godziny spadku ciśnienia.
+aiBlock2: >-
+  Felizbay weryfikacja laboratoryjna partii produkcyjnej na PO FL-RS50301T15 (5 × 3 × 1 m drop-stitch baseny, 15 cm
+  ściany, 2700 g dwuwarstwowe drop-stitch, 1000D PVC; testowane od 2026-10-20 do 2026-10-26 w laboratorium fabryki
+  nadmuchiwanych basenów AQUAFARER SPORTS FACTORY). Raportuj FL-TRT01 wytrzymałość na rozciąganie i rozdzieranie, WDW-5
+  uniwersalną maszynę wytrzymałościową przy 100 mm/min (23.0 °C / 50% RH): rozciągliwość obręczy osnowy 3,212.9 N
+  średnia vs ≥ 2,500 N specyfikacja, rozciągliwość wątku 2,917.8 N vs ≥ 2,200 N, drop-stitch przędzy rdzeniowej zrywała
+  się równomiernie przy 930.6 N średnio vs ≥ 700 N bez PVC rozwarstwienia skóry, zewnętrzne PVC rozdarcie trapezowe (15
+  mm karb) 399.1 N osnowa / 361.1 N wątek vs ≥ 300 / 280 N z zabezpieczeniem przed rozdarciem poliestrowej siatki –
+  wszystkie PASS. Raportuj wytrzymałość na odrywanie szwów: FL-PST01, 180° T-peel przy 50 mm szerokości: HF szwów
+  spawanych 319.1 N średnia siła szczytowa (min. 312.7 N), krawędzie wzmocnione gorącym powietrzem 286.5 N średnio (min.
+  279.7 N); wszystkie 6 próbek uległo uszkodzeniu w podłożu PVC z nienaruszonymi połączeniami spawalniczymi 100% —
+  spełnione kryterium złotego przejścia, zerowe odrywanie międzyfazowe lub wady spoiny na zimno. Zgłoś FL-BPT01
+  ciśnienie rozrywające gotowego basenu seryjnego FL-RS50301T15-001: stopniowe zwiększanie ciśnienia do rozerwania przy
+  18,5 PSI (1.28 bar) — 3.70× ciśnienie robocze przy współczynniku akceptacji wynoszącym K ≥ 3.0; pęknięcie nastąpiło w
+  materiale bazowym drop-stitch ścianki bocznej w postaci w przybliżeniu 30 cm liniowego rozdarcia w wyniku uszkodzenia
+  przędzy rozciągającej, podczas gdy wszystkie HF spoiny, narożniki z gorącym powietrzem, dolne szwy i podstawy zaworów
+  pozostały nienaruszone (zawór nadmiarowy ciśnienia został tymczasowo uszczelniony w celu przeprowadzenia testu
+  niszczącego). Materiał filmowy o obciążeniu statycznym w pełnej wodzie i uderzeniach dynamicznych z tej samej partii:
+  całodniowe wytrzymanie w wodzie z weryfikacją płaskości ściany na poziomie lasera, obciążenie siedzące osoby dorosłej
+  i wielokrotne uderzenia dynamiczne w ścianę. Z tej strony można pobrać trzy raporty zbiorcze PDF, zdjęcia próbek i
+  cztery filmy z testów laboratoryjnych.
+

@@ -1,6 +1,6 @@
 hero_text:
   tagline: Kérjen árajánlatot
-  title: Kérjen árajánlatot{0}}poolrendelésére
+  title: Kérjen árajánlatot<br />a csoportos rendeléséhez
   subtitle: Mondja el nekünk igényeit, és csapatunk 2 munkanapon belül részletes árajánlattal válaszol.
 steps2_process:
   title: Hogyan működik
@@ -81,7 +81,7 @@ content_form:
       placeholder: Töltse fel logóját vagy grafikáját egyéni márkaépítéshez (AI, EPS, PNG)
 content_rfq_types:
   tagline: 3 rétegű RFQ rendszer
-  title: Válassza ki a megfelelő{0}}lekérdezési szintet
+  title: Válassza ki a megfelelő<br />érdeklődési szintet
   subtitle: >-
     A különböző megrendelésekhez különböző részletezési szintek szükségesek. Válassza ki a vásárlási szakasznak
     megfelelő űrlapot.
@@ -253,7 +253,7 @@ form_project:
       label: Mennyiségi tartomány
       type: text
       required: true
-      placeholder: pl. 20-50 egység 12 hónapon keresztül
+      placeholder: pl. 20-50 egység 12 hónapon túl
     - name: customRequirements
       label: Egyéni konfigurációs igények
       type: textarea
@@ -278,7 +278,7 @@ form_project:
       type: select
       required: true
       options:
-        - Sürgős ({0}} belül)
+        - Sürgős (30 nap belül)
         - Normál (30-60 nap)
         - Tervezett (60-90 nap)
         - Jövőbeli tervezés (90+ nap)

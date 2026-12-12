@@ -253,7 +253,7 @@ form_project:
       label: Количественный диапазон
       type: text
       required: true
-      placeholder: например, 20-50 единиц за 12 месяцев
+      placeholder: "например, 20-50 единиц за 12\_месяцев"
     - name: customRequirements
       label: Требования к индивидуальной конфигурации
       type: textarea

@@ -1,0 +1,317 @@
+---
+/**
+ * User Manual body — shared by src/pages/user-manual.astro (EN root) and
+ * src/pages/[lang]/user-manual.astro (37 locales, §19.50). Display text comes
+ * from the per-language page YAML; this file carries only structure and
+ * program fields (icons, hrefs, images, PDF paths, dimensions).
+ */
+import Icon from '~/components/ui/Icon.astro';
+import { localizeHref } from '~/i18n/routing';
+
+interface Props {
+  page: any;
+  lang?: string;
+}
+
+const { page, lang = 'en' } = Astro.props;
+const lh = (href: string) => localizeHref(href, lang);
+
+const MANUAL_PDF = '/files/drop-stitch-pool-user-manual.pdf';
+
+const SETUP_IMAGES = [
+  { src: '/images/manual/step1-valve-preparation.webp', w: 1024, h: 572 },
+  { src: '/images/manual/step2-connect-inflate.webp', w: 1024, h: 765 },
+  { src: '/images/manual/step3-seal-valve.webp', w: 1024, h: 765 },
+  { src: '/images/manual/step4-filtration.webp', w: 1024, h: 765 },
+  { src: '/images/manual/step5-water-level.webp', w: 1024, h: 765 },
+  { src: '/images/manual/step6-accessories-cover.webp', w: 1024, h: 765 },
+];
+
+const SAFETY_IMAGES = [
+  { src: '/images/manual/safety-read-first.webp', altKey: 0 },
+  { src: '/images/manual/safety-supervision.webp', altKey: 1 },
+  { src: '/images/manual/safety-no-diving.webp', altKey: 2 },
+  { src: '/images/manual/safety-walls.webp', altKey: 3 },
+];
+
+const DRAINING_IMAGES = [
+  { src: '/images/manual/drain1-draining.webp', index: 0 },
+  { src: '/images/manual/drain2-cleaning-drying.webp', index: 1 },
+  { src: '/images/manual/drain4-folding-storage.webp', index: 3 },
+];
+
+const RELATED_ICONS = [
+  'tabler:tool',
+  'tabler:droplet',
+  'tabler:tool',
+  'tabler:droplet',
+  'tabler:shield-check',
+  'tabler:message-circle',
+];
+const RELATED_HREFS = [
+  '/guides/inflatable-pool-setup/',
+  '/guides/what-psi-should-an-inflatable-pool-use/',
+  '/guides/how-to-prevent-pool-leaks/',
+  '/guides/how-to-store-a-drop-stitch-pool/',
+  '/returns-and-warranty/',
+  '/support/',
+];
+---
+
+<meta
+  name="ai-intent"
+  content="user-manual,setup-guide,inflatable-pool-instructions,inflation-pressure,safety-warnings,draining-storage,leak-repair"
+/>
+
+{/* Hero */}
+<section class="px-4 pt-16 pb-12 sm:px-6 mx-auto max-w-7xl" data-ai-block="manual-hero">
+  <div class="grid lg:grid-cols-2 gap-10 items-center">
+    <div>
+      <span class="text-sm font-medium text-sky-600 tracking-wide uppercase">{page.hero?.eyebrow}</span>
+      <h1 class="mt-4 font-bold font-heading text-4xl md:text-5xl leading-tighter tracking-tighter">
+        {page.hero?.title}
+      </h1>
+      <p class="mt-6 text-lg text-gray-500 dark:text-slate-400 leading-relaxed">{page.hero?.subtitle}</p>
+      <div class="mt-8 flex flex-wrap gap-4">
+        <a
+          href={MANUAL_PDF}
+          class="inline-flex items-center gap-2 px-7 py-3.5 bg-gray-900 dark:bg-slate-700 text-white font-semibold rounded-full hover:bg-gray-800 dark:hover:bg-slate-600 transition-all shadow-lg text-sm"
+          download
+        >
+          <Icon name="tabler:book" class="w-5 h-5" />
+          {page.hero?.ctaPrimary}
+        </a>
+        <a
+          href={lh('/support/')}
+          class="inline-flex items-center gap-2 px-7 py-3.5 border-2 border-gray-200 dark:border-slate-600 text-gray-700 dark:text-slate-300 font-medium rounded-full hover:border-gray-300 dark:hover:border-slate-500 hover:bg-gray-50 dark:hover:bg-slate-800 transition-all text-sm"
+        >
+          {page.hero?.ctaSecondary}
+        </a>
+      </div>
+    </div>
+    <div class="rounded-2xl overflow-hidden bg-gray-100 dark:bg-slate-800 border border-gray-100 dark:border-slate-800 shadow-sm">
+      <img
+        src="/images/manual/cover.webp"
+        alt={page.hero?.coverAlt}
+        width="1024"
+        height="547"
+        class="w-full h-auto"
+        loading="eager"
+        fetchpriority="high"
+        decoding="async"
+      />
+    </div>
+  </div>
+
+  {/* Pressure-figures transparency note (printed manual vs specification sheet) */}
+  <div
+    id="pressure-note"
+    class="mt-10 max-w-4xl rounded-xl border border-amber-200 dark:border-amber-900/50 bg-amber-50 dark:bg-amber-950/30 px-5 py-4"
+  >
+    <h2 class="text-sm font-semibold text-amber-900 dark:text-amber-200">{page.pressureNote?.title}</h2>
+    <p class="mt-1 text-sm text-amber-800/90 dark:text-amber-200/80 leading-relaxed">{page.pressureNote?.text}</p>
+  </div>
+</section>
+
+{/* Mandatory safety warnings */}
+<section
+  class="bg-gray-50 dark:bg-slate-900/50 border-y border-gray-100 dark:border-slate-800 px-4 py-14 sm:px-6"
+  data-ai-block="manual-safety"
+>
+  <div class="mx-auto max-w-7xl">
+    <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100">
+      {page.safety?.title}
+    </h2>
+    <p class="mt-3 max-w-3xl text-sm md:text-base text-gray-600 dark:text-slate-400 leading-relaxed">
+      {page.safety?.subtitle}
+    </p>
+    <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      {(page.safety?.items ?? []).map((w: any, i: number) => (
+        <div class="rounded-2xl border border-gray-100 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-sm">
+          {SAFETY_IMAGES[i] && (
+            <img
+              src={SAFETY_IMAGES[i].src}
+              alt={w.alt || w.title}
+              width="1024"
+              height="1024"
+              class="w-20 h-20 rounded-xl object-cover"
+              loading="lazy"
+              decoding="async"
+            />
+          )}
+          <h3 class="mt-4 text-base font-semibold text-gray-900 dark:text-slate-100">{w.title}</h3>
+          <p class="mt-2 text-sm text-gray-500 dark:text-slate-400 leading-relaxed">{w.text}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+{/* Setup guide */}
+<section class="px-4 py-14 sm:px-6 mx-auto max-w-7xl" data-ai-block="manual-setup">
+  <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100">{page.setup?.title}</h2>
+  <p class="mt-3 max-w-3xl text-sm md:text-base text-gray-600 dark:text-slate-400 leading-relaxed">
+    {page.setup?.subtitle}
+  </p>
+  <div class="mt-10 space-y-12">
+    {(page.setup?.steps ?? []).map((step: any, i: number) => (
+      <div class="grid lg:grid-cols-2 gap-8 items-center">
+        <div class="rounded-2xl overflow-hidden bg-gray-100 dark:bg-slate-800 border border-gray-100 dark:border-slate-800 shadow-sm">
+          <img
+            src={SETUP_IMAGES[i]?.src}
+            alt={step.alt}
+            width={SETUP_IMAGES[i]?.w}
+            height={SETUP_IMAGES[i]?.h}
+            class="w-full h-auto"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold text-gray-900 dark:text-slate-100">{step.title}</h3>
+          {(step.paragraphs ?? []).map((p: string) => (
+            <p class="mt-3 text-sm md:text-base text-gray-600 dark:text-slate-400 leading-relaxed">{p}</p>
+          ))}
+          {step.warning && (
+            <div class="mt-4 rounded-xl border border-red-200 dark:border-red-900/50 bg-red-50 dark:bg-red-950/30 px-5 py-4">
+              <h4 class="text-sm font-semibold text-red-900 dark:text-red-200">WARNING — {step.warningLabel}</h4>
+              <p class="mt-1 text-sm text-red-800/90 dark:text-red-200/80 leading-relaxed">{step.warningText}</p>
+            </div>
+          )}
+        </div>
+      </div>
+    ))}
+  </div>
+</section>
+
+{/* Draining & storage */}
+<section
+  class="bg-gray-50 dark:bg-slate-900/50 border-y border-gray-100 dark:border-slate-800 px-4 py-14 sm:px-6"
+  data-ai-block="manual-draining"
+>
+  <div class="mx-auto max-w-7xl">
+    <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100">
+      {page.draining?.title}
+    </h2>
+    <p class="mt-3 max-w-3xl text-sm md:text-base text-gray-600 dark:text-slate-400 leading-relaxed">
+      {page.draining?.subtitle}
+    </p>
+    <div class="mt-8 grid gap-6 md:grid-cols-2">
+      {(page.draining?.steps ?? []).map((step: any, i: number) => {
+        const img = DRAINING_IMAGES.find((d) => d.index === i);
+        return (
+          <div class="rounded-2xl border border-gray-100 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-sm">
+            {img && (
+              <img
+                src={img.src}
+                alt={step.alt || step.title}
+                width="1024"
+                height="765"
+                class="w-full h-auto rounded-xl"
+                loading="lazy"
+                decoding="async"
+              />
+            )}
+            <h3 class="mt-4 text-base font-semibold text-gray-900 dark:text-slate-100">{step.title}</h3>
+            <p class="mt-2 text-sm text-gray-500 dark:text-slate-400 leading-relaxed">{step.text}</p>
+          </div>
+        );
+      })}
+    </div>
+  </div>
+</section>
+
+{/* Leak detection & patch repairs */}
+<section class="px-4 py-14 sm:px-6 mx-auto max-w-7xl" data-ai-block="manual-leak-repair">
+  <div class="grid lg:grid-cols-2 gap-10 items-center">
+    <div>
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100">
+        {page.leak?.title}
+      </h2>
+      <h3 class="mt-6 text-base font-semibold text-gray-900 dark:text-slate-100">{page.leak?.findingTitle}</h3>
+      <p class="mt-2 text-sm md:text-base text-gray-600 dark:text-slate-400 leading-relaxed">
+        {page.leak?.findingText}
+      </p>
+      <h3 class="mt-6 text-base font-semibold text-gray-900 dark:text-slate-100">{page.leak?.patchTitle}</h3>
+      <ol class="mt-3 space-y-3">
+        {(page.leak?.patchSteps ?? []).map((p: string, i: number) => (
+          <li class="flex items-start gap-3 text-sm md:text-base text-gray-600 dark:text-slate-400 leading-relaxed">
+            <span class="shrink-0 w-6 h-6 rounded-full bg-sky-600 text-white text-xs font-bold flex items-center justify-center mt-0.5">
+              {i + 1}
+            </span>
+            <span>{p}</span>
+          </li>
+        ))}
+      </ol>
+      <p class="mt-5 text-sm text-gray-500 dark:text-slate-400 leading-relaxed">
+        {page.leak?.notePre}{' '}
+        <a href="mailto:info@felizbay.com" class="text-sky-600 dark:text-sky-400 hover:underline">
+          info@felizbay.com
+        </a>
+        {page.leak?.notePost}
+      </p>
+    </div>
+    <div class="rounded-2xl overflow-hidden bg-gray-100 dark:bg-slate-800 border border-gray-100 dark:border-slate-800 shadow-sm">
+      <img
+        src="/images/manual/leak-patch-repairs.webp"
+        alt={page.leak?.imageAlt}
+        width="1024"
+        height="765"
+        class="w-full h-auto"
+        loading="lazy"
+        decoding="async"
+      />
+    </div>
+  </div>
+</section>
+
+{/* Related help */}
+<section
+  class="bg-gray-50 dark:bg-slate-900/50 border-y border-gray-100 dark:border-slate-800 px-4 py-14 sm:px-6"
+  data-ai-block="manual-related"
+>
+  <div class="mx-auto max-w-7xl">
+    <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100">
+      {page.related?.title}
+    </h2>
+    <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      {(page.related?.items ?? []).map((c: any, i: number) => (
+        <a
+          href={lh(RELATED_HREFS[i] ?? '#')}
+          class="group flex flex-col rounded-2xl border border-gray-100 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-sm hover:shadow-xl hover:-translate-y-0.5 transition-all"
+        >
+          <span class="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-sky-50 dark:bg-slate-800 text-sky-600 dark:text-sky-400">
+            <Icon name={RELATED_ICONS[i] ?? 'tabler:help-circle'} class="w-6 h-6" />
+          </span>
+          <h3 class="mt-4 text-base font-semibold text-gray-900 dark:text-slate-100">{c.title}</h3>
+          <p class="mt-2 text-sm text-gray-500 dark:text-slate-400 flex-1">{c.description}</p>
+          <span class="mt-4 text-sm font-medium text-sky-600 dark:text-sky-400 group-hover:underline">
+            {page.related?.readMore}
+          </span>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>
+
+{/* Final CTA */}
+<section class="px-4 py-16 sm:px-6 mx-auto max-w-3xl text-center" data-ai-block="manual-cta">
+  <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100">{page.cta?.title}</h2>
+  <p class="mt-4 text-gray-500 dark:text-slate-400">{page.cta?.text}</p>
+  <div class="mt-8 flex flex-wrap items-center justify-center gap-4">
+    <a
+      href={lh('/contact/')}
+      class="inline-flex items-center gap-2 px-8 py-3.5 bg-gray-900 dark:bg-slate-700 text-white font-semibold rounded-full hover:bg-gray-800 dark:hover:bg-slate-600 transition-all shadow-lg text-sm"
+    >
+      <Icon name="tabler:message-circle" class="w-5 h-5" />
+      {page.cta?.buttonPrimary}
+    </a>
+    <a
+      href="mailto:info@felizbay.com"
+      class="inline-flex items-center gap-2 px-8 py-3.5 border-2 border-gray-200 dark:border-slate-600 text-gray-700 dark:text-slate-300 font-medium rounded-full hover:border-gray-300 dark:hover:border-slate-500 hover:bg-gray-50 dark:hover:bg-slate-800 transition-all text-sm"
+    >
+      <Icon name="tabler:mail" class="w-5 h-5" />
+      info@felizbay.com
+    </a>
+  </div>
+</section>

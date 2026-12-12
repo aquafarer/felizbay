@@ -182,7 +182,7 @@ form_standard:
       label: Geschatte hoeveelheid
       type: text
       required: true
-      placeholder: bijvoorbeeld 10-20 eenheden
+      placeholder: bijv. 10-20 eenheden
     - name: targetMarket
       label: Doelmarkt/regio
       type: text

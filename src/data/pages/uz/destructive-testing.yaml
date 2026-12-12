@@ -1,0 +1,253 @@
+metadata:
+  title: Buzg'unchi sinov hisobotlari
+  crumb: Buzg'unchi sinov hisobotlari
+  description: >-
+    Felizbay halokatli sinov hisobotlari toʻliq: PO FL-RS50301T15 boʻyicha ishlab chiqarish-partiya laboratoriya
+    tekshiruvi — choʻzilish 3,212.9 N, tikuv poʻstlogʻi 319.1 N choklari bilan 100% buzilmagan, 18,5 PSI da yorilish
+    (3.70× ish bosimi) — plyus toʻliq jarayonda sinovdan oʻtgan-4. PSI (3.18×), 500 ta mayatnik zarbasi bilan 10,810 L
+    toʻliq yuklangan 72 soatlik ushlab turish va yakuniy chiqarish xulosasi. Barcha PDF hisobot va laboratoriya
+    sinovlari videolarini yuklab olish mumkin.
+header:
+  eyebrow: Buzg'unchi sinov
+  title: To'liq jarayonli halokatli sinov hisobotlari
+  subtitle: >-
+    Har bir Felizbay hovuz jo‘natishdan oldin bosim sinovidan o‘tkaziladi — bu odatiy QC. Bu hisobotlar yanada ko'proq
+    davom etadi: to'liq hovuz ataylab yo'q qilish uchun bosqichma-bosqich sinovdan o'tkazildi, normal ishlash va
+    nosozlik o'rtasida qancha chegara o'tirishini o'lchash uchun. Turi-sinov bilan bir qatorda, har bir ishlab chiqarish
+    partiyasi chiqarilgunga qadar laboratoriya tomonidan tekshiriladi - bu yerda partiya hisobotlari, namunali
+    fotosuratlar va laboratoriya videolari ham chop etiladi.
+  ctaPrimary: Yakuniy xulosa hisoboti (PDF)
+  ctaSecondary: Muntazam sifat nazorati
+specimen:
+  title: Sinov namunasi
+  text: >-
+    Bir vakili hovuz spetsifikatsiyasi oxirigacha sinovdan o'tkazildi: 400 × 300 × 120 cm drop-stitch devorlari 20 cm
+    drop-stitch bo'lgan, HF / issiq havo bilan payvandlash + ikki komponentli PU sovuq yopishtiruvchi bilan
+    birlashtirilgan. Hisobotlar RPT-FB-QC-20261113-S1/S2/S3/FINAL identifikatoriga ega (sinov sanasi 2026-11-13) va
+    bitta bosqichli dastur sifatida chiqariladi: birinchi navbatda material, ikkinchidan bo'g'inlar, oxirgi tuzilish.
+keyStats:
+  items:
+    - value: 25.4 PSI
+      label: Yakuniy portlash bosimi
+    - value: 3.18×
+      label: Xavfsizlik omili 8 PSI maksimal ish bosimidan yuqori
+    - value: 10,810 L
+      label: 110% haddan tashqari yuklangan toʻldirish hajmi
+    - value: 72 soat
+      label: To'liq yukni ushlab turish vaqti
+    - value: '500'
+      label: Sarkac ta'siri
+    - value: 5.6°
+      label: Haddan tashqari yuk ostida maksimal tashqi devor
+stages:
+  title: Sinovning uchta bosqichi
+  subtitle: >-
+    Dastur material namunalaridan to'liq tuzilishgacha ko'tariladi: mato sinishi sinalgan, bo'g'inlar o'rmalash va
+    yorilish chegaralaridan o'tib ketgan, keyin yig'ilgan hovuz suv, og'irlik va takroriy zarba bilan haddan tashqari
+    yuklangan.
+  items:
+    - stage: 1-bosqich
+      title: Xom ashyo va matoni buzuvchi sinov
+      intro: >-
+        Matoning o'zi undan biron bir tuzilma qurishdan oldin yo'q qilish uchun sinovdan o'tkaziladi: 1000D drop-stitch
+        kosmik mato ishlab chiqarish materialidan namuna olinadi va tozalanadi, tortiladi va bosim ostida teshiladi.
+      items:
+        - 1000D drop-stitch ishlab chiqarish materialidan kosmik mato namunasi
+        - 120 °C issiq havoda peel oldidan tayyorlash
+        - 180° taranglik sinovi
+        - Interfeys fuzz birikish-ajralgan yuzlarning xatosini ko'rib chiqish
+        - 8.0 PSI bosim ostida bir nuqtali ponksiyon (yuqori sindirish) sinovi
+      photos: To'liq sinov ma'lumotlariga ega bo'lgan 4 ta fotosurat
+      download: 1-bosqich hisobotini yuklab oling (PDF, 3 sahifa)
+    - stage: 2-bosqich
+      title: Payvandlash va yopishtiruvchi jarayon chegarasi va ortiqcha bosim portlashi
+      intro: >-
+        Bo'g'inlar har bir ish chegarasidan o'tib ketadi: kompozit payvandlangan va yopishtirilgan qirralar ikki kun
+        davomida yuqori haroratda saqlanadi, so'ngra to'liq struktura portlash qafasi ichida portlash uchun
+        shishiriladi.
+      items:
+        - >-
+          W.A.L. (payvand chokini tekislash chizig'i) noto'g'ri chiziq chizig'i 48 soatlik yuqori haroratda kompozit
+          payvandlangan va yopishtirilgan chetida o'tish o'lchovi
+        - Bosqichma-bosqich haddan tashqari bosim portlash qafasi ichida portlash
+        - Yakuniy portlash bosimi 25,4 PSI — 3.18× 8 PSI maksimal ish bosimi
+        - Bosqichma-bosqich bosim ma'lumotlari muvaffaqiyatsizlikka qadar qayd etilgan
+      photos: Qadam ma'lumotlari bilan sudralma o'lchovi va portlash qafasli portlash fotosuratlari
+      download: 2-bosqich hisobotini yuklab oling (PDF, 3 sahifa)
+    - stage: 3-bosqich
+      title: To'liq yuklangan gidrostatik bosim va dinamik ta'sirni tekshirish
+      intro: >-
+        Yig'ilgan hovuz suv bilan haddan tashqari yuklangan, og'irlik bilan yuklangan va qayta-qayta urilgan - struktura
+        alohida material namunalari sifatida emas, balki butun sifatida tasdiqlangan.
+      items:
+        - '110% haddan tashqari yuklanish: 10,810 L suv 72 soat uchun ushlab turilgan'
+        - 20 cm devorning yon tomonidagi egilish deformatsiyasi monitoringi — maksimal tashqi egilish 5.6°
+        - 150 kg oʻrindiqni devorga siqish
+        - Strukturaga qarshi 500 mayatnik ta'siri
+        - Valf gardish momentini 20 cm devorida tekshirish
+      photos: Suv va qum yostig'i konstruktiv sinov zonasi, sarkaç qurilmasi va valf momentining fotosuratlari
+      download: 3-bosqich hisobotini yuklab oling (PDF, 3 sahifa)
+finalReport:
+  title: To'liq jarayondagi halokatli sinov xulosasi - Yakuniy xulosa hisoboti
+  items:
+    - Uch bosqichdagi barcha 8 ta halokatli tekshirish koʻrsatkichlari birlashtirilgan
+    - Dizayn, material va jarayon bo'yicha xavfsizlik chegarasi texnik baholash
+    - Ommaviy ishlab chiqarishni tasdiqlash fikri
+  download: Yakuniy xulosa hisobotini yuklab oling (PDF, 2 sahifa)
+batch:
+  titlePre: Ommaviy laboratoriya tekshiruvi - PO
+  po: FL-RS50301T15
+  subtitle: >-
+    Yuqoridagi turdagi test bitta mos yozuvlar spetsifikatsiyasining chegaralarini bir marta o'lchaydi. Doimiy
+    partiyalarni tekshirish boshqa yo'l bilan amalga oshiriladi: material, payvand va portlash namunalari haqiqiy ishlab
+    chiqarish bosqichidan olinadi va partiyani jo'natishdan oldin xuddi shu zavod laboratoriyasida yo'q qilish uchun
+    tortiladi. Partiya FL-RS50301T15 — 5 × 3 × 1 m hovuzlar, 15 cm devorlari 2700 g ikki qavatli drop-stitch —
+    tasdiqlangan 2026-10-20 — 2026-10-26. Laboratoriya tasvirlari, fotosurat namunalari va uchta PDF hisobot quyida
+    keltirilgan.
+  stats:
+    - value: 3,212.9 N
+      label: To'plamning burilish kuchi (xususiyati ≥ 2,500 N)
+    - value: 930.6 N
+      label: Drop-stitch ip chegarasi (spes ≥ 700 N)
+    - value: 319.1 N
+      label: HF tikuv po‘stlog‘i o‘rtacha — payvand choki 100% buzilmagan
+    - value: 18,5 PSI
+      label: Partiya portlash bosimi — 3.70× ish bosimi
+labTests:
+  videoAriaSuffix: Laboratoriya test video
+  items:
+    - title: Cho'zilish va yirtiqqa chidamlilik
+      intro: >-
+        Ishlab chiqarish partiyasi devor matosi, drop-stitch asosiy iplar va tashqi PVC WDW-5 universal sinov
+        mashinasida 100 mm/min (23.0 °C / 50% RH) tezlikda vayron bo‘lish uchun tortildi — bir necha tonna suvning halqa
+        tarangligini hamda tirnalgan yirtiq shikastlanishini taqlid qiladi.
+      items:
+        - Burilish (halqa) cho‘zilishi 3,212.9 N o‘rtacha — spetsifikatsiya ≥ 2,500 N
+        - Toʻqilish choʻzilishi 2,917.8 N oʻrtacha — spetsifikatsiya ≥ 2,200 N
+        - >-
+          Drop-stitch yadroli iplar oʻrtacha 930.6 N da bir xilda uzildi, teri qatlamlari PVC boʻlmagan —
+          spetsifikatsiya ≥ 700 N
+        - >-
+          Tashqi PVC trapezoid yirtig'i (15 mm tirqish) 399.1 N burilish / 361.1 N to'qmoq — har bir yirtiq yirtiq
+          bo'lgan poliester parda
+      imagesAlts:
+        - WDW-5 ishlab chiqarish partiyasidagi devor mato tasmasini cho'zuvchi universal sinov mashinasi
+        - 'Trapezoid yirtiq yugurish paytida jonli sinov displeyi: eng yuqori yirtiq kuchi, usul va PASS hukmi'
+        - Sinovdan keyingi cho'zilish va yirtiqli qirrali yirtiq namunalar tirgak tomonidan hibsga olingan
+      download: Uzilish va yirtiqqa chidamlilik hisobotini yuklab oling (PDF)
+    - title: Choklarni tozalash kuchi
+      intro: >-
+        Chiziqlar ishlab chiqarish HF payvandlangan tikuvlar va issiq havo bilan mustahkamlangan qirralarning bo'ylab
+        kesilgan, 180° (T-po'choq, 50 mm kenglik) ishlamay qolguncha tozalangan. Oltin o'tish mezoni: payvandlangan
+        interfeys 100% birikmay qolganda PVC substrat yirtilib ketadi.
+      items:
+        - HF payvandlangan tikuvlar 319.1 N oʻrtacha eng yuqori kuch (min. 312.7 N) — choklar 100% buzilmagan
+        - Issiq havo bilan mustahkamlangan qirralarning o'rtacha 286.5 N (min. 279.7 N) — chekka lenta buzilmagan
+        - Barcha 6 ta namuna asosiy materialda bajarilmadi - nol interfaal qobiq yoki sovuq payvandlash nuqsonlari
+      imagesAlts:
+        - 180° T-poylov sinovi valentlik sinov mashinasida ishlab chiqarish HF payvandlangan tikuv chizig'ida
+        - PASS hukmi bilan tikuv po'stlog'ini sinovdan o'tkazishda maksimal kuch ko'rsatkichi
+      download: Choklarni tozalash quvvati hisobotini yuklab oling (PDF)
+    - title: Portlash bosimi
+      intro: >-
+        Ommaviy ishlab chiqarilgan tayyor hovuz (FL-RS50301T15-001 seriyali) yorilib ketgunga qadar zavod xavfsizlik
+        ko'chasida bosqichma-bosqich bosim ostida. Qabul qilish uchun portlash bosimi kamida 3.0× ish bosimiga yetishi
+        kerak, bu chegaradan oldin tikuvlarni ajratishsiz.
+      items:
+        - Portlash bosimi 18,5 PSI (1.28 bar) — 3.70× ish bosimi, PASS (qabul qilish K ≥ 3.0)
+        - >-
+          Yon devordagi yorilish drop-stitch taglik materiali: ~30 cm tortilgan ipning uzilishi natijasida chiziqli
+          yirtiq
+        - >-
+          Barcha HF payvand choklari, issiq havo burchaklari, pastki tikuvlar va klapan tagliklari buzilmagan —
+          delaminatsiya yo‘q
+      download: Burst Pressure hisobotini yuklab oling (PDF)
+    - title: To'liq suvli statik yuk va dinamik ta'sir
+      reportLabel: Video dalil
+      intro: >-
+        Xuddi shu partiyadan tayyor hovuz suv bilan to'la: devor tekisligi plomba bo'ylab lazer sathida tekshiriladi,
+        keyin devor kattalar uchun o'tirgan yuk va takroriy dinamik ta'sirni oladi. Ushbu sinovning moslashtirilgan
+        ekvivalenti yuqoridagi 3-bosqich sinovidir.
+      items:
+        - >-
+          Devorning tekisligi lazer darajasida tekshirilgan bir necha kunlik to'liq suvli statik ushlab turish - bo'rtib
+          bo'lmaydi
+        - Devorga kattalar o'tirgan yuk va takroriy dinamik ta'sir
+        - >-
+          Faqat plyonka — asbob bilan jihozlangan 110% haddan tashqari yukni ushlab turish va mayatnik taʼsiri haqida
+          maʼlumot olish uchun yuqoridagi 3-bosqichga qarang.
+      imagesAlts:
+        - Devorning tekisligini tekshiradigan lazer sathi chizig'i bilan suv bilan to'la hovuz
+howToRead:
+  title: Ushbu natijalarni qanday o'qish mumkin
+  items:
+    - pre: >-
+        Bular bitta vakillik spetsifikatsiyasi (400 × 300 × 120 cm, 20 cm drop-stitch devorlar) boʻyicha zavoddagi
+        halokatli tip sinovlari. Ular nazorat qilinadigan ortiqcha yuk ostida xavfsizlik chegaralarini o'lchaydilar -
+        ular mahsulot sertifikati emas; muvofiqlik hujjatlari alohida ro'yxatda keltirilgan
+      link: muvofiqlik sahifasi
+      post: .
+    - >-
+      25,4 PSI portlash chegarasi va 3.18× chegarasi ish maqsadi emas, balki yuqori masofadir. Kundalik foydalanish
+      tavsiya etilgan 4–6 PSI darajasida qoladi va bosim o'chirish valfi avtomatik ravishda ish bosimini diapazonda
+      ushlab turadi.
+    - >-
+      Ommaviy laboratoriya tekshiruvi (PO FL-RS50301T15) muntazam ishlab chiqarish QC hisoblanadi: haqiqiy ishlab
+      chiqarish bosqichidan olingan namunalar FL-TRT01, FL-PST01 va FL-BPT01 hisobotlardagi material, payvandlash va
+      yorilishni qabul qilish mezonlariga javob berishi kerak. Bu partiyani tasdiqlaydi - yuqoridagi turdagi test
+      dizaynni o'lchaydi.
+    - >-
+      110% ortiqcha yuk toʻldirish, 150 kg oʻrindiq yuki va 500 ta mayatnik zarbasi sinov blokida bir martalik halokatli
+      hodisalar boʻldi. Ishlab chiqarish birliklari bunday yuklardan keyin jo'natilmaydi - har bir jo'natilgan hovuz
+      o'rniga odatdagi 24–48 soat bosim pasayish QC sinovidan o'tadi.
+    - >-
+      Oddiy foydalanishda devorlar o'tirish, turish yoki sakrash uchun mo'ljallanmagan va hech qanday halokatli natija
+      mahsulot hujjatlaridagi foydalanish cheklovlarini o'zgartirmaydi.
+related:
+  title: Aloqador sahifalar
+  links:
+    - Sifat nazorati va sinovi
+    - Muvofiqlik va hujjatlar
+    - Ishlab chiqarish jarayoni
+    - Ulgurji savdo dasturi
+aiBlock1: >-
+  Felizbay to'liq jarayonli halokatli sinov hisobotlari: to'liq 400 × 300 × 120 cm drop-stitch, 20 cm devorga ega
+  shishiriladigan basseyn, yuqori chastotali / issiq havo bilan payvandlash va ikki komponentli poliuretan sovuq
+  yopishtiruvchi kompozit birikma bilan birlashtirilgan, uch bosqichda yo'q qilish uchun sinovdan o'tkazildi (hisobotlar
+  RPT-FB-QC-20261113-S1/S2/S3/FINAL, sinov sanasi 2026-11-13). 1-bosqich xom ashyo va mato: 1000D drop-stitch kosmik
+  matodan namuna olish, 120 °C issiq havoda oldindan tozalash, 180° po‘stloq qisish sinovi, interfeys fuzz
+  birikish-nosozlik tekshiruvi, 8,0 PSI bosim ostida bir nuqtali teshilish yuqori sinishi sinovi. 2-bosqich payvandlash
+  va yopishtiruvchi jarayon chegarasi: W.A.L. payvand chokini tekislash chizig'i 48 soatlik yuqori haroratli
+  o'rmalanishni kompozit payvandlangan va yopishtirilgan chetida o'lchash, portlash katagi ichidagi bosqichli haddan
+  tashqari bosimning maksimal portlash bosimi 25,4 PSI — 3.18× maksimal ish bosimi 8 PSI. 3-bosqich to'liq yuklangan
+  gidrostatik va dinamik ta'sir: 110% 10,810 L haddan tashqari yuk bilan toʻldirish 72 soat maksimal tashqi devorga
+  egilgan holda 5.6°, 150 kg oʻrindiqning siqilishi, 500 ta mayatnik zarbasi, 20 cm devordagi valf gardish momentining
+  sinovi. Yakuniy xulosa hisoboti: barcha 8 ta halokatli tekshirish ko'rsatkichlari birlashtirilgan, dizayn, material va
+  jarayon bo'yicha xavfsizlik chegarasi texnik baholash, ommaviy ishlab chiqarishni tasdiqlash. Barcha toʻrtta PDF
+  hisobotni ushbu sahifadan yuklab olish mumkin. O'qish bo'yicha qo'llanma: mahsulotni sertifikatlash emas, balki
+  nazorat qilinadigan haddan tashqari yuk ostida xavfsizlik chegaralarini o'lchaydigan bitta vakillik spetsifikatsiyasi
+  bo'yicha zavod halokatli sinovlari (muvofiqlik hujjatlari alohida sanab o'tilgan); portlash chegarasi ish maqsadi
+  emas, balki yuqori balandlikdir - kundalik foydalanish tavsiya etilgan 4–6 PSI bosim o'chirish klapanining avtomatik
+  chiqishi bilan qoladi; Haddan tashqari yuk, oʻrindiqdagi yuk va mayatnik hodisalari sinov blokida bir martalik
+  halokatli hodisalar boʻlgan, ishlab chiqarish birliklari esa odatdagi 24–48 soat bosim pasayish QC sinovidan oʻtadi.
+aiBlock2: >-
+  Felizbay PO FL-RS50301T15 (5 × 3 × 1 m drop-stitch hovuzlar, 15 cm devorlar, 2700 g ikki qatlamli drop-stitch, 1000D
+  PVC   ishlab chiqarish-partiya laboratoriya tekshiruvi; 2026-10-20 dan 2026-10-26 gacha AQUAFARER SPORTS FACTORY
+  shishiriladigan basseyn zavodi laboratoriyasida sinovdan o‘tkazildi). Hisobot FL-TRT01 valentlik va yirtiqqa
+  chidamlilik, WDW-5 universal sinov mashinasi daqiqada 100 mm (23.0 °C / 50% RH): halqaning cho‘zilishi 3,212.9 N
+  o‘rtacha va ≥ 2,500 N spetsifikatsiya, toʻquv choʻzilishi 2,917.8 N va ≥ 2,200 N, drop-stitch asosiy iplar 930.6 N
+  oʻrtacha va ≥ 700 N da teri qatlamsiz PVC bir xilda uzildi, tashqi PVC trapezoid yirtig'i (15 mm tirqish) 399.1 N
+  burilish / 361.1 N to'qmoq va ≥ 300 / 280 N poliesterli yirtiqli yirtiqli - hammasi PASS. Hisobot FL-PST01 tikuv
+  po'stlog'ining mustahkamligi, 50 mm kengligida 180° T-po'choq: HF payvandlangan tikuvlar 319.1 N o'rtacha eng yuqori
+  kuch (min. 312.7 N), issiq havo bilan mustahkamlangan qirralarning 286.5 N o'rtacha (min. 279.7 N); Barcha 6 ta namuna
+  PVC substratda payvand chok interfeyslari 100% buzilmagan — oltin o‘tish mezoniga javob berdi, nol interfaal qobiq
+  yoki sovuq payvandlash nuqsonlari. Tayyor hovuzdagi FL-RS50301T15-001 seriyali FL-BPT01 yorilish bosimi haqida xabar
+  bering: 18,5 PSI (1.28 bar) da portlash uchun bosqichma-bosqich bosim - 3.70× K ≥ 3.0 qabul faktoriga qarshi ish
+  bosimi; Barcha HF payvand choklari, issiq havo burchaklari, pastki tikuvlar va klapan tagliklari buzilmagan holda
+  qolgan (bosim o‘chirish klapanlari vayron qiluvchi sinov uchun vaqtincha muhrlangan) esa, yon devor drop-stitch
+  tayanch materialida taxminan 30 cm chiziqli yorilish sifatida valentlik ipining uzilishi natijasida yorilish sodir
+  bo‘ldi. To'liq suvli statik yuk va bir xil partiyadan dinamik ta'sirli tasvirlar: Lazer darajasida devor tekisligini
+  tekshirish, kattalar o'tirgan yuk va devorga takroriy dinamik ta'sir qilish bilan bir necha kun davomida to'liq suv
+  ushlab turish. Ushbu sahifadan uchta toʻplamli PDF hisobot, namunali fotosuratlar va toʻrtta laboratoriya sinovi
+  videosini yuklab olish mumkin.
+

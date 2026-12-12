@@ -1,0 +1,252 @@
+metadata:
+  title: Relatórios de testes destrutivos
+  crumb: Relatórios de testes destrutivos
+  description: >-
+    Felizbay relatórios de testes destrutivos completos: verificação de laboratório de lote de produção em PO
+    FL-RS50301T15 — tração 3,212.9 N, descascamento de costura 319.1 N com soldas 100% intactas, ruptura em 18,5 PSI
+    (3.70× pressão de trabalho) — mais o teste de tipo de processo completo: ruptura limite de solda em 25,4 PSI
+    (3.18×), um 10,810 L espera de 72 horas com carga total com 500 impactos de pêndulo e a conclusão final do
+    lançamento. Todos os PDF relatórios e vídeos de testes de laboratório podem ser baixados.
+header:
+  eyebrow: Testes Destrutivos
+  title: Relatórios de testes destrutivos de processo completo
+  subtitle: >-
+    Cada piscina Felizbay é testada quanto à pressão antes de ser enviada — esse é o controle de qualidade de rotina.
+    Esses relatórios vão além: um pool completo foi deliberadamente testado até a destruição, etapa por etapa, para
+    medir a margem existente entre a operação normal e a falha. Juntamente com o teste de tipo, cada lote de produção é
+    verificado em laboratório antes do lançamento – os relatórios do lote, fotos de amostras e vídeos de laboratório
+    também são publicados aqui.
+  ctaPrimary: Relatório Final de Conclusão (PDF)
+  ctaSecondary: Controle de qualidade de rotina
+specimen:
+  title: Amostra de teste
+  text: >-
+    Uma especificação representativa de piscina foi testada de ponta a ponta: uma piscina 400 × 300 × 120 cm drop-stitch
+    com 20 cm drop-stitch paredes, unidas por HF / soldagem a ar quente + adesivo frio PU de dois componentes. Os
+    relatórios carregam os IDs RPT-FB-QC-20261113-S1/S2/S3/FINAL (data do teste 2026-11-13) e foram emitidos como um
+    programa em etapas: primeiro o material, depois as juntas e por último a estrutura completa.
+keyStats:
+  items:
+    - value: 25,4 PSI
+      label: Pressão de ruptura final
+    - value: 3.18×
+      label: Fator de segurança acima de 8 PSI pressão máxima de trabalho
+    - value: 10,810 L
+      label: 110% volume de preenchimento de sobrecarga
+    - value: 72 horas
+      label: Tempo de espera em plena carga
+    - value: '500'
+      label: Impactos do pêndulo
+    - value: 5.6°
+      label: Inclinação máxima da parede externa sob sobrecarga
+stages:
+  title: As três fases de teste
+  subtitle: >-
+    O programa vai desde amostras de materiais até a estrutura completa: tecido testado até a falha, juntas mantidas
+    além dos limites de fluência e ruptura, e então a piscina montada sobrecarregada com água, peso e impactos
+    repetidos.
+  items:
+    - stage: Estágio 1
+      title: Teste destrutivo de matérias-primas e tecidos
+      intro: >-
+        O próprio tecido é testado até a destruição antes que qualquer estrutura seja construída a partir dele: 1000D
+        drop-stitch o tecido espacial é amostrado do material de produção e descascado, puxado e perfurado sob pressão.
+      items:
+        - 1000D drop-stitch amostragem de tecido espacial de material de produção
+        - 120 °C preparação pré-casca com ar quente
+        - 180° testes de tração de descascamento
+        - Revisão de falha coesiva de interface fuzz das faces separadas
+        - 8,0 PSI teste de punção de ponto único pressurizado (top-break)
+      photos: 4 fotos no local com dados de teste completos
+      download: Baixe o relatório da Etapa 1 (PDF, 3 páginas)
+    - stage: Estágio 2
+      title: Limite do processo de soldagem e adesivo e ruptura de sobrepressão
+      intro: >-
+        As juntas são levadas além de todos os limites operacionais: bordas compostas soldadas e coladas são mantidas em
+        alta temperatura por dois dias e, em seguida, a estrutura completa é inflada para explodir dentro de uma gaiola
+        de explosão.
+      items:
+        - >-
+          W.A.L. (linha de alinhamento de solda) linha de desalinhamento Medição de fluência em alta temperatura de 48
+          horas na borda composta soldada e colada
+        - Explosão de sobrepressão passo a passo dentro de uma gaiola de explosão
+        - Pressão final de ruptura 25,4 PSI — 3.18× a pressão máxima de trabalho de 8 PSI
+        - Dados de pressão estágio por estágio registrados até a falha
+      photos: Medição de fluência e fotos de explosão da gaiola de explosão com dados de etapas
+      download: Baixe o relatório do Estágio 2 (PDF, 3 páginas)
+    - stage: Etapa 3
+      title: Validação de pressão hidrostática e impacto dinâmico em plena carga
+      intro: >-
+        A piscina montada é sobrecarregada com água, carregada com peso e batida repetidamente – a estrutura é validada
+        como um todo, não como amostras de materiais separadas.
+      items:
+        - '110% preenchimento de sobrecarga: 10,810 L de água retida por 72 horas'
+        - 20 cm monitoramento de deformação lateral da parede — inclinação externa máxima 5.6°
+        - 150 kg compressão do assento na parede
+        - 500 impactos de pêndulo contra a estrutura
+        - Teste de torque do flange da válvula na parede 20 cm
+      photos: Zona de teste estrutural de água e saco de areia, equipamento de pêndulo e fotos de torque de válvula
+      download: Baixe o relatório do Estágio 3 (PDF, 3 páginas)
+finalReport:
+  title: Resumo do teste destrutivo de processo completo – Relatório de conclusão final
+  items:
+    - Todas as 8 métricas de verificação destrutiva das três etapas consolidadas
+    - Avaliação técnica da margem de segurança em design, material e processo
+    - Parecer de aprovação de liberação de produção em massa
+  download: Baixe o relatório de conclusão final (PDF, 2 páginas)
+batch:
+  titlePre: Verificação de laboratório em lote – PO
+  po: FL-RS50301T15
+  subtitle: >-
+    O teste de tipo acima mede os limites de uma especificação de referência uma vez. A verificação de rotina do lote
+    segue o caminho inverso: amostras de material, solda e ruptura são retiradas da produção real e levadas até a
+    destruição no mesmo laboratório da fábrica antes do lote ser enviado. Lote FL-RS50301T15 — 5 × 3 × 1 m piscinas com
+    15 cm paredes em 2700 g camada dupla drop-stitch — foi verificado 2026-10-20 — 2026-10-26. Imagens de laboratório,
+    fotos de espécimes e todos os três relatórios PDF estão abaixo.
+  stats:
+    - value: 3,212.9 N
+      label: Resistência à tração de urdidura em lote (especificação ≥ 2,500 N)
+    - value: 930.6 N
+      label: Drop-stitch limite de fio (especificação ≥ 700 N)
+    - value: 319.1 N
+      label: HF média de descascamento da costura — soldas 100% intactas
+    - value: 18,5 PSI
+      label: Pressão de ruptura do lote — 3.70× pressão de trabalho
+labTests:
+  videoAriaSuffix: vídeo de teste de laboratório
+  items:
+    - title: Resistência à tração e ao rasgo
+      intro: >-
+        Tecido de parede em lote de produção, drop-stitch fios centrais e PVC externos puxados até a destruição na WDW-5
+        máquina de teste universal a 100 mm/min (23.0 °C / 50% RH) — simulando a tensão do arco de várias toneladas de
+        água, além de danos por rasgo do tipo arranhão.
+      items:
+        - Urdidura (aro) tração 3,212.9 N média — especificação ≥ 2,500 N
+        - Tração de tração 2,917.8 N média — especificação ≥ 2,200 N
+        - >-
+          Drop-stitch fios centrais quebraram uniformemente em 930.6 N média sem PVC delaminação da pele — especificação
+          ≥ 700 N
+        - >-
+          Externo PVC rasgo trapezoidal (15 mm entalhe) 399.1 N urdidura / 361.1 N trama - a tela de poliéster prendeu
+          cada rasgo
+      imagesAlts:
+        - WDW-5 máquina de teste universal esticando uma tira de tecido de parede em lote de produção
+        - >-
+          Exibição de teste ao vivo durante uma execução de rasgo trapezoidal: pico de força de rasgo, método e
+          veredicto PASS
+        - Amostras de tração e rasgo pós-teste com bordas rasgadas presas pela tela
+      download: Baixe o relatório de resistência à tração e ao rasgo (PDF)
+    - title: Resistência ao descascamento da costura
+      intro: >-
+        As tiras cortam as costuras soldadas de produção HF e as bordas reforçadas com ar quente, descascadas em 180°
+        (peel T, 50 mm largura) até a falha. Critério de aprovação de ouro: o substrato PVC rasga enquanto a interface
+        soldada permanece 100% fundida.
+      items:
+        - HF costuras soldadas 319.1 N força de pico média (mín. 312.7 N) — soldas 100% intactas
+        - Bordas reforçadas com ar quente 286.5 N média (mín. 279.7 N) — fita de borda intacta
+        - Todas as 6 amostras falharam no material de base – zero descascamento interfacial ou defeitos de solda a frio
+      imagesAlts:
+        - 180° teste de descascamento em T em uma tira de costura soldada HF de produção na máquina de teste de tração
+        - Exibição de força máxima durante o teste de remoção de costura com veredicto PASS
+      download: Baixe o relatório de resistência ao descascamento da costura (PDF)
+    - title: Pressão de ruptura
+      intro: >-
+        Uma piscina acabada de produção em massa (série FL-RS50301T15-001) pressurizada passo a passo dentro do
+        compartimento de segurança da fábrica até a ruptura. A aceitação requer que a pressão de ruptura atinja pelo
+        menos 3.0× pressão de trabalho sem separação de costura antes desse limite.
+      items:
+        - Pressão de ruptura 18,5 PSI (1.28 bar) — 3.70× pressão de trabalho, APROVADO (aceitação K ≥ 3.0)
+        - >-
+          Ruptura no material de base da parede lateral drop-stitch: ~30 cm ruptura linear devido à falha do fio de
+          tração
+        - Todas as HF soldas, cantos de ar quente, costuras inferiores e bases de válvula intactas — delaminação zero
+      download: Baixe o relatório de pressão de ruptura (PDF)
+    - title: Carga estática e impacto dinâmico em plena água
+      reportLabel: Evidência de vídeo
+      intro: >-
+        Uma piscina acabada do mesmo lote é mantida cheia de água: o nivelamento da parede é verificado contra um nível
+        de laser ao longo do preenchimento e, em seguida, a parede suporta uma carga de adulto sentado e um impacto
+        dinâmico repetido. O equivalente instrumentado deste ensaio é o teste de tipo Estágio 3 acima.
+      items:
+        - >-
+          Retenção estática em plena água durante dias, com planicidade da parede verificada por nível de laser - sem
+          protuberâncias
+        - Carga de adulto sentado na parede e impacto dinâmico repetido
+        - >-
+          Somente filme — para os dados instrumentados de retenção de sobrecarga 110% e impacto do pêndulo, consulte o
+          Estágio 3 acima
+      imagesAlts:
+        - Piscina cheia de água com uma linha de nível de laser verificando o nivelamento da parede
+howToRead:
+  title: Como ler esses resultados
+  items:
+    - pre: >-
+        Estes são testes de tipo destrutivos de fábrica em uma especificação representativa (400 × 300 × 120 cm, 20 cm
+        drop-stitch paredes). Eles medem margens de segurança sob sobrecarga controlada — não são uma certificação de
+        produto; a documentação de conformidade está listada separadamente no
+      link: página de conformidade
+      post: .
+    - >-
+      O limite de burst de 25,4 PSI e a margem de 3.18× são espaço livre, não uma meta operacional. O uso diário
+      permanece nos 4–6 PSI recomendados e a válvula de alívio de pressão mantém a pressão de trabalho dentro da faixa
+      automaticamente.
+    - >-
+      A verificação de laboratório de lote (PO FL-RS50301T15) é um controle de qualidade de produção de rotina: as
+      amostras cortadas da produção real devem atender aos critérios de aceitação de material, solda e ruptura nos
+      relatórios FL-TRT01, FL-PST01 e FL-BPT01. Confirma o lote – o teste de tipo acima mede o design.
+    - >-
+      O 110% preenchimento de sobrecarga, 150 kg carga de assento e 500 impactos do pêndulo foram eventos destrutivos
+      únicos em uma unidade de teste. As unidades de produção não são enviadas após essas cargas. Em vez disso, cada
+      conjunto enviado passa no teste de rotina de controle de qualidade de queda de pressão 24–48 horas.
+    - >-
+      As paredes não foram projetadas para sentar, ficar em pé ou pular em uso normal, e nenhum resultado destrutivo
+      altera as limitações de uso na documentação do produto.
+related:
+  title: Páginas relacionadas
+  links:
+    - Controle e testes de qualidade
+    - Conformidade e Documentação
+    - Processo de Fabricação
+    - Programa de atacado
+aiBlock1: >-
+  Felizbay relatórios de testes destrutivos de processo completo: uma piscina inflável 400 × 300 × 120 cm drop-stitch
+  completa com paredes 20 cm, unida por soldagem de alta frequência/ar quente mais ligação composta de adesivo frio de
+  poliuretano de dois componentes, foi testada até a destruição em três estágios (relatórios
+  RPT-FB-QC-20261113-S1/S2/S3/FINAL, data de teste 2026-11-13). Matéria-prima e tecido do estágio 1: 1000D drop-stitch
+  amostragem de tecido espacial, 120 °C pré-descascamento de ar quente, 180° teste de tração de descascamento, revisão
+  de falha coesiva de fuzz de interface, 8,0 PSI teste de ruptura superior de punção de ponto único pressurizado. Limite
+  do processo de soldagem e adesivo do estágio 2: W.A.L. linha de alinhamento de solda Medição de fluência em alta
+  temperatura de 48 horas na borda composta soldada e colada, explosão de sobrepressão escalonada dentro de uma gaiola
+  de explosão com pressão de ruptura final de 25,4 PSI — 3.18× a pressão máxima de trabalho de 8 PSI. Impacto
+  hidrostático e dinâmico de carga total do estágio 3: 110% enchimento de sobrecarga de 10,810 L mantido 72 horas com
+  inclinação máxima da parede externa 5.6°, 150 kg compressão da sede, 500 impactos de pêndulo, teste de torque do
+  flange da válvula na parede 20 cm. Relatório de conclusão final: todas as 8 métricas de verificação destrutiva
+  consolidadas, avaliação técnica de margem de segurança em design, material e processo, aprovação de liberação de
+  produção em massa. Todos os quatro relatórios PDF podem ser baixados nesta página. Guia de leitura: testes de tipo
+  destrutivos de fábrica em uma especificação representativa que mede margens de segurança sob sobrecarga controlada,
+  não uma certificação de produto (documentação de conformidade listada separadamente); a margem de ruptura é o espaço
+  livre, não uma meta operacional — o uso diário permanece nos 4–6 PSI recomendados com liberação automática da válvula
+  de alívio de pressão; eventos de sobrecarga, carga de assento e pêndulo foram eventos destrutivos únicos em uma
+  unidade de teste, enquanto as unidades de produção passaram no teste de controle de qualidade de queda de pressão de
+  rotina 24–48 horas.
+aiBlock2: >-
+  Felizbay verificação de laboratório de lote de produção em PO FL-RS50301T15 (5 × 3 × 1 m drop-stitch piscinas, 15 cm
+  paredes, 2700 g camada dupla drop-stitch, 1000D PVC; testado 2026-10-20 a 2026-10-26 no laboratório de fábrica de
+  piscinas infláveis ​​AQUAFARER SPORTS FACTORY). Relatar FL-TRT01 resistência à tração e ao rasgo, WDW-5 máquina de
+  teste universal a 100 mm/min (23.0 °C / 50% RH): tração do arco de urdidura 3,212.9 N média vs ≥ 2,500 N
+  especificação, tração da trama 2,917.8 N vs ≥ 2,200 N, drop-stitch fios do núcleo quebrados uniformemente em 930.6 N
+  média vs ≥ 700 N sem PVC delaminação da pele, rasgo trapezoidal externo PVC (15 mm entalhe) 399.1 N urdidura / 361.1 N
+  trama vs ≥ 300 / 280 N com tela de poliéster anti-rasgo - todos APROVADOS. Relatar FL-PST01 resistência ao
+  descascamento da costura, 180° descascamento em T em 50 mm largura: HF costuras soldadas 319.1 N força de pico média
+  (min. 312.7 N), bordas reforçadas com ar quente 286.5 N média (min. 279.7 N); todas as 6 amostras falharam no
+  substrato PVC com interfaces de solda 100% intactas - critério de passagem dourada atendido, zero descascamento
+  interfacial ou defeitos de solda a frio. Reportar FL-BPT01 pressão de ruptura na série de piscina finalizada
+  FL-RS50301T15-001: pressurização gradual para ruptura em 18,5 PSI (1.28 bar) — 3.70× pressão de trabalho contra um
+  fator de aceitação de K ≥ 3.0; a ruptura ocorreu no material de base da parede lateral drop-stitch como um rasgo
+  aproximadamente 30 cm linear devido à falha do fio de tração, enquanto todas as HF soldas, cantos de ar quente,
+  costuras inferiores e bases de válvula permaneceram intactas (a válvula de alívio de pressão foi temporariamente
+  selada para o teste destrutivo). Imagens de carga estática em plena água e impacto dinâmico do mesmo lote: retenção de
+  água em plena água com duração de dias com verificação de planicidade da parede a nível de laser, carga de adulto
+  sentado e impacto dinâmico repetido na parede. Três relatórios de lote PDF, fotos de amostras e quatro vídeos de
+  testes de laboratório podem ser baixados nesta página.
+

@@ -1,0 +1,89 @@
+metadata:
+  title: Müşteri Destek Merkezi
+  crumb: Destek
+  description: >-
+    Felizbay destek merkezi: havuz kurulumu ve kurulum kılavuzları, su bakımı ve bakımı, sorun giderme, garanti ve
+    iadeler, sipariş yardımı ve drop stitch şişme havuz sahipleri için doğrudan iletişim.
+hero:
+  eyebrow: Müşteri Hizmetleri
+  title: Destek Merkezi
+  subtitlePre: >-
+    Felizbay drop stitch havuzunuz için kurulum yardımı, su bakımı, sorun giderme, garanti ve sipariş soruları; hepsi
+    tek bir yerde. İhtiyacınız olanı bulamıyor musunuz? E-posta
+  subtitlePost: ve bir iş günü içinde cevap veriyoruz.
+quickLinks:
+  items:
+    - title: Kurulum ve Kurulum
+      description: '8 adımda tam kurulum için kutuyu açın: saha hazırlığı, şişirme ve doldurma.'
+      cta: Kurulum kılavuzu
+    - title: Kullanım Kılavuzu ve Kurulum Kılavuzu
+      description: 'Resmi kılavuz: altı kurulum adımı, güvenlik uyarıları, boşaltma, depolama ve sızıntı onarımı.'
+      cta: Kılavuzu okuyun
+    - title: Su Bakımı ve Bakımı
+      description: Suyu temiz ve kumaşı her mevsim en iyi durumda tutun.
+      cta: Bakım kılavuzu
+    - title: Garanti ve İade
+      description: 30 günlük iade ve üretim hatalarına karşı 2 yıllık sınırlı garanti.
+      cta: Politika ayrıntıları
+    - title: Sıkça Sorulan Sorular
+      description: Boyutlandırma, kurulum, su bakımı, nakliye ve sipariş - yanıtlandı.
+      cta: FAQ'a göz atın
+    - title: Doğru Boyutu Bulun
+      description: >-
+        Hangi havuzun alanınıza uygun olduğundan emin değil misiniz? Birkaç soruyu yanıtlayın ve modelleri
+        karşılaştırın.
+      cta: Havuz bulucu
+    - title: Ekibimizle İletişime Geçin
+      description: info@felizbay.com'a e-posta gönderin — bir iş günü içinde yanıt veririz.
+      cta: Bize Ulaşın
+topics:
+  gettingStarted:
+    title: Başlarken
+    links:
+      - Drop-Stitch Havuz Kullanım Kılavuzu ve Kurulum Kılavuzu
+      - Şişme Yüzme Havuzu Nasıl Seçilir
+      - Drop Stitch Şişme Havuz Nedir?
+      - Ne Kadar Alana İhtiyacınız Var?
+      - Verandaya veya Güverteye Havuz Yerleştirme
+      - 8 Adımda Şişme Havuz Kurulumu
+  care:
+    title: Bakım ve Sorun Giderme
+    links:
+      - Su Bakımı ve Bakımı Kılavuzu
+      - Drop Stitch ve Geleneksel Şişme Havuzlar Karşılaştırması
+      - Basınç Testinin Açıklaması
+    sparePartsPre: >-
+      Her havuz bir tamir seti ile birlikte gönderilir. Yedek parçalar (valfler, yamalar, pompalar, kapaklar) ürünün
+      kullanım ömrü boyunca kullanılabilir durumda kalır: e-posta
+    sparePartsPost: .
+  business:
+    title: İşletme ve OEM Desteği
+    links:
+      - Drop Stitch Havuz Üreticisini Seçmek
+      - OEM ve ODM Şişme Havuzlar
+      - Toptan Satış Programı
+      - Konteyner Yükleme Kılavuzu
+orders:
+  cards:
+    - title: Siparişler ve Gönderim
+      text: >-
+        Stoktaki siparişler 2-3 iş günü içerisinde kargoya verilir. Siparişiniz gönderildikten sonra takip içeren bir
+        gönderim onayı e-postayla gönderilir. Siparişle ilgili sorularınız için sipariş referansınızla birlikte bize
+        e-posta gönderin.
+    - title: İade
+      text: >-
+        Kullanılmayan havuzlar teslimattan itibaren 30 gün içinde orijinal ambalajında ​​iade edilebilir. Arızalı veya
+        yanlış ürünler, masrafları tarafımıza ait olmak üzere geri gönderilir.
+      link: Politikanın tamamı →
+    - title: Garanti
+      text: >-
+        Dikişler, valfler ve drop-stitch kumaş gibi üretim hatalarına karşı 2 yıllık sınırlı garanti. Taleplere bir iş
+        günü içinde cevap verilir.
+      link: Garanti ayrıntıları →
+cta:
+  title: Hala yardıma mı ihtiyacınız var?
+  text: >-
+    Sorunuzu, sipariş referansınızı veya sorunla ilgili fotoğraflarınızı bize gönderin; destek ekibimiz bir iş günü
+    içinde yanıt verir.
+  buttonPrimary: Destek Ekibiyle İletişime Geçin
+

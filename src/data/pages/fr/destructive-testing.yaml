@@ -1,0 +1,173 @@
+metadata:
+  title: Rapports d'essais destructifs
+  crumb: Rapports d'essais destructifs
+  description: "Felizbay rapports d'essais destructifs complets\_: vérification en laboratoire des lots de production sur le PO FL-RS50301T15 — traction 3,212.9 N, décollement des coutures 319.1 N avec soudures 100% intactes, éclatement à 18,5 PSI (3.70× pression de service) — plus l'essai de type complet\_: éclatement limite de soudure à 25,4 PSI (3.18×), un 10,810 L attente de 72 heures à pleine charge avec 500 impacts de pendule et conclusion finale de la version. Tous les PDF rapports et vidéos de tests de laboratoire téléchargeables."
+header:
+  eyebrow: Tests destructifs
+  title: Rapports d'essais destructifs complets
+  subtitle: "Chaque pool Felizbay est testé sous pression avant d'être expédié\_: il s'agit d'un contrôle qualité de routine. Ces rapports vont plus loin : un pool complet a été délibérément testé jusqu'à la destruction, étape par étape, pour mesurer la marge entre le fonctionnement normal et la panne. Parallèlement au test de type, chaque lot de production est vérifié en laboratoire avant sa sortie : les rapports de lots, les photos d'échantillons et les vidéos de laboratoire sont également publiés ici."
+  ctaPrimary: Rapport de conclusion final (PDF)
+  ctaSecondary: Contrôle qualité de routine
+specimen:
+  title: Échantillon d'essai
+  text: "Une spécification de piscine représentative a été testée bout à bout\_: une piscine 400 × 300 × 120 cm drop-stitch avec des parois de 20 cm drop-stitch, reliées par HF/soudage à air chaud + adhésif à froid à deux composants PU. Les rapports portent les identifiants RPT-FB-QC-20261113-S1/S2/S3/FINAL (date du test 2026-11-13) et ont été publiés sous forme de programme en une seule étape\_: le matériau en premier, les joints en second, la structure complète en dernier."
+keyStats:
+  items:
+    - value: 25.4 PSI
+      label: Pression d'éclatement ultime
+    - value: 3.18×
+      label: "Facteur de sécurité supérieur à 8\_PSI pression de service maximale"
+    - value: 10,810 L
+      label: 110% volume de remplissage en surcharge
+    - value: 72 heures
+      label: Temps de maintien à pleine charge
+    - value: '500'
+      label: Impacts pendulaires
+    - value: 5.6°
+      label: Inclinaison maximale du mur vers l'extérieur en cas de surcharge
+stages:
+  title: Les trois étapes du test
+  subtitle: >-
+    Le programme s'étend des échantillons de matériaux à la structure complète : tissu testé jusqu'à rupture, joints
+    maintenus au-delà de leurs limites de fluage et d'éclatement, puis piscine assemblée surchargée d'eau, de poids et
+    d'impacts répétés.
+  items:
+    - stage: Étape 1
+      title: Test destructif des matières premières et des tissus
+      intro: "Le tissu lui-même est testé jusqu'à sa destruction avant qu'une structure ne soit construite à partir de celui-ci\_: 1000D drop-stitch le tissu spatial est échantillonné à partir du matériau de production et pelé, tiré et perforé sous pression."
+      items:
+        - 1000D drop-stitch échantillonnage de tissu spatial à partir du matériel de production
+        - 120 °C préparation au pré-peeling à air chaud
+        - "180°\_essais de traction par pelage"
+        - Examen de la défaillance de cohésion fuzz de l'interface des faces séparées
+        - 8.0 PSI test de perforation sous pression en un seul point (top-break)
+      photos: 4 photos sur site avec données de test complètes
+      download: "Télécharger le rapport de l'étape\_1 (PDF, 3\_pages)"
+    - stage: Étape 2
+      title: Limite du processus de soudage et d'adhésif et éclatement de surpression
+      intro: >-
+        Les joints sont poussés au-delà de toutes les limites de fonctionnement : les bords composites soudés et collés
+        sont maintenus à haute température pendant deux jours, puis la structure complète est gonflée pour éclater dans
+        une cage anti-souffle.
+      items:
+        - >-
+          W.A.L. (ligne d'alignement de soudure) mesure de fluage à haute température de la ligne de désalignement sur
+          48 heures sur le bord composite soudé et collé
+        - Une surpression progressive éclate à l'intérieur d'une cage anti-souffle
+        - "Pression d'éclatement ultime 25,4 PSI — 3.18× la pression de service maximale de 8\_PSI"
+        - Données de pression étape par étape enregistrées jusqu'à la panne
+      photos: Mesure du fluage et photos d'éclatement de cage anti-souffle avec données de pas
+      download: "Télécharger le rapport de phase\_2 (PDF, 3\_pages)"
+    - stage: Étape 3
+      title: Pression hydrostatique à pleine charge et validation de l'impact dynamique
+      intro: >-
+        La piscine assemblée est surchargée d’eau, chargée de poids et frappée à plusieurs reprises – la structure est
+        validée dans son ensemble et non comme des échantillons de matériaux séparés.
+      items:
+        - "110% remplissage en surcharge\_: 10,810 L d'eau retenue pendant 72 heures"
+        - "20 cm Surveillance de la déformation d'inclinaison latérale du mur\_– inclinaison maximale vers l'extérieur 5.6°"
+        - 150 kg compression du siège sur le mur
+        - 500 impacts de pendules contre la structure
+        - Test de couple de bride de vanne sur le mur 20 cm
+      photos: Zone d'essai structurel avec eau et sacs de sable, banc pendulaire et photos de couple de valve
+      download: "Télécharger le rapport de l'étape\_3 (PDF, 3\_pages)"
+finalReport:
+  title: Résumé des essais destructifs complets — Rapport de conclusion final
+  items:
+    - Les 8 mesures de vérification destructive des trois étapes sont consolidées
+    - Évaluation technique de la marge de sécurité à travers la conception, les matériaux et les processus
+    - Avis d'approbation de la production en série
+  download: "Télécharger le rapport de conclusion final (PDF, 2\_pages)"
+batch:
+  titlePre: "Vérification par lots en laboratoire\_–\_PO"
+  po: FL-RS50301T15
+  subtitle: >-
+    Le test de type ci-dessus mesure une fois les limites d'une spécification de référence. La vérification de routine
+    des lots va dans l'autre sens : des échantillons de matériaux, de soudures et d'éclatements sont prélevés lors du
+    cycle de production réel et détruits dans le même laboratoire de l'usine avant l'expédition du lot. Lot
+    FL-RS50301T15 — 5 × 3 × 1 m piscines avec 15 cm murs en 2700 g double couche drop-stitch — a été vérifié 2026-10-20
+    — 2026-10-26. Les images de laboratoire, les photos d'échantillons et les trois rapports PDF sont ci-dessous.
+  stats:
+    - value: 3,212.9 N
+      label: "Résistance à la traction de la chaîne par lots (spécification ≥\_2,500 N)"
+    - value: 930.6 N
+      label: Drop-stitch limite de fil (spécification ≥ 700 N)
+    - value: 319.1 N
+      label: HF pelage moyen des coutures — soudures 100% intactes
+    - value: "18,5\_PSI"
+      label: "Pression d'éclatement du lot\_–\_3.70× pression de service"
+labTests:
+  videoAriaSuffix: vidéo de test en laboratoire
+  items:
+    - title: Résistance à la traction et à la déchirure
+      intro: >-
+        Tissu mural en lots de production, drop-stitch fils centraux et PVC extérieurs tirés jusqu'à destruction sur la
+        machine d'essai universelle WDW-5 à 100 mm/min (23.0 °C / 50% RH) — simulant la tension du cerceau de plusieurs
+        tonnes d'eau ainsi que les dommages causés par les déchirures par rayures.
+      items:
+        - "Traction de déformation (cerceau)\_3,212.9 N moy\_–\_spéc.\_≥\_2,500 N"
+        - Traction de trame 2,917.8 N moy — spec ≥ 2,200 N
+        - "Drop-stitch fils d'âme se sont cassés uniformément à une moyenne de 930.6 N sans délaminage de la peau de PVC\_–\_spéc. ≥\_700 N"
+        - >-
+          Déchirure trapézoïdale extérieure PVC (encoche 15 mm) 399.1 N chaîne / 361.1 N trame — le canevas en polyester
+          a arrêté chaque déchirure
+      imagesAlts:
+        - WDW-5 machine d'essai universelle étirant une bande de tissu mural en lot de production
+        - "Affichage du test en direct lors d'un test de déchirure trapézoïdale\_: force de déchirure maximale, méthode et verdict PASS"
+        - Éprouvettes de traction et de déchirure post-test avec bords déchirés arrêtés par le canevas
+      download: Télécharger le rapport sur la résistance à la traction et à la déchirure (PDF)
+    - title: Résistance au pelage des coutures
+      intro: "Les bandes coupent les coutures soudées de production HF et les bords renforcés à l'air chaud, pelées à 18\_0° (pelage en T, largeur de 50 mm) jusqu'à rupture. Critère de réussite\_: le substrat PVC se déchire tandis que l'interface soudée reste 100% fusionnée."
+      items:
+        - HF coutures soudées 319.1 N force maximale moyenne (min. 312.7 N) — soudures 100% intactes
+        - Bords renforcés à l'air chaud 286.5 N en moyenne (min. 279.7 N) — bande de chant intacte
+        - >-
+          Les 6 échantillons ont échoué dans le matériau de base - aucun défaut de pelage interfacial ou de soudure à
+          froid
+      imagesAlts:
+        - 180° Test de pelage en T sur une bande de couture soudée de production HF dans la machine d'essai de traction
+        - Affichage de la force maximale lors des tests de pelage des coutures avec verdict PASS
+      download: Télécharger le rapport sur la résistance au pelage des coutures (PDF)
+    - title: Pression d'éclatement
+      intro: >-
+        Une piscine finie issue de la production de masse (série FL-RS50301T15-001) pressurisée étape par étape à
+        l'intérieur de l'aire de sécurité de l'usine jusqu'à rupture. L'acceptation nécessite que la pression
+        d'éclatement atteigne au moins 3.0× pression de service sans séparation des coutures avant ce seuil.
+      items:
+        - Pression d'éclatement 18,5 PSI (1.28 bar) — 3.70× pression de service, PASS (acceptation K ≥ 3.0)
+        - "Rupture de la paroi latérale drop-stitch matériau de base\_: ~30 cm déchirure linéaire due à une rupture du fil de traction"
+        - "Toutes les HF soudures, coins à air chaud, joints inférieurs et bases de valve intacts\_– zéro délaminage"
+      download: Télécharger le rapport sur la pression d'éclatement (PDF)
+    - title: Charge statique en pleine eau et impact dynamique
+      reportLabel: Preuve vidéo
+      intro: "Une piscine finie du même lot remplie d'eau\_: la planéité des parois est vérifiée par rapport à un niveau laser sur tout le remplissage, puis la paroi subit une charge d'adulte assis et un impact dynamique répété. L’équivalent instrumenté de cet essai est le test de type étape 3 ci-dessus."
+      items:
+        - >-
+          Maintien statique en pleine eau pendant plusieurs jours avec planéité des murs vérifiée par niveau laser - pas
+          de renflement
+        - Charge adulte assis sur le mur et impact dynamique répété
+        - "Film uniquement\_– pour les données instrumentées de maintien de surcharge 110% et d'impact du pendule, voir l'étape 3 ci-dessus"
+      imagesAlts:
+        - Piscine remplie d'eau avec une ligne de niveau laser vérifiant la planéité des murs
+howToRead:
+  title: Comment lire ces résultats
+  items:
+    - pre: "Il s'agit d'essais de type destructifs en usine sur une spécification représentative (400 × 300 × 120 cm, 20 cm drop-stitch murs). Ils mesurent les marges de sécurité sous surcharge contrôlée – ils ne constituent pas une certification de produit\_; la documentation de conformité est répertoriée séparément sur le"
+      link: page de conformité
+      post: .
+    - "La limite de rafale de 25,4\_PSI et la marge de\_3.18× constituent une marge, et non un objectif opérationnel. L'utilisation quotidienne reste aux valeurs recommandées de 4 à 6\_PSI et la soupape de surpression maintient automatiquement la pression de service dans la plage."
+    - "La vérification en laboratoire par lots (PO FL-RS50301T15) est un contrôle qualité de routine de la production\_: les échantillons découpés à partir du cycle de fabrication réel doivent répondre aux critères d'acceptation des matériaux, des soudures et de l'éclatement dans les rapports FL-TRT01, FL-PST01 et FL-BPT01. Il confirme le lot – le test de type ci-dessus mesure la conception."
+    - "Le remplissage de surcharge 110%, la charge de siège 150 kg et les 500 impacts de pendule étaient des événements destructeurs ponctuels sur une unité de test. Les unités de production ne sont pas expédiées après de telles charges\_: chaque pool expédié passe à la place le test de routine de contrôle qualité de chute de pression 24–48 heures."
+    - >-
+      Les murs ne sont pas conçus pour s'asseoir, se tenir debout ou sauter dans des conditions normales d'utilisation,
+      et aucun résultat destructeur ne modifie les limitations d'utilisation indiquées dans la documentation du produit.
+related:
+  title: Pages connexes
+  links:
+    - Contrôle qualité et tests
+    - Conformité et documentation
+    - Processus de fabrication
+    - Programme de vente en gros
+aiBlock1: "Felizbay rapports d'essais destructifs complets\_: une piscine gonflable complète 400 × 300 × 120 cm drop-stitch avec des parois de 20 cm, reliées par soudage à haute fréquence/air chaud et collage composite adhésif à froid en polyuréthane à deux composants, a été testée jusqu'à destruction en trois étapes (rapports RPT-FB-QC-20261113-S1/S2/S3/FINAL, date d'essai 2026-11-13). Matière première et tissu de l'étape 1\_:\_1000D drop-stitch échantillonnage de tissu spatial, 120 °C pré-pelage à l'air chaud, 180° tests de traction par pelage, examen de la rupture de cohésion des peluches de l'interface, 8,0 PSI test de rupture supérieure de perforation en un seul point sous pression. Limite du processus de soudage et d'adhésif de l'étape 2\_: W.A.L. ligne d'alignement de soudure Mesure de fluage à haute température pendant 48 heures sur le bord composite soudé et collé, éclatement de surpression par étapes à l'intérieur d'une cage anti-souffle avec une pression d'éclatement ultime de 25,4 PSI — 3.18× la pression de service maximale de 8 PSI. Impact hydrostatique et dynamique à pleine charge de l'étape 3\_:\_110% remplissage en surcharge de 10,810 L maintenu 72 heures avec inclinaison maximale du mur vers l'extérieur 5.6°, compression du siège 150 kg, 500 impacts pendulaires, test de couple de bride de vanne sur le mur 20 cm. Rapport de conclusion final\_: consolidation des 8 mesures de vérification destructive, évaluation technique de la marge de sécurité à travers la conception, les matériaux et les processus, approbation de la production en série. Les quatre rapports PDF sont téléchargeables à partir de cette page. Guide de lecture\_: essais de type destructifs en usine sur une spécification représentative mesurant les marges de sécurité sous surcharge contrôlée, et non une certification de produit (documentation de conformité répertoriée séparément)\_; la marge d'éclatement est une marge et non un objectif de fonctionnement\_: l'utilisation quotidienne reste aux valeurs recommandées de 4 à 6\_PSI avec la libération automatique de la soupape de surpression\_; Les événements de surcharge, de charge du siège et de pendule étaient des événements destructeurs ponctuels sur une unité de test, tandis que les unités de production réussissent le test de routine de contrôle qualité de chute de pression 24–48 heures."
+aiBlock2: "Felizbay vérification en laboratoire des lots de production sur le bon de commande FL-RS50301T15 (5 × 3 × 1 m drop-stitch piscines, 15 cm murs, 2700 g double couche drop-stitch, 1000D PVC\_; testé de 2026-10-20 à 2026-10-26 dans le laboratoire de l'usine de piscines gonflables AQUAFARER SPORTS FACTORY). Rapport FL-TRT01 résistance à la traction et à la déchirure, WDW-5 machine d'essai universelle à 100 mm/min (23.0 °C / 50% RH)\_: traction du cerceau de chaîne 3,212.9 N moyenne par rapport aux spécifications ≥ 2,500 N, traction de trame 2,917.8 N par rapport à ≥ 2,200 N, âme drop-stitch les fils se sont cassés uniformément à 930.6 N moy vs ≥ 700 N sans PVC délaminage de la peau, déchirure extérieure du trapèze PVC (15 mm encoche) 399.1 N chaîne / 361.1 N trame vs ≥ 300 / 280 N avec système anti-déchirure en canevas en polyester - tous PASS. Indiquez FL-PST01 résistance au pelage des coutures, 180° pelage en T à 50 mm largeur\_: HF coutures soudées 319.1 N force maximale moyenne (min. 312.7 N), bords renforcés à l'air chaud 286.5 N moyenne (min. 279.7 N)\_; les 6 échantillons ont échoué dans le substrat PVC avec des interfaces de soudure 100% intactes\_–\_critère de réussite d'or rempli, zéro pelage interfacial ou défaut de soudure à froid. Rapporter FL-BPT01 pression d'éclatement sur la série de piscine terminée FL-RS50301T15-001\_: pressurisation par étapes pour éclater à 18,5 PSI (1.28 bar) — 3.70× pression de service par rapport à un facteur d'acceptation de K ≥ 3.0\_; une rupture s'est produite dans le matériau de base de la paroi latérale drop-stitch sous la forme d'une déchirure linéaire d'environ 30 cm due à une rupture du fil de traction tandis que toutes les soudures HF, les coins à air chaud, les coutures inférieures et les bases de valve sont restés intacts (la soupape de surpression a été temporairement scellée pour l'essai destructif). Charge statique en pleine eau et images d'impact dynamique du même lot\_: maintien en pleine eau pendant plusieurs jours avec vérification de la planéité des murs au niveau laser, charge adulte assis et impact dynamique répété sur le mur. Trois rapports de lots PDF, des photos d'échantillons et quatre vidéos de tests de laboratoire sont téléchargeables à partir de cette page."
+

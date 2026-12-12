@@ -182,7 +182,7 @@ form_standard:
       label: Quantità stimata
       type: text
       required: true
-      placeholder: ad es., 10-20 unità
+      placeholder: ad esempio, 10-20 unità
     - name: targetMarket
       label: Mercato/regione di destinazione
       type: text
@@ -253,7 +253,7 @@ form_project:
       label: Intervallo di quantità
       type: text
       required: true
-      placeholder: ad esempio, 20-50 unità in 12 mesi
+      placeholder: ad esempio, 20-50 unità su 12 mesi
     - name: customRequirements
       label: Esigenze di configurazione personalizzata
       type: textarea

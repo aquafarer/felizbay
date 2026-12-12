@@ -1,0 +1,109 @@
+metadata:
+  title: Atbilstība un dokumentācija
+  crumb: Atbilstība un dokumentācija
+  description: >-
+    Felizbay atbilstības dokumentācija, skaidri nodalīta: produkta atbilstība (CE / EN 16582-1), dizaina atsauces
+    standarti (ASTM F2666), materiālu atbilstība (REACH, RoHS, Prop 65), rūpnīcas sertifikāti (ISO 9001:2015, BSCI) un
+    pašreizējo sertifikātu un testu pārskatu pieprasīšana.
+header:
+  eyebrow: Atbilstība un dokumentācija
+  title: Standarti, sertifikāti un pārbaudes dokumentācija
+  subtitle: >-
+    Atbilstības prasības ir noderīgas tikai tad, ja tās ir precīzas. Šajā lapā ir norādīts, kas ir sertificēts, kas ir
+    dizaina atsauce, kas ir materiālu pārbaude un kas ir rūpnīcas vadības sertifikāts, un skaidri norādīts, uz kuriem
+    produktiem katrs attiecas.
+  ctaPrimary: Kvalitātes kontrole
+  ctaSecondary: Pieprasīt dokumentus
+categories:
+  appliesLabel: 'Attiecas uz:'
+  notClaimLabel: 'Nav apgalvojums, ka:'
+  items:
+    - title: Produkta atbilstība
+      what: Gatavā produkta sertifikācija atbilstoši drošības standartam.
+      items:
+        - CE marķējums pēc EN 16582-1 — drošības prasības dzīvojamiem pazemes un virszemes peldbaseiniem.
+      applies: Dzīvojamo baseinu produkti, kas tiek piegādāti tirgiem, uz kuriem attiecas marķējums CE.
+      notClaim: >-
+        Produkta atbilstība attiecas uz dzīvojamo baseinu produktiem, kas ražoti. Tas neattiecas uz publiskai lietošanai
+        paredzētiem baseiniem, komerciālām instalācijām vai citu veiktu darbu vietnē.
+    - title: Dizaina atsauces standarti
+      what: Produkta projektēšanas un dokumentācijas laikā minētie standarti, nevis produktu sertifikācijas.
+      items:
+        - ASTM F2666 — standarta patērētāju drošības specifikācija pārnēsājama baseina drošībai (projekta atsauce).
+      applies: Dzīvojamo baseinu un SPA vannu dizains.
+      notClaim: >-
+        Dizaina atsauces dokumenti, kuru klauzulas informēja par dizainu. Atsauce uz dzīvojamo telpu standartu nekad
+        nesertificē produktu publiskai vai komerciālai izmantošanai.
+    - title: Materiālu atbilstība un pārbaude
+      what: Materiālu ķīmiskā atbilstība un laboratorijas materiālu testi.
+      items:
+        - "REACH (ES)\_— PVC materiāla atbilstība katrai ražošanas partijai."
+        - RoHS (ES) — ierobežotas vielas materiālu sastāvdaļās.
+        - Kalifornija Prop 65 — brīdinājuma pienākumi ASV tirgum.
+        - ASTM D751 — pārklājumu audumu stiepes un šuvju stiprības pārbaude.
+        - "ASTM G154\_— UV auduma novecošanās (atkarībā no laikapstākļiem)."
+      applies: Visas baseinu un SPA vannu kolekcijas (divslāņu drop-stitch PVC).
+      notClaim: >-
+        Materiāla atbilstība parāda, ka materiāls atbilst ķīmiskās un fizikālās pārbaudes prasībām — tas nav produkta
+        drošības sertifikāts.
+    - title: Rūpnīcas vadības sertifikāti
+      what: Ražošanas organizācijas, nevis atsevišķu produktu sertifikāti.
+      items:
+        - "ISO 9001:2015\_— kvalitātes vadības sistēma (sertificēta, izmantojot SGS)."
+        - BSCI — sociālās atbilstības audits (amfori dalība).
+      applies: Ražotne un tās vadības sistēmas.
+      notClaim: >-
+        Pārvaldības sistēmas sertifikātā teikts, ka rūpnīca darbojas saskaņā ar auditētiem procesiem — katrs produkts
+        joprojām iztur savas kvalitātes kontroles un atbilstības pārbaudes.
+docs:
+  title: Sertifikāti un trešo pušu pārbaudes ziņojumi
+  intro: >-
+    Sertifikātu un testu ziņojumu pašreizējās kopijas, tostarp to darbības joma, aptvertie izstrādājumu modeļi un
+    derīguma termiņi, tiek nodrošināti pēc pieprasījuma katram dokumentam. Mēs šajā lapā nepublicējam derīguma termiņus,
+    jo sertifikāts ir tik aktuāls, cik tas ir jaunākais audita cikls: pieprasiet vajadzīgo dokumentu, un jūs saņemsiet
+    šodien spēkā esošo versiju.
+  cards:
+    - title: CE/EN 16582-1
+      text: Produktu atbilstības deklarācija un apliecinošā dokumentācija dzīvojamo baseinu produktiem.
+    - title: Materiālu pārbaudes ziņojumi
+      text: >-
+        Sērijveida materiālu pārbaude: REACH, RoHS, Prop 65, kā arī ASTM D751 stiepes/šuves un ASTM G154 UV novecošanas
+        rezultāti.
+    - title: "ISO 9001:2015.\_gada sertifikāts"
+      text: >-
+        Rūpnīcas kvalitātes vadības sistēmas sertifikāts, kas izdots, izmantojot SGS, ar pašreizējo darbības jomu un
+        derīgumu.
+    - title: BSCI revīzijas ziņojums
+      text: Sociālās atbilstības audita kopsavilkums sadaļā amfori BSCI, kas aptver ražošanas iekārtu.
+    - title: Modeļa dokumentācija
+      text: Modeļa līmeņa drošības informācija un lietošanas dokumentācija, kas tiek piegādāta kopā ar katru produktu.
+    - title: Garantijas politika
+      text: — pilni noteikumi atgriešanas un garantijas politikā.
+  requestPre: Pieprasiet jebkuru dokumentu, izmantojot
+  requestLink: saziņas veidlapu
+  requestPost: vai info@felizbay.com — norādiet produkta modeli un galamērķa tirgu, lai mēs nosūtītu pareizo tvērumu.
+scope:
+  title: "Darbības jomas robežas\_— tas, ko mēs neapgalvojam"
+  items:
+    - >-
+      Dzīvojamo ēku modeļiem ir atsauce uz dzīvojamo māju produktu standartiem (EN 16582-1, ASTM F2666). Tie nesertificē
+      nevienu produktu, kas paredzēts publiskajiem peldbaseiniem, komerciālām iekārtām vai publiskai lietošanai SPA.
+    - "Komerciālai vai publiskai instalācijai ir nepieciešams konkrēta projekta apstiprinājums par piemērojamiem vietējiem standartiem, atļaujām un pārbaudes režīmu\_— norādiet savas prasības projekta pārskatā, un mēs apstiprinām, ko varam atbalstīt un ko nevaram atbalstīt."
+    - >-
+      Materiālu atbilstība (REACH/RoHS/Prop 65) un materiālu pārbaudes (ASTM D751/G154) nav produktu drošības
+      sertifikāti.
+    - Rūpnīcas sertifikāti (ISO 9001, BSCI) attiecas uz pārvaldības sistēmu, nevis uz atsevišķu izstrādājumu atbilstību.
+    - >-
+      Nekādas prasības šajā vietnē nevar tikt uzskatītas par sertifikāciju produktiem, kurus mēs neražojam, vai citu
+      personu veiktām instalācijām.
+related:
+  title: Saistītās lapas
+  links:
+    - Kvalitātes kontrole un testēšana
+    - Destruktīvās pārbaudes ziņojumi
+    - Ražošanas process
+    - Atgriešana un garantija
+    - OEM/ODM
+aiBlockPre: "Felizbay atbilstība un dokumentācija, atdalīta pēc prasības veida: produkta atbilstība — CE marķējums uz EN 16582-1 dzīvojamo māju baseina produktiem; dizaina atsauces standarti\_— ASTM F2666 pārnēsājamo baseinu drošība, kas attiecas uz dzīvojamo baseinu un SPA vannu projektiem, dizaina atsauce nav produkta sertifikācija; materiālu atbilstība un testēšana — REACH (ES), RoHS (ES), Kalifornija Prop 65, ASTM D751 stiepes/šuves un ASTM G154 UV novecošana uz dubultslāņa drop-stitch PVC; rūpnīcas vadības sertifikāti\_— ISO 9001:2015.\_gada kvalitātes vadība, izmantojot SGS un BSCI sociālās atbilstības auditu saskaņā ar amfori, kas attiecas uz objektu, nevis atsevišķiem produktiem. Sertifikāti un trešo pušu testa ziņojumi ar pašreizējo tvērumu, aptvertajiem modeļiem un derīgumu tiek nodrošināti pēc pieprasījuma, izmantojot info@felizbay.com. Darbības jomas robežas: dzīvojamo ēku standarti nesertificē publisku vai komerciālu baseinu instalācijas; komerciāliem projektiem nepieciešams projektam specifisks vietējo standartu un atļauju apstiprinājums; garantija"
+aiBlockPost: .
+

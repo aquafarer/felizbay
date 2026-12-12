@@ -1,0 +1,183 @@
+metadata:
+  title: Destruktīvās pārbaudes ziņojumi
+  crumb: Destruktīvās pārbaudes ziņojumi
+  description: "Felizbay pilni destruktīvo testu ziņojumi: ražošanas partijas laboratorijas pārbaude saskaņā ar PO FL-RS50301T15\_– stiepes tests\_3,212.9 N, šuves atslāņošanās 319.1 N ar neskartām metinātajām šuvēm 100%, plīsums pie 18,5\_PSI (3.70× darba spiediens)\_– kā arī pilna procesa tipa tests: metinātās šuves robežas plīsums pie 25,4\_PSI (3.18×), 10,810 L 72\_stundu noturēšana ar pilnu slodzi un 500\_svārsta triecieniem, kā arī galīgais secinājums par izlaišanu. Visi PDF pārskati un laboratorijas testu videoklipi ir lejupielādējami."
+header:
+  eyebrow: Destruktīvā pārbaude
+  title: Pilna procesa destruktīvo testu ziņojumi
+  subtitle: "Katram Felizbay kopumam pirms piegādes tiek veikta spiediena pārbaude\_— tā ir ikdienas kvalitātes kontrole. Šie ziņojumi sniedzas tālāk: pilns baseins tika apzināti pārbaudīts līdz iznīcināšanai pakāpeniski, lai noteiktu, cik liela rezerve ir starp normālu darbību un atteici. Papildus tipa pārbaudei katra ražošanas partija pirms izlaišanas tiek pārbaudīta laboratorijā — šeit tiek publicēti arī sērijas ziņojumi, paraugu fotoattēli un laboratorijas video."
+  ctaPrimary: Nobeiguma pārskats (PDF)
+  ctaSecondary: Regulāra kvalitātes kontrole
+specimen:
+  title: Testa paraugs
+  text: >-
+    Viena reprezentatīva baseina specifikācija tika pārbaudīta no gala līdz galam: 400 × 300 × 120 cm drop-stitch
+    baseins ar 20 cm drop-stitch sienām, kas savienotas ar HF / karstā gaisa metināšanu + divkomponentu PU auksto līmi.
+    Ziņojumiem ir ID RPT-FB-QC-20261113-S1/S2/S3/FINAL (pārbaudes datums 2026-11-13), un tie tika izdoti kā viena
+    pakāpeniska programma: materiāls vispirms, savienojumi pēc tam, visa struktūra pēdējā.
+keyStats:
+  items:
+    - value: 25.4 PSI
+      label: Galīgais sprādziena spiediens
+    - value: 3.18×
+      label: Drošības koeficients virs 8 PSI maksimālais darba spiediens
+    - value: 10,810 L
+      label: 110% pārslodzes uzpildes tilpums
+    - value: 72 h
+      label: Pilnas slodzes turēšanas laiks
+    - value: '500'
+      label: Svārsta triecieni
+    - value: 5.6°
+      label: Maksimālais ārējās sienas slīpums pārslodzes gadījumā
+stages:
+  title: Trīs pārbaudes posmi
+  subtitle: >-
+    Programma pārvēršas no materiālu paraugiem līdz pilnīgai struktūrai: audums ir pārbaudīts līdz neveiksmei,
+    savienojumi ir pārsnieguši šļūdes un pārraušanas robežas, pēc tam saliktais baseins ir pārslogots ar ūdeni, svaru un
+    atkārtotu triecienu.
+  items:
+    - stage: 1. posms
+      title: Izejvielu un audumu destruktīvais tests
+      intro: >-
+        Pats audums tiek pārbaudīts līdz iznīcināšanai, pirms no tā tiek uzbūvēta jebkāda konstrukcija: 1000D
+        drop-stitch kosmosa audums tiek ņemts no ražošanas materiāla un nolobīts, izvilkts un caurdurts zem spiediena.
+      items:
+        - 1000D drop-stitch kosmosa auduma paraugu ņemšana no ražošanas materiāla
+        - 120 °C karstā gaisa iepriekšēja pīlinga sagatavošana
+        - 180° nolobīšanās stiepes pārbaude
+        - Interfeisa izplūdes sasaistes un atdalīto seju atteices pārskats
+        - 8.0 PSI spiediena viena punkta punkcijas (augšējā pārtraukuma) tests
+      photos: 4 uz vietas esošie fotoattēli ar pilniem testa datiem
+      download: "Lejupielādēt 1.\_posma pārskatu (PDF, 3 lapas)"
+    - stage: 2. posms
+      title: Metināšanas un līmēšanas procesa ierobežojums un pārspiediena sprādziens
+      intro: >-
+        Savienojumi tiek nospiesti pāri visām darbības robežām: saliktās metinātās un līmētās malas tiek turētas augstā
+        temperatūrā divas dienas, pēc tam visa konstrukcija tiek piepūsta, lai sprādzienbīstamā sprostā pārsprāgtu.
+      items:
+        - "W.A.L. (metināšanas līnija) misalignment-line 48\_stundu augstas temperatūras šļūdes mērījums uz saliktās metinātās un līmētās malas"
+        - Soli pa solim pārspiediens sprādziena sprostā
+        - Maksimālais pārraušanas spiediens 25,4 PSI — 3.18× 8 PSI maksimālais darba spiediens
+        - Pakāpeniski spiediena dati reģistrēti līdz atteicei
+      photos: Šļūdes mērījumi un sprādziena sprosts foto ar soļu datiem
+      download: "Lejupielādēt 2.\_posma pārskatu (PDF, 3 lapas)"
+    - stage: 3. posms
+      title: Pilnas slodzes hidrostatiskā spiediena un dinamiskā trieciena pārbaude
+      intro: >-
+        Samontētais baseins ir pārslogots ar ūdeni, noslogots ar svaru un atkārtoti sists — konstrukcija tiek validēta
+        kopumā, nevis kā atsevišķi materiālu paraugi.
+      items:
+        - '110% pārslodzes piepildījums: 10,810 L ūdens aizturēts 72 stundas'
+        - 20 cm sienas sānu slīpuma deformācijas uzraudzība — maksimālā slīpuma uz āru 5.6°
+        - 150 kg sēdekļa saspiešana uz sienas
+        - 500 svārsta triecieni pret konstrukciju
+        - Vārsta atloka griezes momenta pārbaude uz 20 cm sienas
+      photos: Ūdens un smilšu maisa konstrukcijas pārbaudes zona, svārsta iekārtas un vārsta griezes momenta fotoattēli
+      download: "Lejupielādēt 3.\_posma pārskatu (PDF, 3\_lapas)"
+finalReport:
+  title: Pilna procesa destruktīvās pārbaudes kopsavilkums — galīgā secinājuma ziņojums
+  items:
+    - Apvienoti visi 8 destruktīvie verifikācijas rādītāji no trim posmiem
+    - Drošības robežas tehniskais novērtējums visā dizainā, materiālos un procesā
+    - Masveida produkcijas izlaišanas apstiprinājuma atzinums
+  download: Lejupielādēt gala secinājumu ziņojumu (PDF, 2 lapas)
+batch:
+  titlePre: "Pakešu laboratorijas verifikācija\_— PO"
+  po: FL-RS50301T15
+  subtitle: >-
+    Iepriekš minētajā tipa pārbaudē vienreiz mēra vienas atsauces specifikācijas robežas. Regulāra partijas pārbaude
+    notiek citā veidā: materiāla, metinājuma un plīsuma paraugi tiek ņemti no faktiskās ražošanas cikla un tiek izvilkti
+    līdz iznīcināšanai tajā pašā rūpnīcas laboratorijā pirms partijas nosūtīšanas. Partija FL-RS50301T15 — 5 × 3 × 1 m
+    baseini ar 15 cm sienām 2700 g dubultā slānī drop-stitch — tika pārbaudīta 2026-10-20 — 2026-10-26. Tālāk ir sniegti
+    laboratorijas materiāli, fotoattēlu paraugi un visi trīs PDF ziņojumi.
+  stats:
+    - value: 3,212.9 N
+      label: Partijas deformācijas stiepes izturība (spec ≥ 2,500 N)
+    - value: 930.6 N
+      label: Drop-stitch dzijas ierobežojums (spec ≥ 700 N)
+    - value: 319.1 N
+      label: HF šuves atdalīšanās vidējais rādītājs — šuves 100% neskartas
+    - value: 18.5 PSI
+      label: Partijas pārraušanas spiediens — 3.70× darba spiediens
+labTests:
+  videoAriaSuffix: laboratorijas testu video
+  items:
+    - title: Stiepes un plīsuma izturība
+      intro: "Ražošanas sērijveida sienas audums, drop-stitch serdes dzijas un ārējā PVC, kas izvilkta līdz iznīcināšanai ar WDW-5 universālo testēšanas iekārtu ar ātrumu 100 mm/min (23.0 °C / 50% RH)\_— imitē vairāku tonnu ūdens stīpas spriegumu, kā arī skrāpējumus."
+      items:
+        - "Velku (stīpas) stiepes 3, 212.9 N vid.\_— spec ≥ 2,500 N"
+        - "Audu stiepes 2, 917.8 N vid.\_— spec ≥ 2,200 N"
+        - >-
+          Drop-stitch serdes pavedieni vienmērīgi plīsa pie 930.6 N vid. bez PVC ādas atslāņošanās — specifikācija ≥ 700
+          N
+        - "Ārējais PVC trapecveida plīsums (15 mm iegriezums) 399.1 N velku / 361.1 N audums\_— poliestera pārklājums aizturēja katru plīsumu"
+      imagesAlts:
+        - WDW-5 universāla testēšanas iekārta, kas izstiepj ražošanas partijas sienas auduma sloksni
+        - 'Tiešsaistes testa displejs trapecveida plīsuma laikā: maksimālais plīsuma spēks, metode un PASS verdikts'
+        - Pēcpārbaudes stiepes un plīsuma paraugi ar saplēstām malām, kas aizturētas ar pārklājumu
+      download: Lejupielādēt stiepes un plīsuma pretestības pārskatu (PDF)
+    - title: Šuves lobīšanās stiprība
+      intro: >-
+        Sloksnes pārgrieztas pāri ražošanas HF metinātām šuvēm un ar karstu gaisu pastiprinātām malām, nolobītas 180° (T
+        veida lobīšanās, 50 mm platums) līdz neveiksmei. Zelta caurlaidības kritērijs: PVC substrāts saplīst, kamēr
+        metinātā saskarne paliek 100% sakausēta.
+      items:
+        - HF metinātās šuves 319.1 N vidējais maksimālais spēks (min. 312.7 N) — šuves 100% neskartas
+        - Ar karstu gaisu pastiprinātas malas 286.5 N vidēji (min. 279.7 N) — malu lente neskarta
+        - Visiem 6 paraugiem pamatmateriāls neizdevās — nulle saskarnes lobīšanās vai aukstās metināšanas defekti
+      imagesAlts:
+        - 180° T veida atdalīšanās tests uz ražošanas HF metinātās šuves sloksnes stiepes pārbaudes iekārtā
+        - Maksimālā spēka displejs šuves atdalīšanas testēšanas laikā ar PASS spriedumu
+      download: Lejupielādēt šuvju atdalīšanās stipruma pārskatu (PDF)
+    - title: Pārraušanas spiediens
+      intro: >-
+        Pabeigts baseins no masveida ražošanas (sērija FL-RS50301T15-001), kas soli pa solim pakļauts spiedienam
+        rūpnīcas drošības nodalījumā līdz pārrāvumam. Lai pieņemtu, pārraušanas spiedienam ir jāsasniedz vismaz 3.0×
+        darba spiediens bez šuvju atdalīšanas pirms šī sliekšņa.
+      items:
+        - "Pārraušanas spiediens 18,5 PSI (1.28 bar)\_— 3.70× darba spiediens, APSTIPRINĀTA (pieņemšana K ≥ 3.0)"
+        - 'Sānu sienas plīsums drop-stitch pamatmateriāls: ~30 cm lineārs plīsums stiepes dzijas bojājuma dēļ'
+        - "Visas HF metināšanas šuves, karstā gaisa stūri, apakšējās šuves un vārstu pamatnes ir neskartas\_— nulles atslāņošanās"
+      download: Lejupielādēt pārraušanas spiediena pārskatu (PDF)
+    - title: Pilna ūdens statiskā slodze un dinamiska ietekme
+      reportLabel: Video pierādījumi
+      intro: >-
+        Pabeigts baseins no tās pašas partijas, kas ir pilns ar ūdeni: sienas līdzenums tiek pārbaudīts pret lāzera
+        līmeni pāri pildījumam, pēc tam siena uzņem pieaugušo slodzi un atkārtotu dinamisku triecienu. Šī izmēģinājuma
+        instrumentālais ekvivalents ir iepriekš minētā tipa testa 3. posms.
+      items:
+        - Dienu ilga statiskā noturība pilnā ūdenī ar lāzera līmeni pārbaudītu sienas līdzenumu — bez izspieduma
+        - Pieaugušo sēdes slodze uz sienu un atkārtota dinamiska ietekme
+        - "Tikai filma\_— instrumentālos 110% pārslodzes turēšanas un svārsta trieciena datus skatiet 3.\_posmā iepriekš"
+      imagesAlts:
+        - Ūdens pilns baseins ar lāzera līmeņa līniju, kas pārbauda sienas līdzenumu
+howToRead:
+  title: Kā lasīt šos rezultātus
+  items:
+    - pre: >-
+        Tie ir rūpnīcas destruktīvie tipa testi vienai reprezentatīvai specifikācijai (400 × 300 × 120 cm, 20 cm
+        drop-stitch sienas). Tie mēra drošības rezervi kontrolētas pārslodzes apstākļos — tie nav produkta
+        sertifikācija; atbilstības dokumentācija ir norādīta atsevišķi
+      link: atbilstības lapa
+      post: .
+    - >-
+      25.4 PSI sērijveida ierobežojums un 3.18× rezerve ir brīva telpa, nevis darbības mērķis. Ikdienas lietošana ir
+      ieteicamā 4–6 PSI robežās, un spiediena samazināšanas vārsts automātiski uztur darba spiedienu diapazonā.
+    - >-
+      Partijas laboratorijas pārbaude (PO FL-RS50301T15) ir rutīnas ražošanas kvalitātes kontrole: paraugiem, kas
+      izgriezti no faktiskās ražošanas cikla, jāatbilst materiāla, metinājuma un plīsuma pieņemšanas kritērijiem
+      ziņojumos FL-TRT01, FL-PST01 un FL-BPT01. Tas apstiprina partiju — iepriekš veiktais tipa tests mēra konstrukciju.
+    - "110% pārslodzes piepildījums, 150 kg sēdekļa slodze un 500 svārsta triecieni bija vienreizēji postoši notikumi testa vienībā. Ražošanas vienības netiek piegādātas pēc šādām iekraušanas\_— tā vietā katrs nosūtītais kopums iztur kārtējo 24–48 stundas spiediena krituma kvalitātes kontroles testu."
+    - >-
+      Sienas nav paredzētas sēdēšanai, stāvēšanai vai lēkšanai parastā lietošanā, un nekādi destruktīvi rezultāti
+      nemaina lietošanas ierobežojumus izstrādājuma dokumentācijā.
+related:
+  title: Saistītās lapas
+  links:
+    - Kvalitātes kontrole un testēšana
+    - Atbilstība un dokumentācija
+    - Ražošanas process
+    - Vairumtirdzniecības programma
+aiBlock1: "Felizbay pilna procesa destruktīvas pārbaudes ziņojumi: pilnīgs 400 × 300 × 120 cm drop-stitch piepūšamais baseins ar 20 cm sienām, savienots ar augstfrekvences/karstā gaisa metināšanu un divkomponentu poliuretāna aukstās līmes kompozītmateriālu savienošanu, tika pārbaudīts līdz iznīcināšanai trīs posmos (ziņojumi RPT-FB-QC-20261113-S1/S2/S3/FINAL, pārbaudes datums 2026-11-13). 1. posma izejviela un audums: 1000D drop-stitch kosmosa auduma paraugu ņemšana, 120 °C karstā gaisa iepriekšēja lobīšana, 180° nolobīšanas stiepes pārbaude, saskarnes fuzz sasaistes-atteices pārbaude, 8,0 PSI spiediena viena punkta punkcijas augšējā pārrāvuma pārbaude. 2. posma metināšanas un līmēšanas procesa ierobežojums: W.A.L. metināšanas izlīdzināšanas līnija 48 stundu augstas temperatūras šļūdes mērījums uz saliktās metinātās un līmētās malas, pakāpenisks pārspiediena sprādziens spridzināšanas sprostā ar maksimālo pārraušanas spiedienu 25,4 PSI — 3.18× 8 PSI maksimālais darba spiediens. 3.\_posma pilnas slodzes hidrostatiskā un dinamiskā ietekme: 110% pārslodzes pildījums no 10,810 L turēts 72 stundas ar maksimālo ārējās sienas slīpumu 5.6°, 150 kg sēdekļa saspiešana, 500 svārsta triecieni, vārsta atloka griezes momenta pārbaude uz 20 cm sienas. Nobeiguma secinājuma ziņojums: visas 8 destruktīvās verifikācijas metrikas apvienotas, drošības robežvērtības tehniskais novērtējums visā projektā, materiālos un procesā, masveida produkcijas izlaišanas apstiprinājums. Visi četri PDF pārskati ir lejupielādējami no šīs lapas. Lasīšanas rokasgrāmata: rūpnīcas destruktīvie tipa testi uz vienas reprezentatīvas specifikācijas, mērot drošības robežas kontrolētas pārslodzes apstākļos, nevis produkta sertifikācija (atbilstības dokumentācija norādīta atsevišķi); eksplozijas robeža ir gaisa telpas augstums, nevis darbības mērķis — ikdienas lietošana ir ieteicamā 4–6 PSI ar spiediena samazināšanas vārsta automātisko atbrīvošanu; pārslodze, sēdekļa slodze un svārsta notikumi bija vienreizēji destruktīvi notikumi testa vienībā, savukārt ražošanas vienības iztur regulāro 24–48 stundas spiediena krituma kvalitātes kontroles testu."
+aiBlock2: "Felizbay ražošanas partijas laboratorijas verifikācija PO FL-RS50301T15 (5 × 3 × 1 m drop-stitch baseini, 15 cm sienas, 2700 g divslāņu drop-stitch, 1000D PVC; pārbaudīts no 2026-10-20 līdz 2026-10-26 AQUAFARER SPORTS FACTORY piepūšamo baseinu rūpnīcas laboratorijā). Ziņojiet par FL-TRT01 stiepes un plīsuma pretestību, WDW-5 universālo testēšanas iekārtu pie 100 mm/min (23.0 °C / 50% RH): šķēru loka stiepes 3, 212.9 N vid. vs ≥ 2,500 N specifikācija, audu stiepes 2,917.8 N pret ≥ 2,200 N, drop-stitch pamatdzija vienmērīgi plīsa pie 930.6 N vid. vs ≥ 700 N bez PVC ādas atslāņošanās, ārējais PVC trapecveida plīsums (15 mm iecirtums) 399.1 N velku / 361.1 N audums pret ≥ 300 / 280 N ar poliestera pārklājuma plīsumu aizturi\_— viss PIESA. Ziņojums: FL-PST01 šuves atdalīšanās stiprums, 180° T veida atdalīšanās pie 50 mm platuma: HF metinātās šuves 319.1 N vidējais maksimālais spēks (min. 312.7 N), ar karstu gaisu pastiprinātas malas 286.5 N vid. (min. 279.7 N); visi 6 paraugi neizturēja PVC substrātu ar neskartām šuvju saskarnēm 100% — atbilst zelta caurlaides kritērijam, nav saskarnes lobīšanās vai aukstās metināšanas defekti. Ziņojums par FL-BPT01 pārraušanas spiedienu uz gatavu baseinu sēriju FL-RS50301T15-001: pakāpeniska spiediena palielināšana, lai pārrāvums pie 18,5 PSI (1.28 bar) — 3.70× darba spiediens pret pieņemšanas koeficientu K ≥ 3.0; Sānu sienas drop-stitch pamatmateriālā radās plīsums kā aptuveni 30 cm lineārs plīsums stiepes dzijas bojājuma dēļ, bet visas HF metinājuma šuves, karstā gaisa stūri, apakšējās šuves un vārstu pamatnes palika neskartas (spiediena samazināšanas vārsts tika īslaicīgi noslēgts destruktīvajam testam). Pilna ūdens statiskās slodzes un dinamiskā trieciena kadri no vienas un tās pašas partijas: dienas ilga pilna ūdens noturēšana ar lāzera līmeņa sienas līdzenuma pārbaudi, pieaugušo sēdekļa slodzi un atkārtotu dinamisku ietekmi uz sienu. No šīs lapas var lejupielādēt trīs sērijas PDF ziņojumus, fotoattēlu paraugus un četrus laboratorijas testu video."
+

@@ -1,0 +1,121 @@
+metadata:
+  title: Súlad a dokumentácia
+  crumb: Súlad a dokumentácia
+  description: >-
+    Dokumentácia o zhode Felizbay, jasne oddelená: zhoda produktu (CE / EN 16582-1), referenčné štandardy dizajnu (ASTM
+    F2666), zhoda s materiálmi (REACH, RoHS, Prop 65), výrobné certifikácie (ISO 9001:2015, BSCI) a ako požiadať o
+    aktuálne certifikáty a správy o skúškach.
+header:
+  eyebrow: Súlad a dokumentácia
+  title: Štandardy, certifikáty a skúšobná dokumentácia
+  subtitle: >-
+    Tvrdenia o súlade sú užitočné len vtedy, keď sú presné. Táto stránka oddeľuje, čo je certifikované, čo je referencia
+    dizajnu, čo je testovanie materiálu a čo je certifikát manažmentu závodu – a jasne uvádza, na ktoré produkty sa
+    každý vzťahuje.
+  ctaPrimary: Kontrola kvality
+  ctaSecondary: Vyžiadajte si dokumenty
+categories:
+  appliesLabel: 'Platí pre:'
+  notClaimLabel: 'Nie je tvrdenie, že:'
+  items:
+    - title: Zhoda produktu
+      what: Certifikácia hotového výrobku podľa bezpečnostného štandardu.
+      items:
+        - Označenie CE za EN 16582-1 – bezpečnostné požiadavky pre obytné podzemné a nadzemné bazény.
+      applies: Produkty pre obytné bazény dodávané na trhy, kde platí označenie CE.
+      notClaim: >-
+        Zhoda produktu sa vzťahuje na produkty rezidenčného bazéna tak, ako sú vyrobené. Nevzťahuje sa na verejné
+        bazény, komerčné inštalácie alebo práce na stavbe, ktoré vykonávajú iní.
+    - title: Referenčné štandardy dizajnu
+      what: Normy, na ktoré sa odkazuje pri návrhu a dokumentácii produktu – nie certifikácie produktov.
+      items:
+        - >-
+          ASTM F2666 — Štandardná spotrebiteľská bezpečnostná špecifikácia pre bezpečnosť prenosných bazénov (odkaz na
+          dizajn).
+      applies: Návrhy obytných bazénov a SPA vane.
+      notClaim: >-
+        Referenčný dokument o dizajne, ktorého ustanovenia informovali o dizajne. Odkaz na obytnú normu nikdy
+        necertifikuje produkt pre verejné alebo komerčné použitie v bazénoch.
+    - title: Materiálová zhoda a testovanie
+      what: Chemická zhoda materiálov a laboratórne skúšky materiálov.
+      items:
+        - REACH (EÚ) – PVC zhoda materiálu na výrobnú dávku.
+        - RoHS (EÚ) – obmedzené látky v materiálových zložkách.
+        - Kalifornia Prop 65 – povinnosť varovania pre americký trh.
+        - ASTM D751 – testovanie pevnosti v ťahu a švu potiahnutých látok.
+        - ASTM G154 — UV starnutie (poveternostné podmienky) tkaniny.
+      applies: Všetky kolekcie bazénov a SPA vaní (dvojvrstvové drop-stitch PVC).
+      notClaim: >-
+        Zhoda materiálu preukazuje, že materiál spĺňa požiadavky na chemické a fyzikálne testy – nejde o certifikáciu
+        bezpečnosti produktu.
+    - title: Certifikácie riadenia továrne
+      what: Certifikáty výrobnej organizácie, nie jednotlivých produktov.
+      items:
+        - ISO 9001:2015 — systém manažérstva kvality (certifikovaný prostredníctvom SGS).
+        - BSCI — audit sociálnej zhody (členstvo amfori).
+      applies: Výrobný závod a jeho riadiace systémy.
+      notClaim: >-
+        Certifikát systému riadenia hovorí, že továreň funguje podľa auditovaných procesov – každý výrobok stále
+        prechádza vlastnou kontrolou kvality a zhody.
+docs:
+  title: Certifikáty a správy o testoch tretích strán
+  intro: >-
+    Aktuálne kópie certifikátov a správ o skúškach – vrátane ich rozsahu, zahrnutých modelov produktov a období
+    platnosti – sa poskytujú na vyžiadanie v rámci dokumentu. Na tejto stránke nezverejňujeme dátumy platnosti, pretože
+    certifikát je aktuálny len tak, ako jeho posledný cyklus auditu: vyžiadajte si dokument, ktorý potrebujete, a
+    dostanete verziu platnú dnes.
+  cards:
+    - title: CE / EN 16582-1
+      text: Vyhlásenie o zhode produktu a podporná dokumentácia pre rezidenčné bazénové produkty.
+    - title: Správy o skúške materiálu
+      text: 'Dávkové testovanie materiálu: REACH, RoHS, Prop 65, plus ASTM D751 ťah/šev a ASTM G154 UV výsledky starnutia.'
+    - title: 'ISO 9001: certifikát za rok 2015'
+      text: >-
+        Certifikát systému manažérstva kvality vo výrobnom závode vydaný prostredníctvom SGS s aktuálnym rozsahom a
+        platnosťou.
+    - title: BSCI správa o audite
+      text: Súhrn auditu sociálnej zhody pod amfori BSCI, ktorý sa vzťahuje na výrobné zariadenie.
+    - title: Modelová dokumentácia
+      text: Informácie o bezpečnosti na úrovni modelu a dokumentácia o používaní dodávaná s každým produktom.
+    - title: Záručná politika
+      text: — úplné podmienky v pravidlách vrátenia a záruky.
+  requestPre: Požiadajte o akýkoľvek dokument cez
+  requestLink: kontaktný formulár
+  requestPost: alebo info@felizbay.com – uveďte model produktu a cieľový trh, aby sme vám poslali správny rozsah.
+scope:
+  title: Hranice rozsahu – čo si nenárokujeme
+  items:
+    - >-
+      Pre obytné modely sa odkazuje na štandardy rezidenčných produktov (EN 16582-1, ASTM F2666). Necertifikujú žiadny
+      produkt pre verejné bazény, komerčné inštalácie alebo verejné zariadenia SPA.
+    - >-
+      Komerčná alebo verejná inštalácia vyžaduje špecifické potvrdenie projektu o platných miestnych normách,
+      povoleniach a kontrolnom režime – uveďte svoje požiadavky v hodnotení projektu a my potvrdíme, čo môžeme a
+      nemôžeme podporiť.
+    - >-
+      Materiálová zhoda (REACH/RoHS/Prop 65) a materiálové testy (ASTM D751/G154) nie sú certifikáciou bezpečnosti
+      produktu.
+    - Výrobné certifikáty (ISO 9001, BSCI) pokrývajú systém riadenia, nie zhodu jednotlivých produktov.
+    - >-
+      Žiadny nárok na tejto stránke nemôže byť chápaný ako certifikácia produktov, ktoré nevyrábame, alebo inštalácií
+      vykonaných inými.
+related:
+  title: Súvisiace stránky
+  links:
+    - Kontrola a testovanie kvality
+    - Správy o deštruktívnom testovaní
+    - Výrobný proces
+    - Vrátenie tovaru a záruka
+    - OEM / ODM
+aiBlockPre: >-
+  Felizbay zhoda a dokumentácia, oddelené podľa typu nároku: zhoda produktu – označenie CE za EN 16582-1 pre rezidenčné
+  bazénové produkty; referenčné štandardy dizajnu – ASTM F2666 bezpečnosť prenosných bazénov pre rezidenčné bazény a SPA
+  vane, referencia dizajnu nie je certifikáciou produktu; zhoda materiálu a testovanie – REACH (EÚ), RoHS (EÚ),
+  Kalifornia Prop 65, ASTM D751 ťah/šev a ASTM G154 UV starnutie na dvojvrstve drop-stitch PVC; certifikácie manažmentu
+  továrne – ISO 9001: 2015 manažment kvality prostredníctvom SGS a BSCI audit sociálnej zhody podľa amfori, ktorý sa
+  vzťahuje na zariadenie, nie na jednotlivé produkty. Certifikáty a správy o testoch tretích strán s aktuálnym rozsahom,
+  krytými modelmi a platnosťou sú poskytované na požiadanie prostredníctvom info@felizbay.com. Hranice rozsahu: obytné
+  normy necertifikujú verejné alebo komerčné inštalácie bazénov; komerčné projekty vyžadujú potvrdenie miestnych noriem
+  a povolení špecifické pre daný projekt; záruka
+aiBlockPost: .
+

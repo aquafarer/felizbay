@@ -1,0 +1,242 @@
+metadata:
+  title: Laporan Pengujian Merusak
+  crumb: Laporan Pengujian Merusak
+  description: >-
+    Felizbay laporan pengujian destruktif secara lengkap: verifikasi lab batch produksi pada PO FL-RS50301T15 — tarik
+    3,212.9 N, pengelupasan jahitan 319.1 N dengan lasan 100% utuh, pecah pada 18,5 PSI (3.70× tekanan kerja) — ditambah
+    uji tipe proses penuh: batas las meledak pada 25,4 PSI (3.18×), a 10,810 L muatan penuh tahan 72 jam dengan 500
+    tumbukan pendulum, dan kesimpulan pelepasan akhir. Semua laporan PDF dan video uji lab dapat diunduh.
+header:
+  eyebrow: Pengujian Merusak
+  title: Laporan Uji Merusak Proses Penuh
+  subtitle: >-
+    Setiap kumpulan Felizbay diuji tekanannya sebelum dikirim — itu adalah QC rutin. Laporan-laporan ini lebih jauh
+    lagi: kumpulan lengkap sengaja diuji hingga dimusnahkan, tahap demi tahap, untuk mengukur seberapa besar selisih
+    antara operasi normal dan kegagalan. Selain uji ketik, setiap batch produksi diverifikasi di laboratorium sebelum
+    dirilis — laporan batch, foto spesimen, dan video lab juga dipublikasikan di sini.
+  ctaPrimary: Laporan Kesimpulan Akhir (PDF)
+  ctaSecondary: Pengendalian Mutu Rutin
+specimen:
+  title: Spesimen Uji
+  text: >-
+    Salah satu spesifikasi kolam perwakilan diuji ujung ke ujung: kolam 400 × 300 × 120 cm drop-stitch dengan dinding 20
+    cm drop-stitch, disambung dengan pengelasan HF / udara panas + perekat dingin dua komponen PU. Laporan membawa ID
+    RPT-FB-QC-20261113-S1/S2/S3/FINAL (tanggal pengujian 2026-11-13) dan diterbitkan sebagai satu program bertahap:
+    materi pertama, sambungan kedua, struktur lengkap terakhir.
+keyStats:
+  items:
+    - value: 25.4 PSI
+      label: Tekanan ledakan tertinggi
+    - value: 3.18×
+      label: Faktor keamanan melebihi 8 PSI tekanan kerja maksimal
+    - value: 10,810 L
+      label: 110% volume pengisian berlebih
+    - value: 72 jam
+      label: Waktu tunggu muatan penuh
+    - value: '500'
+      label: Dampak pendulum
+    - value: 5.6°
+      label: Dinding luar maksimal bersandar pada beban berlebih
+stages:
+  title: Tiga Tahapan Tes
+  subtitle: >-
+    Program ini meningkat dari sampel material ke struktur penuh: kain diuji hingga gagal, sambungan ditahan melewati
+    batas mulur dan pecah, kemudian kolam rakitan dipenuhi air, beban, dan benturan berulang.
+  items:
+    - stage: Tahap 1
+      title: Uji Kerusakan Bahan Baku & Kain
+      intro: >-
+        Kain itu sendiri diuji hingga hancur sebelum struktur apa pun dibangun darinya: 1000D drop-stitch kain luar
+        angkasa diambil sampelnya dari bahan produksi dan dikupas, ditarik, dan ditusuk di bawah tekanan.
+      items:
+        - 1000D drop-stitch pengambilan sampel kain luar angkasa dari bahan produksi
+        - 120 °C persiapan pra-pengupasan udara panas
+        - 180° pengujian tarik kupas
+        - Tinjauan kegagalan kohesif antarmuka fuzz pada permukaan yang terpisah
+        - 8.0 PSI pengujian tusukan satu titik (top-break) bertekanan
+      photos: 4 foto di tempat dengan data pengujian lengkap
+      download: Unduh laporan Tahap 1 (PDF, 3 halaman)
+    - stage: Tahap 2
+      title: Batas Proses Pengelasan & Perekat serta Ledakan Tekanan Berlebih
+      intro: >-
+        Sambungan didorong melewati setiap batas pengoperasian: tepi komposit yang dilas dan direkatkan ditahan pada
+        suhu tinggi selama dua hari, kemudian seluruh struktur dipompa hingga meledak di dalam sangkar ledakan.
+      items:
+        - >-
+          W.A.L. (garis penyelarasan las) garis misalignment Pengukuran mulur suhu tinggi selama 48 jam pada tepi
+          komposit yang dilas dan direkatkan
+        - Tekanan berlebih selangkah demi selangkah meledak di dalam sangkar ledakan
+        - Tekanan ledakan tertinggi 25,4 PSI — 3.18× 8 PSI tekanan kerja maksimum
+        - Data tekanan tahap demi tahap dicatat hingga kegagalan
+      photos: Pengukuran mulur dan foto burst sangkar ledakan dengan data langkah
+      download: Unduh laporan Tahap 2 (PDF, 3 halaman)
+    - stage: Tahap 3
+      title: Validasi Tekanan Hidrostatis & Dampak Dinamis Beban Penuh
+      intro: >-
+        Kolam yang telah dirakit diisi dengan air, dibebani dengan beban, dan dipukul berulang kali — struktur
+        divalidasi secara keseluruhan, bukan sebagai sampel material yang terpisah.
+      items:
+        - '110% pengisian berlebih: 10,810 L air ditahan untuk 72 jam'
+        - 20 cm pemantauan deformasi sisi dinding — kemiringan luar maksimum 5.6°
+        - 150 kg kompresi kursi di dinding
+        - 500 tumbukan pendulum terhadap struktur
+        - Uji torsi flensa katup pada dinding 20 cm
+      photos: Zona uji struktur air dan karung pasir, rig pendulum, dan foto torsi katup
+      download: Unduh laporan Tahap 3 (PDF, 3 halaman)
+finalReport:
+  title: Ringkasan Tes Merusak Proses Penuh - Laporan Kesimpulan Akhir
+  items:
+    - Kedelapan metrik verifikasi destruktif dari tiga tahap digabungkan
+    - Penilaian teknis margin keselamatan di seluruh desain, material, dan proses
+    - Opini persetujuan rilis produksi massal
+  download: Unduh laporan kesimpulan akhir (PDF, 2 halaman)
+batch:
+  titlePre: Verifikasi Lab Batch — PO
+  po: FL-RS50301T15
+  subtitle: >-
+    Tes tipe di atas mengukur batas satu spesifikasi referensi satu kali. Verifikasi batch rutin dilakukan dengan cara
+    sebaliknya: sampel material, las, dan pecah diambil dari proses produksi sebenarnya dan ditarik ke kehancuran di
+    laboratorium pabrik yang sama sebelum batch dikirimkan. Kumpulan FL-RS50301T15 — 5 × 3 × 1 m kolam dengan dinding 15
+    cm dalam 2700 g lapisan ganda drop-stitch — telah diverifikasi 2026-10-20 — 2026-10-26. Rekaman lab, foto spesimen,
+    dan ketiga laporan PDF ada di bawah.
+  stats:
+    - value: 3,212.9 N
+      label: Kekuatan tarik lungsin batch (spesifikasi ≥ 2,500 N)
+    - value: 930.6 N
+      label: Drop-stitch batas benang (spesifikasi ≥ 700 N)
+    - value: 319.1 N
+      label: HF rata-rata pengelupasan jahitan — lasan 100% utuh
+    - value: 18.5 PSI
+      label: Tekanan ledakan batch — 3.70× tekanan kerja
+labTests:
+  videoAriaSuffix: video tes laboratorium
+  items:
+    - title: Ketahanan Tarik & Sobek
+      intro: >-
+        Kain dinding batch produksi, drop-stitch benang inti dan bagian luar PVC ditarik hingga hancur pada WDW-5 mesin
+        pengujian universal dengan kecepatan 100 mm/mnt (23.0 °C / 50% RH) — menyimulasikan ketegangan lingkaran
+        beberapa ton air ditambah kerusakan sobek akibat goresan.
+      items:
+        - Warp (hoop) tarik 3,212.9 N rata-rata — spesifikasi ≥ 2,500 N
+        - Tarikan pakan 2,917.8 N rata-rata — spesifikasi ≥ 2,200 N
+        - >-
+          Drop-stitch benang inti putus secara merata pada rata-rata 930.6 N tanpa delaminasi kulit PVC — spesifikasi ≥
+          700 N
+        - >-
+          PVC robekan trapesium bagian luar (15 mm takik) 399.1 N lungsin / 361.1 N pakan — kain poliester menahan
+          setiap robekan
+      imagesAlts:
+        - WDW-5 mesin pengujian universal yang meregangkan strip kain dinding batch produksi
+        - 'Tampilan tes langsung selama lari sobek trapesium: kekuatan sobek puncak, metode, dan keputusan LULUS'
+        - Spesimen tarik dan sobek pasca uji dengan tepi sobek ditangkap oleh samaran
+      download: Unduh laporan Ketahanan Tarik & Sobek (PDF)
+    - title: Kekuatan Kulit Jahitan
+      intro: >-
+        Strip memotong lapisan las produksi HF dan tepi yang diperkuat udara panas, dikupas pada ukuran 180° (kulit-T,
+        lebar 50 mm) hingga rusak. Kriteria kelulusan emas: media PVC robek sementara antarmuka yang dilas tetap 100%
+        menyatu.
+      items:
+        - HF lapisan las 319.1 N gaya puncak rata-rata (min. 312.7 N) — las 100% utuh
+        - Tepi yang diperkuat udara panas 286.5 N rata-rata (min. 279.7 N) — pita tepi masih utuh
+        - >-
+          Keenam spesimen tersebut gagal pada bahan dasar — ​​tidak ada cacat pengelupasan antarmuka atau pengelasan
+          dingin
+      imagesAlts:
+        - 180° Uji T-peel pada strip jahitan las produksi HF di mesin uji tarik
+        - Tampilan kekuatan puncak selama pengujian pengelupasan jahitan dengan putusan PASS
+      download: Unduh laporan Kekuatan Pengelupasan Jahitan (PDF)
+    - title: Tekanan Meledak
+      intro: >-
+        Kolam yang sudah jadi dari produksi massal (serial FL-RS50301T15-001) diberi tekanan selangkah demi selangkah di
+        dalam ruang pengaman pabrik hingga pecah. Penerimaan memerlukan tekanan semburan untuk mencapai setidaknya 3.0×
+        tekanan kerja tanpa pemisahan jahitan sebelum ambang batas tersebut.
+      items:
+        - Tekanan ledakan 18,5 PSI (1.28 bar) — 3.70× tekanan kerja, LULUS (penerimaan K ≥ 3.0)
+        - 'Pecahnya dinding samping drop-stitch bahan dasar: ~30 cm robekan linier akibat kegagalan tarik benang'
+        - Semua HF las, sudut udara panas, lapisan bawah, dan dasar katup masih utuh — delaminasi nol
+      download: Unduh laporan Tekanan Meledak (PDF)
+    - title: Beban Statis & Dampak Dinamis Air Penuh
+      reportLabel: Bukti video
+      intro: >-
+        Kolam jadi dari kumpulan yang sama diisi air: kerataan dinding diverifikasi dengan tingkat laser di seluruh isi,
+        kemudian dinding menerima beban orang dewasa dan dampak dinamis yang berulang. Instrumen yang setara dengan uji
+        coba ini adalah tes tipe Tahap 3 di atas.
+      items:
+        - >-
+          Penahan statis air penuh selama berhari-hari dengan kerataan dinding diperiksa dengan tingkat laser — tidak
+          ada yang menggembung
+        - Beban duduk orang dewasa di dinding dan dampak dinamis yang berulang
+        - >-
+          Hanya film — untuk data penahan kelebihan beban 110% dan benturan pendulum yang dilengkapi instrumen, lihat
+          Tahap 3 di atas
+      imagesAlts:
+        - Kolam penuh air dengan garis level laser yang memverifikasi kerataan dinding
+howToRead:
+  title: Cara Membaca Hasil Ini
+  items:
+    - pre: >-
+        Ini adalah pengujian tipe destruktif pabrik pada satu spesifikasi representatif (400 × 300 × 120 cm, dinding 20
+        cm drop-stitch). Sertifikasi ini mengukur margin keamanan pada beban berlebih yang terkendali — sertifikasi ini
+        bukan merupakan sertifikasi produk; dokumentasi kesesuaian dicantumkan secara terpisah di
+      link: halaman kepatuhan
+      post: .
+    - >-
+      Batas ledakan 25,4 PSI dan margin 3.18× adalah ruang utama, bukan target pengoperasian. Penggunaan sehari-hari
+      tetap pada kisaran 4–6 PSI yang direkomendasikan, dan katup pelepas tekanan menjaga tekanan kerja tetap dalam
+      kisarannya secara otomatis.
+    - >-
+      Verifikasi lab batch (PO FL-RS50301T15) adalah QC produksi rutin: sampel yang dipotong dari proses produksi aktual
+      harus memenuhi kriteria penerimaan material, pengelasan, dan ledakan dalam laporan FL-TRT01, FL-PST01, dan
+      FL-BPT01. Ini mengkonfirmasi batch – tes tipe di atas mengukur desain.
+    - >-
+      Pengisian berlebih 110%, beban kursi 150 kg, dan tumbukan 500 pendulum merupakan kejadian destruktif yang terjadi
+      satu kali saja pada unit pengujian. Unit produksi tidak dikirim setelah pemuatan tersebut — setiap kumpulan yang
+      dikirim melewati pengujian QC penurunan tekanan rutin 24–48 jam.
+    - >-
+      Dinding tidak dirancang untuk duduk, berdiri, atau melompat dalam penggunaan normal, dan tidak ada akibat merusak
+      yang mengubah batasan penggunaan dalam dokumentasi produk.
+related:
+  title: Halaman Terkait
+  links:
+    - Kontrol & Pengujian Kualitas
+    - Kepatuhan & Dokumentasi
+    - Proses Manufaktur
+    - Program Grosir
+aiBlock1: >-
+  Felizbay laporan pengujian destruktif proses penuh: kolam tiup 400 × 300 × 120 cm drop-stitch lengkap dengan dinding
+  20 cm, disatukan dengan pengelasan frekuensi tinggi/udara panas ditambah ikatan komposit perekat dingin poliuretan dua
+  komponen, diuji hingga hancur dalam tiga tahap (laporan RPT-FB-QC-20261113-S1/S2/S3/FINAL, tanggal pengujian
+  2026-11-13). Bahan baku dan kain tahap 1: 1000D drop-stitch pengambilan sampel kain luar angkasa, 120 °C
+  pra-pengelupasan udara panas, pengujian tarik pengelupasan 180°, tinjauan kegagalan kohesif antarmuka fuzz, uji
+  top-break tusukan satu titik bertekanan 8,0 PSI. Batas proses pengelasan dan perekat tahap 2: W.A.L. garis
+  penyelarasan las Pengukuran mulur suhu tinggi 48 jam pada tepi komposit yang dilas dan direkatkan, tekanan berlebih
+  yang terjadi di dalam sangkar ledakan dengan tekanan ledakan ultimat 25,4 PSI — 3.18× tekanan kerja maksimum 8 PSI.
+  Dampak hidrostatis dan dinamis beban penuh tahap 3: 110% pengisian beban berlebih 10,810 L ditahan 72 jam dengan
+  kemiringan dinding luar maksimum 5.6°, kompresi kursi 150 kg, tumbukan pendulum 500, uji torsi flensa katup pada
+  dinding 20 cm. Laporan kesimpulan akhir: 8 metrik verifikasi destruktif dikonsolidasikan, penilaian teknis margin
+  keselamatan di seluruh desain, material dan proses, persetujuan pelepasan produksi massal. Keempat laporan PDF dapat
+  diunduh dari halaman ini. Panduan bacaan: uji tipe destruktif pabrik pada satu spesifikasi representatif yang mengukur
+  margin keselamatan di bawah beban berlebih yang terkendali, bukan sertifikasi produk (dokumentasi kepatuhan
+  dicantumkan secara terpisah); margin ledakan adalah ruang kepala, bukan target pengoperasian — penggunaan harian tetap
+  pada 4–6 yang direkomendasikan PSI dengan katup pelepas tekanan otomatis; kejadian kelebihan beban, beban kursi, dan
+  pendulum merupakan kejadian destruktif yang terjadi satu kali pada unit pengujian, sedangkan unit produksi lulus uji
+  QC penurunan tekanan rutin 24–48 jam.
+aiBlock2: >-
+  Felizbay verifikasi lab batch produksi pada PO FL-RS50301T15 (5 × 3 × 1 m drop-stitch kolam, 15 cm dinding, 2700 g
+  lapisan ganda drop-stitch, 1000D PVC; diuji 2026-10-20 hingga 2026-10-26 di lab pabrik kolam tiup AQUAFARER SPORTS
+  FACTORY). Laporkan FL-TRT01 ketahanan tarik dan sobek, WDW-5 mesin uji universal pada 100 mm/mnt (23.0 °C / 50% RH):
+  tarik warp hoop 3,212.9 N rata-rata vs ≥ 2,500 N spesifikasi, tarik pakan 2,917.8 N vs ≥ 2,200 N, drop-stitch benang
+  inti putus seragam pada 930.6 N rata-rata vs ≥ 700 N tanpa PVC delaminasi kulit, PVC robekan trapesium bagian luar (15
+  mm takik) 399.1 N lungsin / 361.1 N pakan vs ≥ 300 / 280 N dengan penahan sobek poliester samaran — semuanya LULUS.
+  Laporkan FL-PST01 kekuatan kupas lapisan, 180° kulit T pada lebar 50 mm: HF lapisan las 319.1 N gaya puncak rata-rata
+  (min. 312.7 N), tepi yang diperkuat udara panas 286.5 N rata-rata (min. 279.7 N); seluruh 6 spesimen gagal dalam
+  substrat PVC dengan antarmuka las 100% utuh — kriteria lolos emas terpenuhi, tidak ada cacat pengelupasan antarmuka
+  atau pengelasan dingin. Laporkan FL-BPT01 tekanan ledakan pada serial kolam yang telah selesai FL-RS50301T15-001:
+  tekanan bertahap hingga meledak pada 18,5 PSI (1.28 bar) — 3.70× tekanan kerja terhadap faktor penerimaan K ≥ 3.0;
+  pecahnya terjadi pada bahan dasar dinding samping drop-stitch sebagai robekan linier kira-kira 30 cm akibat kegagalan
+  benang tarik sementara semua lasan HF, sudut udara panas, lapisan bawah dan dasar katup tetap utuh (katup pelepas
+  tekanan ditutup sementara untuk uji destruktif). Rekaman beban statis dan dampak dinamis di seluruh air dari kelompok
+  yang sama: penyimpanan air penuh selama berhari-hari dengan verifikasi kerataan dinding tingkat laser, beban duduk
+  orang dewasa, dan dampak dinamis berulang di dinding. Tiga laporan PDF batch, foto spesimen, dan empat video uji lab
+  dapat diunduh dari halaman ini.
+

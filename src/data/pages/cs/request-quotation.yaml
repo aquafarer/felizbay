@@ -188,8 +188,8 @@ form_standard:
       required: true
       options:
         - V rámci 30 dní
-        - 30-{0}}
-        - 60-{0}}
+        - 30-60 dní
+        - 60-90 dní
         - Plánování dopředu (90+ dní)
         - Jen zkoumám
     - name: message
@@ -247,7 +247,7 @@ form_project:
       label: Rozsah množství
       type: text
       required: true
-      placeholder: např. 20-{0}} za 12 měsíců
+      placeholder: např. 20-50 jednotek za 12 měsíců
     - name: customRequirements
       label: Potřeby vlastní konfigurace
       type: textarea
@@ -273,8 +273,8 @@ form_project:
       required: true
       options:
         - Naléhavé (do 30 dní)
-        - Standardní (30-{0}})
-        - Plánováno (60-{0}})
+        - Standardní (30-60 dní)
+        - Plánováno (60-90 dní)
         - Plánování do budoucna (90+ dní)
     - name: message
       label: Podrobnosti a požadavky projektu

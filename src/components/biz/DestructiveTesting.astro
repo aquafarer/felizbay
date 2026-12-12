@@ -1,0 +1,320 @@
+---
+/**
+ * Destructive Testing body — shared by src/pages/destructive-testing.astro
+ * (EN root) and src/pages/[lang]/destructive-testing.astro (37 locales,
+ * §19.50). Display text comes from the per-language page YAML; this file
+ * carries only structure and program fields (icons, hrefs, images, videos,
+ * PDF paths, report IDs, test dates). All figures come from the factory test
+ * reports — do not edit without the matching revised report.
+ */
+import Icon from '~/components/ui/Icon.astro';
+import { localizeHref } from '~/i18n/routing';
+
+interface Props {
+  page: any;
+  lang?: string;
+}
+
+const { page, lang = 'en' } = Astro.props;
+const lh = (href: string) => localizeHref(href, lang);
+
+const STAGE_ICONS = ['tabler:flask', 'tabler:bolt', 'tabler:target-arrow'];
+
+const STAGE_PDFS = [
+  {
+    pdf: '/files/felizbay-destructive-test-stage1-raw-material.pdf',
+    pdfName: 'felizbay-destructive-test-stage1-raw-material.pdf',
+  },
+  {
+    pdf: '/files/felizbay-destructive-test-stage2-welding-burst.pdf',
+    pdfName: 'felizbay-destructive-test-stage2-welding-burst.pdf',
+  },
+  {
+    pdf: '/files/felizbay-destructive-test-stage3-full-load.pdf',
+    pdfName: 'felizbay-destructive-test-stage3-full-load.pdf',
+  },
+];
+
+const FINAL_PDF = '/files/felizbay-destructive-test-final-report.pdf';
+
+const LAB_REPORT_IDS = ['FL-TRT01', 'FL-PST01', 'FL-BPT01'];
+const LAB_DATES = ['2026-10-20', '2026-10-25', '2026-10-26'];
+const LAB_ICONS = ['tabler:arrows-diff', 'tabler:tools', 'tabler:gauge', 'tabler:droplets'];
+
+const LAB_MEDIA = [
+  {
+    images: [
+      '/images/testing/lab-tensile-tear.webp',
+      '/images/testing/lab-tensile-tear-curve.webp',
+      '/images/testing/lab-tensile-tear-post-test.webp',
+    ],
+    video: '/files/felizbay-lab-test-tensile-tear.mp4',
+    poster: '/images/testing/lab-tensile-tear-video-still.webp',
+    pdf: '/files/felizbay-lab-test-tensile-tear.pdf',
+  },
+  {
+    images: ['/images/testing/lab-seam-peel.webp', '/images/testing/lab-seam-peel-peak-force.webp'],
+    video: '/files/felizbay-lab-test-seam-peel.mp4',
+    poster: '/images/testing/lab-seam-peel-video-still.webp',
+    pdf: '/files/felizbay-lab-test-seam-peel.pdf',
+  },
+  {
+    images: [],
+    video: '/files/felizbay-lab-test-burst-pressure.mp4',
+    poster: '',
+    pdf: '/files/felizbay-lab-test-burst-pressure.pdf',
+  },
+  {
+    images: ['/images/testing/lab-full-water-static-impact.webp'],
+    video: '/files/felizbay-lab-test-full-water-static-impact.mp4',
+    poster: '/images/testing/lab-full-water-static-impact.webp',
+    pdf: '',
+  },
+];
+
+const RELATED_HREFS = ['/quality-control/', '/compliance/', '/manufacturing/', '/wholesale/'];
+---
+
+<section class="px-4 md:px-6 pt-12 md:pt-16 pb-10 mx-auto max-w-6xl">
+  <header class="mb-10 md:mb-12 max-w-3xl">
+    <p class="text-sm font-semibold uppercase tracking-wider text-primary dark:text-blue-400 mb-2">
+      {page.header?.eyebrow}
+    </p>
+    <h1 class="text-4xl md:text-5xl font-bold leading-tighter tracking-tighter font-heading">{page.header?.title}</h1>
+    <p class="mt-4 text-xl text-gray-500 dark:text-slate-400 font-medium">{page.header?.subtitle}</p>
+    <div class="mt-6 flex flex-wrap gap-3">
+      <a
+        href={FINAL_PDF}
+        download
+        class="inline-flex items-center gap-2 px-6 py-3 bg-gray-900 dark:bg-slate-700 text-white font-semibold rounded-full hover:bg-gray-800 dark:hover:bg-slate-600 transition-all text-sm"
+      >
+        <Icon name="tabler:file-download" class="w-4 h-4" /> {page.header?.ctaPrimary}
+      </a>
+      <a
+        href={lh('/quality-control/')}
+        class="inline-flex items-center gap-2 px-6 py-3 border border-gray-300 dark:border-slate-600 font-semibold rounded-full hover:bg-gray-50 dark:hover:bg-slate-800 transition-all text-sm"
+      >
+        <Icon name="tabler:shield-check" class="w-4 h-4" /> {page.header?.ctaSecondary}
+      </a>
+    </div>
+  </header>
+
+  <section class="mb-10">
+    <div class="p-6 rounded-2xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+      <div class="flex items-start gap-4">
+        <span class="flex-shrink-0 w-10 h-10 flex items-center justify-center rounded-xl bg-sky-100 dark:bg-sky-900/50 text-primary dark:text-sky-300">
+          <Icon name="tabler:ruler-measure" class="w-5 h-5" />
+        </span>
+        <div>
+          <h2 class="text-lg font-bold text-gray-900 dark:text-slate-100 mb-2">{page.specimen?.title}</h2>
+          <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed">{page.specimen?.text}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mb-14">
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
+      {(page.keyStats?.items ?? []).map((s: any) => (
+        <div class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-gray-100 dark:border-slate-800">
+          <div class="text-xl font-bold text-gray-900 dark:text-slate-100">{s.value}</div>
+          <div class="text-xs text-gray-500 dark:text-slate-400 mt-1">{s.label}</div>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="mb-14">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-1">{page.stages?.title}</h2>
+    <p class="text-sm text-gray-500 dark:text-slate-400 mb-6 max-w-3xl leading-relaxed">{page.stages?.subtitle}</p>
+    <div class="grid md:grid-cols-2 gap-4">
+      {(page.stages?.items ?? []).map((s: any, i: number) => (
+        <div class="p-6 rounded-2xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+          <div class="flex items-center justify-between mb-3">
+            <span class="flex w-10 h-10 items-center justify-center rounded-xl bg-sky-100 dark:bg-sky-900/50 text-primary dark:text-sky-300">
+              <Icon name={STAGE_ICONS[i] ?? 'tabler:flask'} class="w-5 h-5" />
+            </span>
+            <span class="text-[10px] font-mono font-semibold uppercase tracking-wider text-gray-400 dark:text-slate-500">
+              {['RPT-FB-QC-20261113-S1', 'RPT-FB-QC-20261113-S2', 'RPT-FB-QC-20261113-S3'][i] ?? ''}
+            </span>
+          </div>
+          <p class="text-xs font-bold uppercase tracking-wider text-primary dark:text-sky-400 mb-1">{s.stage}</p>
+          <h3 class="text-lg font-bold text-gray-900 dark:text-slate-100 mb-2">{s.title}</h3>
+          <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed mb-4">{s.intro}</p>
+          <ul class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed space-y-1.5 list-disc pl-5 mb-4">
+            {(s.items ?? []).map((item: string) => (
+              <li>{item}</li>
+            ))}
+          </ul>
+          <p class="text-xs text-gray-500 dark:text-slate-500 mb-4">{s.photos}.</p>
+          <a
+            href={STAGE_PDFS[i]?.pdf}
+            download
+            class="inline-flex items-center gap-2 px-4 py-2 border border-gray-300 dark:border-slate-600 rounded-full text-sm font-semibold hover:bg-white dark:hover:bg-slate-700 transition-all"
+          >
+            <Icon name="tabler:file-download" class="w-4 h-4" />
+            {s.download}
+          </a>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="mb-14">
+    <div class="p-6 rounded-2xl border border-sky-200 dark:border-sky-900/50 bg-sky-50 dark:bg-sky-950/30">
+      <div class="flex items-start gap-4">
+        <span class="flex-shrink-0 w-10 h-10 flex items-center justify-center rounded-xl bg-white dark:bg-slate-900 text-primary dark:text-sky-300">
+          <Icon name="tabler:award" class="w-5 h-5" />
+        </span>
+        <div class="flex-1">
+          <div class="flex flex-wrap items-baseline gap-3 mb-2">
+            <h2 class="text-lg font-bold text-gray-900 dark:text-slate-100">{page.finalReport?.title}</h2>
+            <span class="text-[10px] font-mono font-semibold uppercase tracking-wider text-gray-400 dark:text-slate-500">
+              RPT-FB-QC-20261113-FINAL
+            </span>
+          </div>
+          <ul class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed space-y-1.5 list-disc pl-5 mb-4">
+            {(page.finalReport?.items ?? []).map((item: string) => (
+              <li>{item}</li>
+            ))}
+          </ul>
+          <a
+            href={FINAL_PDF}
+            download
+            class="inline-flex items-center gap-2 px-4 py-2 bg-gray-900 dark:bg-slate-700 text-white rounded-full text-sm font-semibold hover:bg-gray-800 dark:hover:bg-slate-600 transition-all"
+          >
+            <Icon name="tabler:file-download" class="w-4 h-4" />
+            {page.finalReport?.download}
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="batch-lab-verification" class="mb-14 scroll-mt-24">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-1">
+      {page.batch?.titlePre} {page.batch?.po}
+    </h2>
+    <p class="text-sm text-gray-500 dark:text-slate-400 mb-6 max-w-3xl leading-relaxed">{page.batch?.subtitle}</p>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
+      {(page.batch?.stats ?? []).map((s: any) => (
+        <div class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-gray-100 dark:border-slate-800">
+          <div class="text-xl font-bold text-gray-900 dark:text-slate-100">{s.value}</div>
+          <div class="text-xs text-gray-500 dark:text-slate-400 mt-1">{s.label}</div>
+        </div>
+      ))}
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-4">
+      {(page.labTests?.items ?? []).map((t: any, i: number) => (
+        <div class="p-6 rounded-2xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700 flex flex-col">
+          <div class="flex items-center justify-between mb-3">
+            <span class="flex w-10 h-10 items-center justify-center rounded-xl bg-sky-100 dark:bg-sky-900/50 text-primary dark:text-sky-300">
+              <Icon name={LAB_ICONS[i] ?? 'tabler:flask'} class="w-5 h-5" />
+            </span>
+            <span class="text-[10px] font-mono font-semibold uppercase tracking-wider text-gray-400 dark:text-slate-500">
+              {LAB_REPORT_IDS[i] ?? t.reportLabel}
+            </span>
+          </div>
+          {LAB_DATES[i] && (
+            <p class="text-xs font-bold uppercase tracking-wider text-primary dark:text-sky-400 mb-1">{LAB_DATES[i]}</p>
+          )}
+          <h3 class="text-lg font-bold text-gray-900 dark:text-slate-100 mb-2">{t.title}</h3>
+          <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed mb-4">{t.intro}</p>
+          {(LAB_MEDIA[i]?.images ?? []).length > 0 && (
+            <figure class="mb-4">
+              <img
+                src={LAB_MEDIA[i].images[0]}
+                alt={t.imagesAlts?.[0] ?? t.title}
+                class="w-full rounded-xl border border-gray-200 dark:border-slate-700"
+                loading="lazy"
+                decoding="async"
+              />
+              {LAB_MEDIA[i].images.length > 1 && (
+                <div class="grid grid-cols-2 gap-2 mt-2">
+                  {LAB_MEDIA[i].images.slice(1).map((img: string, j: number) => (
+                    <img
+                      src={img}
+                      alt={t.imagesAlts?.[j + 1] ?? t.title}
+                      class="w-full aspect-video object-cover rounded-lg border border-gray-200 dark:border-slate-700"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  ))}
+                </div>
+              )}
+            </figure>
+          )}
+          <ul class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed space-y-2 mb-4">
+            {(t.items ?? []).map((item: string) => (
+              <li class="flex gap-2">
+                <Icon name="tabler:check" class="w-4 h-4 flex-shrink-0 mt-0.5 text-emerald-500" />
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+          <video
+            controls
+            preload="metadata"
+            poster={LAB_MEDIA[i]?.poster || undefined}
+            class="w-full aspect-video rounded-xl bg-black border border-gray-200 dark:border-slate-700 mb-4"
+            aria-label={`${t.title} ${page.labTests?.videoAriaSuffix}`}
+          >
+            <source src={LAB_MEDIA[i]?.video} type="video/mp4" />
+          </video>
+          {LAB_MEDIA[i]?.pdf && (
+            <a
+              href={LAB_MEDIA[i].pdf}
+              download
+              class="inline-flex items-center gap-2 px-4 py-2 border border-gray-300 dark:border-slate-600 rounded-full text-sm font-semibold hover:bg-white dark:hover:bg-slate-700 transition-all mt-auto self-start"
+            >
+              <Icon name="tabler:file-download" class="w-4 h-4" />
+              {t.download}
+            </a>
+          )}
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="mb-14 p-6 rounded-2xl border border-amber-200 dark:border-amber-900/50 bg-amber-50 dark:bg-amber-950/30">
+    <h2 class="text-lg font-bold text-amber-900 dark:text-amber-200 mb-3">{page.howToRead?.title}</h2>
+    <ul class="text-sm text-amber-900 dark:text-amber-200 leading-relaxed space-y-2 list-disc pl-5">
+      {(page.howToRead?.items ?? []).map((item: any) => (
+        <li>
+          {item.pre ? (
+            <>
+              {item.pre}{' '}
+              <a href={lh('/compliance/')} class="underline">
+                {item.link}
+              </a>{' '}
+              {item.post}
+            </>
+          ) : (
+            item
+          )}
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="mb-6">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-3">{page.related?.title}</h2>
+    <div class="flex flex-wrap gap-2 text-sm">
+      {(page.related?.links ?? []).map((label: string, i: number) => (
+        <a
+          href={lh(RELATED_HREFS[i] ?? '#')}
+          class="px-4 py-2 rounded-full bg-gray-100 dark:bg-slate-800 hover:bg-gray-200 dark:hover:bg-slate-700 font-medium"
+        >
+          {label}
+        </a>
+      ))}
+    </div>
+  </section>
+</section>
+
+<section class="sr-only" data-ai-block="destructive-testing" aria-hidden="true">
+  <p>{page.aiBlock1}</p>
+  <p>{page.aiBlock2}</p>
+</section>

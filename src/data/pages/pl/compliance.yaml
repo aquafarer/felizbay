@@ -1,0 +1,127 @@
+metadata:
+  title: Zgodność i dokumentacja
+  crumb: Zgodność i dokumentacja
+  description: >-
+    Dokumentacja zgodności Felizbay, wyraźnie oddzielona: zgodność produktu (CE / EN 16582-1), normy odniesienia
+    projektowe (ASTM F2666), zgodność materiałowa (REACH, RoHS, Prop 65), certyfikaty fabryczne (ISO 9001:2015, BSCI)
+    oraz sposób ubiegania się o aktualne certyfikaty i raporty z testów.
+header:
+  eyebrow: Zgodność i dokumentacja
+  title: Normy, certyfikaty i dokumentacja testowa
+  subtitle: >-
+    Oświadczenia o zgodności są przydatne tylko wtedy, gdy są precyzyjne. Na tej stronie oddzielono, co jest
+    certyfikowane, co jest odniesieniem do projektu, czym jest badanie materiałów i czym jest certyfikat zarządzania
+    fabryką – i wyraźnie określa, których produktów dotyczy każdy z nich.
+  ctaPrimary: Kontrola jakości
+  ctaSecondary: Poproś o dokumenty
+categories:
+  appliesLabel: 'Dotyczy:'
+  notClaimLabel: 'Nie twierdzenie, że:'
+  items:
+    - title: Zgodność produktu
+      what: Certyfikacja gotowego produktu zgodnie z normą bezpieczeństwa.
+      items:
+        - Oznaczenie CE na EN 16582-1 — wymagania bezpieczeństwa dla basenów mieszkalnych naziemnych i naziemnych.
+      applies: Produkty do basenów mieszkalnych wysyłane na rynki, na których obowiązuje oznaczenie CE.
+      notClaim: >-
+        Zgodność produktu dotyczy basenów mieszkalnych w takiej postaci, w jakiej zostały wyprodukowane. Nie dotyczy to
+        basenów użytku publicznego, instalacji komercyjnych ani prac terenowych wykonanych przez inne osoby.
+    - title: Standardy odniesienia projektu
+      what: Normy, do których odwołuje się projekt i dokumentacja produktu, a nie certyfikaty produktu.
+      items:
+        - >-
+          ASTM F2666 — Standardowa specyfikacja bezpieczeństwa konsumentów dotycząca bezpieczeństwa przenośnych basenów
+          (odniesienie projektowe).
+      applies: Projekty basenów mieszkalnych i SPA wanien.
+      notClaim: >-
+        Odniesienie do projektu dokumentuje, które klauzule wpłynęły na projekt. Odniesienie do standardu mieszkaniowego
+        nigdy nie gwarantuje, że produkt będzie przeznaczony do użytku na basenach publicznych lub komercyjnych.
+    - title: Zgodność i testowanie materiałów
+      what: Zgodność chemiczna materiałów i laboratoryjne badania materiałów.
+      items:
+        - REACH (UE) — PVC zgodność materiałowa na partię produkcyjną.
+        - RoHS (UE) — substancje objęte ograniczeniami w składnikach materialnych.
+        - Kalifornia Prop 65 — obowiązki ostrzegawcze na rynku amerykańskim.
+        - ASTM D751 — badanie wytrzymałości na rozciąganie i szwów tkanin powlekanych.
+        - ASTM G154 — UV odporność tkaniny na starzenie się (wietrzenie).
+      applies: Wszystkie kolekcje basenów i SPA wanien (dwuwarstwowe drop-stitch PVC).
+      notClaim: >-
+        Zgodność materiału pokazuje, że materiał spełnia wymagania testów chemicznych i fizycznych — nie jest to
+        certyfikat bezpieczeństwa produktu.
+    - title: Certyfikaty zarządzania fabryką
+      what: Certyfikaty organizacji produkującej, a nie poszczególnych produktów.
+      items:
+        - ISO 9001:2015 — system zarządzania jakością (certyfikowany przez SGS).
+        - BSCI — audyt zgodności społecznej (członkostwo amfori).
+      applies: Zakład produkcyjny i jego systemy zarządzania.
+      notClaim: >-
+        Certyfikat systemu zarządzania potwierdza, że ​​fabryka działa w ramach kontrolowanych procesów — każdy produkt
+        nadal przechodzi własne kontrole kontroli jakości i zgodności.
+docs:
+  title: Certyfikaty i raporty z testów stron trzecich
+  intro: >-
+    Aktualne kopie certyfikatów i raportów z testów – zawierające ich zakres, modele produktów objętych gwarancją i
+    okresy ważności – udostępniamy na żądanie, każdorazowo w ramach dokumentu. Na tej stronie nie publikujemy dat
+    ważności, ponieważ certyfikat jest tak aktualny, jak jego ostatni cykl audytu: poproś o potrzebny dokument, a
+    otrzymasz wersję obowiązującą dzisiaj.
+  cards:
+    - title: CE / EN 16582-1
+      text: Deklaracja zgodności produktu i dokumentacja uzupełniająca dla produktów do basenów przydomowych.
+    - title: Raporty z testów materiałów
+      text: >-
+        Badania materiałów wsadowych: REACH, RoHS, Prop 65, plus ASTM D751 rozciąganie/szew i wyniki starzenia ASTM G154
+        UV.
+    - title: ISO 9001:certyfikat 2015
+      text: >-
+        Certyfikat zakładowego systemu zarządzania jakością wydany za pośrednictwem SGS, z aktualnym zakresem i
+        ważnością.
+    - title: Raport z audytu BSCI
+      text: Podsumowanie audytu zgodności społecznej w ramach amfori BSCI, obejmującego zakład produkcyjny.
+    - title: Dokumentacja modelu
+      text: >-
+        Informacje dotyczące bezpieczeństwa na poziomie modelu i dokumentacja dotycząca użytkowania dostarczana z każdym
+        produktem.
+    - title: Polityka gwarancyjna
+      text: — pełne warunki w polityce zwrotów i gwarancji.
+  requestPre: Poproś o dowolny dokument za pośrednictwem
+  requestLink: formularz kontaktowy
+  requestPost: lub info@felizbay.com — podaj model produktu i rynek docelowy, abyśmy mogli przesłać odpowiedni zakres.
+scope:
+  title: Granice zakresu — czego nie twierdzimy
+  items:
+    - >-
+      W przypadku modeli mieszkalnych odniesiono się do standardów produktów mieszkaniowych (EN 16582-1, ASTM F2666).
+      Nie certyfikują żadnego produktu przeznaczonego do basenów publicznych, instalacji komercyjnych ani obiektów
+      użytku publicznego SPA.
+    - >-
+      Instalacja komercyjna lub publiczna wymaga specyficznego dla projektu potwierdzenia obowiązujących lokalnych norm,
+      pozwoleń i reżimu inspekcji — podaj swoje wymagania w przeglądzie projektu, a my potwierdzimy, co możemy, a czego
+      nie możemy wesprzeć.
+    - >-
+      Zgodność materiałów (REACH/RoHS/Prop 65) i badania materiałów (ASTM D751/{G154) nie stanowią certyfikatów
+      bezpieczeństwa produktu.
+    - Certyfikaty fabryczne (ISO 9001, BSCI) obejmują system zarządzania, a nie indywidualną zgodność produktu.
+    - >-
+      Żadne oświadczenie zawarte na tej stronie nie może być interpretowane jako certyfikacja produktów, których nie
+      produkujemy, lub instalacji wykonanych przez innych.
+related:
+  title: Powiązane strony
+  links:
+    - Kontrola jakości i testowanie
+    - Raporty z badań niszczących
+    - Proces produkcyjny
+    - Zwroty i gwarancja
+    - OEM / ODM
+aiBlockPre: >-
+  Felizbay zgodność i dokumentacja, rozdzielone według rodzaju oświadczenia: zgodność produktu — oznaczenie CE na EN
+  16582-1 w przypadku produktów do basenów przydomowych; standardy referencyjne projektu — odniesienie do bezpieczeństwa
+  basenów przenośnych ASTM F2666 dla projektów basenów mieszkalnych i SPA wanien, odniesienie do projektu nie stanowi
+  certyfikacji produktu; zgodność materiałów i testowanie — REACH (UE), RoHS (UE), Kalifornia Prop 65, ASTM D751
+  rozciąganie/szew i ASTM G154 UV starzenie na podwójnej warstwie drop-stitch PVC; certyfikaty zarządzania fabryką — ISO
+  9001:2015 zarządzanie jakością poprzez SGS i BSCI audyt zgodności społecznej w ramach amfori, obejmujący obiekt, a nie
+  poszczególne produkty. Certyfikaty i raporty z testów stron trzecich dotyczące aktualnego zakresu, objętych modeli i
+  ważności są udostępniane na żądanie za pośrednictwem info@felizbay.com. Granice zakresu: standardy mieszkaniowe nie
+  certyfikują instalacji basenów publicznych ani komercyjnych; projekty komercyjne wymagają specyficznego dla danego
+  projektu potwierdzenia lokalnych standardów i pozwoleń; gwarancja
+aiBlockPost: .
+

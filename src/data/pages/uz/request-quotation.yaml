@@ -253,7 +253,7 @@ form_project:
       label: Miqdor diapazoni
       type: text
       required: true
-      placeholder: masalan, 12 oy ichida 20-50 birlik
+      placeholder: masalan, 20-50 birlik 12 oydan ortiq
     - name: customRequirements
       label: Maxsus konfiguratsiya ehtiyojlari
       type: textarea

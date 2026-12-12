@@ -1,0 +1,233 @@
+metadata:
+  title: Zprávy o destruktivním testování
+  crumb: Zprávy o destruktivním testování
+  description: "Felizbay Kompletní zprávy o\_destruktivních zkouškách: Laboratorní ověření výrobní šarže na objednávce FL-RS50301T15\_– pevnost v\_tahu 3,212.9 N, odtrh svarového spoje 319.1 N s\_neporušenými svary 100%, prasknutí při 18,5\_PSI (3.70× pracovní tlak)\_– plus typová zkouška celého procesu: prasknutí při mezní pevnosti svaru při 25,4\_PSI (3.18×), 10,810 L 72hodinové držení při plném zatížení s\_500\_nárazy kyvadla a\_závěrečný závěr o\_uvolnění. Všechny PDF zprávy a\_videa z\_laboratorních zkoušek ke stažení."
+header:
+  eyebrow: Destruktivní testování
+  title: Kompletní zprávy o destruktivních testech
+  subtitle: >-
+    Každý Felizbay bazén je před odesláním testován tlakem – to je rutinní kontrola kvality. Tyto zprávy jdou ještě
+    dále: celá skupina byla záměrně testována až do zničení, krok za krokem, aby se změřila rezerva mezi normálním
+    provozem a selháním. Kromě typového testu je každá výrobní šarže před uvolněním laboratorně ověřena – jsou zde také
+    publikovány zprávy o šarži, fotografie vzorků a laboratorní videa.
+  ctaPrimary: Zpráva o konečném závěru (PDF)
+  ctaSecondary: Rutinní kontrola kvality
+specimen:
+  title: Testovací vzorek
+  text: >-
+    Jedna reprezentativní specifikace bazénu byla testována od konce do konce: bazén 400 × 300 × 120 cm drop-stitch se
+    stěnami 20 cm drop-stitch, spojenými HF / horkovzdušným svařováním + dvousložkovým PU studeným lepidlem. Zprávy
+    nesou ID RPT-FB-QC-20261113-S1/S2/S3/FINAL (datum testu 2026-11-13) a byly vydány jako jeden etapový program:
+    materiál nejprve, spoje jako druhé, kompletní struktura jako poslední.
+keyStats:
+  items:
+    - value: 25.4 PSI
+      label: Konečný tlak při roztržení
+    - value: 3.18×
+      label: Bezpečnostní faktor vyšší než 8 PSI max. pracovní tlak
+    - value: 10,810 L
+      label: 110% přetížit objem plnění
+    - value: 72 hod
+      label: Doba výdrže při plné zátěži
+    - value: '500'
+      label: Nárazy kyvadla
+    - value: 5.6°
+      label: Maximální náklon vnější stěny při přetížení
+stages:
+  title: Tři zkušební fáze
+  subtitle: >-
+    Program eskaluje od vzorků materiálu až po úplnou strukturu: tkanina testovaná až do selhání, spoje zadržené za
+    hranicemi tečení a prasknutí, poté přetížení sestaveného bazénu vodou, hmotností a opakovaným nárazem.
+  items:
+    - stage: Fáze 1
+      title: Destruktivní test surovin a látek
+      intro: >-
+        Samotná tkanina je testována do zničení předtím, než je z ní postavena jakákoliv struktura: 1000D drop-stitch
+        vesmírná tkanina je odebrána z výrobního materiálu a pod tlakem oloupána, vytažena a propíchnuta.
+      items:
+        - 1000D drop-stitch vzorek vesmírné tkaniny z výrobního materiálu
+        - 120 °C příprava horkovzdušného předloupání
+        - 180° zkouška pevnosti v tahu
+        - Rozhraní fuzz cohesive-failure review oddělených ploch
+        - 8,0 PSI tlakový jednobodový punkční test (top-break).
+      photos: 4 fotografie na místě s úplnými testovacími daty
+      download: Stáhnout přehled Fáze 1 (PDF, 3 stránky)
+    - stage: Fáze 2
+      title: Limit procesu svařování a lepení a přetlakový roztržení
+      intro: >-
+        Spoje jsou posunuty za každý provozní limit: kompozitní svařované a lepené hrany jsou drženy při vysoké teplotě
+        po dobu dvou dnů, poté je celá konstrukce nafouknuta k prasknutí uvnitř tryskací klece.
+      items:
+        - >-
+          W.A.L. (čára zarovnání svaru) čára nesouososti 48hodinové měření tečení při vysoké teplotě na kompozitním
+          svařovaném a lepeném okraji
+        - Postupné přetlakové prasknutí uvnitř tlakové klece
+        - Maximální tlak při roztržení 25,4 PSI — 3.18× maximální pracovní tlak 8 PSI
+        - Údaje o tlaku po jednotlivých stupních se zaznamenávají až do selhání
+      photos: Měření tečení a explozivní snímky s údaji o krocích
+      download: Stáhnout přehled fáze 2 (PDF, 3 stránky)
+    - stage: Fáze 3
+      title: Ověření hydrostatického tlaku a dynamického nárazu při plném zatížení
+      intro: >-
+        Sestavený bazén je přetížen vodou, zatížen závažím a opakovaně narážen — konstrukce je validována jako celek,
+        nikoli jako samostatné vzorky materiálu.
+      items:
+        - '110% přetížení: 10,810 L vody zadržené po dobu 72 hodiny'
+        - 20 cm monitorování bočního náklonu stěny – maximální náklon směrem ven 5.6°
+        - 150 kg komprese sedadla na stěně
+        - 500 nárazů kyvadla do konstrukce
+        - Test krouticího momentu příruby ventilu na stěně 20 cm
+      photos: Strukturální testovací zóna s vodou a pískem, fotografie kyvadla a momentu ventilu
+      download: Stáhnout přehled 3. fáze (PDF, 3 stránky)
+finalReport:
+  title: Shrnutí úplného destruktivního testu — závěrečná závěrečná zpráva
+  items:
+    - Všech 8 metrik destruktivního ověřování ze tří fází bylo konsolidováno
+    - Technické posouzení bezpečnostní rezervy napříč designem, materiálem a procesem
+    - Stanovisko ke schválení hromadné výroby
+  download: Stáhnout závěrečnou závěrečnou zprávu (PDF, 2 stránky)
+batch:
+  titlePre: Dávkové laboratorní ověření – PO
+  po: FL-RS50301T15
+  subtitle: >-
+    Výše uvedený typový test měří jednou meze jedné referenční specifikace. Rutinní ověřování šarže jde opačným
+    způsobem: vzorky materiálu, svarů a roztržení se odebírají ze skutečného výrobního cyklu a před odesláním šarže se
+    stahují ke zničení ve stejné tovární laboratoři. Dávka FL-RS50301T15 – 5 × 3 × 1 m bazénů s 15 cm stěnami v 2700 g
+    dvouvrstvé drop-stitch – byla ověřena 2026-10-20 – 2026-10-26. Záznamy laboratoře, fotografie vzorků a všechny tři
+    zprávy PDF jsou níže.
+  stats:
+    - value: 3, 212.9 N
+      label: Pevnost v tahu po dávkách (spec ≥ 2,500 N)
+    - value: 930.6 N
+      label: Limit příze Drop-stitch (specifikace ≥ 700 N)
+    - value: 319.1 N
+      label: HF průměr odlupování švu – svary 100% neporušené
+    - value: 18,5 PSI
+      label: Dávkový tlak při roztržení — 3.70× pracovní tlak
+labTests:
+  videoAriaSuffix: video z laboratorního testu
+  items:
+    - title: Odolnost v tahu a roztržení
+      intro: >-
+        Nástěnná tkanina z výrobní šarže, jádrové příze drop-stitch a vnější PVC vytažené k destrukci na WDW-5
+        univerzálním testovacím stroji rychlostí 100 mm/min (23.0 °C / 50% RH) – simulující napnutí obruče několika
+        tunami vody a poškození poškrábáním.
+      items:
+        - Warp (obruč) tažná síla 3, 212.9 N prům. — specifikace ≥ 2,500 N
+        - útek v tahu 2, 917.8 N prům. — specifikace ≥ 2,200 N
+        - >-
+          Drop-stitch jádrové příze se přetrhly rovnoměrně při 930.6 N prům. bez PVC delaminace kůže – specifikace ≥ 700
+          N
+        - >-
+          Vnější PVC lichoběžníková trhlina (15 mm zářez) 399.1 N osnova / 361.1 N útek – polyesterová tkanina zadržela
+          každou trhlinu
+      imagesAlts:
+        - WDW-5 univerzální testovací stroj natahující pás tkaniny na stěnu z výrobní šarže
+        - 'Živé zobrazení testu během lichoběžníkového roztržení: maximální trhací síla, metoda a verdikt PASS'
+        - Potestové tahové a trhací vzorky s roztrhanými okraji zachycenými řídkou
+      download: Stáhnout zprávu o odolnosti proti tahu a roztržení (PDF)
+    - title: Síla odlupování švů
+      intro: >-
+        Pásy protínají výrobní HF svařované švy a okraje vyztužené horkým vzduchem, odlupované na 180° (T-odlupování,
+        šířka 50 mm) až do selhání. Kritérium zlatého průchodu: PVC substrát se roztrhne, zatímco svařované rozhraní
+        zůstane 100% spojené.
+      items:
+        - HF svarové spoje 319.1 N průměrná špičková síla (min. 312.7 N) – svary 100% neporušené
+        - Horkým vzduchem vyztužené okraje 286.5 N průměr (min. 279.7 N) – okrajová páska neporušená
+        - Všech 6 vzorků selhalo v základním materiálu – nulové vady odlupování na rozhraní nebo studeného sváru
+      imagesAlts:
+        - 180° T-odlupovací test na produkčním HF svařovaném pruhu švu v tahovém testovacím stroji
+        - Zobrazení maximální síly během testování odlupování švu s verdiktem PASS
+      download: Stáhnout zprávu o síle odlupování švu (PDF)
+    - title: Trhací tlak
+      intro: >-
+        Hotový bazén z hromadné výroby (sériový FL-RS50301T15-001) natlakovaný krok za krokem uvnitř tovární
+        bezpečnostní šachty až do prasknutí. Přijetí vyžaduje, aby tlak při roztržení dosáhl alespoň 3.0× pracovního
+        tlaku bez oddělování švů před tímto prahem.
+      items:
+        - Tlak při roztržení 18,5 PSI (1.28 bar) — 3.70× pracovní tlak, PASS (akceptace K ≥ 3.0)
+        - >-
+          Prasknutí v základním materiálu boční stěny drop-stitch: ~30 cm lineární roztržení v důsledku porušení tahové
+          příze
+        - Všechny HF svary, horkovzdušné rohy, spodní švy a základny ventilů neporušené – nulová delaminace
+      download: Stáhnout zprávu Burst Pressure (PDF)
+    - title: Statické zatížení plné vody a dynamický dopad
+      reportLabel: Video důkaz
+      intro: >-
+        Dokončený bazén ze stejné šarže naplněný vodou: rovinnost stěny je ověřena laserovou hladinou napříč výplní,
+        poté stěna zatíží sedící dospělou a opakovaný dynamický náraz. Přístrojovým ekvivalentem tohoto pokusu je výše
+        uvedený stupeň 3 typového testu.
+      items:
+        - Celodenní statické držení při plné vodě s rovinností stěny kontrolovanou laserovou hladinou — žádné vyboulení
+        - Dospělý sedící zatížení na stěnu a opakovaný dynamický náraz
+        - Pouze film – údaje o přístrojovém 110% zadržení přetížení a nárazu kyvadla viz fáze 3 výše
+      imagesAlts:
+        - Bazén plný vody s laserovou vodováhou ověřující rovinnost stěny
+howToRead:
+  title: Jak číst tyto výsledky
+  items:
+    - pre: >-
+        Toto jsou tovární destruktivní typové testy na jedné reprezentativní specifikaci (400 × 300 × 120 cm, 20 cm
+        drop-stitch stěny). Měří bezpečnostní rezervy při kontrolovaném přetížení – nejsou certifikací produktu;
+        dokumentace shody je uvedena samostatně na
+      link: stránka shody
+      post: .
+    - >-
+      Limit výbuchu 25,4 PSI a marže 3.18× jsou rezervou, nikoli provozním cílem. Denní používání zůstává na
+      doporučených 4–6 PSI a přetlakový ventil automaticky udržuje pracovní tlak v rozsahu.
+    - >-
+      Dávkové laboratorní ověření (PO FL-RS50301T15) je rutinní produkční kontrola kvality: vzorky vyříznuté ze
+      skutečného výrobního cyklu musí splňovat kritéria přijatelnosti materiálu, svaru a roztržení ve zprávách FL-TRT01,
+      FL-PST01 a FL-BPT01. Potvrzuje šarži – výše uvedená typová zkouška měří návrh.
+    - >-
+      Plnění přetížením 110%, zatížení sedadla 150 kg a 500 nárazů kyvadla byly jednorázové destruktivní události na
+      testovací jednotce. Produkční jednotky se po takovém zatížení neodesílají – každý dodaný fond místo toho projde
+      rutinním testem kontroly kvality při poklesu tlaku 24–48 hodiny.
+    - >-
+      Stěny nejsou určeny k sezení, stání nebo skákání při běžném používání a žádný destruktivní výsledek nemění omezení
+      použití uvedená v dokumentaci k produktu.
+related:
+  title: Související stránky
+  links:
+    - Kontrola a testování kvality
+    - Soulad a dokumentace
+    - Výrobní proces
+    - Velkoobchodní program
+aiBlock1: >-
+  Felizbay protokoly o úplném destruktivním testu: kompletní 400 × 300 × 120 cm drop-stitch nafukovací bazén s 20 cm
+  stěnami, spojené vysokofrekvenčním/horkovzdušným svařováním a dvousložkovým polyuretanovým lepidlem za studena
+  kompozitní lepení, byl testován ke zničení ve třech fázích (zprávy RPT-FB-QC-20261113-S1/S2/S3/FINAL, datum testu
+  2026-11-13). Surovina a látka fáze 1: 1000D drop-stitch vzorkování prostorové tkaniny, 120 °C předloupání horkým
+  vzduchem, 180° zkouška pevnosti v tahu při odlupování, kontrola porušení koheze soudržnosti rozhraním fuzz, 8,0 PSI
+  tlakový jednobodový propichovací test s horním zlomem. Limit procesu svařování a lepení 2. fáze: W.A.L. čára vyrovnání
+  svaru 48hodinové vysokoteplotní měření tečení na kompozitním svařovaném a lepeném okraji, krokové přetlakové roztržení
+  uvnitř tryskací klece s maximálním tlakem roztržení 25,4 PSI — 3.18× 8 PSI maximální pracovní tlak. Stupeň 3
+  hydrostatický a dynamický náraz při plném zatížení: 110% naplnění přetížením 10,810 L drženo 72 hodiny s maximálním
+  nakloněním vnější stěny 5.6°, 150 kg stlačení sedadla, 500 nárazů kyvadla, test krouticího momentu příruby ventilu na
+  stěně 20 cm. Závěrečná závěrečná zpráva: konsolidováno všech 8 metrik destruktivního ověřování, technické posouzení
+  bezpečnostního rozpětí napříč designem, materiálem a procesem, schválení vydání pro hromadnou výrobu. Všechny čtyři
+  přehledy PDF lze stáhnout z této stránky. Návod na čtení: tovární destruktivní typové zkoušky na jedné reprezentativní
+  specifikaci měřící bezpečnostní rezervy při řízeném přetížení, nikoli certifikace výrobku (dokumentace shody uvedená
+  samostatně); rezerva prasknutí je rezerva, nikoli provozní cíl – denní použití zůstává na doporučených 4–6 PSI s
+  automatickým uvolněním přetlakového ventilu; přetížení, zatížení sedadla a kyvadlo byly jednorázové destruktivní
+  události na testovací jednotce, zatímco výrobní jednotky prošly rutinním 24–48 hodiny testem kontroly kvality při
+  poklesu tlaku.
+aiBlock2: >-
+  Felizbay ověření produkční šarže v PO FL-RS50301T15 (5 × 3 × 1 m drop-stitch pooly, 15 cm stěny, 2700 g dvouvrstvé
+  drop-stitch, 1000D PVC; testováno 2026-10-20 až 2026-10-26 v laboratoři závodu na výrobu nafukovacích bazénů AQUAFARER
+  SPORTS FACTORY). Uveďte FL-TRT01 odolnost v tahu a roztržení, WDW-5 univerzální testovací stroj při 100 mm/min (23.0
+  °C / 50% RH): warp obruč v tahu 3,212.9 N prům. vs ≥ 2,500 N spec, útek v tahu 2,917.8 N vs ≥ 2,200 N, drop-stitch
+  jádrové příze se lámaly rovnoměrně při 930.6 N prům. vs. ≥ 700 N bez PVC delaminace kůže, vnější PVC lichoběžníkové
+  natržení (15 mm zářez) 399.1 N osnova / 361.1 N útek vs ≥ 300 / 280 N s pojistkou proti roztržení z polyesterové
+  tkaniny – vše PASS. Uveďte FL-PST01 pevnost odlupování švu, 180° T-odlupování při 50 mm šířce: HF svarové švy 319.1 N
+  průměrná špičková síla (min. 312.7 N), okraje vyztužené horkým vzduchem 286.5 N prům. (min. 279.7 N); všech 6 vzorků
+  selhalo v PVC substrátu s nedotčenými svarovými rozhraními 100% – splněno kritérium zlatého průchodu, nulové
+  odlupování na rozhraní nebo vady svaru za studena. Zpráva FL-BPT01 praskací tlak na dokončeném seriálu bazénu
+  FL-RS50301T15-001: postupné natlakování k prasknutí na 18,5 PSI (1.28 bar) — 3.70× pracovní tlak proti faktoru
+  přijatelnosti K ≥ 3.0; došlo k prasknutí v základním materiálu boční stěny drop-stitch jako přibližně 30 cm lineární
+  roztržení v důsledku porušení tahové příze, zatímco všechny HF svary, horkovzdušné rohy, spodní švy a základny ventilů
+  zůstaly nedotčené (přetlakový ventil byl dočasně utěsněn kvůli destruktivní zkoušce). Záběry plného statického
+  zatížení a dynamického nárazu ze stejné šarže: celodenní zadržování plné vody s laserovým ověřením rovinnosti stěny,
+  zatížením dospělých sedících a opakovaným dynamickým dopadem na stěnu. Z této stránky lze stáhnout tři dávkové zprávy
+  PDF, fotografie vzorků a čtyři videa z laboratorních testů.
+

@@ -293,7 +293,7 @@ js:
   footprintRound: Ø {d} m oyoq izi
   footprintRect: '{l} × {w} m oyoq izi'
   fitsLine: '{models} sizning {L} × {W} m toza hududingizga mos keladi'
-  modelLine: '{id} — {size} m, FOB ${2}}/dona @ 20 pcs'
+  modelLine: '{id} — {size} m, FOB ${fob}/dona @ 20 pcs'
   notices:
     partial: >-
       To'liq mosligini tekshirish uchun uzunlik va kenglikni kiriting - shu vaqtgacha qo'pol maydon chelaklari amal

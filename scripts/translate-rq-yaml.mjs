@@ -102,6 +102,10 @@ const PRESERVE_PATTERNS = [
   /\bUAE\b/g,
   /\bUSA\b/g,
   /[\w.+-]+@[\w.-]+\.\w+/g,
+  // §19.50 移植（必须排在单值单位模式之前）：数值范围整体成令牌
+  // （"30-60 days" / "60-90 days"）——否则残留 "30-{{N}}" 连字符邻接令牌，
+  // MT 确定性吞括号（cs/sk/sr/fa "30-{0}}"，20 语言历史污染）
+  /\d+(?:[.,]\d+)?\s*[–-]\s*\d+(?:[.,]\d+)?\s*(?:m|cm|mm|km|kg|PSI|kWh?|W|°C|°F|hours?|days?|minutes?|liters?|litres?|units?|tons?|%|×|m³|t|L|g)(?![A-Za-z])/gi,
   // §19.47 修复：补 (?![A-Za-z]) 前瞻——旧版 "2 minutes" 里 "2 m" 被吞成占位符，
   // 译者拿到 "{{n}}inutes" 垃圾源文，unprotect 后拼出 "2 mMinuten" 类拼接垃圾
   //（de/ru/el/kk/sr/bg 实测中招）。加前瞻后 minutes/months/seconds 不再被
@@ -145,6 +149,29 @@ function protect(text) {
 
 function unprotect(text, map) {
   return text.replace(/\{\{(\d+)\}\}/g, (m, i) => map[Number(i)] ?? m);
+}
+
+// §19.50 移植（自 translate-support-yaml.mjs）：MT 偶发吞令牌括号
+// （"30-{{0}}" → "30-{0}}"，cs/da/et/... 20 语言实测中招）或复制/丢失
+// 令牌。校验：剥离合法 {{N}} 后不得残留单括号形态；令牌多重集必须与源
+// 一致（允许重排，禁止复制/丢失/越界索引）。
+function tokenCounts(text) {
+  const m = new Map();
+  for (const mm of text.matchAll(/\{\{(\d+)\}\}/g)) m.set(mm[1], (m.get(mm[1]) || 0) + 1);
+  return m;
+}
+
+function tokensIntact(src, t) {
+  if (typeof t !== 'string') return false;
+  const stripped = t.replace(/\{\{\d+\}\}/g, '');
+  if (/\{\d+\}\}/.test(stripped) || /\{\{\d+\}(?!\})/.test(stripped)) return false;
+  const a = tokenCounts(src);
+  const b = tokenCounts(t);
+  if (a.size !== b.size) return false;
+  for (const [k, n] of a) {
+    if (b.get(k) !== n) return false;
+  }
+  return true;
 }
 
 async function fetchJson(url) {
@@ -234,7 +261,8 @@ async function fillDict(dict, lang, allSegments) {
     if (translated) {
       batch.forEach((item, i) => {
         const t = translated[i];
-        if (typeof t === 'string' && t && !isFossil(lang, item.preserved, t)) dict.set(item.preserved, t);
+        if (typeof t === 'string' && t && !isFossil(lang, item.preserved, t) && tokensIntact(item.preserved, t))
+          dict.set(item.preserved, t);
       });
     }
     // 批量失败/质量门拒绝的段 → 逐段回退 single + MyMemory（均过质量门）
@@ -245,7 +273,7 @@ async function fillDict(dict, lang, allSegments) {
         await sleep(RATE_MS);
         t = await googleSingle(item.preserved, lang);
         apiCalls++;
-        if (isFossil(lang, item.preserved, t)) t = null;
+        if (isFossil(lang, item.preserved, t) || !tokensIntact(item.preserved, t)) t = null;
       } catch {
         apiCalls++;
         t = null;
@@ -255,7 +283,7 @@ async function fillDict(dict, lang, allSegments) {
           await sleep(RATE_MS);
           t = await myMemory(item.preserved, lang);
           apiCalls++;
-          if (isFossil(lang, item.preserved, t)) t = null;
+          if (isFossil(lang, item.preserved, t) || !tokensIntact(item.preserved, t)) t = null;
         } catch {
           apiCalls++;
           t = null;
@@ -355,6 +383,20 @@ async function main() {
   }
 
   loadCache();
+
+  // §19.50 移植：清除令牌损坏的缓存条目（"30-{{0}}" → "30-{0}}" 类 MT 吞
+  // 括号历史污染，20 语言 request-quotation 实测），剔除后由 fillDict
+  // 走 single + MyMemory 重译；全通道失败安全回退 EN
+  let purged = 0;
+  for (const [k, v] of Object.entries(cache)) {
+    const idx = k.indexOf('::');
+    if (idx < 0) continue;
+    if (!tokensIntact(k.slice(idx + 2), v)) {
+      delete cache[k];
+      purged++;
+    }
+  }
+  if (purged > 0) console.log(`cache: purged ${purged} token-corrupted entries`);
 
   let totalFailed = 0;
 

@@ -1,0 +1,247 @@
+metadata:
+  title: Destructieve testrapporten
+  crumb: Destructieve testrapporten
+  description: >-
+    Felizbay volledige destructieve testrapporten: productie-batch laboratoriumverificatie op PO FL-RS50301T15 —
+    trekkracht 3,212.9 N, naadafpellen 319.1 N met lassen 100% intact, barsten bij 18,5 PSI (3.70× werkdruk) — plus de
+    volledige procestypetest: lasgrensbarsten bij 25,4 PSI (3.18×), a 10,810 L 72 uur durende volledige lading met 500
+    slingerinslagen en de uiteindelijke conclusie van de release. Alle PDF rapporten en laboratoriumtestvideo's kunnen
+    worden gedownload.
+header:
+  eyebrow: Destructief testen
+  title: Destructieve testrapporten over het volledige proces
+  subtitle: >-
+    Elk Felizbay zwembad wordt aan een druktest onderworpen voordat het wordt verzonden; dat is routinematige
+    kwaliteitscontrole. Deze rapporten gaan nog verder: een complete pool werd bewust stap voor stap tot aan de
+    vernietiging getest, om te meten hoeveel marge er zit tussen normale werking en falen. Naast de typetest wordt elke
+    productiebatch vóór de vrijgave door het laboratorium geverifieerd. De batchrapporten, voorbeeldfoto's en
+    laboratoriumvideo's worden hier ook gepubliceerd.
+  ctaPrimary: Eindconclusierapport (PDF)
+  ctaSecondary: Routinematige kwaliteitscontrole
+specimen:
+  title: Testexemplaar
+  text: >-
+    Eén representatieve zwembadspecificatie werd van begin tot eind getest: een 400 × 300 × 120 cm drop-stitch zwembad
+    met 20 cm drop-stitch wanden, verbonden door HF / heteluchtlassen + tweecomponenten PU koude lijm. Rapporten dragen
+    de ID's RPT-FB-QC-20261113-S1/S2/S3/FINAL (testdatum 2026-11-13) en zijn uitgegeven als één gefaseerd programma:
+    eerst het materiaal, daarna de verbindingen en als laatste de volledige structuur.
+keyStats:
+  items:
+    - value: 25,4 PSI
+      label: Ultieme barstdruk
+    - value: 3.18×
+      label: Veiligheidsfactor meer dan 8 PSI maximale werkdruk
+    - value: 10,810 L
+      label: 110% overbelasting vulvolume
+    - value: 72 uur
+      label: Houdtijd bij volledige belasting
+    - value: '500'
+      label: Slingerinslagen
+    - value: 5.6°
+      label: Max. buitenmuur leunt bij overbelasting
+stages:
+  title: De drie testfasen
+  subtitle: >-
+    Het programma escaleert van materiaalmonsters naar de volledige structuur: het weefsel is getest tot het kapot is,
+    de verbindingen worden voorbij hun kruip- en barstlimieten gehouden en vervolgens wordt het geassembleerde zwembad
+    overbelast met water, gewicht en herhaalde schokken.
+  items:
+    - stage: Fase 1
+      title: Destructieve test voor grondstoffen en stoffen
+      intro: >-
+        Het weefsel zelf wordt getest op vernietiging voordat er enige structuur uit wordt opgebouwd: 1000D drop-stitch
+        ruimteweefsel wordt bemonsterd uit productiemateriaal en onder druk gepeld, getrokken en doorboord.
+      items:
+        - 1000D drop-stitch Bemonstering van ruimtestof uit productiemateriaal
+        - 120 °C pre-peeling met hete lucht
+        - 180° treksterktetesten
+        - Interface fuzz samenhangende foutbeoordeling van de gescheiden vlakken
+        - 8.0 PSI éénpunts lektest onder druk (top-break).
+      photos: 4 foto's ter plaatse met volledige testgegevens
+      download: Fase 1-rapport downloaden (PDF, 3 pagina's)
+    - stage: Fase 2
+      title: Lassen en lijmen Proceslimiet en overdrukburst
+      intro: >-
+        De verbindingen worden tot voorbij elke operationele limiet geduwd: samengestelde gelaste en gelijmde randen
+        worden twee dagen op hoge temperatuur gehouden, waarna de volledige constructie wordt opgeblazen om in een
+        explosiekooi te barsten.
+      items:
+        - >-
+          W.A.L. (lasuitlijningslijn) verkeerde uitlijningslijn 48 uur durende kruipmeting bij hoge temperatuur op de
+          gelaste en gelijmde composietrand
+        - Stap voor stap barstte de overdruk in een explosiekooi los
+        - Ultieme barstdruk 25,4 PSI — 3.18× de 8 PSI maximale werkdruk
+        - Drukgegevens worden stap voor stap geregistreerd tot aan de storing
+      photos: Kruipmeting en explosiefoto's met stapgegevens
+      download: Fase 2-rapport downloaden (PDF, 3 pagina's)
+    - stage: Fase 3
+      title: Hydrostatische druk en dynamische impactvalidatie bij volledige belasting
+      intro: >-
+        Het geassembleerde zwembad wordt overladen met water, belast met gewicht en herhaaldelijk getroffen - de
+        structuur wordt als geheel gevalideerd, niet als afzonderlijke materiaalmonsters.
+      items:
+        - '110% overbelastingsvulling: 10,810 L water vastgehouden gedurende 72 uur'
+        - 20 cm Monitoring van zijdelingse vervorming van muren — maximale uitwaartse helling 5.6°
+        - 150 kg zitcompressie aan de muur
+        - 500 slingerinslagen tegen de constructie
+        - Klepflenskoppeltest op de 20 cm wand
+      photos: Structurele testzone met water- en zandzakken, foto's van slingerinstallatie en klepkoppel
+      download: Fase 3-rapport downloaden (PDF, 3 pagina's)
+finalReport:
+  title: Samenvatting van de destructieve test van het volledige proces - eindconclusierapport
+  items:
+    - Alle acht destructieve verificatiestatistieken uit de drie fasen geconsolideerd
+    - Technische beoordeling van de veiligheidsmarge voor ontwerp, materiaal en proces
+    - Goedkeuringsadvies voor massaproductie-release
+  download: Download eindconclusierapport (PDF, 2 pagina's)
+batch:
+  titlePre: Batchlaboratoriumverificatie — PO
+  po: FL-RS50301T15
+  subtitle: >-
+    Bovenstaande typetest meet één keer de grenzen van één referentiespecificatie. Routinematige batchverificatie gaat
+    de andere kant op: materiaal-, las- en barstmonsters worden genomen van de daadwerkelijke productierun en in
+    hetzelfde fabriekslaboratorium naar vernietiging gebracht voordat de batch wordt verzonden. Batch FL-RS50301T15 — 5
+    × 3 × 1 m zwembaden met 15 cm muren in 2700 g dubbellaags drop-stitch — is geverifieerd 2026-10-20 — 2026-10-26.
+    Laboratoriumbeelden, specimenfoto's en alle drie de PDF rapporten staan ​​hieronder.
+  stats:
+    - value: 3,212.9 N
+      label: Batch-kettingtreksterkte (specificatie ≥ 2,500 N)
+    - value: 930.6 N
+      label: Drop-stitch garenlimiet (specificatie ≥ 700 N)
+    - value: 319.1 N
+      label: HF gemiddelde naadafschilfering — lasnaden 100% intact
+    - value: 18,5 PSI
+      label: Batch barstdruk — 3.70× werkdruk
+labTests:
+  videoAriaSuffix: laboratoriumtestvideo
+  items:
+    - title: Trek- en scheurweerstand
+      intro: >-
+        Productie-batch wandweefsel, drop-stitch kerngarens en buitenste PVC naar vernietiging getrokken op de WDW-5
+        universele testmachine met een snelheid van 100 mm/min (23.0 °C / 50% RH) — waarbij de ringspanning van enkele
+        tonnen water plus kras-achtige scheurschade wordt gesimuleerd.
+      items:
+        - Schering (ring) treksterkte 3,212.9 N gem — spec ≥ 2,500 N
+        - Inslagtreksterkte 2,917.8 N gem — spec ≥ 2,200 N
+        - >-
+          Drop-stitch kerngarens braken gelijkmatig met een gemiddelde van 930.6 N zonder PVC delaminatie van de huid —
+          spec ≥ 700 N
+        - >-
+          Buitenste PVC trapeziumvormige scheur (15 mm inkeping) 399.1 N schering / 361.1 N inslag — het polyester gaas
+          stopte elke scheur
+      imagesAlts:
+        - WDW-5 universele testmachine die een productiebatch wandweefselstrook uitrekt
+        - 'Live testweergave tijdens een trapeziumvormige scheurrun: maximale scheurkracht, methode en PASS-oordeel'
+        - Trek- en scheurmonsters na de test waarvan de gescheurde randen door het gaas zijn tegengehouden
+      download: Rapport over trek- en scheurweerstand downloaden (PDF)
+    - title: Sterkte van de naadschil
+      intro: >-
+        Strips die over de productie heen zijn gesneden HF gelaste naden en met hete lucht versterkte randen, afgepeld
+        op 180° (T-afpel, 50 mm breedte) tot ze kapot gingen. Golden pass-criterium: het PVC substraat scheurt terwijl
+        de gelaste interface 100% gesmolten blijft.
+      items:
+        - HF lasnaden 319.1 N gemiddelde piekkracht (min. 312.7 N) — lassen 100% intact
+        - Met hete lucht versterkte randen 286.5 N gemiddeld (min. 279.7 N) — randtape intact
+        - >-
+          Alle zes de exemplaren faalden wat betreft het basismateriaal: geen gebreken aan grensvlakafbladdering of
+          koude lasdefecten
+      imagesAlts:
+        - 180° T-afpeltest op een productie-HF gelaste naadstrip in de trekbank
+        - Weergave van de piekkracht tijdens het testen van naden met PASS-oordeel
+      download: Rapport Naadafpelsterkte downloaden (PDF)
+    - title: Burstdruk
+      intro: >-
+        Een voltooid zwembad uit massaproductie (serienummer FL-RS50301T15-001) werd stap voor stap onder druk gezet in
+        de veiligheidsruimte van de fabriek totdat het barstte. Voor acceptatie is vereist dat de barstdruk ten minste
+        3.0× werkdruk bereikt zonder dat er vóór die drempel een naadscheiding is.
+      items:
+        - Barstdruk 18,5 PSI (1.28 bar) — 3.70× werkdruk, PASS (acceptatie K ≥ 3.0)
+        - 'Breuk in de zijwand drop-stitch basismateriaal: ~30 cm lineaire scheur door falen van het trekgaren'
+        - Alle HF lasnaden, heteluchthoeken, ondernaden en klepbases intact — geen delaminatie
+      download: Burst Pressure-rapport downloaden (PDF)
+    - title: Statische belasting en dynamische impact op volledig water
+      reportLabel: Videobewijs
+      intro: >-
+        Een voltooid zwembad uit dezelfde batch gevuld met water: de vlakheid van de muur wordt geverifieerd aan de hand
+        van een laserniveau over de vulling, waarna de muur een zittende volwassen belasting ondergaat en herhaalde
+        dynamische impact. Het geïnstrumenteerde equivalent van deze proef is typetest fase 3 hierboven.
+      items:
+        - >-
+          Dagenlang statisch vasthouden onder water, waarbij de vlakheid van de muur wordt gecontroleerd door een
+          laserniveau – geen uitstulpingen
+        - Volwassen zittende belasting op de muur en herhaalde dynamische impact
+        - >-
+          Alleen film — voor de geïnstrumenteerde 110% overbelastingsvasthoud- en slingerimpactgegevens, zie fase 3
+          hierboven
+      imagesAlts:
+        - Zwembad vol water met een laserlijn die de vlakheid van de muur verifieert
+howToRead:
+  title: Hoe u deze resultaten kunt lezen
+  items:
+    - pre: >-
+        Dit zijn fabrieksdestructieve typetests op basis van één representatieve specificatie (400 × 300 × 120 cm, 20 cm
+        drop-stitch muren). Ze meten de veiligheidsmarges bij gecontroleerde overbelasting – ze zijn geen
+        productcertificering; conformiteitsdocumentatie wordt afzonderlijk vermeld op de
+      link: nalevingspagina
+      post: .
+    - >-
+      De burstlimiet van 25,4 PSI en de marge van 3.18× zijn speelruimte en geen operationeel doel. Bij dagelijks
+      gebruik blijft de aanbevolen waarde 4–6 PSI, en het overdrukventiel houdt de werkdruk automatisch binnen het
+      bereik.
+    - >-
+      Batch-laboratoriumverificatie (PO FL-RS50301T15) is routinematige productie-QC: monsters gesneden uit de
+      daadwerkelijke productierun moeten voldoen aan de materiaal-, las- en barstacceptatiecriteria in rapporten
+      FL-TRT01, FL-PST01 en FL-BPT01. Het bevestigt de batch; de typetest hierboven meet het ontwerp.
+    - >-
+      De 110% overbelastingsvulling, 150 kg stoelbelasting en 500 slingerinslagen waren eenmalige destructieve
+      gebeurtenissen op een testunit. Productie-eenheden worden na dergelijke ladingen niet verzonden; in plaats daarvan
+      doorstaat elke verzonden pool de routinematige 24–48 uur drukval-QC-test.
+    - >-
+      Muren zijn niet ontworpen om bij normaal gebruik op te zitten, staan ​​of springen, en geen enkel destructief
+      resultaat verandert de gebruiksbeperkingen in de productdocumentatie.
+related:
+  title: Gerelateerde pagina's
+  links:
+    - Kwaliteitscontrole en testen
+    - Naleving en documentatie
+    - Productieproces
+    - Groothandelprogramma
+aiBlock1: >-
+  Felizbay destructieve testrapporten over het volledige proces: een compleet 400 × 300 × 120 cm drop-stitch opblaasbaar
+  zwembad met 20 cm wanden, verbonden door hoogfrequent/heteluchtlassen plus tweecomponenten polyurethaan
+  koudlijmcomposietverbinding, werd in drie fasen tot vernietiging getest (rapporten RPT-FB-QC-20261113-S1/S2/S3/FINAL,
+  testdatum 2026-11-13). Fase 1 grondstof en stof: 1000D drop-stitch bemonstering van ruimtestof, 120 °C pre-peeling met
+  hete lucht, 180° treksterktetest, beoordeling van interface fuzz cohesive-failure, 8.0 PSI single-point punctie
+  top-break test onder druk. Fase 2 las- en lijmproceslimiet: W.A.L. lasuitlijningslijn 48 uur durende kruipmeting bij
+  hoge temperatuur op de gelaste en gelijmde composietrand, stapsgewijze overdrukbarst in een explosiekooi met ultieme
+  barstdruk 25,4 PSI — 3.18× de 8 PSI maximale werkdruk. Fase 3 hydrostatische en dynamische impact bij volledige
+  belasting: 110% overbelastingsvulling van 10,810 L vastgehouden 72 uur met maximale naar buiten gerichte wand leunen
+  5.6°, 150 kg stoelcompressie, 500 slingerinslagen, koppeltest van de klepflens op de 20 cm muur. Eindconclusierapport:
+  alle 8 destructieve verificatiestatistieken geconsolideerd, technische beoordeling van de veiligheidsmarges voor
+  ontwerp, materiaal en proces, goedkeuring voor vrijgave van massaproductie. Alle vier PDF rapporten kunnen vanaf deze
+  pagina worden gedownload. Leesgids: fabrieksdestructieve typetests op basis van één representatieve specificatie
+  waarbij de veiligheidsmarges worden gemeten onder gecontroleerde overbelasting, geen productcertificering
+  (nalevingsdocumentatie afzonderlijk vermeld); de barstmarge is hoofdruimte, geen operationeel doel; dagelijks gebruik
+  blijft op de aanbevolen 4–6 PSI met automatische ontlastklep; overbelasting, stoelbelasting en slingergebeurtenissen
+  waren eenmalige destructieve gebeurtenissen op een testeenheid, terwijl productie-eenheden de routinematige 24–48 uur
+  drukval-QC-test doorstaan.
+aiBlock2: >-
+  Felizbay productie-batch laboratoriumverificatie op PO FL-RS50301T15 (5 × 3 × 1 m drop-stitch zwembaden, 15 cm wanden,
+  2700 g dubbellaags drop-stitch, 1000D PVC; getest van 2026-10-20 tot 2026-10-26 in het AQUAFARER SPORTS FACTORY
+  fabriekslaboratorium voor opblaasbare zwembaden). Rapporteer FL-TRT01 trek- en scheurweerstand, WDW-5 universele
+  testmachine bij 100 mm/min (23.0 °C / 50% RH): kettingring treksterkte 3,212.9 N gem vs. ≥ 2,500 N spec,
+  inslagtreksterkte 2,917.8 N vs ≥ 2,200 N, drop-stitch kerngarens brak gelijkmatig bij 930.6 N gemiddeld versus ≥ 700 N
+  zonder PVC delaminatie van de huid, buitenste PVC trapeziumvormige scheur (15 mm inkeping) 399.1 N schering / 361.1 N
+  inslag versus ≥ 300 / 280 N met scheurstop van polyestergaas — allemaal geslaagd. Rapporteer FL-PST01 afpelsterkte
+  naad, 180° T-afpelling bij 50 mm breedte: HF lasnaden 319.1 N gemiddelde piekkracht (min. 312.7 N), met hete lucht
+  versterkte randen 286.5 N gemiddeld (min. 279.7 N); alle zes de monsters faalden in het PVC substraat met
+  lasinterfaces 100% intact - aan het golden pass-criterium voldaan, geen afbladdering van het grensvlak of defecten bij
+  koudlassen. Rapporteer FL-BPT01 barstdruk op voltooide zwembadserie FL-RS50301T15-001: stapsgewijze drukverhoging tot
+  barsten bij 18,5 PSI (1.28 bar) — 3.70× werkdruk tegen een acceptatiefactor van K ≥ 3.0; Er vond breuk plaats in het
+  basismateriaal van de zijwand drop-stitch als een ongeveer 30 cm lineaire scheur door falen van het trekgaren, terwijl
+  alle HF lassen, heteluchthoeken, ondernaden en klepbasissen intact bleven (de overdrukklep werd tijdelijk afgedicht
+  voor de destructieve test). Statische belasting op volledig water en dynamische impactbeelden uit dezelfde batch:
+  dagenlang vasthouden in vol water met verificatie van de vlakheid van de muur op laserniveau, belasting door
+  volwassenen en herhaalde dynamische impact op de muur. Drie batch-PDF rapporten, voorbeeldfoto's en vier
+  laboratoriumtestvideo's kunnen vanaf deze pagina worden gedownload.
+

@@ -1,0 +1,32 @@
+---
+export const prerender = true;
+
+import Layout from '~/layouts/PageLayout.astro';
+import Support from '~/components/biz/Support.astro';
+import { SITE } from 'astrowind:config';
+import { getPageContent, setPageContentData } from '~/i18n/page-content';
+import __pageData from '~/i18n/generated/pages/support.ts';
+import { languages, defaultLang } from '~/i18n/config';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+
+export async function getStaticPaths() {
+  return Object.keys(languages).map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const locale = lang || defaultLang;
+const t = (key: string) => getUiForLang(locale)?.[key] || '';
+
+setPageContentData(__pageData);
+const page = getPageContent(locale, 'support');
+
+const metadata = {
+  title: `${page.metadata?.title ?? 'Customer Support Center'} | ${SITE.name}`,
+  description: page.metadata?.description ?? '',
+};
+const crumbs = [{ name: t('nav.home') || 'Home', href: `/${locale}/` }, { name: page.metadata?.crumb ?? 'Support' }];
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <Support page={page} lang={locale} />
+</Layout>

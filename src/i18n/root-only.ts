@@ -13,8 +13,11 @@
 
 const LOCALIZED_ROUTE_STEMS = new Set([
   '/about',
+  '/best-drop-stitch-inflatable-pools',
   '/commercial-pools',
+  '/compliance',
   '/contact',
+  '/destructive-testing',
   '/disclaimer',
   '/faq',
   '/find-your-pool',
@@ -25,8 +28,11 @@ const LOCALIZED_ROUTE_STEMS = new Set([
   '/private-label',
   '/quality-control',
   '/request-quotation',
+  '/returns-and-warranty',
   '/search',
+  '/support',
   '/terms',
+  '/user-manual',
   '/wholesale',
 ]);
 
