@@ -2881,6 +2881,27 @@ GROUP CO.,LTD` 等任意空白断点，通用正则 `/QINGDAO[ \t\r\n]+VATRAD[ \
 
 ---
 
+### 19.51 guides 树 + /products/specs + /products/compare 全量本地化——root-only 页清零（37 语言） (2026-12-13)
+
+**背景**：§19.50 已知限制 ④ 收尾——最后一批 root-only 页：guides 树（27 consumer + 8 procurement，root 页 192+364 行）、/products/specs（505 行，prod-smoke marker 'FOB Qingdao'）、/products/compare（439 行，marker 'Compare Drop Stitch Inflatable Pools'）。至此除 /en/ 镜像与 news-worker 域外，全站页面 37 语言全覆盖。
+
+**实现**：
+
+- **数据层（pool-ideas §19.46 l10n 模式）**：`src/data/guides-l10n.json`（36 语 × 817–836 键）+ `src/data/specs-compare.l10n.json`（36 语 × 161–198 键）——平铺 dict（EN 原文 → 译文），EN SSOT 留 `guides.ts`/`procurement-guides.ts`/`pool-catalog.ts` 不动。消费方：`src/lib/guides-l10n.ts`（tGuide + localizeConsumerGuide/localizeProcurementGuide + getGuidesForLang/getProcurementGuidesForLang/findGuidesForLang）+ `src/lib/specs-compare-l10n.ts`（tSpecs）。EN 或缺键一律回退源文。
+- **4 个 [lang] 页**：`[lang]/guides/index.astro`（200 行：t() 全壳、GUIDE_CLUSTER_LABELS 经 t()、formatDate 按 lang locale）、`[lang]/guides/[slug].astro`（402 行：langs×35 slugs；ArticleView 从 raw 记录+t() 构建；**锚点 ID 从 EN heading 生成（toId）跨语言稳定**；ExpertCitation 传 author/reviewer/department+5 label；consumer relatedProducts 经 localizeProductData+findImage；JsonLd Article/FAQPage；procurement metadata title=seoTitle）。**跳过 sr-only aiBlock**（root EN 页保留——避免 fold 语言检测 EN 污染）。
+- **ExpertCitation.astro 向后扩展**：新增可选 props reviewLabel/writtenByLabel/publishedLabel/updatedLabel/reviewedByLabel（EN 默认）——root guides/[slug] 不传保持零改动。
+- **[lang]/products/compare.astro 关键设计**：**getter 跑 raw 产品**（spec label EN 子串匹配 `label.includes('shape')` 等——不能先 localizeProductData，其会重写 spec labels（15 locale）使 getter 断）；显示 title/categoryLabel 用 localizeProductData（ProductL10N 15 locale）；spec 值经 tSpecs（30 个值硬列于翻译脚本 PRODUCT_SPEC_VALUES，SSOT：products frontmatter）；Category 行改 getter 直取 localizeProductData().categoryLabel；ProductCard 传 product+lang；交互对比面板 CTA URL 经 `data-quote-href` 属性注入（JS 读 `panel.getAttribute('data-quote-href')` 回退 EN 根路径）。
+- **[lang]/products/specs.astro**：复刻 505 行 + tSpecs；含链接/strong 的段落拆多 t() 片段组合（'Standard FOB Pricing' 段拆 3 片 + strong、'Samples start from' + strong、Custom&OEM/ODM 尾链接触 OEM/ODM page 片段）；toc/表头/series 数据/POOL_* 数据串/压力段落/CTA 全 t()；videoSchema JSON-LD 保持 EN（结构化数据，非可见内容）。
+- **路由接线**：`root-only.ts`——`/guides` 前缀判 localized、`/products/` 下移除 specs/compare 显式排除（`p === '/products' || p.startsWith('/products/')` 整树 localized）；`routing.ts` LOCALIZED_ROUTES + '/guides'（'/products' 已覆盖 specs/compare）。
+- **翻译管线** `scripts/translate-guides-l10n.ts`（§19.50 全加固版移植：三通道+isFossil/keptFossil+applyUnitFix+tokensIntact+dedupeTokens+lookaround 双重包裹修复+缓存清洗+长段句切第 4 通道）：guides 837 段（content 789 + shell 50）+ specs/compare 201 段（content 58 + shell 113 + spec 值 30 + 交互导语 1）×36；**apiCalls=2936，gFailed=119 + sFailed=15（合计 134 段质量门失败留 EN 回退，约 0.4%，分散 30+ 语言 0–15 段/语）**；跳过 audience 字段（模板不渲染）。缓存 `.cache/guides-l10n-cache.json`（gitignored，en>{lang}:: 命名空间 guides/specs 共享）。
+- **审计工具** `.cache/audit-guides-l10n.ts`（tsx）：① 两 JSON 质量（36 语齐全/U+FFFD 零容忍/`{{N}}`+`{N}` 令牌残留零容忍/键数阈值 guides≥750 specs≥155）② 页面 shell 漂移——4 页全部 t() 字面量（23+34+77+44）逐一对照翻译脚本段清单，0 缺失；变量参数 t() 调用单独列出人工核对（全部对应已收集 content 字段）。
+
+**验证**：`npm run check` 0 errors（修 1 处 TS：consumer sections 空数组推断 never[] 致 as 断言失败，`[] as string[]` 显式标注）；build EXIT=0——**astro 3262 页（基线 1856+1406=37×38 精确吻合：35 guide slugs+guides 索引+specs+compare）**、validate-dist PASS（**3156 sitemap URLs，+1368=36×38**；3262 页 0 canonical 错误）、**fold-canonical folded=17 持平（guides/specs/compare 页翻译充分不新增折叠）**、audit-links PASS、ai-corpus /en/ 镜像 skip 85（47+38）；两 l10n JSON U+FFFD=0 令牌残留=0；dist 抽查——/de/guides/ 德语 title+self-canonical+**38 hreflang（37 语+x-default）**、/ru/products/specs/ 俄语 title 'Характеристики бассейна и прейскурант FOB'、/ar/guides/inflatable-pool-container-loading-guide/ 阿语无 U+FFFD、/ja/guides 正确缺席（REMOVED locale）；**4 个 root EN 页零改动**（prod-smoke markers 不受影响）。
+
+**已知限制**：① **134 段机翻质量门失败留 EN 回退**（guides 内容 119 + specs/compare 15，含 tl 20 段）+ §19.50 遗留 68+2 段——机翻语义抽样轮统一处理；② **tl specs dict 161 键**（其余语言 193–198）：36 段 EN 同形/回退已逐条核对（5 段质量门失败 + 31 段 EN 同形技术名词/目录名——'FS-12C Sand Filter Pump'、尺寸串、'FOB Qingdao'、Taglish 天然英语嵌入，§19.48/19.50 tl 先例延续）；③ **compare 内联 JS 动态字符串留 EN**（过滤计数 "X of Y factory sizes shown"、侧边面板表头/状态条/max-picks 提示/"Attribute"、"Request a wholesale quote →"）——纯客户端交互反馈，SEO 不可见；CTA URL 已本地化；④ specs/compare [lang] 页 videoSchema JSON-LD 内容与 root 相同（EN VideoObject ItemList，非可见内容）；⑤ de 'Videos'、各语 'FOB Qingdao' 等 EN 同形键按设计不入 dict（t() 回退渲染正确）。
+
+---
+
 ## 20. 业务交接：询盘回访模板与待解锁清单 (2026-11-14)
 
 本章为业务侧（销售/管理员）提供两份可直接使用的材料：**询盘回访邮件模板**（配合 `/keystatic/contact-submissions` 使用）与**待解锁数据项的实施方案映射**。技术侧红线：所有未发布数据（蓝/灰零售 SKU 尺寸、灰款溢价原因、加热器兼容清单、B2B 产能）**一律不得在回访中口头补造**，按模板的边界话术处理。

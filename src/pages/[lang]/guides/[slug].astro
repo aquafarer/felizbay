@@ -1,0 +1,405 @@
+---
+export const prerender = true;
+
+import merge from 'lodash.merge';
+import Layout from '~/layouts/PageLayout.astro';
+import Icon from '~/components/ui/Icon.astro';
+import JsonLd from '~/components/common/JsonLd.astro';
+import ExpertCitation from '~/components/common/ExpertCitation.astro';
+import { SITE } from 'astrowind:config';
+import { procurementGuides, GUIDE_CLUSTER_LABELS } from '~/data/procurement-guides';
+import { guides } from '~/data/guides';
+import { findProductsBySlugs } from '~/utils/products';
+import { localizeProductData } from '~/lib/product-l10n';
+import { findImage } from '~/utils/images';
+import { tGuide } from '~/lib/guides-l10n';
+import { localizeHref } from '~/i18n/routing';
+import facts from '~/config/facts.json';
+import { languages, defaultLang } from '~/i18n/config';
+import type { MetaData } from '~/types';
+
+export function getStaticPaths() {
+  const slugs = [...procurementGuides.map((g) => g.slug), ...guides.map((g) => g.slug)];
+  return Object.keys(languages).flatMap((lang) => slugs.map((slug) => ({ params: { lang, slug } })));
+}
+
+interface ArticleSectionView {
+  id: string;
+  heading: string;
+  paragraphs: string[];
+  bullets: string[];
+}
+
+interface ArticleView {
+  slug: string;
+  kind: 'procurement' | 'consumer';
+  clusterLabel: string;
+  title: string;
+  description: string;
+  publishDate: string;
+  updateDate: string;
+  readMinutes: number;
+  tldr: string;
+  sections: ArticleSectionView[];
+  faq: { q: string; a: string }[];
+  related: { label: string; href: string }[];
+  relatedProducts: { title: string; href: string; image?: string; price: string }[];
+}
+
+const { lang: langParam, slug: slugParam } = Astro.params;
+const lang = langParam || defaultLang;
+const slug = (slugParam as string) || '';
+const t = (s: string) => tGuide(lang, s);
+
+const procurement = procurementGuides.find((g) => g.slug === slug);
+const consumer = guides.find((g) => g.slug === slug);
+
+const consumerRelatedProductRecords = consumer ? await findProductsBySlugs(consumer.relatedProducts) : [];
+
+// Section anchor ids derive from the EN heading (raw record) so they stay
+// stable across languages; display headings are translated.
+function toId(heading: string, index: number): string {
+  const base = heading
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+  return base || `section-${index + 1}`;
+}
+
+let article: ArticleView;
+
+if (procurement) {
+  article = {
+    slug: procurement.slug,
+    kind: 'procurement',
+    clusterLabel: t(GUIDE_CLUSTER_LABELS[procurement.cluster]),
+    title: t(procurement.title),
+    description: t(procurement.description),
+    publishDate: procurement.publishDate,
+    updateDate: procurement.updateDate,
+    readMinutes: procurement.readMinutes,
+    tldr: t(procurement.tldr),
+    sections: procurement.sections.map((s, i) => ({
+      id: toId(s.heading, i),
+      heading: t(s.heading),
+      paragraphs: s.paragraphs.map((p) => t(p)),
+      bullets: (s.bullets ?? []).map((b) => t(b)),
+    })),
+    faq: procurement.faq.map((f) => ({ q: t(f.q), a: t(f.a) })),
+    related: procurement.related.map((r) => ({ label: t(r.label), href: localizeHref(r.href, lang) })),
+    relatedProducts: [],
+  };
+} else if (consumer) {
+  article = {
+    slug: consumer.slug,
+    kind: 'consumer',
+    clusterLabel: t('Consumer Guides'),
+    title: t(consumer.title),
+    description: t(consumer.description),
+    publishDate: '2026-08-01',
+    updateDate: '2026-10-16',
+    readMinutes: 5,
+    tldr: t(consumer.tldr),
+    sections: (
+      [
+        { heading: t('The Problem'), paragraphs: [t(consumer.problem)], bullets: [] as string[] },
+        { heading: t('The Solution'), paragraphs: [t(consumer.solution)], bullets: [] as string[] },
+        { heading: t('Step by Step'), paragraphs: [] as string[], bullets: consumer.steps.map((s) => t(s)) },
+      ] as ArticleSectionView[]
+    ).map((s, i) => ({
+      ...s,
+      id: toId(['The Problem', 'The Solution', 'Step by Step'][i], i),
+    })),
+    faq: consumer.faq.map((f) => ({ q: t(f.q), a: t(f.a) })),
+    related: [
+      { label: t('All Pool Guides'), href: `/${lang}/guides/` },
+      { label: t('All Products'), href: localizeHref('/products/', lang) },
+      { label: t('FAQ'), href: localizeHref('/faq/', lang) },
+    ],
+    relatedProducts: (
+      await Promise.all(
+        consumer.relatedProducts.map(async (productSlug) => {
+          const prod = consumerRelatedProductRecords.find((r) => r.slug === productSlug);
+          if (!prod) return null;
+          const localized = localizeProductData(prod, lang);
+          const image = (await findImage(prod.image)) as string | undefined;
+          return {
+            title: localized.title,
+            href: localizeHref(`/products/${prod.slug}/`, lang),
+            image,
+            price: prod.price?.amount ? (prod.sku ? `$${prod.price.amount}` : `From $${prod.price.amount}`) : '',
+          };
+        })
+      )
+    ).filter((p) => p !== null),
+  };
+} else {
+  article = {
+    slug,
+    kind: 'consumer',
+    clusterLabel: '',
+    title: 'Guide',
+    description: '',
+    publishDate: '',
+    updateDate: '',
+    readMinutes: 5,
+    tldr: '',
+    sections: [],
+    faq: [],
+    related: [],
+    relatedProducts: [],
+  };
+}
+
+const isProcurement = article.kind === 'procurement';
+
+const metadata = merge(
+  {
+    title: `${isProcurement ? t(procurementGuides.find((g) => g.slug === slug)?.seoTitle ?? '') : article.title} | ${SITE.name}`,
+    description: article.description,
+    openGraph: { type: 'article' },
+  },
+  {}
+) as MetaData;
+
+const crumbs = [{ name: t('Guides'), href: `/${lang}/guides/` }, { name: article.title }];
+
+const formatDate = (iso: string) =>
+  iso ? new Date(iso).toLocaleDateString(lang, { year: 'numeric', month: 'long', day: 'numeric' }) : '';
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <section class="px-4 md:px-6 pt-12 md:pt-16 mx-auto max-w-6xl">
+    <header class="max-w-3xl">
+      <nav class="mb-4 text-sm text-gray-500 dark:text-slate-400">
+        <a href={`/${lang}/guides/`} class="hover:text-primary dark:hover:text-sky-400 font-medium">
+          {t('Guides')}
+        </a>
+        <span class="mx-2">/</span>
+        <span>{article.clusterLabel}</span>
+      </nav>
+      <h1 class="text-3xl md:text-4xl font-bold leading-tighter tracking-tighter font-heading">{article.title}</h1>
+      <p class="mt-4 text-lg text-gray-500 dark:text-slate-400 font-medium">{article.description}</p>
+      <div class="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-gray-500 dark:text-slate-400">
+        <span class="inline-flex items-center gap-1.5">
+          <Icon name="tabler:calendar" class="w-4 h-4" /> {t('Published')} {formatDate(article.publishDate)}
+        </span>
+        <span class="inline-flex items-center gap-1.5">
+          <Icon name="tabler:refresh" class="w-4 h-4" /> {t('Updated')} {formatDate(article.updateDate)}
+        </span>
+        <span class="inline-flex items-center gap-1.5">
+          <Icon name="tabler:clock" class="w-4 h-4" />
+          {article.readMinutes} {t('min read')}
+        </span>
+      </div>
+    </header>
+  </section>
+
+  <div class="px-4 md:px-6 pb-16 mx-auto max-w-6xl grid lg:grid-cols-[240px_1fr] gap-10">
+    <aside class="hidden lg:block">
+      <div class="sticky top-24">
+        <p class="text-xs font-semibold uppercase tracking-wider text-gray-400 dark:text-slate-500 mb-3">
+          {t('On this page')}
+        </p>
+        <nav class="space-y-1.5 border-l border-gray-200 dark:border-slate-700">
+          {article.sections.map((s) => (
+            <a
+              href={`#${s.id}`}
+              class="block pl-4 py-1 text-sm text-gray-600 dark:text-slate-400 hover:text-primary dark:hover:text-sky-400 border-l-2 border-transparent -ml-px hover:border-primary dark:hover:border-sky-400 transition-colors"
+            >
+              {s.heading}
+            </a>
+          ))}
+          {article.faq.length > 0 && (
+            <a
+              href="#faq"
+              class="block pl-4 py-1 text-sm text-gray-600 dark:text-slate-400 hover:text-primary dark:hover:text-sky-400 border-l-2 border-transparent -ml-px hover:border-primary dark:hover:border-sky-400 transition-colors"
+            >
+              {t('FAQ')}
+            </a>
+          )}
+        </nav>
+        {isProcurement && (
+          <a
+            href={localizeHref('/request-quotation/', lang)}
+            class="mt-6 inline-flex items-center gap-2 px-5 py-2.5 bg-gray-900 dark:bg-slate-700 text-white text-sm font-semibold rounded-full hover:bg-gray-800 dark:hover:bg-slate-600 transition-all"
+          >
+            <Icon name="tabler:file-invoice" class="w-4 h-4" /> {t('Request a Quote')}
+          </a>
+        )}
+      </div>
+    </aside>
+
+    <article class="max-w-3xl">
+      <div class="p-5 rounded-2xl bg-sky-50 dark:bg-sky-900/20 border border-sky-100 dark:border-sky-800/50 mb-10">
+        <p class="text-xs font-semibold uppercase tracking-wider text-sky-700 dark:text-sky-300 mb-2">{t('TL;DR')}</p>
+        <p class="text-gray-700 dark:text-slate-300 leading-relaxed">{article.tldr}</p>
+      </div>
+
+      <ExpertCitation
+        author={t('Felizbay Pool Team')}
+        reviewer={isProcurement ? facts.founder.name : t('Product & Quality Team')}
+        department={isProcurement ? facts.founder.jobTitle : t('Quality & Engineering')}
+        datePublished={formatDate(article.publishDate)}
+        dateUpdated={formatDate(article.updateDate)}
+        reviewLabel={t('Expert Review')}
+        writtenByLabel={t('Written by')}
+        publishedLabel={t('Published')}
+        updatedLabel={t('Updated')}
+        reviewedByLabel={t('Reviewed by')}
+      />
+
+      <div class="space-y-10">
+        {article.sections.map((s) => (
+          <section id={s.id} class="scroll-mt-24">
+            <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-4">{s.heading}</h2>
+            {s.paragraphs.map((p) => (
+              <p class="text-gray-600 dark:text-slate-400 leading-relaxed mb-4">{p}</p>
+            ))}
+            {s.bullets.length > 0 && (
+              <ul class="space-y-2.5">
+                {s.bullets.map((b) => (
+                  <li class="flex gap-2.5 text-gray-600 dark:text-slate-400 leading-relaxed">
+                    <Icon
+                      name="tabler:circle-check"
+                      class="w-5 h-5 mt-0.5 text-primary dark:text-sky-400 flex-shrink-0"
+                    />
+                    <span>{b}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </section>
+        ))}
+      </div>
+
+      {article.faq.length > 0 && (
+        <section id="faq" class="mt-12 scroll-mt-24">
+          <h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-5">
+            {t('Frequently Asked Questions')}
+          </h2>
+          <div class="space-y-3">
+            {article.faq.map((item) => (
+              <details class="bg-white dark:bg-slate-800/50 border border-gray-200 dark:border-slate-700 rounded-xl overflow-hidden group">
+                <summary class="px-5 py-4 font-semibold text-gray-900 dark:text-slate-100 cursor-pointer hover:bg-gray-50 dark:hover:bg-slate-800 transition-colors list-none flex items-center justify-between">
+                  <span>{item.q}</span>
+                  <span class="text-gray-400 group-open:rotate-180 transition-transform shrink-0">▼</span>
+                </summary>
+                <div class="px-5 pb-4">
+                  <p class="text-gray-600 dark:text-slate-400 leading-relaxed">{item.a}</p>
+                </div>
+              </details>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {isProcurement && (
+        <div class="mt-12 p-6 rounded-2xl bg-gray-900 dark:bg-slate-800 text-center">
+          <h2 class="text-xl font-bold text-white mb-2">{t('Sourcing drop stitch pools?')}</h2>
+          <p class="text-gray-300 dark:text-slate-300 text-sm mb-5 max-w-xl mx-auto">
+            {t(
+              'Get an itemized FOB Qingdao quote — pricing on a 20-pc basis, samples from one piece, and a container loading plan included.'
+            )}
+          </p>
+          <a
+            href={localizeHref('/request-quotation/', lang)}
+            class="inline-flex items-center gap-2 px-6 py-3 bg-white text-gray-900 font-semibold rounded-full hover:bg-gray-100 transition-all text-sm"
+          >
+            <Icon name="tabler:file-invoice" class="w-4 h-4" /> {t('Request a Bulk Quote')}
+          </a>
+        </div>
+      )}
+
+      {!isProcurement && (
+        <div class="mt-12 p-6 rounded-2xl bg-sky-50 dark:bg-slate-800/60 border border-sky-100 dark:border-slate-700 text-center">
+          <h2 class="text-xl font-bold text-gray-900 dark:text-slate-100 mb-2">
+            {t('Ready to compare specific models?')}
+          </h2>
+          <p class="text-gray-500 dark:text-slate-400 text-sm mb-5 max-w-xl mx-auto">
+            {t(
+              'Read the full buying guide — collection comparison, scenario recommendations, and a pre-purchase checklist.'
+            )}
+          </p>
+          <a
+            href={localizeHref('/best-drop-stitch-inflatable-pools/', lang)}
+            class="inline-flex items-center gap-2 px-6 py-3 bg-gray-900 dark:bg-slate-700 text-white font-semibold rounded-full hover:bg-gray-800 dark:hover:bg-slate-600 transition-all text-sm"
+          >
+            <Icon name="tabler:book" class="w-4 h-4" /> {t('Best Drop Stitch Inflatable Pools — Buying Guide')}
+          </a>
+        </div>
+      )}
+
+      {article.relatedProducts.length > 0 && (
+        <section class="mt-12">
+          <h2 class="text-sm font-semibold uppercase tracking-wider text-gray-400 dark:text-slate-500 mb-4">
+            {t('Recommended products')}
+          </h2>
+          <div class="grid gap-4 sm:grid-cols-2">
+            {article.relatedProducts.map((p) => (
+              <a
+                href={p.href}
+                class="group flex items-center gap-4 p-3 rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800/50 hover:border-primary dark:hover:border-sky-400 transition-colors"
+              >
+                {p.image ? (
+                  <div class="w-16 h-16 rounded-lg overflow-hidden bg-gray-100 dark:bg-slate-700 shrink-0">
+                    <img
+                      src={p.image}
+                      alt={p.title}
+                      width="64"
+                      height="64"
+                      loading="lazy"
+                      decoding="async"
+                      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                    />
+                  </div>
+                ) : (
+                  <div class="w-16 h-16 rounded-lg bg-gray-100 dark:bg-slate-700 shrink-0 flex items-center justify-center text-gray-300 dark:text-slate-600">
+                    <Icon name="tabler:photo" class="w-6 h-6" />
+                  </div>
+                )}
+                <div class="min-w-0 flex-1">
+                  <p class="text-sm font-semibold text-gray-900 dark:text-slate-100 leading-snug">{p.title}</p>
+                  {p.price && <p class="mt-0.5 text-xs text-gray-500 dark:text-slate-400">{p.price}</p>}
+                  <p class="mt-1 text-xs font-medium text-primary dark:text-sky-400">{t('View product →')}</p>
+                </div>
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {article.related.length > 0 && (
+        <section class="mt-10">
+          <h2 class="text-sm font-semibold uppercase tracking-wider text-gray-400 dark:text-slate-500 mb-4">
+            {t('Related pages')}
+          </h2>
+          <div class="flex flex-wrap gap-2 text-sm">
+            {article.related.map((r) => (
+              <a
+                href={r.href}
+                class="px-4 py-2 rounded-full bg-gray-100 dark:bg-slate-800 hover:bg-gray-200 dark:hover:bg-slate-700 font-medium"
+              >
+                {r.label}
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
+    </article>
+  </div>
+
+  <JsonLd
+    type="Article"
+    article={{
+      headline: article.title,
+      description: article.description,
+      datePublished: article.publishDate,
+      dateModified: article.updateDate,
+      authorName: 'Felizbay Team',
+      editorName: isProcurement ? facts.founder.name : undefined,
+    }}
+    data={{ url: `${SITE.site}/${lang}/guides/${article.slug}` }}
+  />
+  {article.faq.length > 0 && <JsonLd type="FAQPage" faqs={article.faq} />}
+</Layout>

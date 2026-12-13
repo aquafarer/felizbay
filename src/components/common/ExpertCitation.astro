@@ -5,6 +5,12 @@ export interface Props {
   author?: string;
   reviewer?: string;
   department?: string;
+  /** Chrome labels — overridable so [lang] pages can translate them (§19.51). */
+  reviewLabel?: string;
+  writtenByLabel?: string;
+  publishedLabel?: string;
+  updatedLabel?: string;
+  reviewedByLabel?: string;
 }
 
 const {
@@ -13,6 +19,11 @@ const {
   author = 'Felizbay Pool Team',
   reviewer = 'Product & Quality Team',
   department = 'Quality & Engineering',
+  reviewLabel = 'Expert Review',
+  writtenByLabel = 'Written by',
+  publishedLabel = 'Published',
+  updatedLabel = 'Updated',
+  reviewedByLabel = 'Reviewed by',
 } = Astro.props;
 ---
 
@@ -28,14 +39,24 @@ const {
       </svg>
     </div>
     <div class="text-sm text-gray-600 dark:text-slate-400">
-      <p class="font-semibold text-gray-900 dark:text-slate-100">Expert Review</p>
+      <p class="font-semibold text-gray-900 dark:text-slate-100">{reviewLabel}</p>
       <p class="mt-1">
-        Written by <span class="font-medium text-gray-800 dark:text-slate-200">{author}</span>
-        {datePublished && <span> &middot; Published {datePublished}</span>}
-        {dateUpdated && <span> &middot; Updated {dateUpdated}</span>}
+        {writtenByLabel} <span class="font-medium text-gray-800 dark:text-slate-200">{author}</span>
+        {datePublished && (
+          <span>
+            {' '}
+            &middot; {publishedLabel} {datePublished}
+          </span>
+        )}
+        {dateUpdated && (
+          <span>
+            {' '}
+            &middot; {updatedLabel} {dateUpdated}
+          </span>
+        )}
       </p>
       <p>
-        Reviewed by <span class="font-medium text-gray-800 dark:text-slate-200">{reviewer}</span>
+        {reviewedByLabel} <span class="font-medium text-gray-800 dark:text-slate-200">{reviewer}</span>
         {department && <span> &middot; {department}</span>}
       </p>
     </div>
