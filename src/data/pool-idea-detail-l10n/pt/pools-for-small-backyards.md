@@ -11,7 +11,7 @@ Este guia concentra-se em considerações críticas para a instalação de pisci
 
 Num quintal pequeno, cada centímetro conta.
 
-- **Paredes retas versus inflação inclinada:** As piscinas infláveis ​​de vinil tradicionais apresentam paredes inclinadas para fora que desperdiçam espaço valioso no quintal, ao mesmo tempo que oferecem menos espaço interno. A [drop-stitch tecnologia](/guides/what-is-a-drop-stitch-inflatable-pool/) de alta pressão do Felizbay cria paredes laterais verticais e ultrarrígidas.
+- **Paredes retas versus inflação inclinada:** As piscinas infláveis de vinil tradicionais apresentam paredes inclinadas para fora que desperdiçam espaço valioso no quintal, ao mesmo tempo que oferecem menos espaço interno. A [drop-stitch tecnologia](/guides/what-is-a-drop-stitch-inflatable-pool/) de alta pressão do Felizbay cria paredes laterais verticais e ultrarrígidas.
 - **Pegada compacta, espaço máximo:** A pegada externa se traduz quase diretamente em área útil de água interna, permitindo que você coloque uma piscina de imersão confortável em pátios estreitos, quadras laterais ou pátios compactos.
 
 ## 2. Liberação de manutenção e espaço operacional

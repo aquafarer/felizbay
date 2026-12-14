@@ -34,7 +34,7 @@ questions:
       use-pets: Respingo de animal de estimação
   features:
     label: Quais recursos você precisa?
-    hint: Selecione todas as opções aplicáveis ​​– escolher “Uso de água ambiente” limpa as outras.
+    hint: Selecione todas as opções aplicáveis – escolher “Uso de água ambiente” limpa as outras.
     answers:
       ambient: Uso de água ambiente
       heated: Imersão aquecida

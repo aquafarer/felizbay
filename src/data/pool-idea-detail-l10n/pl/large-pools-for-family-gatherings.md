@@ -68,7 +68,7 @@ Spuszczenie tysięcy litrów wody wymaga planowania ochrony podwórka i miejskic
 
 ## 5. Lista kontrolna obciążenia i konserwacji codziennego sprzątania
 
-Większe pule wymagają spójnej konserwacji, ale podział zadań na szybkie procedury sprawia, że ​​obciążenie pracą jest niewielkie i łatwe do zarządzania:
+Większe pule wymagają spójnej konserwacji, ale podział zadań na szybkie procedury sprawia, że obciążenie pracą jest niewielkie i łatwe do zarządzania:
 
 - **Codziennie (5 minut):**
   - Użyj siatki skimmera powierzchniowego, aby usunąć pływające liście, owady i zanieczyszczenia zewnętrzne.

@@ -123,7 +123,7 @@ form_quick:
       options:
         - Šeima / individualus klientas
         - Platintojas / Importuotojas
-        - Prekės ženklo savininkas / privati ​​etiketė
+        - Prekės ženklo savininkas / privati etiketė
         - Viešbutis / Kurortas / Glamping
         - Mažmenininkas
         - Kita
@@ -165,7 +165,7 @@ form_standard:
       options:
         - Šeima / individualus klientas
         - Platintojas / Importuotojas
-        - Prekės ženklo savininkas / privati ​​etiketė
+        - Prekės ženklo savininkas / privati etiketė
         - Viešbutis / Kurortas / Glamping
         - Mažmenininkas
         - Kita
@@ -220,7 +220,7 @@ form_project:
       required: true
       options:
         - Platintojas / Importuotojas
-        - Prekės ženklo savininkas / privati ​​etiketė
+        - Prekės ženklo savininkas / privati etiketė
         - Viešbutis / Kurortas / Glamping
         - Mažmeninės prekybos tinklas
         - Kita
@@ -232,7 +232,7 @@ form_project:
         - Kurorto / viešbučių baseinai
         - Glamping / Atostogų parkas
         - Mažmeninės prekybos programa
-        - Privati ​​etiketė / OEM
+        - Privati etiketė / OEM
         - Pardavėjo atsargų užsakymas
         - Kita
     - name: poolTypes

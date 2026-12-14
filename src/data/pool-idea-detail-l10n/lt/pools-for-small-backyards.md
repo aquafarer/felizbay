@@ -5,7 +5,7 @@ description: "Išmatavimai, grunto paruošimas, svorio sauga ir drenažas, norin
 
 Kompaktiškas kiemas ar kiemas neturėtų apriboti jūsų vasaros malonumo. Pripučiamas baseinas Felizbay drop-stitch sukurtas taip, kad nedideli lauko pėdsakai paverstų prabangias asmenines poilsio vietas. Sujungę didelio tankio tvirtą konstrukciją su kompaktišku plotu, galėsite mėgautis gaiviu mirkymu neužimdami visos vejos ar terasos.
 
-Šiame vadove dėmesys sutelkiamas į svarbiausius aspektus, susijusius su mažos erdvės baseino įrengimu – nuo ​​tikslaus matmenų nustatymo ir grindų išlyginimo iki drenažo ir svorio saugos.
+Šiame vadove dėmesys sutelkiamas į svarbiausius aspektus, susijusius su mažos erdvės baseino įrengimu – nuo tikslaus matmenų nustatymo ir grindų išlyginimo iki drenažo ir svorio saugos.
 
 ## 1. Išoriniai matmenys ir tikslus erdvės efektyvumas
 

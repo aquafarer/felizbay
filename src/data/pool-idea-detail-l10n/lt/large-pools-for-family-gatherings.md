@@ -27,7 +27,7 @@ Skirtingai nuo standartinių pripučiamų baseinų su nuožulniomis sienomis, ku
 
 ### Darbinio tankio taisyklė
 
-Kad bendrautumėte patogiai, vienam suaugusiam besimaudančiam leiskite maždaug **1,0–1.5 m² (10–15 kv. pėd.) vandens paviršiaus** – šeši suaugusieji nori Ø 4–5 m apvalaus ar lygiaverčio, ​​o ne taškymosi baseino. Vertikalios sienos taip pat sugeria bangų poveikį, kai žaidžia keli žmonės, todėl aktyvūs žaidimai nepatenka vandens ant sėdimų vietų ir maisto.
+Kad bendrautumėte patogiai, vienam suaugusiam besimaudančiam leiskite maždaug **1,0–1.5 m² (10–15 kv. pėd.) vandens paviršiaus** – šeši suaugusieji nori Ø 4–5 m apvalaus ar lygiaverčio, o ne taškymosi baseino. Vertikalios sienos taip pat sugeria bangų poveikį, kai žaidžia keli žmonės, todėl aktyvūs žaidimai nepatenka vandens ant sėdimų vietų ir maisto.
 
 ## 2. Bendras erdvės poreikis ir kiemo išdėstymas
 

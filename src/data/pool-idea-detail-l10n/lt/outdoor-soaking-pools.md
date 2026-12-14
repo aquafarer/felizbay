@@ -12,7 +12,7 @@ Norint paversti savo kiemą elegantiška poilsio šventove, nereikia nuolatinių
 Šiuolaikinis kraštovaizdžio dizainas pabrėžia švarias linijas ir vientisą integraciją. Skirtingai nuo tradicinių didelių gabaritų, ryškiai mėlynos spalvos vinilo baseinų, Felizbay mirkymo baseinai pasižymi aptakiomis, itin tvirtomis vertikaliomis šoninėmis sienelėmis ir rafinuotomis moderniomis spalvų paletėmis, kurios natūraliai papildo lauko kiemo baldus, medinius paklotus ir aplinkinius žalumynus.
 
 - **Kompaktiški pėdsakai mirkant:**
-  - **Poilsio kambarys ir panirimas (1–2 suaugusiesiems):** 2.1 × 1.6 × 0.8 m stačiakampė vonia (SS211608) – apie 6,9 ​​× 5,2 × 2,6 colio. Idealiai tinka mažiems kiemams ar miesto terasoms, skirtoms ramiam vakaro panirimui.
+  - **Poilsio kambarys ir panirimas (1–2 suaugusiesiems):** 2.1 × 1.6 × 0.8 m stačiakampė vonia (SS211608) – apie 6,9 × 5,2 × 2,6 colio. Idealiai tinka mažiems kiemams ar miesto terasoms, skirtoms ramiam vakaro panirimui.
   - **Erdvi šventovė (2–4 suaugusieji):** 3 × 2 × 1 m stačiakampė vonia (SS302010) – apie 9,8 × 6,6 × 3,3 colio. Užtikrina didelį vandens gylį, kad būtų galima visiškai panardinti liemenį, o vandens tūris yra valdomas.
 
 - **Paprastas naudojimas:** vertikali drop-stitch konstrukcija pašalina vidinių sienų nuožulnumą, todėl vidinėje grindų erdvėje atsigulti, medituoti ar ramiai pasikalbėti.

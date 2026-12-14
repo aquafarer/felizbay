@@ -3,7 +3,7 @@ title: "Bazeni za mala dvorišta: povećajte svoj životni prostor na otvorenom"
 description: "Dimenzioniranje, priprema tla, sigurnost težine i drenaža za postavljanje kompaktnog drop-stitch bazena u malom dvorištu."
 ---
 
-Imati kompaktno dvorište ili dvorište ne bi trebalo ograničiti vaš ljetni užitak. Bazen na napuhavanje Felizbay drop-stitch projektiran je tako da male vanjske otiske pretvori u luksuzno osobno utočište. Kombinacijom krute konstrukcije visoke gustoće s kompaktnim otiskom, možete uživati ​​u osvježavajućem namakanju bez preuzimanja cijelog travnjaka ili terase.
+Imati kompaktno dvorište ili dvorište ne bi trebalo ograničiti vaš ljetni užitak. Bazen na napuhavanje Felizbay drop-stitch projektiran je tako da male vanjske otiske pretvori u luksuzno osobno utočište. Kombinacijom krute konstrukcije visoke gustoće s kompaktnim otiskom, možete uživati u osvježavajućem namakanju bez preuzimanja cijelog travnjaka ili terase.
 
 Ovaj se vodič usredotočuje na kritična razmatranja za postavljanje bazena u malom prostoru — od preciznog dimenzioniranja i niveliranja poda do drenaže i sigurnosti težine.
 

@@ -9,7 +9,7 @@ Este guia cobre o espaço, a rotina da água e os limites práticos de uma confi
 
 ## 1. Orientado pelo design, não como um brinquedo
 
-Piscinas infláveis ​​baratas colidem com um espaço externo considerado: paredes flácidas de vinil brilhante, costuras salientes e uma pegada que toma conta do pátio. Um [drop-stitch pool](/guides/what-is-a-drop-stitch-inflatable-pool/) se comporta de maneira diferente. Infladas até sua pressão operacional nominal de 4–6 PSI, as paredes formam linhas verticais retas e limpas com um exterior neutro que se parece mais com uma piscina rebocada do que com um brinquedo de praia.
+Piscinas infláveis baratas colidem com um espaço externo considerado: paredes flácidas de vinil brilhante, costuras salientes e uma pegada que toma conta do pátio. Um [drop-stitch pool](/guides/what-is-a-drop-stitch-inflatable-pool/) se comporta de maneira diferente. Infladas até sua pressão operacional nominal de 4–6 PSI, as paredes formam linhas verticais retas e limpas com um exterior neutro que se parece mais com uma piscina rebocada do que com um brinquedo de praia.
 
 O resultado é uma piscina que fica confortavelmente ao lado de móveis de teca, floreiras e iluminação arquitetônica - e que você não sentirá necessidade de esvaziar toda vez que os convidados vierem.
 
@@ -24,7 +24,7 @@ A imersão de um casal não precisa de pegada de natação. O que importa é a p
 | Banheira quadrada | 2 × 2 × 0.8 m (SS202008) | Peça central do pátio simétrico |
 | Piscina pequena | Ø 2 × 0.5 m (S2005) | Mergulhos de resfriamento rápido, menor volume de água |
 
-Assentos embutidos e o fundo térmico com isolamento 5 mm em SPA banheiras significam imersões mais longas e confortáveis ​​com menos água para administrar do que qualquer equivalente de mergulho permanente.
+Assentos embutidos e o fundo térmico com isolamento 5 mm em SPA banheiras significam imersões mais longas e confortáveis com menos água para administrar do que qualquer equivalente de mergulho permanente.
 
 ## 3. A rotina semanal da água
 
@@ -52,4 +52,4 @@ Nosso [guia de manutenção](/guides/inflatable-pool-maintenance/) cobre toda a 
 
 ## 6. Faça o seu
 
-Como essas piscinas são dobráveis ​​e montadas sem ferramentas ou construção, elas são extraordinariamente fáceis de conviver ao longo dos anos: reposicione a piscina à medida que o jardim evolui, leve-a consigo quando você se mudar e guarde-a durante o inverno sem uma única mudança permanente na propriedade. Procure tamanhos na [loja](/products/) ou use [Encontre sua piscina](/find-your-pool/) para restringir a variedade em três perguntas.
+Como essas piscinas são dobráveis e montadas sem ferramentas ou construção, elas são extraordinariamente fáceis de conviver ao longo dos anos: reposicione a piscina à medida que o jardim evolui, leve-a consigo quando você se mudar e guarde-a durante o inverno sem uma única mudança permanente na propriedade. Procure tamanhos na [loja](/products/) ou use [Encontre sua piscina](/find-your-pool/) para restringir a variedade em três perguntas.

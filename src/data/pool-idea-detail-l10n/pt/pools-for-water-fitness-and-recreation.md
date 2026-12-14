@@ -3,7 +3,7 @@ title: "Fitness aquático e diversão ativa em família: usando sua piscina para
 description: "Planejamento de pegada, seleção de profundidade, cuidados com a água e limites de uso honestos para exercícios recreativos na água em casa."
 ---
 
-A água é um meio de exercício excepcionalmente indulgente: a flutuabilidade descarrega as articulações enquanto a resistência trabalha os músculos, e é por isso que a hidroginástica, os alongamentos em pé, a caminhada de resistência e os jogos splash se tornaram produtos básicos de verão para famílias ativas. Mas o uso de piscinas baseadas em movimento tem requisitos específicos – área de piso utilizável, paredes verticais estáveis ​​e profundidade confiável – que os brinquedos infláveis ​​não conseguem atender.
+A água é um meio de exercício excepcionalmente indulgente: a flutuabilidade descarrega as articulações enquanto a resistência trabalha os músculos, e é por isso que a hidroginástica, os alongamentos em pé, a caminhada de resistência e os jogos splash se tornaram produtos básicos de verão para famílias ativas. Mas o uso de piscinas baseadas em movimento tem requisitos específicos – área de piso utilizável, paredes verticais estáveis e profundidade confiável – que os brinquedos infláveis não conseguem atender.
 
 ## 1. O que o movimento precisa de uma piscina
 

@@ -3,7 +3,7 @@ title: "Piscinas para famílias de animais de estimação: um local durável par
 description: "Resistência a garras, design de entrada, gerenciamento de pelos e regras de supervisão para drop-stitch piscinas usadas por cães e seus donos."
 ---
 
-Os cães sentem o calor do verão muito mais do que as pessoas, e um local para respingos no quintal é uma das maneiras mais eficazes de mantê-los frescos, exercitados e entretidos em casa. O modo de falha usual é o equipamento: infláveis ​​finos e de paredes macias e almofadas contra respingos perfuram facilmente ao redor das garras e da mastigação. Um pool drop-stitch é a resposta mais difícil — com limites honestos este guia explica.
+Os cães sentem o calor do verão muito mais do que as pessoas, e um local para respingos no quintal é uma das maneiras mais eficazes de mantê-los frescos, exercitados e entretidos em casa. O modo de falha usual é o equipamento: infláveis finos e de paredes macias e almofadas contra respingos perfuram facilmente ao redor das garras e da mastigação. Um pool drop-stitch é a resposta mais difícil — com limites honestos este guia explica.
 
 ## 1. Por que Drop-Stitch lida melhor com as patas
 

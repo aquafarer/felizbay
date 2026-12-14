@@ -24,10 +24,10 @@ Linhas geométricas limpas e tons externos neutros permitem que as piscinas Feli
 As comodidades do resort glamping são usadas continuamente e consecutivamente por diversos hóspedes durante toda a temporada operacional. Os equipamentos devem suportar altas demandas comerciais:
 
 - **Durabilidade drop-stitch de alta densidade:**
-Utilizando dezenas de milhares de fios internos de poliéster selados em UV multicamadas PVC resistentes, as piscinas Felizbay suportam altas cargas de banhistas, exposição solar e condições climáticas variáveis ​​sem flacidez ou perda de pressão.
+Utilizando dezenas de milhares de fios internos de poliéster selados em UV multicamadas PVC resistentes, as piscinas Felizbay suportam altas cargas de banhistas, exposição solar e condições climáticas variáveis sem flacidez ou perda de pressão.
 
 - **Estabilidade estrutural rígida:**
-Ao contrário dos infláveis ​​padrão com laterais macias, as paredes drop-stitch de alta pressão permanecem planas e rígidas na pressão nominal, mantendo a piscina estável e livre de respingos sob uso contínuo dos hóspedes.
+Ao contrário dos infláveis padrão com laterais macias, as paredes drop-stitch de alta pressão permanecem planas e rígidas na pressão nominal, mantendo a piscina estável e livre de respingos sob uso contínuo dos hóspedes.
 
 ## 3. Limpeza Comercial e Eficiência de Rotatividade
 

@@ -32,7 +32,7 @@ Uma rotina repetível entre estadias mantém as rotações dentro de uma janela 
 
 O tratamento dos hóspedes é imprevisível, tornando a durabilidade comercial essencial:
 
-- **Drop-stitch vs. infláveis ​​padrão:** Piscinas infláveis ​​de vinil padrão de camada única são propensas a perfurações, flacidez nas paredes e vazamentos de ar sob uso frequente ou descuidado. A [drop-stitch construção](/guides/what-is-a-drop-stitch-inflatable-pool/) de alta pressão do Felizbay fornece uma carcaça rígida e ultradurável, capaz de suportar cargas de banhistas adultos sem desmoronar ou deformar.
+- **Drop-stitch vs. infláveis padrão:** Piscinas infláveis de vinil padrão de camada única são propensas a perfurações, flacidez nas paredes e vazamentos de ar sob uso frequente ou descuidado. A [drop-stitch construção](/guides/what-is-a-drop-stitch-inflatable-pool/) de alta pressão do Felizbay fornece uma carcaça rígida e ultradurável, capaz de suportar cargas de banhistas adultos sem desmoronar ou deformar.
 
 - **Proteção contra desgaste:** Sempre instale pisos de borracha resistentes ou forro grosso sob a base da piscina para proteger contra calçados abrasivos, pedras de pátio ou queda de objetos.
 
@@ -50,10 +50,10 @@ Para evitar o uso indevido, os gestores de propriedade devem estabelecer limites
 
 Operar uma piscina em uma propriedade de aluguel de curto prazo transforma o equipamento residencial em uma comodidade comercial para os hóspedes, gerando maior responsabilidade e escrutínio regulatório.
 
-> **Isenção de responsabilidade para uso comercial e responsabilidade:**As piscinas infláveis ​​residenciais padrão são projetadas para uso doméstico privado e unifamiliar. A instalação de uma piscina portátil ou inflável em uma propriedade comercial de aluguel de curto prazo exige o cumprimento estrito das leis locais, regulamentos de zoneamento e apólices de seguro comercial.
+> **Isenção de responsabilidade para uso comercial e responsabilidade:**As piscinas infláveis residenciais padrão são projetadas para uso doméstico privado e unifamiliar. A instalação de uma piscina portátil ou inflável em uma propriedade comercial de aluguel de curto prazo exige o cumprimento estrito das leis locais, regulamentos de zoneamento e apólices de seguro comercial.
 
 - **Cobertura de seguro:**
-  - Informe a sua seguradora de aluguel de curto prazo antes de instalar qualquer piscina ou elemento aquático. As apólices de seguro residencial padrão geralmente **não cobrem** lesões de hóspedes ou danos causados ​​​​pela água decorrentes de comodidades de aluguel. Certifique-se de ter uma apólice de responsabilidade comercial ou seguro guarda-chuva que endosse especificamente instalações aquáticas.
+  - Informe a sua seguradora de aluguel de curto prazo antes de instalar qualquer piscina ou elemento aquático. As apólices de seguro residencial padrão geralmente **não cobrem** lesões de hóspedes ou danos causados pela água decorrentes de comodidades de aluguel. Certifique-se de ter uma apólice de responsabilidade comercial ou seguro guarda-chuva que endosse especificamente instalações aquáticas.
 
 - **Códigos e anexos locais:**
   - Muitos municípios exigem cercas de segurança com fechamento automático e travamento automático, alarmes sonoros nas portas ou coberturas de piscina com trava para qualquer corpo de água acima de uma determinada profundidade (geralmente de 18 a 24 polegadas), independentemente de a piscina ser permanente ou temporária. Sempre verifique os códigos do departamento de saúde local e as leis municipais antes do check-in do hóspede.

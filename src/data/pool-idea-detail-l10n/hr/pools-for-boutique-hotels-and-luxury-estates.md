@@ -18,7 +18,7 @@ U butik ugostiteljstvu, privatni odmor na terasi apartmana ili u dvorištu vile 
 | Primjena | Preporučena veličina (kataloška referenca) | Bilješke |
 | ------------------------------ | ----------------------------------------- | ---------------------------------------------------- |
 | Kupanje u apartmanu / na balkonu | Ø 1.8 × 0.8 m (RS1808) | Najmanje pravo poniranje, ugrađena sjedala |
-| Središnji dio dvorišta | Ø 2.3 × 0.8 m (RS2308) or 2 × 2 × 0.8 m (SS202008) | Namakanje s potpisom za 2–4 ​​gosta |
+| Središnji dio dvorišta | Ø 2.3 × 0.8 m (RS2308) or 2 × 2 × 0.8 m (SS202008) | Namakanje s potpisom za 2–4 gosta |
 | Dnevni boravak na terasi | 3 × 2 × 1 m (SS302010) or 2.4 × 2.4 × 1 m (SS242410) | Kvadratni i pravokutni pristaje uz karakteristične zidove |
 
 Sve SPA kade uključuju integrirana sjedala i 5 mm izolirano toplinsko dno za dulje, toplije kupanje.

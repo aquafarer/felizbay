@@ -22,7 +22,7 @@ Perusahaan persewaan peralatan acara, produser festival, dan agen pemasaran berd
 | Jalur renang / zona merek yang ditentukan | 4 × 3 × 1.2 m (SR341220) | Dinding sponsor bingkai persegi panjang dengan rapi |
 | Fitur tujuan | Ø 10 × 1.2 m (S10012) | Kolam renang portabel terbesar dalam jangkauannya |
 
-> **Tips armada:** kumpulan hunian standar tidak diberi peringkat atau dijamin untuk armada sewaan komersial. Penerapan komersial memerlukan rutinitas penanganan yang lebih ketat — dan ekspektasi yang jujur ​​mengenai keausan. Hubungi tim bisnis kami tentang konfigurasi komersial sebelum membangun armada.
+> **Tips armada:** kumpulan hunian standar tidak diberi peringkat atau dijamin untuk armada sewaan komersial. Penerapan komersial memerlukan rutinitas penanganan yang lebih ketat — dan ekspektasi yang jujur mengenai keausan. Hubungi tim bisnis kami tentang konfigurasi komersial sebelum membangun armada.
 
 ## 3. Daya Tahan Dalam Penggunaan Umum
 

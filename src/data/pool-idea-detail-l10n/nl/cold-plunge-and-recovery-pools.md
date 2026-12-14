@@ -9,11 +9,11 @@ Onderdompeling in koud water (CWI) is geëvolueerd van folklore in de kleedkamer
 
 Een dompelvat wordt dagelijks gebruikt, en zwembaden met zachte luchtringen buigen en wiebelen bij regelmatig gebruik. Een [drop-stitch badkuip](/guides/what-is-a-drop-stitch-inflatable-pool/) opgeblazen tot de nominale werkdruk van 4–6 PSI heeft een stevige, rechtwandige vorm met een vlakke, stabiele vloer en een rand die stabiel genoeg is om op te zitten. Maak bij het in- en uitstappen gebruik van de ingebouwde stoelen.
 
-Felizbay SPA kuipen voegen de twee kenmerken toe die een duik eigenlijk nodig heeft: **ingebouwde stoelen** voor een rechtop zittende onderdompelingspositie, en een **5 mm geïsoleerde thermische bodem** die de warmteoverdracht vanaf de grond vertraagt ​​— handig, of u nu de warmte buiten houdt (koude duik) of binnen houdt (warme duik).
+Felizbay SPA kuipen voegen de twee kenmerken toe die een duik eigenlijk nodig heeft: **ingebouwde stoelen** voor een rechtop zittende onderdompelingspositie, en een **5 mm geïsoleerde thermische bodem** die de warmteoverdracht vanaf de grond vertraagt — handig, of u nu de warmte buiten houdt (koude duik) of binnen houdt (warme duik).
 
 ## 2. Koelstrategie: ijs of actief koelen
 
-Eerst een eerlijk punt: **isolatie vertraagt ​​de temperatuurverandering, maar veroorzaakt deze niet.** Om de duiktemperaturen (ongeveer 4–10 °C / 39–50 °F) in warme omgevingen vast te houden, heeft u een van de volgende twee benaderingen nodig:
+Eerst een eerlijk punt: **isolatie vertraagt de temperatuurverandering, maar veroorzaakt deze niet.** Om de duiktemperaturen (ongeveer 4–10 °C / 39–50 °F) in warme omgevingen vast te houden, heeft u een van de volgende twee benaderingen nodig:
 
 - **Op basis van ijs:** voeg ijs in zakken toe en vervang het zodra het smelt. Eenvoudig en zonder apparatuur, maar vereist een gedisciplineerde waterverversing elke 3–7 dagen omdat er geen ontsmettingscircuit actief is.
 - **Actief koelen:** koppel het bad met een externe waterkoeler via de standaard circulatiepoorten. Controleer de poortcompatibiliteit met de leverancier van uw koelmachine voordat u deze aanschaft. Bekijk de specificaties in de [winkel](/products/).
@@ -46,7 +46,7 @@ Dagelijkse plonsen voor één gebruiker zijn weinig vervuild, maar kleine volume
 
 - **Raadpleeg eerst een arts** als u een hoge bloeddruk, een hartaandoening of problemen met de bloedsomloop heeft, zwanger bent of medicijnen gebruikt die de bloedsomloop beïnvloeden of slaperigheid veroorzaken. Koude onderdompeling veroorzaakt echte fysiologische stress op het cardiovasculaire systeem.
 - **Duik nooit alleen of met een beperking.** Zorg ervoor dat iemand binnen gehoorsafstand is, houd de sessies eerst kort (ongeveer 2–5 minuten) en stop onmiddellijk als u zich duizelig of onwel voelt.
-- **Geen medisch apparaat.** Felizbay badkuipen zijn watervaten. Ze worden niet verkocht om een ​​aandoening te diagnosticeren, behandelen, genezen of voorkomen, en er wordt geen gezondheidsresultaat gegarandeerd.
+- **Geen medisch apparaat.** Felizbay badkuipen zijn watervaten. Ze worden niet verkocht om een aandoening te diagnosticeren, behandelen, genezen of voorkomen, en er wordt geen gezondheidsresultaat gegarandeerd.
 - **Houd toezicht op het vat.** Een gevuld bad, ongeacht de temperatuur, brengt verdrinkingsgevaar voor kinderen met zich mee. Houd het afgedekt en ontoegankelijk wanneer het niet in gebruik is.
 
 ## 6. Bouw de routine

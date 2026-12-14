@@ -12,7 +12,7 @@ To målinger afgør alt:
 - **Ydre fodaftryk plus buffer.** Planlæg poolens ydre dimensioner plus en 0,5–0.8 m adgangsbuffer på alle sider til gang, ventiladgang, pumpedrift og skimming. En Ø 3 m-pulje ønsker nogenlunde en 4 × 4 m-zone; en Ø 2 m pool passer til et 3 × 3 m hjørne.
 - **Jævn overflade.** Basen skal sidde fladt - brolægning, beton eller en plan, klippet græsplæne. Ujævne belægninger og skråninger belaster væggene og skaber snublefare ved fælgen.
 
-Hvis den målte plads er snævrere end bufferen tillader, skal du trappe ned en størrelse: [pladsplanlægningsvejledningen](/guides/how-much-space-do-you-need-for-an-inflatable-pool/) dækker regnestykket, og [terrasseplacering](/guides/placing-an-inflatable-pool-on-a-patio/) dækker opsætningen af ​​hårde overflader i detaljer.
+Hvis den målte plads er snævrere end bufferen tillader, skal du trappe ned en størrelse: [pladsplanlægningsvejledningen](/guides/how-much-space-do-you-need-for-an-inflatable-pool/) dækker regnestykket, og [terrasseplacering](/guides/placing-an-inflatable-pool-on-a-patio/) dækker opsætningen af hårde overflader i detaljer.
 
 ## 2. Størrelser, der faktisk passer
 
@@ -39,7 +39,7 @@ At dumpe flere hundrede liter mod et fælles hegn er, hvordan naboer bliver fjen
 
 ## 5. Regler for privatliv, støj og HOA
 
-- **Tjek først HOA og byggeregler** for midlertidige sæsonbestemte strukturer, placering i nærheden af ​​ejendomslinjer og eventuelle vandfunktionsrestriktioner.
+- **Tjek først HOA og byggeregler** for midlertidige sæsonbestemte strukturer, placering i nærheden af ejendomslinjer og eventuelle vandfunktionsrestriktioner.
 - **Skærmens sigtlinjer** med fritstående privatskærme, plantekasser eller skyggesejl, hvor naboer har udsigt til poolen.
 - **Placer pumperne på en vibrationsdæmpende måtte**, så mekanisk brummen ikke giver ekko mellem tætte vægge.
 - **Hold påfyldningsniveauerne på den anbefalede linje** for at minimere sprøjt på tilstødende terrasser.

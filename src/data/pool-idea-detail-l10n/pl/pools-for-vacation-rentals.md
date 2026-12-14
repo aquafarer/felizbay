@@ -25,12 +25,12 @@ Powtarzalna procedura pomiędzy pobytami utrzymuje obroty w standardowym oknie s
 
 1. **Wymeldowanie:** muśnij powierzchnię, umyj ściany i sprawdź wodę.
 2. **Odśwież lub uzdatnij:** albo wykonaj pełne opróżnianie i napełnianie za pomocą zaworów spustowych o wysokim przepływie (praktyczne w przypadku mniejszych basenów), albo zastosuj delikatną obróbkę szokową i ponownie uruchom pętlę filtra.
-3. **Sprawdź:** uszczelki zaworów, ciśnienie w ściankach i działanie spustu — pomiędzy każdym pobytem, ​​a nie tylko wtedy, gdy coś wygląda nie tak.
+3. **Sprawdź:** uszczelki zaworów, ciśnienie w ściankach i działanie spustu — pomiędzy każdym pobytem, a nie tylko wtedy, gdy coś wygląda nie tak.
 4. **Zameldowanie:** zadaszony zadaszony, czysta woda, karta regulaminu widoczna na basenie.
 
 ## 2. Trwałość konstrukcyjna do użytku komercyjnego o wysokiej częstotliwości
 
-Obsługa gości jest nieprzewidywalna, co sprawia, że ​​trwałość komercyjna jest niezbędna:
+Obsługa gości jest nieprzewidywalna, co sprawia, że trwałość komercyjna jest niezbędna:
 
 - **Drop-stitch w porównaniu ze standardowymi nadmuchiwanymi basenami:** standardowe jednowarstwowe nadmuchiwane baseny winylowe są podatne na przebicia, osiadanie ścian i wycieki powietrza w przypadku częstego lub nieostrożnego użytkowania. Wysokociśnieniowa [drop-stitch konstrukcja](/guides/what-is-a-drop-stitch-inflatable-pool/) Felizbay zapewnia sztywną, niezwykle trwałą skorupę, która jest w stanie utrzymać ciężar kąpiących się dorosłych bez zapadania się i wypaczania.
 

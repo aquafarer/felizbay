@@ -33,7 +33,7 @@ Rahat sosyalleşme için, yüzen yetişkin başına kabaca **1,0–1.5 m² (10�
 
 Büyük bir havuzun, dış boyutuna uygun bir ayak izinden daha fazlasına ihtiyacı vardır. Güvenli parti akışı ve kolay erişim sağlamak için arka bahçenizin düzenini uygun şekilde planlayın:
 
-- **Temiz çevre bölgesi:** Havuzun dört tarafında da minimum 1,2 ila 2,0 metre (4 ila 6,5 ​​fit) engelsiz açıklık bırakın. Büyük toplanma havuzları bu aralığın en üstünde yer alır çünkü oturma yerleri, yürüyüş yolları ve denetleyici-yetişkin görüş hatlarının tümü bu tampon bölgede bulunur; [Alan planlama kılavuzunda](/guides/how-much-space-do-you-need-for-an-inflatable-pool/) ayrıntılı olarak belirtildiği gibi, daha küçük modellerin daha azına ihtiyacı vardır.
+- **Temiz çevre bölgesi:** Havuzun dört tarafında da minimum 1,2 ila 2,0 metre (4 ila 6,5 fit) engelsiz açıklık bırakın. Büyük toplanma havuzları bu aralığın en üstünde yer alır çünkü oturma yerleri, yürüyüş yolları ve denetleyici-yetişkin görüş hatlarının tümü bu tampon bölgede bulunur; [Alan planlama kılavuzunda](/guides/how-much-space-do-you-need-for-an-inflatable-pool/) ayrıntılı olarak belirtildiği gibi, daha küçük modellerin daha azına ihtiyacı vardır.
 - **Havuz çevresindeki fonksiyonel bölgeler:**
   - **Havlu ve oturma alanı:** Şezlongları ve kuru bölgeleri doğrudan sıçrama bölgesinin dışında tutun.
   - **Ekipman bölgesi:** Filtre pompaları ve kimyasal dağıtıcılar için yoğun yaya trafiğinden uzakta, özel bir 1 m × 1 m kuru alan ayırın.

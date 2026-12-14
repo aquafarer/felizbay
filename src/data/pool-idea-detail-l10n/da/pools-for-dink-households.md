@@ -11,7 +11,7 @@ Denne guide dækker pladsen, vandrutinen og de praktiske begrænsninger for en t
 
 Billige oppustelige pools støder sammen med et velovervejet udendørsrum: slap lyse vinylvægge, svulmende sømme og et fodaftryk, der overtager terrassen. En [drop-stitch pulje](/guides/what-is-a-drop-stitch-inflatable-pool/) opfører sig anderledes. Pustet op til dets nominelle 4–6 PSI driftstryk danner væggene lige, rene lodrette linjer med et neutralt ydre, der læser tættere på et pudset bassin end et strandlegetøj.
 
-Resultatet er en pool, der sidder behageligt ved siden af ​​teakmøbler, plantekasser og arkitektonisk belysning - og som du ikke vil føle behov for at tømme luften ud, hver gang gæster kommer forbi.
+Resultatet er en pool, der sidder behageligt ved siden af teakmøbler, plantekasser og arkitektonisk belysning - og som du ikke vil føle behov for at tømme luften ud, hver gang gæster kommer forbi.
 
 ## 2. Størrelse til to
 

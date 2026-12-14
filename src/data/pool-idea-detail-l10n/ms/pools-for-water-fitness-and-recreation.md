@@ -1,6 +1,6 @@
 ---
 title: "Kecergasan Air & Keseronokan Keluarga Aktif: Menggunakan Kolam Anda untuk Pergerakan"
-description: "Perancangan tapak kaki, pemilihan kedalaman, penjagaan air dan had penggunaan yang jujur ​​untuk senaman air rekreasi di rumah."
+description: "Perancangan tapak kaki, pemilihan kedalaman, penjagaan air dan had penggunaan yang jujur untuk senaman air rekreasi di rumah."
 ---
 
 Air ialah medium senaman yang memaafkan unik: daya apungan memunggah sendi manakala rintangan berfungsi otot, itulah sebabnya aerobik air, regangan berdiri, berjalan rintangan dan permainan percikan telah menjadi makanan pokok musim panas untuk isi rumah yang aktif. Tetapi penggunaan kolam berasaskan pergerakan mempunyai keperluan khusus - kawasan lantai yang boleh digunakan, dinding menegak yang stabil dan kedalaman yang boleh dipercayai - yang tidak dapat dipenuhi oleh kembung mainan.

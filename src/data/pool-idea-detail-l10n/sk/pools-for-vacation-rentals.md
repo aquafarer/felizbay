@@ -50,7 +50,7 @@ Aby sa predišlo zneužitiu, správcovia nehnuteľností musia stanoviť jasné 
 
 Prevádzka bazéna v nehnuteľnosti na krátkodobý prenájom premení rezidenčné vybavenie na komerčné vybavenie pre hostí, čo vedie k vyššej zodpovednosti a regulačnej kontrole.
 
-> **Komerčné použitie a vylúčenie zodpovednosti:** Štandardné obytné nafukovacie bazény sú určené na súkromné ​​použitie v domácnostiach jednej rodiny. Inštalácia prenosného alebo nafukovacieho bazéna v komerčnom krátkodobom prenájme si vyžaduje prísne dodržiavanie miestnych zákonov, územných predpisov a komerčných poistných zmlúv.
+> **Komerčné použitie a vylúčenie zodpovednosti:** Štandardné obytné nafukovacie bazény sú určené na súkromné použitie v domácnostiach jednej rodiny. Inštalácia prenosného alebo nafukovacieho bazéna v komerčnom krátkodobom prenájme si vyžaduje prísne dodržiavanie miestnych zákonov, územných predpisov a komerčných poistných zmlúv.
 
 - **Poistné krytie:**
   - Pred inštaláciou akéhokoľvek bazénového alebo vodného prvku informujte svojho poskytovateľa poistenia na krátkodobý prenájom. Štandardné poistenie domácnosti vo všeobecnosti **nekryje** zranenia hostí alebo škody spôsobené vodou v dôsledku prenájmu vybavenia. Uistite sa, že máte uzavretú zmluvu o komerčnej zodpovednosti alebo zastrešujúce poistenie špecificky podporujúce vodné vybavenie.

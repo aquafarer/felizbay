@@ -25,7 +25,7 @@ Opakovatelná rutina mezi pobyty udržuje obraty ve standardním okně úklidu:
 
 1. **Pokladna:** setřete povrch, vykartáčujte stěny a vyzkoušejte vodu.
 2. **Osvěžte nebo ošetřete:** buď spusťte úplné vypuštění a opětovné naplnění pomocí vypouštěcích ventilů s vysokým průtokem (praktické pro menší bazény), nebo použijte jemné šokové ošetření a restartujte filtrační smyčku.
-3. **Kontrola:** těsnění ventilů, tlak ve stěně a funkce vypouštění – mezi každým pobytem, ​​nejen když něco vypadá špatně.
+3. **Kontrola:** těsnění ventilů, tlak ve stěně a funkce vypouštění – mezi každým pobytem, nejen když něco vypadá špatně.
 4. **Přihlášení:** nasazený kryt, čistá voda, karta s domovními pravidly viditelná u bazénu.
 
 ## 2. Strukturální odolnost pro vysokofrekvenční komerční použití

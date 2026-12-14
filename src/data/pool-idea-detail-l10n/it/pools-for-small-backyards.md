@@ -59,4 +59,4 @@ Nei piccoli cortili, lo scarico di oltre 1.000 litri d’acqua in una volta può
 1. **Gonfiare a richiesta:** Quando l'estate finisce, sgonfia e chiudi completamente la piscina. Si ripiega in una borsa compatta, ripristinando lo spazio del tuo giardino per l'autunno e l'inverno.
 2. **Configurazione di filtraggio compatta:** Posiziona le piccole pompe con filtro lungo la parete posteriore o sotto una panca per mantenere i percorsi dei tubi liberi e sicuri da inciampare.
 
-Goditi il ​​massimo rinnovamento estivo direttamente a casa: non è necessario un enorme giardino!
+Goditi il massimo rinnovamento estivo direttamente a casa: non è necessario un enorme giardino!

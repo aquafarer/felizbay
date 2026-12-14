@@ -48,7 +48,7 @@ Lielam baseinam ir nepieciešams vairāk nekā tikai tā ārējā izmēra nospie
   - **Apgrozījuma ātrums:** nodrošiniet, lai sūknis cirkulētu visu baseina tilpumu vismaz **divas reizes dienā** un darbotos nepārtraukti lielu ballīšu laikā un tūlīt pēc tām.
 
 - **Sanitizācija un ūdens uzturēšana:**
-  - **Peldošs ķīmisko vielu dozators:** izmantojiet lēni šķīstošas ​​hlora vai broma tabletes regulētā dozatorā, lai uzturētu stabilu dezinfekcijas līdzekļa līmeni (1–3 ppm).
+  - **Peldošs ķīmisko vielu dozators:** izmantojiet lēni šķīstošas hlora vai broma tabletes regulētā dozatorā, lai uzturētu stabilu dezinfekcijas līdzekļa līmeni (1–3 ppm).
   - **Pēc ballītes šoks:** pēc lielas grupas uzņemšanas uz nakti veiciet vieglu baseina triecienu, lai notīrītu mikropiesārņojumu un atjaunotu skaidrību. Mūsu [apkopes rokasgrāmata{0}} aptver visu darbību.
 
 ## 4. Drenāžas laiks un ūdens apsaimniekošana

@@ -33,7 +33,7 @@ Pentru o socializare confortabilă, permiteți aproximativ **1,0–1.5 m² (10�
 
 O piscină mare are nevoie de mai mult decât o amprentă care să se potrivească cu dimensiunea exterioară. Pentru a asigura un flux sigur al petrecerii și un acces ușor, planificați-vă în mod corespunzător aspectul curții:
 
-- **Zonă perimetrală liberă:** Permiteți un spațiu liber neobstrucționat de minim 1,2 până la 2,0 metri (4 până la 6,5 ​​picioare) pe toate cele patru laturi ale piscinei. Bazinele mari de adunare se află în vârful acestei game, deoarece locurile, pasarelele și liniile de vedere pentru adulți de supraveghere trăiesc toate în acel tampon; modelele mai mici au nevoie de mai puțin, așa cum este detaliat în [ghidul de planificare a spațiului](/guides/how-much-space-do-you-need-for-an-inflatable-pool/).
+- **Zonă perimetrală liberă:** Permiteți un spațiu liber neobstrucționat de minim 1,2 până la 2,0 metri (4 până la 6,5 picioare) pe toate cele patru laturi ale piscinei. Bazinele mari de adunare se află în vârful acestei game, deoarece locurile, pasarelele și liniile de vedere pentru adulți de supraveghere trăiesc toate în acel tampon; modelele mai mici au nevoie de mai puțin, așa cum este detaliat în [ghidul de planificare a spațiului](/guides/how-much-space-do-you-need-for-an-inflatable-pool/).
 - **Zone funcționale din jurul piscinei:**
   - **Prosop și zonă de relaxare:** Păstrați șezlongurile și zonele uscate în afara zonei de stropire directă.
   - **Zona de echipamente:** Alocați o zonă uscată dedicată de 1 m} × 1 m pentru pompele de filtrare și dozatoarele de produse chimice, departe de traficul pietonal intens.

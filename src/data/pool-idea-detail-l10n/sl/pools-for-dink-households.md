@@ -9,7 +9,7 @@ Ta vodnik pokriva prostor, vodno rutino in praktične omejitve postavitve bazena
 
 ## 1. Oblikovan, ne igračkast
 
-Poceni napihljivi bazeni so v nasprotju s premišljenim zunanjim prostorom: povešene stene iz svetlega vinila, izbočeni šivi in ​​odtis, ki prevzame teraso. Bazen [drop-stitch](/guides/what-is-a-drop-stitch-inflatable-pool/) se obnaša drugače. Stene, napihnjene na nazivni delovni tlak 4–6 PSI, tvorijo ravne, čiste navpične črte z nevtralno zunanjostjo, ki je bližje ometanemu bazenčku kot igrači za plažo.
+Poceni napihljivi bazeni so v nasprotju s premišljenim zunanjim prostorom: povešene stene iz svetlega vinila, izbočeni šivi in odtis, ki prevzame teraso. Bazen [drop-stitch](/guides/what-is-a-drop-stitch-inflatable-pool/) se obnaša drugače. Stene, napihnjene na nazivni delovni tlak 4–6 PSI, tvorijo ravne, čiste navpične črte z nevtralno zunanjostjo, ki je bližje ometanemu bazenčku kot igrači za plažo.
 
 Rezultat je bazen, ki se udobno nahaja poleg pohištva iz tikovine, nasadnikov in arhitekturne razsvetljave — in v katerem ne boste čutili potrebe po izpraznjevanju vsakič, ko pridejo gostje.
 

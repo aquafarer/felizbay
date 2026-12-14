@@ -31,7 +31,7 @@ Voor comfortabel socialiseren moet u rekening houden met ongeveer **1,0–1.5 m�
 
 ## 2. Totale ruimtevereisten en indeling van de achtertuin
 
-Een groot zwembad heeft meer nodig dan alleen een voetafdruk die past bij de buitenafmetingen. Om een ​​veilige feeststroom en gemakkelijke toegang te garanderen, moet u de indeling van uw achtertuin goed plannen:
+Een groot zwembad heeft meer nodig dan alleen een voetafdruk die past bij de buitenafmetingen. Om een veilige feeststroom en gemakkelijke toegang te garanderen, moet u de indeling van uw achtertuin goed plannen:
 
 - **Vrij omtrekgebied:** Zorg voor een vrije ruimte van minimaal 1,2 tot 2,0 meter (4 tot 6,5 voet) aan alle vier de zijden van het zwembad. Grote verzamelbassins bevinden zich bovenaan dit bereik omdat zitplaatsen, loopbruggen en zichtlijnen voor toezichthoudende volwassenen zich allemaal in die buffer bevinden; kleinere modellen hebben minder nodig, zoals beschreven in de [gids voor ruimteplanning](/guides/how-much-space-do-you-need-for-an-inflatable-pool/).
 - **Functionele zones rond het zwembad:**
@@ -74,7 +74,7 @@ Grotere zwembaden vereisen consistent onderhoud, maar het opsplitsen van taken i
   - Gebruik een skimmernet aan het oppervlak om drijvende bladeren, insecten en vuil buiten te verwijderen.
   - Controleer en zet de zwembadafdekking vast wanneer deze niet in gebruik is.
 - **Na het feest / wekelijks (15–20 minuten):**
-  - Borstel de verticale zijwanden af ​​met een zachte zwembadborstel.
+  - Borstel de verticale zijwanden af met een zachte zwembadborstel.
   - Zuig het sediment op de zwembadbodem op met behulp van een draagbare onderwaterstofzuiger of sifonreiniger.
   - Spoel patroonfilters af of spoel de zandfilterpomp terug om het maximale debiet te behouden.
 

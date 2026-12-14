@@ -10,7 +10,7 @@ Stadthausbesitzern und Stadtbewohnern wird gesagt, dass sie sich „kompakte Was
 Zwei Messungen entscheiden alles:
 
 - **Äußere Grundfläche plus Puffer.** Planen Sie die Außenabmessungen des Pools plus einen Zugangspuffer von 0,5–0.8 m auf allen Seiten für das Begehen, den Ventilzugang, den Pumpenbetrieb und das Abpumpen. Ein Ø 3 m-Pool benötigt ungefähr eine 4 × 4 m-Zone; Ein Ø 2 m-Pool passt in eine 3 × 3 m-Ecke.
-- **Ebene Oberfläche.** Der Untergrund muss flach sein – Pflaster, Beton oder ein ebener, gemähter Rasen. Unebene Pflastersteine ​​und Böschungen belasten die Mauern und stellen Stolperfallen am Rand dar.
+- **Ebene Oberfläche.** Der Untergrund muss flach sein – Pflaster, Beton oder ein ebener, gemähter Rasen. Unebene Pflastersteine und Böschungen belasten die Mauern und stellen Stolperfallen am Rand dar.
 
 Wenn der gemessene Platz kleiner ist, als der Puffer zulässt, verkleinern Sie die Größe: Der [Ratgeber zur Raumplanung](/guides/how-much-space-do-you-need-for-an-inflatable-pool/) behandelt die Berechnungen, und [Terrassenplatzierung](/guides/placing-an-inflatable-pool-on-a-patio/) behandelt die Einrichtung fester Oberflächen im Detail.
 

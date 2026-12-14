@@ -42,7 +42,7 @@ Offentlig trafikk er den vanskeligste arbeidssyklusen et basseng kan møte:
 
 > **Obligatorisk før ditt første arrangement:** kommersiell generell ansvarsforsikring som eksplisitt dekker midlertidige vannfunksjoner og verifisering av lokale begivenheter, helse- og dreneringsbestemmelser.
 
-- **Ansatte dedikerte vannovervåkere** når bassenget er åpent – ​​opplært personell, aldri tilskuere.
+- **Ansatte dedikerte vannovervåkere** når bassenget er åpent – opplært personell, aldri tilskuere.
 - **Skilting ved hvert tilgangspunkt:** ingen dykking, ingen løping, maksimal badekapasitet og krav til tilsyn.
 - **Håndheve kapasitetsgrenser** — publikumskontroll rundt vann er en sikkerhetsfunksjon, ikke et forslag.
 - **Sikre eller tømme bassenget** utenom overvåket åpningstid.

@@ -33,7 +33,7 @@ Per una socializzazione confortevole, consentire circa **1,0–1.5 m² (10–15 
 
 Una grande piscina ha bisogno di qualcosa di più di una semplice superficie che corrisponda alle sue dimensioni esterne. Per garantire un flusso sicuro della festa e un facile accesso, pianifica correttamente la disposizione del tuo giardino:
 
-- **Zona perimetrale libera:** Lasciare uno spazio libero minimo da 1,2 a 2,0 metri (da 4 a 6,5 ​​piedi) su tutti e quattro i lati della piscina. Grandi piscine di raccolta si trovano nella parte superiore di questa gamma perché posti a sedere, passerelle e linee di vista degli adulti supervisori vivono tutti in quel buffer; i modelli più piccoli ne necessitano di meno, come spiegato in dettaglio nella [guida alla pianificazione dello spazio](/guides/how-much-space-do-you-need-for-an-inflatable-pool/).
+- **Zona perimetrale libera:** Lasciare uno spazio libero minimo da 1,2 a 2,0 metri (da 4 a 6,5 piedi) su tutti e quattro i lati della piscina. Grandi piscine di raccolta si trovano nella parte superiore di questa gamma perché posti a sedere, passerelle e linee di vista degli adulti supervisori vivono tutti in quel buffer; i modelli più piccoli ne necessitano di meno, come spiegato in dettaglio nella [guida alla pianificazione dello spazio](/guides/how-much-space-do-you-need-for-an-inflatable-pool/).
 - **Zone funzionali intorno alla piscina:**
   - **Asciugamano e area salotto:** Tieni le sedie a sdraio e le zone asciutte fuori dalla zona diretta degli schizzi.
   - **Zona attrezzature:** Assegnare un'area asciutta 1 m × 1 m dedicata per le pompe filtro e i distributori di prodotti chimici, lontano dal traffico pedonale intenso.

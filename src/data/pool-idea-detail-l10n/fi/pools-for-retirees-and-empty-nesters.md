@@ -11,7 +11,7 @@ Luottamus veteen alkaa turvallisesta sisään- ja ulospääsystä:
 
 - **Kiinteät, suorat seinät.** Toisin kuin pehmeät rengasaltaat, jotka sortuvat käden alla, [drop-stitch-altaalla](/guides/what-is-a-drop-stitch-inflatable-pool/), jonka käyttöpaine on 4–6 PSI, on kiinteät, suorat seinät ja vakaa reuna, jolla voi istua.
 - **Sisäänrakennetut istuimet.** SPA kylpyammeissa on integroidut puhallettavat istuimet – laskeudu hitaasti sisään ja käytä niitä väliaskeleina poistuessasi.
-- **Vapaa pääsy.** Pidä portaaton, liukumaton polku ovesta uima-altaalle. Puutarhaletkut, suodatinjohdot ja pumppuyksiköt ovat piilossa kävelyteiltä, ​​ei jalkojen alle.
+- **Vapaa pääsy.** Pidä portaaton, liukumaton polku ovesta uima-altaalle. Puutarhaletkut, suodatinjohdot ja pumppuyksiköt ovat piilossa kävelyteiltä, ei jalkojen alle.
 
 Liukumaton matto sisääntulokohdassa on halpa vakuutus märällä päällysteellä.
 
@@ -30,7 +30,7 @@ Kaikissa SPA ammeissa on 5 mm eristetty lämpöpohja, joka pitää lämpötilan 
 Matala vesimäärä on pienen uima-altaan hiljaista ylellisyyttä:
 
 - **Plug-and-play-suodatus:** pikaliitinpatruuna tai hiekkasuodatinpumppu toimii ajastimella muutaman tunnin päivässä; patruunat huuhdellaan puhtaaksi puutarhaletkun alla kahdessa minuutissa.
-- **Minimaalinen kemia:** kelluva annostelija miedoilla tableteilla ylläpitää hygieniaa – pienet määrät tarvitsevat pieniä annoksia, ei monimutkaisia ​​testausrituaaleja.
+- **Minimaalinen kemia:** kelluva annostelija miedoilla tableteilla ylläpitää hygieniaa – pienet määrät tarvitsevat pieniä annoksia, ei monimutkaisia testausrituaaleja.
 - **Kiinnitetty kansi** pitää poissa lehdet, kukat ja hyönteiset liotuksen välissä, mikä on suurin osa taistelusta.
 
 Koko rutiini löytyy [huoltooppaasta](/guides/inflatable-pool-maintenance/).

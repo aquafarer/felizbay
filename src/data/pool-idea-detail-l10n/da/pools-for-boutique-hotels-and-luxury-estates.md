@@ -7,7 +7,7 @@ I boutique-gæstfrihed er et privat spring på en suiteterrasse eller i en villa
 
 ## 1. Gæsteoplevelsen, uden konstruktionen
 
-En [drop-stitch pool](/guides/what-is-a-drop-stitch-inflatable-pool/) pustet op til dets nominelle 4-6 PSI driftstryk holder lige, rene vægge og en stabil kant - en fotogen, arkitektonisk silhuet snarere end et legetøj. Neutrale ydre sidder komfortabelt ved siden af ​​træterrasser, natursten og beplantede terrasser, og hele faciliteterne:
+En [drop-stitch pool](/guides/what-is-a-drop-stitch-inflatable-pool/) pustet op til dets nominelle 4-6 PSI driftstryk holder lige, rene vægge og en stabil kant - en fotogen, arkitektonisk silhuet snarere end et legetøj. Neutrale ydre sidder komfortabelt ved siden af træterrasser, natursten og beplantede terrasser, og hele faciliteterne:
 
 - installerer uden udgravning, fundamenter eller byggearbejder,
 - flytter eller opbevarer sæsonbestemt uden at efterlade spor, og

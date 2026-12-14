@@ -49,7 +49,7 @@ Snadné čištění je pro zaneprázdněné rodiny hlavní prioritou. Bazény Fe
 
 - **Běžné čištění a péče:**
   - **Materiál odolný proti skvrnám:** Vyrobeno z vysoce hustých, UVodolných PVC a drop-stitch tkanin, hladký povrch přirozeně odolává usazování řas a nečistot. K udržení lesku stačí rychlé otření houbičkou a jemným čističem.
-  - **Řízení kvality vody:** Spárujte svůj bazén s malým filtračním čerpadlem pro nepřetržitou cirkulaci vody a používejte jemné dezinfekční tablety pro bazén (jako jsou chlórové tablety) k udržení čisté vody. Když bazén nepoužíváte, zakryjte ho ochranným krytem, ​​aby se do něj nedostalo listí a prach. Úplný postup naleznete v našem [průvodci nastavením a údržbou](/guides/inflatable-pool-maintenance/).
+  - **Řízení kvality vody:** Spárujte svůj bazén s malým filtračním čerpadlem pro nepřetržitou cirkulaci vody a používejte jemné dezinfekční tablety pro bazén (jako jsou chlórové tablety) k udržení čisté vody. Když bazén nepoužíváte, zakryjte ho ochranným krytem, aby se do něj nedostalo listí a prach. Úplný postup naleznete v našem [průvodci nastavením a údržbou](/guides/inflatable-pool-maintenance/).
 
 ## 5. Bezpečnost dětí a prevence utonutí (kritické)
 

@@ -18,7 +18,7 @@ Ang isang [drop-stitch pool](/guides/what-is-a-drop-stitch-inflatable-pool/) na 
 | Aplikasyon | Iminungkahing laki (sanggunian sa catalog) | Mga Tala |
 | ------------------------------ | ----------------------------------------- | ---------------------------------------------------- |
 | In-suite / balcony na magbabad | Ø 1.8 × 0.8 m (RS1808) | Pinakamaliit na totoong plunge, mga upuan na built in |
-| Centerpiece sa looban | Ø 2.3 × 0.8 m (RS2308) or 2 × 2 × 0.8 m (SS202008) | Signature magbabad para sa 2–4 ​​na bisita |
+| Centerpiece sa looban | Ø 2.3 × 0.8 m (RS2308) or 2 × 2 × 0.8 m (SS202008) | Signature magbabad para sa 2–4 na bisita |
 | Terrace soaking lounge | 3 × 2 × 1 m (SS302010) or 2.4 × 2.4 × 1 m (SS242410) | Ang parisukat at hugis-parihaba ay umaangkop laban sa mga tampok na dingding |
 
 Lahat ng SPA tub ay may kasamang mga pinagsamang upuan at isang 5 mm insulated thermal bottom para sa mas mahaba at mas maiinit na pagbabad.

@@ -35,7 +35,7 @@ Efficiënt waterbeheer is van cruciaal belang bij het exploiteren van meerdere g
 
 - **Snelle ontsmetting en waterverzorging:**
   - **Commerciële filtratiecompatibiliteit:** Standaard snelaansluitpoorten maken eenvoudige integratie mogelijk met commerciële zandfilterpompen, UV sterilisatoren of zout-chloorgeneratoren om 24 uur per dag kristalhelder water te behouden.
-  - **Geautomatiseerde dosering:** Combineer met inline chemische automatisering of drijvende dispensers met langzame afgifte om een ​​consistente waterbalans te garanderen met minimale personeelsarbeid.
+  - **Geautomatiseerde dosering:** Combineer met inline chemische automatisering of drijvende dispensers met langzame afgifte om een consistente waterbalans te garanderen met minimale personeelsarbeid.
 
 - ** Onderhoud van de site met weinig impact:**
   - Gladde, niet-poreuze binnenoppervlakken voorkomen de aanhechting van algen, waardoor routinematige schoonmaakbeurten tussen gastenverblijven snel en moeiteloos verlopen.

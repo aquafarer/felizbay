@@ -9,7 +9,7 @@ Denne vejledning nedbryder reelle kapacitetsmålinger, krav til rumlig fodaftryk
 
 ## 1. Kapacitetsplanlægning: reel badebelastning vs. fysiske dimensioner
 
-En almindelig fejl, når man planlægger store forsamlinger, er at bestemme kapaciteten udelukkende ved at se på udvendige poolmål. Hvor mange mennesker, der rent faktisk kan nyde poolen samtidigt, afhænger af typen af ​​badende aktivitet, effektivt vandoverfladeareal og brugbar indvendig geometri.
+En almindelig fejl, når man planlægger store forsamlinger, er at bestemme kapaciteten udelukkende ved at se på udvendige poolmål. Hvor mange mennesker, der rent faktisk kan nyde poolen samtidigt, afhænger af typen af badende aktivitet, effektivt vandoverfladeareal og brugbar indvendig geometri.
 
 ### Retningslinjer for baderkapacitet og dybde
 
@@ -33,7 +33,7 @@ For behageligt socialt samvær skal du tillade ca. **1,0–1.5 m² (10–15 sq f
 
 En stor pool har brug for mere end blot et fodaftryk, der matcher dens ydre størrelse. For at sikre et sikkert festflow og nem adgang skal du planlægge din baggårds layout korrekt:
 
-- **Ryd perimeterzone:** Tillad mindst 1,2 til 2,0 meter (4 til 6,5 fod) uhindret frigang på alle fire sider af poolen. Store samlingsbassiner sidder i toppen af ​​dette område, fordi siddepladser, gangbroer og sigtelinjer for voksne alle bor i den buffer; mindre modeller har brug for mindre, som beskrevet i [rumplanlægningsvejledningen](/guides/how-much-space-do-you-need-for-an-inflatable-pool/).
+- **Ryd perimeterzone:** Tillad mindst 1,2 til 2,0 meter (4 til 6,5 fod) uhindret frigang på alle fire sider af poolen. Store samlingsbassiner sidder i toppen af dette område, fordi siddepladser, gangbroer og sigtelinjer for voksne alle bor i den buffer; mindre modeller har brug for mindre, som beskrevet i [rumplanlægningsvejledningen](/guides/how-much-space-do-you-need-for-an-inflatable-pool/).
 - **Funktionelle zoner omkring poolen:**
   - **Håndklæde og siddeområde:** Hold loungestole og tørre zoner uden for den direkte stænkzon.
   - **Udstyrszone:** Tildel et dedikeret 1 m × 1 m tørt område til filterpumper og kemikaliedispensere væk fra tung gangtrafik.

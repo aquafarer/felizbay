@@ -3,7 +3,7 @@ title: "Baggårdsbassiner for familier: Den komplette guide"
 description: "Pladsplanlægning, vandkapacitet, opsætning, vedligeholdelse og børns sikkerhed for en familie drop-stitch oppustelig pool."
 ---
 
-Intet bringer mere latter og spænding til en varm sommerdag end en kølig, indbydende pool i din egen baghave. For familier, der søger sommerafslapning, kapacitet for flere personer og problemfri rengøring, tilbyder den oppustelige pool Felizbay drop-stitch den ideelle balance – der kombinerer bærbarheden af ​​en traditionel oppustelig pool med stivheden og stabiliteten af ​​en hård-sidet struktur.
+Intet bringer mere latter og spænding til en varm sommerdag end en kølig, indbydende pool i din egen baghave. For familier, der søger sommerafslapning, kapacitet for flere personer og problemfri rengøring, tilbyder den oppustelige pool Felizbay drop-stitch den ideelle balance – der kombinerer bærbarheden af en traditionel oppustelig pool med stivheden og stabiliteten af en hård-sidet struktur.
 
 Denne guide dækker alt, hvad du har brug for at vide om planlægning, opsætning, vedligeholdelse og børns sikkerhed, og sikrer, at din familie nyder en forfriskende, bekymringsfri sommer.
 
@@ -55,11 +55,11 @@ Nem rengøring er en topprioritet for travle familier. Felizbay pools er designe
 
 Mens vandaktiviteter er fulde af sjov, er sikkerheden altid den højeste prioritet.
 
-> **Væsentlig sikkerhedsadvarsel:** En oppustelig pool er IKKE en livreddende eller anti-drukneanordning. Uanset vanddybden er der fare for drukning. Børn, der bruger poolen SKAL til enhver tid være under konstant tæt voksenopsyn ("touch supervision"). Efterlad aldrig et barn uden opsyn i nærheden af ​​eller i poolen, heller ikke et øjeblik.
+> **Væsentlig sikkerhedsadvarsel:** En oppustelig pool er IKKE en livreddende eller anti-drukneanordning. Uanset vanddybden er der fare for drukning. Børn, der bruger poolen SKAL til enhver tid være under konstant tæt voksenopsyn ("touch supervision"). Efterlad aldrig et barn uden opsyn i nærheden af eller i poolen, heller ikke et øjeblik.
 
 - **Bedste praksis for sikkerhed:**
   - **Konstant aktiv supervision:** Overvågende voksne bør til enhver tid opretholde direkte visuel kontakt og undgå distraktioner (såsom mobiltelefoner, læsning eller at træde væk).
-  - **Tøm og opbevar efter brug:** Når poolen ikke er i aktiv brug eller i længere perioder, skal du dræne vandet helt eller begrænse den fysiske adgang (for eksempel ved at bruge sikker poolhegn eller opbevare poolen væk) for at forhindre børn i at vandre i nærheden af ​​vand uden opsyn.
+  - **Tøm og opbevar efter brug:** Når poolen ikke er i aktiv brug eller i længere perioder, skal du dræne vandet helt eller begrænse den fysiske adgang (for eksempel ved at bruge sikker poolhegn eller opbevare poolen væk) for at forhindre børn i at vandre i nærheden af vand uden opsyn.
   - **Forebyggelse af skridning:** Instruer børn i ikke at løbe eller hoppe på våde overflader rundt om poolkanterne, og brug skridsikre måtter ved ind- og udgangssteder.
 
 ## 6. Hvorfor vælge Felizbay Drop-Stitch oppustelige pools?

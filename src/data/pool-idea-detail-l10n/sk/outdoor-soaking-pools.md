@@ -1,5 +1,5 @@
 ---
-title: "Vonkajšie namáčacie a relaxačné bazény: Vaše súkromné ​​útočisko na dvore"
+title: "Vonkajšie namáčacie a relaxačné bazény: Vaše súkromné útočisko na dvore"
 description: "Dizajnové rozmery, komfort sedenia, kompatibilita ohrievača, tepelné limity a náklady na údržbu napúšťacích bazénov."
 ---
 

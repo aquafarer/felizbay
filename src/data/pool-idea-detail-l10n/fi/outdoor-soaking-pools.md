@@ -11,7 +11,7 @@ Tässä oppaassa tarkastellaan suunnittelutietoisia mittoja, ergonomisia istuinv
 
 Moderni maisemasuunnittelu korostaa puhtaita linjoja ja saumatonta integraatiota. Toisin kuin perinteiset isot, kirkkaansiniset vinyylialtaat, Felizbay liotusaltaissa on tyylikkäät, erittäin jäykät pystysuuntaiset sivuseinät ja hienostuneet modernit väripaletit, jotka täydentävät luonnollisesti ulkoterasokalusteita, puisia terasseja ja ympäröivää vehreyttä.
 
-- **Pienet jalanjäljet ​​liotukseen:**
+- **Pienet jalanjäljet liotukseen:**
   - **Lounge & dip (1–2 aikuista):** suorakaiteen muotoinen amme 2.1 × 1.6 × 0.8 m (SS211608) – noin 6,9" × 5,2" × 2,6 tuumaa. Ihanteellinen pienille sisäpihoille tai kaupunkipatioille, jotka on omistettu hiljaiseen illan upotukseen.
   - **Tilava pyhäkkö (2–4 aikuista):** 3 × 2 × 1 m suorakaiteen muotoinen amme (SS302010) – noin 9,8" × 6,6" × 3,3 tuumaa. Tarjoaa runsaasti veden syvyyttä vartaloon upottamista varten pitäen samalla vesimäärän hallittavissa.
 

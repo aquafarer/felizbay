@@ -2902,6 +2902,38 @@ GROUP CO.,LTD` 等任意空白断点，通用正则 `/QINGDAO[ \t\r\n]+VATRAD[ \
 
 ---
 
+### 19.52 机翻语义抽样修复轮——"Guides"/jets/sign-off 家族 28 实例定点修复（5 语言） (2026-12-14)
+
+**背景**：§19.51 已知限制 ①（134 段 EN 回退）收尾——先重试三翻译脚本验证回退可恢复性，再做全语言语义抽样（"Guides" 导航/面包屑家族、jets 术语、sign-off 术语），定点修复高置信错译。
+
+**实现**：
+
+- **重试确定性结论**：guides 重试 apiCalls=375 totalFailed=134、biz 重试 apiCalls=180 totalFailed=66、support 重试 apiCalls=17 totalFailed=2——**202 段 EN 回退全部为确定性质量门拒绝（同一译文反复判定失败），重试无效，需未来人工翻译轮**。重试净副作用（改善）：guides-l10n.json ±1——hu 恢复 1 条 patio 段译文；pl 1 条令牌损坏条目（值含 `≈{4,800 L)`，审计正则 `\{\d+\}` 漏检含千分位逗号的残缺令牌）被缓存清洗清除，正确回退 EN。
+- **语义修复 28 实例（de 10 / ru 8 / ar 7 / ms 2 / id 1）**，工具 `.cache/fix-semantic.mjs`（JSON+cache）+ Edit（YAML）：
+  - **de 统一 Ratgeber**：Führer（纳粹联想）→Ratgeber；Führungen und Pflege→Ratgeber und Pflege；Alle Poolführer→Alle Poolratgeber；Kostenführer（=成本领先者，错义）→Kostenratgeber——落 guides-l10n.json 4 键、pool-ideas.l10n.json 1 键、specs-compare.l10n.json 1 键、i18n-config.json nav.guidesCare、de/find-your-pool.yaml guideCta、de/home.yaml blog_latest.title、de/wholesale.yaml guides.links[0]。
+  - **ru 统一 Руководство/Руководства**：Путеводитель(и)（旅游手册）→Руководство(а)；Направляющие и уход（机械导轨错义）→Руководства и уход；guideCta Гид（导游）→Руководство——落 guides-l10n.json 3 键、pool-ideas.l10n.json 1 键、i18n-config.json nav.guidesCare、ru/home.yaml blog_latest.title、ru/best-drop-stitch-inflatable-pools.yaml linkTexts[0]、ru/find-your-pool.yaml guideCta。
+  - **ar طائرات（飞机）→نفاثات（jets）**：find-your-pool.yaml caveats.no-jets title/text + status.unsupportedMassage（含 singular لطائرة التدليك النفاث→لنفاثات التدليك）+ guides-l10n.json 2 长值；**تسجيل الخروج（登出）→موافقة فنية（技术批准）**：caveats.raised title（EN sign-off）。
+  - **ms Pemandu（司机）→Panduan** 2 键；**id guideCta Memandu（驾驶）→Panduan** 1 处。
+  - **cache 同步注入**：`.cache/guides-l10n-cache.json` 按**旧值匹配**替换 11 条目——translate-guides-l10n.ts 每语言从 cache 完全重建 JSON（L816-819/L842），纯 JSON 手改重跑即失。
+- **保留为合法（母语审订候选，不修）**：lt vadovas（pirkimo vadovas=标准"购买指南"）、sk sprievodca nákupom、lv ceļvedis、kk Гидтер、az Bələdçi(lər)、cs Průvodce/hr Vodiči/sr Водичи、de Einkaufsführer/Live-Videoführung/Marktführer/geführte（动词形式）、ru 制造/质检语境 направляющие（池壁导轨条，技术正确）。
+
+### 19.53 U+200B 零宽字符全库清扫——MT 管线（gtx 端点）系统性残留 3142 处清除 (2026-12-14)
+
+**背景**：§19.52 mojibake 例行检查（AGENTS.md 铁律）发现 U+200B 系统性污染——全树 4460 处/275 文件，§19.51 已带病上线（不可见但进入 HTML/JSON-LD/搜索索引/AI 语料）。污染源：Google translate_a/t gtx 免费端点输出中的分词残留。
+
+**实现**：
+
+- 扫描工具 `.cache/scan-zwsp.mjs`（Node 全树）；清扫工具 `.cache/strip-zwsp-all.mjs`——**git ls-files 全部 tracked 文本文件 235 个（1794 处）+ .cache JSON 缓存 10 个（1348 处）= 3142 处**；`src/i18n/generated/**`（gitignored，1318 处）不清——构建时从已清 src/data 再生自动干净。
+- **仅清 U+200B**；不动 U+200C/U+200D（ZWNJ/ZWJ 在 fa/he/ar 正字法中合法）；不动 U+FEFF（BOM 另行议题）。cache 清理保证未来翻译脚本重跑不再回灌。
+- 发现：`.cache/i18n-translate-cache.json`（200 处）与 `.cache/page-meta-cache.json`（2 处）是 **git-tracked 缓存**（其余 .cache 均 gitignored）——预存追踪关系，本轮只清字符未动追踪。
+- 教训：i18n-config.json SSOT 为 **2 空格缩进 JSON**——脚本重写必须 `JSON.stringify(d, null, 2)`，1 空格会导致全文件 diff（本轮曾误写后即时修正）。
+
+**验证（19.52+19.53 共用）**：`npm run check` exit 0（修 1 处 scratch 脚本 lint no-useless-assignment）；build EXIT=0——**astro 3262 页、validate-dist PASS（3156 sitemap URLs）、fold-canonical folded=17、audit-links PASS（0 real issues）——与 §19.51 基线完全一致**；audit-guides-l10n PASS（36 语键数 817–836，4 页 shell 0 缺失字面量）；dist 抽查——/de/guides/ footer "Ratgeber und Pflege" + Einkaufsführer 保留、/ar/find-your-pool نفاثات 就位且 **0 طائرات** + موافقة فنية、/ru/ footer nav "Руководства и уход"、/ms/guides/ Panduan=17 Pemandu=0、/id/find-your-pool Panduan=16；U+200B 复扫 tracked+cache=0（余量全部位于 generated 构建产物）。
+
+**已知限制**：① 202 段确定性 EN 回退（guides 134 + biz 66 + support tl 2）待人工翻译轮；② lt/lv/sk/kk/az/cs/hr/sr "Guides" 家族术语为母语审订候选；③ home.yaml blog_latest.title（de/ru）当前全语言不渲染（0 篇新闻时 home 省略该区段，EN 亦然）——新闻发布（§20.2 阻塞项）后自动生效；④ 两个 git-tracked 缓存建议未来 untrack（另行处理）。
+
+---
+
 ## 20. 业务交接：询盘回访模板与待解锁清单 (2026-11-14)
 
 本章为业务侧（销售/管理员）提供两份可直接使用的材料：**询盘回访邮件模板**（配合 `/keystatic/contact-submissions` 使用）与**待解锁数据项的实施方案映射**。技术侧红线：所有未发布数据（蓝/灰零售 SKU 尺寸、灰款溢价原因、加热器兼容清单、B2B 产能）**一律不得在回访中口头补造**，按模板的边界话术处理。

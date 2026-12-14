@@ -22,7 +22,7 @@ O design paisagístico moderno enfatiza linhas simples e integração perfeita. 
 Alcançar o verdadeiro conforto ao ar livre requer soluções de assento bem pensadas dentro do espaço da piscina:
 
 - **Opções de almofadas integradas e portáteis:**
-  - O material drop-stitch de alta densidade fornece uma base firme e de suporte. Os banhistas podem usar almofadas de assento submersas com peso ou espreguiçadeiras infláveis ​​para personalizar a altura do assento e o suporte lombar.
+  - O material drop-stitch de alta densidade fornece uma base firme e de suporte. Os banhistas podem usar almofadas de assento submersas com peso ou espreguiçadeiras infláveis para personalizar a altura do assento e o suporte lombar.
 
 - **Profundidade de conforto:**
   - Com alturas de parede de 0,8–{0}} preenchidas até o nível máximo marcado, os banhistas sentados submergem até a altura do peito ou mais sem se sentirem sobrecarregados – ideal para relaxamento muscular e resfriamento noturno.

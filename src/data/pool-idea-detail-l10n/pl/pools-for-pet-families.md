@@ -30,7 +30,7 @@ Przygotuj się na błotniste łapy: umieść basen na trawniku lub chodniku, kt�
 Sierść zwierząt to prawdziwa historia konserwacji:
 
 - **Wstępnie przepłucz łapy** przed wejściem — to największa wygrana w zakresie przejrzystości wody i trwałości filtra.
-- **Po każdej sesji przeczesuj włosy siatką o drobnych oczkach, aby włosy nigdy nie dotarły do ​​wlotu pompy.
+- **Po każdej sesji przeczesuj włosy siatką o drobnych oczkach, aby włosy nigdy nie dotarły do wlotu pompy.
 - **Często zmieniaj wodę.** Małe objętości umożliwiają szybkie pełne odświeżenie poprzez zawór spustowy; wielu właścicieli zwierząt domowych po prostu robi to co tydzień lub po intensywnych sesjach, zamiast używać środków chemicznych.
 - **Unikaj stosowania silnych środków chemicznych**, jeśli Twój pies pije wodę z basenu lub ją bierze do ust — najbezpieczniejszą dla zwierzęcia strategią są częste zmiany wody.
 

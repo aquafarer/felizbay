@@ -3,13 +3,13 @@ title: "Veliki bazeni za obiteljska okupljanja: Vodič za ljetne zabave"
 description: "Planiranje kapaciteta kupača, dimenzioniranje filtracije, vremena odvodnje i održavanje za velike drop-stitch bazene."
 ---
 
-Kad dođu ljetne vrućine, ništa ne okuplja obitelj, prijatelje i susjede kao zabava uz bazen u dvorištu. Za organiziranje uspješnog okupljanja na otvorenom potreban je bazen izgrađen za stabilnost, dovoljno prostora i aktivnu zabavu. Bazen na napuhavanje Felizbay drop-stitch nudi veliki kapacitet s krutošću stalnog bazena, dajući odraslima i djeci prostor za plivanje, odmaranje i igru ​​bez strukturalnog progiba.
+Kad dođu ljetne vrućine, ništa ne okuplja obitelj, prijatelje i susjede kao zabava uz bazen u dvorištu. Za organiziranje uspješnog okupljanja na otvorenom potreban je bazen izgrađen za stabilnost, dovoljno prostora i aktivnu zabavu. Bazen na napuhavanje Felizbay drop-stitch nudi veliki kapacitet s krutošću stalnog bazena, dajući odraslima i djeci prostor za plivanje, odmaranje i igru bez strukturalnog progiba.
 
 Ovaj vodič raščlanjuje metriku stvarnog kapaciteta, zahtjeve za prostornim otiskom, upravljanje održavanjem i sustave filtriranja koji su potrebni da bi vaš veliki bazen bio spreman za zabavu tijekom cijele sezone.
 
 ## 1. Planiranje kapaciteta: stvarno opterećenje kupača u odnosu na fizičke dimenzije
 
-Uobičajena pogreška pri planiranju velikih okupljanja je određivanje kapaciteta isključivo promatranjem vanjskih mjera bazena. Koliko ljudi zapravo može uživati ​​u bazenu istovremeno ovisi o vrsti aktivnosti kupača, efektivnoj površini vode i upotrebljivoj unutarnjoj geometriji.
+Uobičajena pogreška pri planiranju velikih okupljanja je određivanje kapaciteta isključivo promatranjem vanjskih mjera bazena. Koliko ljudi zapravo može uživati u bazenu istovremeno ovisi o vrsti aktivnosti kupača, efektivnoj površini vode i upotrebljivoj unutarnjoj geometriji.
 
 ### Smjernice za kapacitet kupača i dubinu
 

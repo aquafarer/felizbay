@@ -23,7 +23,7 @@ As camadas abaixo são mapeadas para modelos reais do catálogo Felizbay — cad
 
 ### Por que as paredes verticais são importantes para a capacidade
 
-Ao contrário das piscinas infláveis ​​padrão com paredes inclinadas que comprimem o espaço interno utilizável, a [drop-stitch construção](/guides/what-is-a-drop-stitch-inflatable-pool/) de Felizbay mantém paredes retas e verticais de 90 graus. Isto proporciona um volume interior utilizável de ponta a ponta, permitindo que os adultos se sentem ou se inclinem confortavelmente ao longo do perímetro da piscina sem perder a estabilidade da parede ou perder água preciosa pelas laterais.
+Ao contrário das piscinas infláveis padrão com paredes inclinadas que comprimem o espaço interno utilizável, a [drop-stitch construção](/guides/what-is-a-drop-stitch-inflatable-pool/) de Felizbay mantém paredes retas e verticais de 90 graus. Isto proporciona um volume interior utilizável de ponta a ponta, permitindo que os adultos se sentem ou se inclinem confortavelmente ao longo do perímetro da piscina sem perder a estabilidade da parede ou perder água preciosa pelas laterais.
 
 ### Uma regra de densidade de trabalho
 
@@ -33,7 +33,7 @@ Para uma socialização confortável, permita aproximadamente **1,0–1.5 m² (1
 
 Uma piscina grande precisa de mais do que apenas uma área que corresponda ao seu tamanho exterior. Para garantir o fluxo seguro da festa e fácil acesso, planeje adequadamente o layout do seu quintal:
 
-- **Zona de perímetro livre:** Permita um mínimo de 1,2 a 2,0 metros (4 a 6,5 ​​pés) de espaço livre desobstruído em todos os quatro lados da piscina. Grandes piscinas de reunião ficam no topo dessa faixa porque assentos, passarelas e linhas de visão para adultos supervisores vivem nesse buffer; modelos menores precisam de menos, conforme detalhado no [guia de planejamento de espaço](/guides/how-much-space-do-you-need-for-an-inflatable-pool/).
+- **Zona de perímetro livre:** Permita um mínimo de 1,2 a 2,0 metros (4 a 6,5 pés) de espaço livre desobstruído em todos os quatro lados da piscina. Grandes piscinas de reunião ficam no topo dessa faixa porque assentos, passarelas e linhas de visão para adultos supervisores vivem nesse buffer; modelos menores precisam de menos, conforme detalhado no [guia de planejamento de espaço](/guides/how-much-space-do-you-need-for-an-inflatable-pool/).
 - **Zonas funcionais ao redor da piscina:**
   - **Toalha e área de estar:** Mantenha as espreguiçadeiras e as zonas secas fora da zona de respingos diretos.
   - **Zona de equipamentos:** Aloque uma área seca 1 m × 1 m dedicada para bombas de filtro e dispensadores de produtos químicos, longe do tráfego intenso de pedestres.
@@ -48,7 +48,7 @@ O uso intenso da piscina durante reuniões familiares introduz protetores solare
   - **Taxa de rotatividade:** Certifique-se de que a bomba circule todo o volume da piscina pelo menos **duas vezes ao dia** e opere-a continuamente durante e imediatamente após grandes festas.
 
 - **Higienização e manutenção de água:**
-  - **Dispensador flutuante de produtos químicos:** Use pastilhas de cloro ou bromo de dissolução lenta em um dispensador regulado para manter os níveis de desinfetante estáveis ​​(1 a 3 ppm).
+  - **Dispensador flutuante de produtos químicos:** Use pastilhas de cloro ou bromo de dissolução lenta em um dispensador regulado para manter os níveis de desinfetante estáveis (1 a 3 ppm).
   - **Choque pós-festa:** Depois de receber um grupo grande, aplique um tratamento suave de choque na piscina durante a noite para limpar microcontaminantes e restaurar a clareza. Nosso [guia de manutenção](/guides/inflatable-pool-maintenance/) cobre toda a rotina.
 
 ## 4. Tempo de drenagem e gerenciamento de água
@@ -80,4 +80,4 @@ Pools maiores exigem manutenção consistente, mas dividir as tarefas em rotinas
 
 ## 6. Hospedando o Ultimate Pool Gathering
 
-Com dimensionamento adequado, planejamento de filtragem claro e estabilidade estrutural, sua grande piscina Felizbay drop-stitch se torna o centro da diversão do verão. Desfrute de horas intermináveis ​​de mergulhos refrescantes, banhos de sol e memórias de família no seu quintal!
+Com dimensionamento adequado, planejamento de filtragem claro e estabilidade estrutural, sua grande piscina Felizbay drop-stitch se torna o centro da diversão do verão. Desfrute de horas intermináveis de mergulhos refrescantes, banhos de sol e memórias de família no seu quintal!

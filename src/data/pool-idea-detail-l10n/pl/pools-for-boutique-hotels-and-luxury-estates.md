@@ -18,7 +18,7 @@ W butikowej gościnności prywatne miejsce na tarasie apartamentu lub na dziedzi
 | Aplikacja | Sugerowany rozmiar (numer katalogowy) | Notatki |
 | ------------------------------ | ----------------------------------------- | ---------------------------------------------------- |
 | Kąpiel w apartamencie/balkonie | Ø 1.8 × 0.8 m (RS1808) | Najmniejsze prawdziwe zanurzenie, wbudowane siedzenia |
-| Centralny element dziedzińca | Ø 2.3 × 0.8 m (RS2308) or 2 × 2 × 0.8 m (SS202008) | Popisowa kąpiel dla 2–4 ​​osób |
+| Centralny element dziedzińca | Ø 2.3 × 0.8 m (RS2308) or 2 × 2 × 0.8 m (SS202008) | Popisowa kąpiel dla 2–4 osób |
 | Salonik z tarasem | 3 × 2 × 1 m (SS302010) or 2.4 × 2.4 × 1 m (SS242410) | Kwadratowe i prostokątne pasują do ścian charakterystycznych |
 
 Wszystkie wanny SPA mają zintegrowane siedziska i izolowane termicznie dno 5 mm, co pozwala na dłuższe i cieplejsze kąpiele.

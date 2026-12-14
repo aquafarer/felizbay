@@ -33,7 +33,7 @@ Het creëren van een warme duik of het reguleren van de zomerzwembadtemperaturen
 
 - **Verwarmercompatibiliteit:**
   - Felizbay dompelbaden zijn compatibel met externe inline elektrische warmtepompen of zwembadverwarmers op zonne-energie wanneer ze zijn aangesloten via standaard bypass-slangfittingen.
-  - Externe verwarmers moeten worden gecombineerd met filterpompen met continue circulatie om een ​​gelijkmatige warmteverdeling te garanderen en plaatselijke hotspots bij de inlaat te voorkomen.
+  - Externe verwarmers moeten worden gecombineerd met filterpompen met continue circulatie om een gelijkmatige warmteverdeling te garanderen en plaatselijke hotspots bij de inlaat te voorkomen.
 
 - **Thermische limieten van materiaal en naden:**
   - **Maximum aanbevolen watertemperatuur:** Tot **40°C (104°F)** onder standaard bedrijfsomstandigheden.

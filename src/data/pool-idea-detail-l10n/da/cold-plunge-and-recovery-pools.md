@@ -13,7 +13,7 @@ Felizbay SPA badekar tilføjer de to funktioner, som et dyk faktisk har brug for
 
 ## 2. Afkølingsstrategi: Is eller aktiv nedkøling
 
-Først et ærligt punkt: **isolering forsinker temperaturændringer, den skaber dem ikke.** For at holde dyktemperaturer (ca. 4–{0}} / 39–50 °F) i varme omgivelser skal du bruge en af ​​to fremgangsmåder:
+Først et ærligt punkt: **isolering forsinker temperaturændringer, den skaber dem ikke.** For at holde dyktemperaturer (ca. 4–{0}} / 39–50 °F) i varme omgivelser skal du bruge en af to fremgangsmåder:
 
 - **Isbaseret:** tilsæt isposer og udskift det, efterhånden som det smelter. Enkel og udstyrsfri, men kræver disciplinerede vandskift hver 3.–7 dage, da der ikke er nogen desinficeringsløkke, der kører.
 - **Aktiv køling:** parrer karret med en ekstern vandkøler gennem standard cirkulationsportene. Bekræft portkompatibilitet med din kølemaskineleverandør før køb – se specifikationerne i [butikken](/products/).

@@ -3,7 +3,7 @@ title: "Altaat pienille takapihoille: maksimoi ulko-asuintilasi"
 description: "Mitoitus, alustan valmistelu, painoturvallisuus ja viemäröinti kompaktin drop-stitch-altaan asentamiseen pienelle pihalle."
 ---
 
-Kompakti piha tai sisäpiha ei saa rajoittaa kesänautintoa. Felizbay drop-stitch puhallettava uima-allas on suunniteltu muuttamaan pienet ulkona olevat jalanjäljet ​​ylellisiksi henkilökohtaisiksi retriiteiksi. Yhdistämällä tiheän jäykän rakenteen ja kompaktin jalanjäljen voit nauttia virkistävästä vedosta ilman, että otat haltuun koko nurmikon tai terassin.
+Kompakti piha tai sisäpiha ei saa rajoittaa kesänautintoa. Felizbay drop-stitch puhallettava uima-allas on suunniteltu muuttamaan pienet ulkona olevat jalanjäljet ylellisiksi henkilökohtaisiksi retriiteiksi. Yhdistämällä tiheän jäykän rakenteen ja kompaktin jalanjäljen voit nauttia virkistävästä vedosta ilman, että otat haltuun koko nurmikon tai terassin.
 
 Tämä opas keskittyy kriittisiin näkökohtiin pienien tilojen uima-altaiden asennuksessa – tarkasta mitoituksesta ja lattian tasoituksesta viemäri- ja painoturvallisuuteen.
 

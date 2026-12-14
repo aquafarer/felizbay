@@ -1,6 +1,6 @@
 ---
 title: "Kebugaran Air & Kegembiraan Keluarga Aktif: Menggunakan Kolam Renang Anda untuk Bergerak"
-description: "Perencanaan tapak, pemilihan kedalaman, perawatan air, dan batasan penggunaan yang jujur ​​untuk latihan air rekreasi di rumah."
+description: "Perencanaan tapak, pemilihan kedalaman, perawatan air, dan batasan penggunaan yang jujur untuk latihan air rekreasi di rumah."
 ---
 
 Air adalah media olahraga unik yang mudah memaafkan: daya apung melepaskan beban sendi sementara resistensi melatih otot, itulah sebabnya aerobik air, peregangan berdiri, jalan resistensi, dan permainan cipratan telah menjadi makanan pokok di musim panas bagi rumah tangga yang aktif. Namun penggunaan kolam berbasis gerakan memiliki persyaratan khusus - luas lantai yang dapat digunakan, dinding vertikal yang stabil, dan kedalaman yang dapat diandalkan - yang tidak dapat dipenuhi oleh mainan tiup.

@@ -10,7 +10,7 @@ Quando o quintal se acalma, a piscina deixa de ser um playground e se torna um c
 A confiança em relação à água começa com entrar e sair com segurança:
 
 - **Paredes firmes e retas.** Ao contrário das piscinas circulares macias que desmoronam por baixo, uma [drop-stitch piscina](/guides/what-is-a-drop-stitch-inflatable-pool/) com pressão operacional nominal de 4–6 PSI tem paredes firmes e retas com uma borda estável onde você pode sentar.
-- **Assentos embutidos.** As banheiras SPA incluem assentos infláveis ​​integrados — abaixe-se lentamente e use-os como degraus intermediários ao sair.
+- **Assentos embutidos.** As banheiras SPA incluem assentos infláveis integrados — abaixe-se lentamente e use-os como degraus intermediários ao sair.
 - **Acesso livre.** Mantenha um caminho sem degraus e antiderrapante da porta até a piscina. Mangueiras de jardim, cabos de filtro e unidades de bomba devem ficar afastados das passarelas e não sob os pés.
 
 Um tapete antiderrapante no ponto de entrada é um seguro barato para pavimentação molhada.
@@ -44,7 +44,7 @@ Nenhum resgate de balde é necessário:
 
 ## 5. Notas de segurança para netos
 
-> **Piscinas infláveis ​​não são dispositivos anti-afogamento.** As crianças requerem supervisão contínua, próxima e sem distrações de um adulto sempre que estiverem dentro ou perto da água.
+> **Piscinas infláveis não são dispositivos anti-afogamento.** As crianças requerem supervisão contínua, próxima e sem distrações de um adulto sempre que estiverem dentro ou perto da água.
 
 - Esvazie ou cubra a piscina com segurança quando ela não estiver em uso – uma piscina de qualquer profundidade sem vigilância é um perigo.
 - Informe os netos visitantes sobre as regras da piscina antes da primeira natação e mantenha os não nadadores ao alcance do braço.

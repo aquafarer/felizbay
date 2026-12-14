@@ -38,7 +38,7 @@ Sve pojedinosti nalaze se u [vodiču za održavanje](/guides/inflatable-pool-mai
 
 ## 4. Iskrena ograničenja korištenja
 
-> **Ispravno postavite očekivanja:** Felizbay drop-stitch bazeni su dizajnirani za hlađenje, igru ​​u vodi, lagani hidroaerobik, istezanje i razonodu. Oni **nisu** bazeni za plivanje, bazeni za ronjenje ili objekti za atletsku obuku.
+> **Ispravno postavite očekivanja:** Felizbay drop-stitch bazeni su dizajnirani za hlađenje, igru u vodi, lagani hidroaerobik, istezanje i razonodu. Oni **nisu** bazeni za plivanje, bazeni za ronjenje ili objekti za atletsku obuku.
 
 - **Nikada nemojte roniti niti skakati na glavu** u nadzemni bazen — plitka voda uzrokuje ozbiljne ozljede pri udaru.
 - **Samo za rekreacijsku kondiciju.** Trening udaraca i plivanje u krugu zahtijevaju dužinu i dubinu za koju ovi bazeni nisu prilagođeni.

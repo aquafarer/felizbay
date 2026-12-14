@@ -18,14 +18,14 @@ Ispravno prostorno planiranje prvi je korak prema besprijekornom i ugodnom doži
 
 - **Stvarni iskoristivi prostor:**
   - Tradicionalni bazeni na napuhavanje s mekim stranicama imaju nagnute unutarnje stijenke koje se uvlače u vaše stvarno područje za plivanje. Felizbay koristi [drop-stitch tehnologiju](/guides/what-is-a-drop-stitch-inflatable-pool/) visoke gustoće, što rezultira čvrstim, uspravnim, ultra-krutim bočnim zidovima.
-  - To znači da **oglašene dimenzije usko odgovaraju vašem stvarnom korisnom prostoru**. Srednji do veliki pravokutni drop-stitch bazen pruža više od 90% upotrebljive unutarnje vodene površine — dajući većem broju odraslih i djece dovoljno prostora za prskanje, istezanje i igru ​​bez osjećaja skučenosti.
+  - To znači da **oglašene dimenzije usko odgovaraju vašem stvarnom korisnom prostoru**. Srednji do veliki pravokutni drop-stitch bazen pruža više od 90% upotrebljive unutarnje vodene površine — dajući većem broju odraslih i djece dovoljno prostora za prskanje, istezanje i igru bez osjećaja skučenosti.
 
 ## 2. Kapacitet vode i mogućnost korištenja za više osoba
 
 Kada organizirate obiteljska okupljanja, težina i količina vode ključni su faktori:
 
 - **Smjernice za kapacitet:**
-  - **Mali do srednji obiteljski bazeni (2–3 osobe):** Drže otprilike 1000 do 2,000 litara, savršeno za ugodnu igru ​​roditelja i djeteta.
+  - **Mali do srednji obiteljski bazeni (2–3 osobe):** Drže otprilike 1000 do 2,000 litara, savršeno za ugodnu igru roditelja i djeteta.
   - **Prostrani obiteljski bazeni (4–6+ osoba ili zabave):** Zapremina od 3000 do 6000+ litara. Zahvaljujući strukturnoj krutosti drop-stitch materijala, bočne stijenke se neće savijati, savijati ili izbočiti čak i kada se napune do kraja.
 
 - **Iskustvo za više osoba:**

@@ -12,7 +12,7 @@ Deze gids bevat alles wat u moet weten over planning, installatie, onderhoud en 
 Een goede ruimtelijke planning is de eerste stap naar een naadloze en plezierige zwembadervaring in de achtertuin.
 
 - **Principes voor siteselectie:**
-  - **Vlak, vlak oppervlak:** Kies een stevig, vlak oppervlak dat volledig vrij is van scherpe voorwerpen (stenen, twijgen of puin). Wij raden aan om een ​​stevig grondzeil onder het zwembad te gebruiken.
+  - **Vlak, vlak oppervlak:** Kies een stevig, vlak oppervlak dat volledig vrij is van scherpe voorwerpen (stenen, twijgen of puin). Wij raden aan om een stevig grondzeil onder het zwembad te gebruiken.
   - **Zonlicht en privacy:** Plaats het zwembad op een plek die voldoende zonlicht ontvangt en beschut is tegen harde wind. Houd rekening met de privacy van uw buren en gemakkelijke toegang tot waterleidingen en afvoer.
   - **Vrije vrije zone:** Zorg voor een vrij pad van minimaal 1 tot 1,5 meter rond alle zijden van het zwembad, zodat u gemakkelijk in en uit kunt stappen, loungen en routineonderhoud kunt uitvoeren. De exacte buffer varieert per scenario en model: compacte zwembaden op krappere terreinen kunnen met minder werken, terwijl grotere gezinszwembaden met ligruimte meer nodig hebben. De [gids voor ruimteplanning](/guides/how-much-space-do-you-need-for-an-inflatable-pool/) geeft aanbevelingen per maat weer.
 
@@ -55,7 +55,7 @@ Gemakkelijk schoonmaken is een topprioriteit voor drukke gezinnen. Felizbay zwem
 
 Hoewel wateractiviteiten vol plezier zijn, blijft veiligheid te allen tijde de hoogste prioriteit.
 
-> **Essentiële veiligheidswaarschuwing:** Een opblaasbaar zwembad is GEEN levensreddend of anti-verdrinkingsapparaat. Ongeacht de waterdiepte bestaat er verdrinkingsgevaar. Kinderen die het zwembad gebruiken MOETEN te allen tijde onder voortdurend toezicht van een volwassene staan ​​("aanraaktoezicht"). Laat een kind nooit zonder toezicht bij of in het zwembad achter, zelfs niet voor even.
+> **Essentiële veiligheidswaarschuwing:** Een opblaasbaar zwembad is GEEN levensreddend of anti-verdrinkingsapparaat. Ongeacht de waterdiepte bestaat er verdrinkingsgevaar. Kinderen die het zwembad gebruiken MOETEN te allen tijde onder voortdurend toezicht van een volwassene staan ("aanraaktoezicht"). Laat een kind nooit zonder toezicht bij of in het zwembad achter, zelfs niet voor even.
 
 - **Beste veiligheidspraktijken:**
   - **Constant actief toezicht:** Toezichthoudende volwassenen moeten te allen tijde direct visueel contact onderhouden en afleiding vermijden (zoals mobiele telefoons, lezen of afstand nemen).

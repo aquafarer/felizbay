@@ -49,7 +49,7 @@ Helppo siivoaminen on kiireisten perheiden etusijalla. Felizbay uima-altaat on s
 
 - **Säännöllinen puhdistus ja hoito:**
   - **Tahroja hylkivä materiaali:** Valmistettu tiheistä, UVkestävästä PVC- ja drop-stitch-kankaista, sileä pinta luonnollisesti vastustaa levien kertymistä ja likaa. Nopea pyyhintä sienellä ja miedolla puhdistusaineella riittää pitämään sen kimaltelevana.
-  - **Vedenlaadun hallinta:** Yhdistä uima-allas pienen suodatinpumpun kanssa jatkuvaa vedenkiertoa varten ja käytä hellävaraisia ​​uima-altaan desinfiointitabletteja (kuten klooritabletteja) veden puhtaana pitämiseksi. Peitä allas suojapäällysteellä, kun se ei ole käytössä, jotta se ei pääse pölylle ja lehdille. Katso täydelliset rutiinit [asennus- ja huoltooppaastamme](/guides/inflatable-pool-maintenance/).
+  - **Vedenlaadun hallinta:** Yhdistä uima-allas pienen suodatinpumpun kanssa jatkuvaa vedenkiertoa varten ja käytä hellävaraisia uima-altaan desinfiointitabletteja (kuten klooritabletteja) veden puhtaana pitämiseksi. Peitä allas suojapäällysteellä, kun se ei ole käytössä, jotta se ei pääse pölylle ja lehdille. Katso täydelliset rutiinit [asennus- ja huoltooppaastamme](/guides/inflatable-pool-maintenance/).
 
 ## 5. Lasten turvallisuus ja hukkumisen ehkäisy (kriittinen)
 

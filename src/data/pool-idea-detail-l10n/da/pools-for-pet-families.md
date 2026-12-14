@@ -3,7 +3,7 @@ title: "Bassiner til kæledyrsfamilier: Et holdbart stænksted til hunde"
 description: "Klomodstand, indgangsdesign, hårstyring og overvågningsregler for drop-stitch pools, der bruges af hunde og deres ejere."
 ---
 
-Hunde føler sommervarme langt mere, end folk gør, og et plask i baghaven er en af ​​de mest effektive måder at holde dem kølige, motionerede og underholdt derhjemme. Den sædvanlige fejltilstand er udstyr: tynde, blødvæggede gummibåde og stænkpuder punkterer let omkring kløer og tygge. En drop-stitch-pulje er det sværere svar – med ærlige begrænsninger uddyber denne guide.
+Hunde føler sommervarme langt mere, end folk gør, og et plask i baghaven er en af de mest effektive måder at holde dem kølige, motionerede og underholdt derhjemme. Den sædvanlige fejltilstand er udstyr: tynde, blødvæggede gummibåde og stænkpuder punkterer let omkring kløer og tygge. En drop-stitch-pulje er det sværere svar – med ærlige begrænsninger uddyber denne guide.
 
 ## 1. Hvorfor Drop-Stitch håndterer poter bedre
 
@@ -36,7 +36,7 @@ Kæledyrshår er den virkelige vedligeholdelseshistorie:
 
 ## 4. Sikkerhedsregler for kæledyr omkring vandet
 
-- **Forlad aldrig kæledyr uden opsyn** i eller i nærheden af ​​en fyldt pool. Kortbenede racer, seniorer og tungbeklædte hunde bliver hurtigt trætte.
+- **Forlad aldrig kæledyr uden opsyn** i eller i nærheden af en fyldt pool. Kortbenede racer, seniorer og tungbeklædte hunde bliver hurtigt trætte.
 - **Overvåg mod tygning** — ventiler, afløbshætter og fælgsømme er de sårbare punkter.
 - **Hold neglene trimmede og glatte** for at reducere langsigtet overfladeslid på vægge og gulve.
 - **Sørg for en separat skål med frisk drikkevand**, så poolen aldrig er drikkekilden.

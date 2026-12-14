@@ -22,7 +22,7 @@ Syarikat penyewaan peralatan acara, pengeluar festival dan agensi pemasaran yang
 | Laluan renang / zon jenama yang ditentukan | 4 × 3 × 1.2 m (SR341220) | Bingkai segi empat tepat dinding penaja dengan bersih |
 | Ciri destinasi | Ø 10 × 1.2 m (S10012) | Kolam mudah alih terbesar dalam julat |
 
-> **Petua armada:** kolam kediaman standard tidak dinilai atau dijamin untuk armada sewa komersial. Penggunaan komersial memerlukan rutin pengendalian yang diperkukuh — dan jangkaan yang jujur ​​tentang pemakaian. Hubungi pasukan perniagaan kami tentang konfigurasi komersial sebelum membina armada.
+> **Petua armada:** kolam kediaman standard tidak dinilai atau dijamin untuk armada sewa komersial. Penggunaan komersial memerlukan rutin pengendalian yang diperkukuh — dan jangkaan yang jujur tentang pemakaian. Hubungi pasukan perniagaan kami tentang konfigurasi komersial sebelum membina armada.
 
 ## 3. Ketahanan Di Bawah Penggunaan Awam
 

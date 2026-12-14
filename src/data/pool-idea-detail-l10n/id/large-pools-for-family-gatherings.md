@@ -33,7 +33,7 @@ Agar nyaman bersosialisasi, sediakan sekitar **1,0–1.5 m² (10–15 kaki perse
 
 Sebuah kolam besar membutuhkan lebih dari sekedar tapak yang sesuai dengan ukuran eksteriornya. Untuk memastikan aliran pesta yang aman dan akses yang mudah, rencanakan tata letak halaman belakang Anda dengan benar:
 
-- **Zona perimeter bersih:** Berikan jarak bebas minimal 1,2 hingga 2,0 meter (4 hingga 6,5 ​​kaki) tanpa halangan di keempat sisi kolam. Kolam pertemuan besar berada di puncak kisaran ini karena tempat duduk, jalan setapak, dan garis pandang orang dewasa yang mengawasi semuanya berada di penyangga itu; model yang lebih kecil memerlukan lebih sedikit kebutuhan, sebagaimana dirinci dalam [panduan perencanaan ruang](/guides/how-much-space-do-you-need-for-an-inflatable-pool/).
+- **Zona perimeter bersih:** Berikan jarak bebas minimal 1,2 hingga 2,0 meter (4 hingga 6,5 kaki) tanpa halangan di keempat sisi kolam. Kolam pertemuan besar berada di puncak kisaran ini karena tempat duduk, jalan setapak, dan garis pandang orang dewasa yang mengawasi semuanya berada di penyangga itu; model yang lebih kecil memerlukan lebih sedikit kebutuhan, sebagaimana dirinci dalam [panduan perencanaan ruang](/guides/how-much-space-do-you-need-for-an-inflatable-pool/).
 - **Zona fungsional di sekitar kolam renang:**
   - **Handuk & area tempat duduk:** Jaga kursi santai dan zona kering di luar zona percikan langsung.
   - **Zona peralatan:** Alokasikan area kering khusus 1 m × 1 m untuk pompa filter dan dispenser bahan kimia, jauh dari lalu lintas pejalan kaki yang padat.

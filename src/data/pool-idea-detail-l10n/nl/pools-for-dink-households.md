@@ -9,7 +9,7 @@ Deze gids behandelt de ruimte, de waterroutine en de praktische beperkingen van 
 
 ## 1. Design-led, niet speelgoedachtig
 
-Goedkope opblaasbare zwembaden botsen met een weloverwogen buitenruimte: doorhangende, heldere vinylwanden, uitpuilende naden en een voetafdruk die de patio in beslag neemt. Een [drop-stitch pool](/guides/what-is-a-drop-stitch-inflatable-pool/) gedraagt ​​zich anders. Opgeblazen tot de nominale werkdruk van 4–6 PSI vormen de wanden rechte, strakke verticale lijnen met een neutrale buitenkant die meer doet denken aan een gepleisterd dompelbad dan aan een strandspeelgoed.
+Goedkope opblaasbare zwembaden botsen met een weloverwogen buitenruimte: doorhangende, heldere vinylwanden, uitpuilende naden en een voetafdruk die de patio in beslag neemt. Een [drop-stitch pool](/guides/what-is-a-drop-stitch-inflatable-pool/) gedraagt zich anders. Opgeblazen tot de nominale werkdruk van 4–6 PSI vormen de wanden rechte, strakke verticale lijnen met een neutrale buitenkant die meer doet denken aan een gepleisterd dompelbad dan aan een strandspeelgoed.
 
 Het resultaat is een zwembad dat comfortabel naast teakhouten meubelen, plantenbakken en architecturale verlichting staat - en dat u niet de behoefte zult voelen om leeg te lopen elke keer dat er gasten langskomen.
 
@@ -39,7 +39,7 @@ Onze [onderhoudsgids](/guides/inflatable-pool-maintenance/) behandelt de volledi
 ## 4. Installatie, reizen en opslag
 
 - **Opstelling:** de meegeleverde elektrische pomp van 1000 W blaast de stijve romp op in 5–15 minuten; positionering en opstelling zijn doorgaans 15–30 minuten, en het vullen duurt langer, afhankelijk van de grootte van het zwembad en de watertoevoer. Zie de [installatiehandleiding](/guides/inflatable-pool-setup/).
-- **Weekendritme:** één keer per seizoen oppompen en tussen het weken door afgedekt houden, of op verzoek oppompen voor een af ​​en toe ritueel.
+- **Weekendritme:** één keer per seizoen oppompen en tussen het weken door afgedekt houden, of op verzoek oppompen voor een af en toe ritueel.
 - **Reizen en buiten het seizoen:** leeg laten lopen, opvouwen en in de opbergtas stoppen - de ingepakte voetafdruk past op een garageplank of een grote kast, en het terras is weer helemaal van jou.
 
 ## 5. Gewicht, balkons en structurele realiteit

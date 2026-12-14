@@ -33,7 +33,7 @@ Para socializar cómodamente, deje aproximadamente **1,0–1.5 m² (10–15 pies
 
 Una piscina grande necesita algo más que una superficie que coincida con su tamaño exterior. Para garantizar un flujo de fiesta seguro y un fácil acceso, planifique adecuadamente el diseño de su patio trasero:
 
-- **Zona perimetral despejada:** Deje un mínimo de 1,2 a 2,0 metros (4 a 6,5 ​​pies) de espacio libre sin obstáculos en los cuatro lados de la piscina. Las grandes piscinas de reunión se ubican en la parte superior de este rango porque los asientos, los pasillos y las líneas de visión de los adultos supervisores viven en esa zona de influencia; los modelos más pequeños necesitan menos, como se detalla en la [guía de planificación del espacio](/guides/how-much-space-do-you-need-for-an-inflatable-pool/).
+- **Zona perimetral despejada:** Deje un mínimo de 1,2 a 2,0 metros (4 a 6,5 pies) de espacio libre sin obstáculos en los cuatro lados de la piscina. Las grandes piscinas de reunión se ubican en la parte superior de este rango porque los asientos, los pasillos y las líneas de visión de los adultos supervisores viven en esa zona de influencia; los modelos más pequeños necesitan menos, como se detalla en la [guía de planificación del espacio](/guides/how-much-space-do-you-need-for-an-inflatable-pool/).
 - **Zonas funcionales alrededor de la piscina:**
   - **Toallas y área para sentarse:** Mantenga los sillones y las zonas secas fuera de la zona de chapoteo directo.
   - **Zona de equipos:** Asigne un área seca dedicada de 1 m × 1 m para bombas de filtrado y dispensadores de productos químicos, lejos del tráfico peatonal intenso.

@@ -19,7 +19,7 @@ Za pse je lak ulazak i izlazak važniji od dubine:
 | ------------------------------ | ---------------------------------------- | ----------------------------------------------- |
 | Male pasmine, igra s prskanjem | Ø 2 × 0.5 m (S2005) | Niski rub je lak korak za izgradnju samopouzdanja |
 | Srednje do velike pasmine | Ø 3 × 1 m (S3010) or Ø 3 × 1.2 m (S3012) | Prostor za gaženje i zapravo plivanje nekoliko zaveslaja |
-| Domaćinstva s više kućnih ljubimaca | 3 × 2 × 0.8 m (SR230815) | Definirana pravokutna staza za igru ​​uz ogradu |
+| Domaćinstva s više kućnih ljubimaca | 3 × 2 × 0.8 m (SR230815) | Definirana pravokutna staza za igru uz ogradu |
 
 Namjenski proizvod sada izravno pokriva ovaj slučaj upotrebe: [Premium Drop Stitch Bazen za pse](/products/drop-stitch-dog-pool/) — okrugli bazen Ø 3.0 m s 0.5 m niskim rubom i čvrstim 10 cm zidom, namjenski izgrađen za pse u vrtovima vila i privatnim dvorištima, s opcijama privatnih marki za marke kućnih ljubimaca.
 

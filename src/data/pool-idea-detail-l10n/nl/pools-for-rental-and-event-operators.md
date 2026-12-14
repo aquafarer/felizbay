@@ -30,7 +30,7 @@ Openbaar verkeer is de zwaarste taakcyclus waarmee een zwembad te maken kan krij
 
 - **Grondbescherming is verplicht.** Implementeer op dik grondzeil of rubberen onderlaag op grind, asfalt of terrasplanken – de basisromp is het oppervlak dat het misbruik opvangt.
 - **Inspectieroutine na het evenement.** Na elke verhuur: controle van de muurdruk, inspectie van kleppen en naden, reinigen en droog verpakken. Eenheden die niet aan de inspectie voldoen, keren niet terug naar de voorraad.
-- **Toegangscontrole.** Hekken, barrières en personeel bepalen de zwemzone; ongecontroleerde publieke toegang is de snelste manier om een ​​eenheid kwijt te raken.
+- **Toegangscontrole.** Hekken, barrières en personeel bepalen de zwemzone; ongecontroleerde publieke toegang is de snelste manier om een eenheid kwijt te raken.
 
 ## 4. Watermanagement bij Evenementen
 

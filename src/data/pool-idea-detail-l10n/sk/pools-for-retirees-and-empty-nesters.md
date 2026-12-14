@@ -3,7 +3,7 @@ title: "Bazény pre dôchodcov a prázdne hniezda: Jemná voda, ľahká práca"
 description: "Bezbariérový vstup, nenáročná starostlivosť o vodu, nenáročná drenáž a pravidlá dohľadu nad napúšťaním bazénov v záhradách dôchodcov."
 ---
 
-Keď sa dvor upokojí, bazén prestane byť ihriskom a stane sa každodenným komfortom – chladivým namočením v teplom popoludní, jemným pohybom pre stuhnuté kĺby a magnetom na návštevu vnúčat. Prekážkou je údržba: trvalé bazény vyžadujú ťažkú ​​fyzickú prácu a neustále chemické hospodárenie. drop-stitch bazénik ponúka pohodlie so zlomkom práce.
+Keď sa dvor upokojí, bazén prestane byť ihriskom a stane sa každodenným komfortom – chladivým namočením v teplom popoludní, jemným pohybom pre stuhnuté kĺby a magnetom na návštevu vnúčat. Prekážkou je údržba: trvalé bazény vyžadujú ťažkú fyzickú prácu a neustále chemické hospodárenie. drop-stitch bazénik ponúka pohodlie so zlomkom práce.
 
 ## 1. Pohodlie na prvom mieste: Vstup, stabilita a podpora
 

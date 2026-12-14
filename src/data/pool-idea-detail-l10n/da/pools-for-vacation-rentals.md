@@ -41,7 +41,7 @@ Gæstehåndtering er uforudsigelig, hvilket gør kommerciel holdbarhed afgørend
 For at forhindre misbrug skal ejendomsadministratorer etablere klare grænser for, hvem der administrerer poolen under et ophold.
 
 - **Tydelige husregler:**
-  - Sæt synligt, vejrbestandigt poolskilt i nærheden af ​​vandet med specificerende regler: *ingen glasbeholdere*, *ingen dykning*, *ingen kæledyr* og *maksimale belægningsgrænser*.
+  - Sæt synligt, vejrbestandigt poolskilt i nærheden af vandet med specificerende regler: *ingen glasbeholdere*, *ingen dykning*, *ingen kæledyr* og *maksimale belægningsgrænser*.
   - Giv et letanvendeligt overfladeskummernet, så gæsterne selv kan rydde blade, hvis det ønskes under deres ophold.
 
 - **Automatisk vedligeholdelse:** Stol aldrig på, at gæster tilføjer kemikalier eller administrerer filterindstillinger. Alle kemiske justeringer, stødbehandlinger og pumpevedligeholdelse skal udelukkende varetages af ejendomsejere, professionelle rengøringsassistenter eller lejede poolteknikere i løbet af turnedagene.

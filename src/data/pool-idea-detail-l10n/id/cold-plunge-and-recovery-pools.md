@@ -51,4 +51,4 @@ Pencelupan pengguna tunggal setiap hari memiliki tingkat kontaminasi yang rendah
 
 ## 6. Bangun Rutinitas
 
-Mulailah dengan satu bak mandi, satu penutup, dan satu rencana pendinginan yang jujur ​​— lalu ulangi seiring kebiasaan yang melekat. Jelajahi [toko](/products/) untuk mengetahui kisaran ukuran penuh, atau baca [panduan pemeliharaan](/guides/inflatable-pool-maintenance/) untuk detail perawatan air.
+Mulailah dengan satu bak mandi, satu penutup, dan satu rencana pendinginan yang jujur — lalu ulangi seiring kebiasaan yang melekat. Jelajahi [toko](/products/) untuk mengetahui kisaran ukuran penuh, atau baca [panduan pemeliharaan](/guides/inflatable-pool-maintenance/) untuk detail perawatan air.

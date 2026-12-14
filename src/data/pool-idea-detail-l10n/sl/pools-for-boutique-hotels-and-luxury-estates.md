@@ -18,7 +18,7 @@ V butičnem gostoljubju je zasebni potop na terasi apartmaja ali na dvorišču v
 | Aplikacija | Predlagana velikost (sklic na katalog) | Opombe |
 | ------------------------------ | ----------------------------------------- | ---------------------------------------------------- |
 | Namakanje v sobi / na balkonu | Ø 1.8 × 0.8 m (RS1808) | Najmanjši pravi potop, vgrajeni sedeži |
-| Osrednji del dvorišča | Ø 2.3 × 0.8 m (RS2308) or 2 × 2 × 0.8 m (SS202008) | Značilno namakanje za 2–4 ​​goste |
+| Osrednji del dvorišča | Ø 2.3 × 0.8 m (RS2308) or 2 × 2 × 0.8 m (SS202008) | Značilno namakanje za 2–4 goste |
 | Soba za namakanje na terasi | 3 × 2 × 1 m (SS302010) or 2.4 × 2.4 × 1 m (SS242410) | Kvadratni in pravokotni se prilegajo stenam |
 
 Vse SPA kadi vključujejo integrirane sedeže in 5 mm izolirano toplotno dno za daljše in toplejše namakanje.

@@ -40,11 +40,11 @@ Den fulde rutine findes i [vedligeholdelsesvejledningen](/guides/inflatable-pool
 Der er aldrig behov for spandsikring:
 
 - **Tyngekraftsdræning:** standardafløbsventilen forbindes direkte til en almindelig haveslange - led strømmen til havebede eller et stormafløb og lad det løbe.
-- **Letvægtsopbevaring:** ved slutningen af ​​sæsonen tømmes poolen ud og foldes sammen i sin opbevaringstaske - kan rulles, løftes og opbevares uden hjælp.
+- **Letvægtsopbevaring:** ved slutningen af sæsonen tømmes poolen ud og foldes sammen i sin opbevaringstaske - kan rulles, løftes og opbevares uden hjælp.
 
 ## 5. Sikkerhedsbemærkninger til børnebørn
 
-> ** Oppustelige pools er ikke enheder mod drukning. ** Børn har brug for kontinuerlig, tæt, upartisk voksenopsyn, når de er i eller i nærheden af ​​vand.
+> ** Oppustelige pools er ikke enheder mod drukning. ** Børn har brug for kontinuerlig, tæt, upartisk voksenopsyn, når de er i eller i nærheden af vand.
 
 - Tøm eller tildæk poolen sikkert, når den ikke er i brug - en uovervåget pool uanset dybde er en fare.
 - Kort besøge børnebørn om pool regler før deres første svømmetur, og hold ikke-svømmere inden for rækkevidde.

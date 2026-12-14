@@ -13,7 +13,7 @@ Felizbay SPA tab menambah dua ciri yang sebenarnya diperlukan oleh terjun: **tem
 
 ## 2. Strategi Penyejukan: Ais atau Penyejukan Aktif
 
-Satu perkara yang jujur ​​dahulu: **penebat melambatkan perubahan suhu, ia tidak mewujudkannya.** Untuk menahan suhu terjun (kira-kira 4–10 °C / 39–50 °F) dalam persekitaran yang hangat, anda memerlukan salah satu daripada dua pendekatan:
+Satu perkara yang jujur dahulu: **penebat melambatkan perubahan suhu, ia tidak mewujudkannya.** Untuk menahan suhu terjun (kira-kira 4–10 °C / 39–50 °F) dalam persekitaran yang hangat, anda memerlukan salah satu daripada dua pendekatan:
 
 - **Berasaskan ais:** tambah ais beg dan gantikan apabila ia cair. Mudah dan bebas peralatan, tetapi memerlukan perubahan air yang berdisiplin setiap 3–7 hari kerana tiada gelung sanitizer berjalan.
 - **Penyejukan aktif:** pasangkan tab dengan penyejuk air luaran melalui port peredaran standard. Sahkan keserasian port dengan vendor penyejuk anda sebelum membeli — lihat spesifikasi dalam [kedai](/products/).
@@ -51,4 +51,4 @@ Kejatuhan harian pengguna tunggal adalah pencemaran rendah, tetapi volum kecil m
 
 ## 6. Bina Rutin
 
-Mulakan dengan satu tab, satu penutup dan satu pelan penyejukan yang jujur ​​— kemudian ulangi apabila tabiat itu kekal. Semak imbas [kedai](/products/) untuk julat saiz penuh atau baca [panduan penyelenggaraan](/guides/inflatable-pool-maintenance/) untuk mendapatkan butiran penjagaan air.
+Mulakan dengan satu tab, satu penutup dan satu pelan penyejukan yang jujur — kemudian ulangi apabila tabiat itu kekal. Semak imbas [kedai](/products/) untuk julat saiz penuh atau baca [panduan penyelenggaraan](/guides/inflatable-pool-maintenance/) untuk mendapatkan butiran penjagaan air.
