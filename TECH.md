@@ -2932,6 +2932,29 @@ GROUP CO.,LTD` 等任意空白断点，通用正则 `/QINGDAO[ \t\r\n]+VATRAD[ \
 
 **已知限制**：① 202 段确定性 EN 回退（guides 134 + biz 66 + support tl 2）待人工翻译轮；② lt/lv/sk/kk/az/cs/hr/sr "Guides" 家族术语为母语审订候选；③ home.yaml blog_latest.title（de/ru）当前全语言不渲染（0 篇新闻时 home 省略该区段，EN 亦然）——新闻发布（§20.2 阻塞项）后自动生效；④ 两个 git-tracked 缓存建议未来 untrack（另行处理）。
 
+### 19.54 人工翻译轮收尾——207 段确定性 EN 回退全清零（b01–b07 全注入） (2026-12-15)
+
+**背景**：§19.53 已知限制 ① 收尾。三管线（guides/specs、biz、support）确定性 EN 回退共 207 段（guides 134 + biz 66 + support tl 6 + support pl 1），分 7 批（b01a/b01b/b01c/b02–b07）人工翻译并注入 cache，重跑官方管线重建，missing 归零。
+
+**工具链（.cache/，全部 gitignored）**：
+
+- `extract-missing.ts` — 与生产脚本一致的 cache 清洗（双包裹 + 令牌损坏 purge）后提取精确失败集，输出 missing-segments.json；复跑 TOTAL missing: 0 验证收口。
+- `inject-hand-translations.ts` — `--check`（令牌对齐校验，打印 raw-only/t-only 差集）/`--inject`（写 cache，`null,1` 缩进）；rawKey = raw 前 60 字符逐字。
+- `build-b06.mjs` — b06 批次生成器（rawMatch 前缀 → 精确 rawKey，避免手抄陷阱；语言集合强校验防 notMissing）。
+- `hand-trl/*.json` — 7 批手翻底稿（全绿已注入）；`hand-trl-done/` 注入时暂存目录（工具按当前 missing 清单校验，旧批次会 notMissing 报错，故逐批暂移）。
+
+**令牌对齐策略**：protect(raw) 与 protect(译文) 实体多重集一致；按首次未用出现序重编号。令牌化表达式逐字保留 EN（数字+单位、价格、型号、标准号、"Felizbay"/"Qingdao"/"FOB Qingdao"/"REACH"/"OEM/ODM"/"CNC"/"FS-12C"/"20GP/40HQ"/"Drop stitch" 等）；自由散文本地化。**陷阱沉淀**：raw 含 "SKUs" 时译文禁写 "SKU"（"SKUs" 非令牌但 "SKU" 是）；raw 含 "per SKU" 时译文必含字面 "SKU"；"72-hour"/"24–48h" 连字符阻断令牌但 "24–48 hour" 是；guides 范围模式（"4–6 PSI" 等）先于单值模式；"unit" 在单位模式列表、"piece" 不在；后缀黏连破坏令牌（禁止 Felizbayn/REACHi）；实体字符串逐字一致含 en-dash U+2013。
+
+**典型修复**：b05 六处令牌失败——el/hu/kk/uz/fa 补字面 "SKU"；ms/id "1 unit" 改 "1 keping"（"unit" 额外令牌）。b07 单段（pl）由 support 脚本 L560-569 全局令牌损坏 purge 暴露（陈旧条目旧令牌编号被 tl 轮清除，207 清单之外）。
+
+**fossil 机制**：tl 译文保留 ≥5 连续 EN 词（Taglish 技术名词）触发 isFossil 规则 2 驱逐；MT 过质量门则替换（guides tl gNew=3、specs sNew=3），MT 失败则 keptFossil 恢复手翻（support tl 2、biz tl 3）——最终输出无 EN 回退。语言文字约定：sr/kk 西里尔、uz 拉丁（U+02BB oʻ/gʻ）、et/el 标准拼写。
+
+**重建**：guides/specs 25 语言、biz 23 语言、support tl/pl 重跑官方管线（cache 全命中零 API 调用，走生产代码路径）totalFailed=0；75 个 src/data 文件变更。cache 终态：guides 37224 键（+134 new/5 replaced）、biz 12492（+67）、support 16855（+3）。
+
+**验证**：audit-guides-l10n **AUDIT PASS**（36 语，guides 832–836 键/specs 165–198 键，4 页 shell 0 缺失字面量）；extract-missing 复跑 TOTAL missing: 0；输出抽查命中——tl destructive-testing、pl compliance 3、kk commercial-pools 4、he/th/uk guides、fa/sk specs、ms wholesale "1 keping" 2、el "ανά SKU" 11、fa/el b04 catalog 段各 1；U+FFFD/U+200B 严格扫描 75 变更文件 CLEAN；`npm run check` exit 0（修 .cache 工具 1 处 no-useless-assignment + 2 处无用 eslint-disable）；build EXIT=0——**astro 3261→dist 3262 页、validate-dist PASS（3156 sitemap URLs）、folded=17、audit-links PASS（0 real issues）——与基线一致**。
+
+**已知限制**：① 段宇宙全覆盖（guides 837 + specs 201 + biz 347 + support 476）但非拉丁语 MT 修复段（gNew/sNew 替换的 6 段）为机翻质量；② 手翻术语待母语审订（沿用 §19.53 限制 ②）；③ `.cache/i18n-translate-cache.json`/`page-meta-cache.json` git-tracked 待 untrack（沿用）。
+
 ---
 
 ## 20. 业务交接：询盘回访模板与待解锁清单 (2026-11-14)
