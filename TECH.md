@@ -2953,7 +2953,9 @@ GROUP CO.,LTD` 等任意空白断点，通用正则 `/QINGDAO[ \t\r\n]+VATRAD[ \
 
 **验证**：audit-guides-l10n **AUDIT PASS**（36 语，guides 832–836 键/specs 165–198 键，4 页 shell 0 缺失字面量）；extract-missing 复跑 TOTAL missing: 0；输出抽查命中——tl destructive-testing、pl compliance 3、kk commercial-pools 4、he/th/uk guides、fa/sk specs、ms wholesale "1 keping" 2、el "ανά SKU" 11、fa/el b04 catalog 段各 1；U+FFFD/U+200B 严格扫描 75 变更文件 CLEAN；`npm run check` exit 0（修 .cache 工具 1 处 no-useless-assignment + 2 处无用 eslint-disable）；build EXIT=0——**astro 3261→dist 3262 页、validate-dist PASS（3156 sitemap URLs）、folded=17、audit-links PASS（0 real issues）——与基线一致**。
 
-**已知限制**：① 段宇宙全覆盖（guides 837 + specs 201 + biz 347 + support 476）但非拉丁语 MT 修复段（gNew/sNew 替换的 6 段）为机翻质量；② 手翻术语待母语审订（沿用 §19.53 限制 ②）；③ `.cache/i18n-translate-cache.json`/`page-meta-cache.json` git-tracked 待 untrack（沿用）。
+**已知限制**：① 段宇宙全覆盖（guides 837 + specs 201 + biz 347 + support 476）但非拉丁语 MT 修复段（gNew/sNew 替换的 6 段）为机翻质量；② 手翻术语待母语审订（沿用 §19.53 限制 ②）；③ §19.53 限制 ④ 收口（8529a20，2026-12-16）：untrack `i18n-translate-cache.json`/`content-v2-bing-cache.json`（本地脚本专用缓存，gitignored、留盘）；`page-meta-cache.json`/`body-components-cache.json` **刻意保留 tracked**——translate-products.yml（手动 workflow）`git add .cache/` 依赖其跨 run 缓存连续性，untrack 会丢缓存重翻并致 git add 报警。
+
+**收尾注**：8529a20 push 后 CI 3/3 绿（AI Index / SEO-GEO / Build & Deploy）。
 
 ---
 
