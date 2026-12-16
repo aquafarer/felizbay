@@ -163,7 +163,47 @@ const META_KEY = 'ai/corpus-meta.json';
 const STATE_KEY = 'ai/reindex-state.json';
 const LOG_KEY = 'ai/reindex-log.json';
 const LOG_KEEP = 90;
-const LOCALES = ['en', 'fr', 'de', 'es', 'pt', 'it', 'ar', 'ru', 'pl', 'nl', 'sv', 'no', 'el', 'fi', 'da'];
+// Keep in sync with LANGS in scripts/generate-ai-corpus.mjs — the corpus (and
+// therefore the Vectorize index) is emitted per one of these locales.
+const LOCALES = [
+  'en',
+  'fr',
+  'de',
+  'es',
+  'pt',
+  'it',
+  'ar',
+  'ru',
+  'pl',
+  'nl',
+  'sv',
+  'no',
+  'el',
+  'fi',
+  'da',
+  'cs',
+  'az',
+  'bg',
+  'et',
+  'fa',
+  'he',
+  'hr',
+  'hu',
+  'id',
+  'kk',
+  'lt',
+  'lv',
+  'ms',
+  'ro',
+  'sk',
+  'sl',
+  'sr',
+  'th',
+  'tl',
+  'tr',
+  'uk',
+  'uz',
+];
 const STOPWORDS = new Set([
   'the',
   'and',
@@ -351,8 +391,12 @@ async function sha256hex(input: string): Promise<string> {
     .join('');
 }
 
+// Bump when retrieval or prompt logic changes so stale cached answers are
+// recomputed instead of served past their quality baseline.
+const ANSWER_CACHE_VERSION = 'v2';
+
 function cacheKey(endpoint: string, locale: string, day: string, hash: string): string {
-  return `ai/cache/${day}/${endpoint}/${locale}/${hash}`;
+  return `ai/cache/${ANSWER_CACHE_VERSION}/${day}/${endpoint}/${locale}/${hash}`;
 }
 
 async function cacheGet(env: Env, endpoint: string, locale: string, question: string): Promise<AskResponse | null> {
@@ -527,6 +571,40 @@ function chunkMetadata(chunk: CorpusChunk): ChunkMetadata {
   };
 }
 
+// Locale-scoped Vectorize query with unfiltered fallback. The index holds all
+// 37 corpus locales; without the metadata filter a global top-K is dominated by
+// translated chunks that outrank the requested locale for short queries.
+// Falls back to the legacy unfiltered query when the filter returns nothing or
+// the index does not support metadata filtering.
+async function vectorQuery(
+  env: Env,
+  vector: number[],
+  topK: number,
+  locale: string
+): Promise<VectorizeMatch[]> {
+  const baseOptions = { topK, returnVectors: false, returnMetadata: 'all' };
+  try {
+    const filtered = await env.VECTORIZE.query(vector, {
+      ...baseOptions,
+      filter: JSON.stringify({ locale: { $eq: locale } }),
+    });
+    if ((filtered?.matches || []).length > 0) return filtered.matches || [];
+  } catch {
+    // metadata filter unsupported — fall through to the unfiltered query
+  }
+  const result = await env.VECTORIZE.query(vector, baseOptions);
+  return result?.matches || [];
+}
+
+function sortLocaleFirst(matches: VectorizeMatch[], locale: string): VectorizeMatch[] {
+  return matches.sort((a, b) => {
+    const la = a.metadata?.locale === locale ? 0 : 1;
+    const lb = b.metadata?.locale === locale ? 0 : 1;
+    if (la !== lb) return la - lb;
+    return b.score - a.score;
+  });
+}
+
 async function retrieve(
   query: string,
   locale: string,
@@ -535,17 +613,11 @@ async function retrieve(
   minScore: number
 ): Promise<RetrievedChunk[]> {
   const vector = await embedOne(query, env);
-  const result = await env.VECTORIZE.query(vector, { topK, returnVectors: false, returnMetadata: 'all' });
-  const matches = (result?.matches || []).filter(
+  const matches = (await vectorQuery(env, vector, topK, locale)).filter(
     (m): m is VectorizeMatch & { metadata: ChunkMetadata } =>
       typeof m.score === 'number' && m.score >= minScore && m.metadata !== undefined
   );
-  matches.sort((a, b) => {
-    const la = a.metadata.locale === locale ? 0 : 1;
-    const lb = b.metadata.locale === locale ? 0 : 1;
-    if (la !== lb) return la - lb;
-    return b.score - a.score;
-  });
+  sortLocaleFirst(matches, locale);
   return matches.map((m) => ({ score: m.score, metadata: m.metadata }));
 }
 
@@ -749,9 +821,10 @@ async function handleSearch(request: Request, env: Env, ctx: ExecutionContext): 
   const body = await readBody(request);
   const query = typeof body.query === 'string' ? body.query.trim() : '';
   if (!query) return json({ error: 'Query required' }, 400);
+  const locale = normalizeLocale(body.locale);
   const vector = await embedOne(query, env);
-  const result = await env.VECTORIZE.query(vector, { topK: SEARCH_K, returnVectors: false, returnMetadata: 'all' });
-  const results = (result?.matches || []).map((m) => ({
+  const matches = sortLocaleFirst(await vectorQuery(env, vector, SEARCH_K, locale), locale);
+  const results = matches.map((m) => ({
     score: m.score,
     title: m.metadata?.title || '',
     url: m.metadata?.url || '',

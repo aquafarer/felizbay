@@ -12,6 +12,8 @@ const { position = 'bottom-right' } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 const t = (key: string) => getUiForLang(lang || defaultLang)?.[key] || '';
 
+const chatLocale = lang || defaultLang;
+
 const chatTitle = t('ai.title');
 const subtitle = t('ai.subtitle');
 const welcome = t('ai.welcome');
@@ -161,7 +163,7 @@ const networkErrorText = t('ai.networkError');
   </div>
 </div>
 
-<script is:inline define:vars={{ thinkingText, sourcesLabel, errorText, networkErrorText }}>
+<script is:inline define:vars={{ thinkingText, sourcesLabel, errorText, networkErrorText, chatLocale }}>
   (function () {
     const toggle = document.getElementById('ai-chat-toggle');
     const panel = document.getElementById('ai-chat-panel');
@@ -266,7 +268,7 @@ const networkErrorText = t('ai.networkError');
         const res = await fetch('/api/ask', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ question: question, history: history }),
+          body: JSON.stringify({ question: question, history: history, locale: chatLocale }),
         });
         const data = await res.json();
         removeTyping();

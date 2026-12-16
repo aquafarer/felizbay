@@ -289,6 +289,7 @@ const {
 
     function ask(question) {
       if (!question || !question.trim()) return;
+      const locale = (document.querySelector('.answer-center')?.getAttribute('data-lang') || 'en').trim();
       input.value = question;
       answerLoading.classList.remove('hidden');
       answerSection.classList.remove('hidden');
@@ -302,7 +303,7 @@ const {
       fetch('/api/ask', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ question: question }),
+        body: JSON.stringify({ question: question, locale: locale }),
       })
         .then(function (r) {
           return r.json();
