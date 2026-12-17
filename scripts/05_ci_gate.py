@@ -34,6 +34,12 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from langdetect_lite import is_mismatch  # noqa: E402
 
+# Windows 控制台默认 cp936，无法编码 ✅/❌ 等字符（会抛 UnicodeEncodeError 中断闸门），
+# 统一按 UTF-8 输出，无法编码的字符降级为替代符而不是崩溃。
+for _stream in (sys.stdout, sys.stderr):
+    if hasattr(_stream, "reconfigure"):
+        _stream.reconfigure(encoding="utf-8", errors="replace")
+
 # 全部 37 个站点语言（16 已毕业 + 第五批 21 语言 2026-11-09 毕业，TECH.md §16.4-5）
 LOCALES = {
     "en", "fr", "de", "es", "pt", "it", "ar", "ru", "pl", "cs", "nl", "sv", "no", "el", "fi", "da",
