@@ -267,6 +267,33 @@ async function main(): Promise<void> {
   const title = String(fm.title || rec.name);
   const summary = String(fm.summary || rec.desc || '');
 
+  // Apply a hand-translated review pack (no network): JSON of the shape
+  // { "lang": "de", "page": { "<EN>": "<DE>" }, "fields": {…}, "strings": {…} }.
+  // Existing entries are never overwritten, so reviewed translations win.
+  const applyPack = flag('apply-pack');
+  if (applyPack) {
+    const pack = JSON.parse(fs.readFileSync(path.resolve(ROOT, applyPack), 'utf8')) as {
+      lang: string;
+      page?: Record<string, string>;
+      fields?: Record<string, string>;
+      strings?: Record<string, string>;
+    };
+    const lang = pack.lang;
+    let applied = 0;
+    const put = (file: string, dict: Record<string, Record<string, string>>, entries?: Record<string, string>) => {
+      for (const [en, tr] of Object.entries(entries || {})) {
+        if ((dict[lang] || {})[en]) continue;
+        ensureEntry(file, dict, lang, en, tr);
+        applied++;
+      }
+    };
+    put(PAGE_L10N, pageDict, pack.page);
+    put(FIELDS_L10N, fieldDict, pack.fields);
+    put(STRINGS_L10N, stringDict, pack.strings);
+    console.log(`[product-details] applied ${applied} hand translation(s) for ${lang}`);
+    return;
+  }
+
   // Offline seeding: reuse already-translated MDX blocks for the product card
   // (heading -> title, first intro sentence -> summary), so newly localized
   // products do not keep an English card while the detail pipeline waits for
