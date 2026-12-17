@@ -175,7 +175,9 @@ async function translateText(text: string, lang: string): Promise<string | null>
 function collectStrings(value: unknown, out: Set<string>): void {
   if (typeof value === 'string') {
     const s = value.trim();
-    if (s) out.add(s);
+    // UI keys (product.assuranceIncluded, …), internal hrefs (/guides/) and
+    // pure symbols are rendered through other dictionaries or stay as-is.
+    if (s && !s.startsWith('product.') && !s.startsWith('/') && !/^[^\p{L}\p{N}]+$/u.test(s)) out.add(s);
   } else if (Array.isArray(value)) {
     value.forEach((v) => collectStrings(v, out));
   } else if (value && typeof value === 'object') {
