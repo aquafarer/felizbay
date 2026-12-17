@@ -392,6 +392,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'Dəyirmi Boz Şişmə Drop Stitch Üzgüçülük Hovuzu',
       'hot-tub-square-rect': 'Quraşdırılmış Oturacaqlarla Kvadrat və Düzbucaqlı Düşmə Hovuzu',
       'hot-tub-round': 'Quraşdırılmış Oturacaqlarla Dairəvi Düşmə Hovuzu',
+      'drop-stitch-dog-pool': 'Premium Drop Stitch şişmə it hovuzu',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -404,6 +405,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         'Quraşdırılmış oturacaqları və 5 mm izolyasiya edilmiş dibi olan izolyasiya edilmiş damcı tikişli islatma hovuzu - 1,5 × 1,5 × 0,8 m-dən 3 × 2 × 1 m-ə qədər kvadrat və düzbucaqlı modellər. Xarici qızdırıcıya qoşulur (daxil deyil).',
       'hot-tub-round':
         'Quraşdırılmış oturacaqları və 5 mm izolyasiya edilmiş dibi olan yığcam yuvarlaq şişmə hovuz - onlayn dəst sabit Ø 2 × 0,8 m modeldir (zavod məhsulu RS2018, divar 10 sm). Xarici qızdırıcı ilə cütləşir (qızdırıcı daxil deyil).',
+      'drop-stitch-dog-pool':
+        'Premium Drop Stitch şişmə it hovuzu — itlərə villa bağlarında və şəxsi həyətlərdə fərdi sərinləmə və su oyunları yeri verən 10 sm möhkəm divarlı Ø 3,0 m dairəvi hovuz.',
     },
     labels: {},
     cats: { pool: 'Şişmə hovuzlar' },
@@ -439,6 +442,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'Ümmargune hall täispuhutav Drop Stitch bassein',
       'hot-tub-square-rect': 'Ruudukujuline ja ristkülikukujuline sisseehitatud istmetega leotusbassein',
       'hot-tub-round': 'Ümmargune sisseehitatud istmetega leotusbassein',
+      'drop-stitch-dog-pool': 'Premium Drop Stitch täispuhutav koerte bassein',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -451,6 +455,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         'Isoleeritud tilkpistega leotusbassein sisseehitatud istmete ja 5 mm isoleeritud põhjaga — ruudu- ja ristkülikukujulised mudelid 1,5 × 1,5 × 0,8 m kuni 3 × 2 × 1 m. Ühendab välise küttekehaga (ei kuulu komplekti).',
       'hot-tub-round':
         'Kompaktne ümmargune täispuhutav ujumisbassein sisseehitatud istmete ja 5 mm isolatsiooniga põhjaga — online komplekt on fikseeritud Ø 2 × 0,8 m mudel (tehasetoode RS2018, 10 cm sein). Paarib välise küttekehaga (küttekeha ei kuulu komplekti).',
+      'drop-stitch-dog-pool':
+        'Premium Drop Stitch täispuhutav koerte bassein — ümmargune Ø 3,0 m bassein tugeva 10 cm seinaga, mis annab koertele privaatse jahutuskoha ja veemängu villa aedades ja eraaedades.',
     },
     labels: {},
     cats: { pool: 'Täispuhutavad basseinid' },
@@ -462,6 +468,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'استخر بادی قطره ای گرد خاکستری',
       'hot-tub-square-rect': 'استخر قطره‌ای مربع و مستطیل شکل با صندلی‌های توکار',
       'hot-tub-round': 'استخر خیساندن قطره ای گرد با صندلی های توکار',
+      'drop-stitch-dog-pool': 'استخر بادی سگ Drop Stitch پرمیوم',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -474,6 +481,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         'استخر خیساندن قطره دوخت عایق با صندلی های توکار و کف 5 میلی متری عایق - مدل های مربع و مستطیل از 1.5 × 1.5 × 0.8 متر تا 3 × 2 × 1 متر. به بخاری خارجی متصل می شود (شامل نمی شود).',
       'hot-tub-round':
         'استخر بادی گرد جمع و جور با صندلی های توکار و کف 5 میلی متری عایق - مجموعه آنلاین مدل ثابت Ø 2 × 0.8 متر است (کالای کارخانه RS2018، دیوار 10 سانتی متری). جفت با بخاری خارجی (بخاری شامل نمی شود).',
+      'drop-stitch-dog-pool':
+        'استخر بادی سگ Drop Stitch پرمیوم — استخر گرد با قطر ۳٫۰ متر و دیواره محکم ۱۰ سانتی‌متری که جای خنک‌شدن و آب‌بازی خصوصی را برای سگ‌ها در باغ ویلاها و حیاط‌های خصوصی فراهم می‌کند.',
     },
     labels: {},
     cats: { pool: 'استخرهای بادی' },
@@ -485,6 +494,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'בריכת שחייה מתנפחת מתנפחת אפור עגולה',
       'hot-tub-square-rect': 'בריכת טבילה מרובעת ומלבנית עם מושבים מובנים',
       'hot-tub-round': 'בריכת טבילה עגולה עם מושבים מובנים',
+      'drop-stitch-dog-pool': 'בריכת כלבים מתנפחת Drop Stitch פרימיום',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -497,6 +507,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         "בריכת טבילה מבודדת עם מושבים מובנים ותחתית מבודדת 5 מ\"מ - דגמים מרובעים ומלבניים מ-1.5 × 1.5 × 0.8 מ' עד 3 × 2 × 1 מ'. מתחבר למחמם חיצוני (לא כלול).",
       'hot-tub-round':
         'בריכת טבילה עגולה ומתנפחת קומפקטית עם מושבים מובנים ותחתית מבודדת 5 מ"מ - הסט המקוון הוא הדגם הקבוע Ø 2 × 0.8 מ\' (פריט מפעל RS2018, קיר 10 ס"מ). שילוב עם תנור חימום חיצוני (מחמם לא כלול).',
+      'drop-stitch-dog-pool':
+        'בריכת כלבים מתנפחת Drop Stitch פרימיום — בריכה עגולה בקוטר 3.0 מ׳ עם דופן קשיחה בעובי 10 ס״מ שמעניקה לכלבים פינת התקררות ומשחקי מים פרטית בגני וילות וחצרות אחוריות.',
     },
     labels: {},
     cats: { pool: 'בריכות מתנפחות' },
@@ -580,6 +592,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'Дөңгелек сұр үрленетін тігісті жүзу бассейні',
       'hot-tub-square-rect': 'Кірістірілген орындықтары бар төртбұрышты және тікбұрышты суға арналған бассейн',
       'hot-tub-round': 'Кірістірілген орындықтары бар дөңгелек тігілген суға арналған бассейн',
+      'drop-stitch-dog-pool': 'Premium Drop Stitch үрлемелі ит бассейні',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -592,6 +605,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         'Кірістірілген отырғыштары және 5 мм оқшауланған түбі бар оқшауланған тігісті суға арналған бассейн - 1,5 × 1,5 × 0,8 м-ден 3 × 2 × 1 м-ге дейін шаршы және тікбұрышты модельдер. Сыртқы жылытқышқа қосылады (жинаққа кірмейді).',
       'hot-tub-round':
         'Кірістірілген орындықтары және 5 мм оқшауланған түбі бар ықшам дөңгелек үрленетін суға арналған бассейн — желілік жиынтық бекітілген Ø 2 × 0,8 м моделі (RS2018 зауыттық позициясы, қабырғасы 10 см). Сыртқы жылытқышпен жұпталады (жылытқыш кірмейді).',
+      'drop-stitch-dog-pool':
+        'Premium Drop Stitch үрлемелі ит бассейні — иттерге вилла бақтары мен жеке аулаларда жеке салқындау және су ойындары орнын беретін қалыңдығы 10 см қатты қабырғалы Ø 3,0 м дөңгелек бассейн.',
     },
     labels: {},
     cats: { pool: 'Үрлемелі бассейндер' },
@@ -603,6 +618,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'Apvalus pilkas pripučiamas Drop Stitch baseinas',
       'hot-tub-square-rect': 'Kvadratinis ir stačiakampis „drop-stitch“ baseinas su įmontuotomis sėdynėmis',
       'hot-tub-round': 'Apvalus „drop-stitch“ baseinas su įmontuotomis sėdynėmis',
+      'drop-stitch-dog-pool': 'Premium pripučiamas šunų baseinas Drop Stitch',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -615,6 +631,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         'Izoliuotas dygsnio mirkymo baseinas su įmontuotomis sėdynėmis ir 5 mm izoliuotu dugnu – kvadratiniai ir stačiakampiai modeliai nuo 1,5 × 1,5 × 0,8 m iki 3 × 2 × 1 m. Jungiamas prie išorinio šildytuvo (į komplektą neįeina).',
       'hot-tub-round':
         'Kompaktiškas apvalus pripučiamas baseinas su įmontuotomis sėdynėmis ir 5 mm izoliuotu dugnu – internetinis rinkinys yra fiksuotas Ø 2 × 0,8 m modelis (gamyklinė prekė RS2018, 10 cm sienelė). Poros su išoriniu šildytuvu (šildytuvas neįeina).',
+      'drop-stitch-dog-pool':
+        'Premium pripučiamas šunų baseinas Drop Stitch — apvalus Ø 3,0 m baseinas su tvirta 10 cm sienele, suteikiantis šunims privatų vėsinimosi ir žaidimų vandenyje vietą vilų soduose ir privačiuose kiemuose.',
     },
     labels: {},
     cats: { pool: 'Pripučiami baseinai' },
@@ -626,6 +644,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'Apaļš pelēks piepūšamais peldbaseins',
       'hot-tub-square-rect': 'Kvadrātveida un taisnstūrveida izšūšanas baseins ar iebūvētiem sēdekļiem',
       'hot-tub-round': 'Apaļš izšūšanas baseins ar iebūvētiem sēdekļiem',
+      'drop-stitch-dog-pool': 'Premium piepūšamais suņu baseins Drop Stitch',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -638,6 +657,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         'Izolēts pilināmais baseins ar iebūvētiem sēdekļiem un 5 mm izolētu dibenu — kvadrātveida un taisnstūrveida modeļi no 1,5 × 1,5 × 0,8 m līdz 3 × 2 × 1 m. Savieno ar ārējo sildītāju (nav iekļauts).',
       'hot-tub-round':
         'Kompakts apaļš piepūšamais baseins ar iebūvētiem sēdekļiem un 5 mm izolētu dibenu — tiešsaistes komplektā ir fiksēts Ø 2 × 0,8 m modelis (rūpnīcas prece RS2018, 10 cm siena). Pārī ar ārējo sildītāju (sildītājs nav iekļauts komplektā).',
+      'drop-stitch-dog-pool':
+        'Premium piepūšamais suņu baseins Drop Stitch — apaļš Ø 3,0 m baseins ar stingru 10 cm sienu, kas suņiem nodrošina privātu atvēsināšanās un ūdens rotaļu vietu villu dārzos un privātos pagalmos.',
     },
     labels: {},
     cats: { pool: 'Piepūšamie baseini' },
@@ -649,6 +670,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'Kolam Renang Jahitan Jahitan Kembung Kelabu Bulat',
       'hot-tub-square-rect': 'Kolam Rendaman Jahitan Jahitan Persegi dan Segi Empat dengan Tempat Duduk Terbina Dalam',
       'hot-tub-round': 'Kolam Rendaman Jahitan Jahitan Bulat dengan Tempat Duduk Terbina Dalam',
+      'drop-stitch-dog-pool': 'Kolam Anjing Kembung Drop Stitch Premium',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -661,6 +683,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         'Kolam rendaman titisan jatuh terlindung dengan tempat duduk terbina dalam dan bahagian bawah berpenebat 5 mm — model segi empat sama dan segi empat tepat daripada 1.5 × 1.5 × 0.8 m hingga 3 × 2 × 1 m. Menyambung kepada pemanas luaran (tidak termasuk).',
       'hot-tub-round':
         'Kolam rendaman kembung bulat padat dengan tempat duduk terbina dalam dan bahagian bawah penebat 5 mm — set dalam talian ialah model tetap Ø 2 × 0.8 m (item kilang RS2018, dinding 10 cm). Pasangkan dengan pemanas luaran (tidak termasuk pemanas).',
+      'drop-stitch-dog-pool':
+        'Kolam anjing kembung Drop Stitch premium — kolam bulat Ø 3.0 m dengan dinding tegar 10 cm yang memberikan anjing tempat menyejukkan diri dan bermain air secara peribadi di taman vila dan halaman belakang persendirian.',
     },
     labels: {},
     cats: { pool: 'Kolam Kembung' },
@@ -721,6 +745,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'Okrogel siv napihljiv plavalni bazen s padajočim šivom',
       'hot-tub-square-rect': 'Kvadratni in pravokotni bazen za namakanje z vgrajenimi sedeži',
       'hot-tub-round': 'Okrogel padajoči bazen z vgrajenimi sedeži',
+      'drop-stitch-dog-pool': 'Premium napihljiv bazen za pse Drop Stitch',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -733,6 +758,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         'Izoliran bazen za namakanje s padajočim šivom z vgrajenimi sedeži in 5 mm izoliranim dnom — kvadratni in pravokotni modeli od 1,5 × 1,5 × 0,8 m do 3 × 2 × 1 m. Povezuje se z zunanjim grelcem (ni priložen).',
       'hot-tub-round':
         'Kompakten okrogel napihljiv bazen za namakanje z vgrajenimi sedeži in 5 mm izoliranim dnom — spletni set je fiksni model Ø 2 × 0,8 m (tovarniški artikel RS2018, 10 cm stene). Kombinira se z zunanjim grelcem (grelec ni priložen).',
+      'drop-stitch-dog-pool':
+        'Premium napihljiv bazen za pse Drop Stitch — okrogel bazen Ø 3,0 m s trdno 10 cm steno, ki psom omogoča zasebno osvežitev in igro z vodo na vrtovih vil in zasebnih dvoriščih.',
     },
     labels: {},
     cats: { pool: 'Napihljivi bazeni' },
@@ -744,6 +771,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'Округли сиви базен на надувавање',
       'hot-tub-square-rect': 'Квадратни и правоугаони базен за намакање са убодним шавовима са уграђеним седиштима',
       'hot-tub-round': 'Округли базен за намакање са убодним шавовима са уграђеним седиштима',
+      'drop-stitch-dog-pool': 'Premium надуваеми базен за псе Drop Stitch',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -756,6 +784,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         'Изоловани базен за намакање са уграђеним седиштима и изолованим дном од 5 мм — квадратни и правоугаони модели од 1,5 × 1,5 × 0,8 м до 3 × 2 × 1 м. Повезује се на спољни грејач (није укључен).',
       'hot-tub-round':
         'Kompaktni okrugli bazen na naduvavanje sa ugrađenim sedištima i izolovanim dnom od 5 mm — onlajn set je fiksni model Ø 2 × 0,8 m (fabrički artikal RS2018, zid 10 cm). Uparuje se sa spoljnim grejačem (grejač nije uključen).',
+      'drop-stitch-dog-pool':
+        'Premium надуваеми базен за псе Drop Stitch — округли базен Ø 3,0 m са чврстим зидом од 10 cm који псима пружа приватно освежење и игру у води у баштама вила и приватним двориштима.',
     },
     labels: {},
     cats: { pool: 'Базени на надувавање' },
@@ -767,6 +797,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'สระว่ายน้ำทรงหยดน้ำสีเทาทรงกลม',
       'hot-tub-square-rect': 'สระแช่ตัวทรงสี่เหลี่ยมและสี่เหลี่ยมพร้อมที่นั่งในตัว',
       'hot-tub-round': 'สระแช่ตัวแบบเย็บแบบกลมพร้อมที่นั่งในตัว',
+      'drop-stitch-dog-pool': 'สระว่ายน้ำสุนัขแบบเป่าลม Drop Stitch ระดับพรีเมียม',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -777,6 +808,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         'สระแช่ตัวแบบปักหล่นหุ้มฉนวนพร้อมที่นั่งในตัวและก้นหุ้มฉนวน 5 มม. — รุ่นสี่เหลี่ยมจัตุรัสและสี่เหลี่ยมผืนผ้าตั้งแต่ 1.5 × 1.5 × 0.8 ม. ถึง 3 × 2 × 1 ม. เชื่อมต่อกับเครื่องทำความร้อนภายนอก (ไม่รวม)',
       'hot-tub-round':
         'สระน้ำเป่าลมทรงกลมขนาดกะทัดรัดพร้อมที่นั่งในตัวและก้นหุ้มฉนวน 5 มม. — ชุดออนไลน์เป็นรุ่นคงที่ Ø 2 × 0.8 ม. (สินค้าจากโรงงาน RS2018 ผนัง 10 ซม.) จับคู่กับเครื่องทำความร้อนภายนอก (ไม่รวมเครื่องทำความร้อน)',
+      'drop-stitch-dog-pool':
+        'สระว่ายน้ำสุนัขแบบเป่าลม Drop Stitch ระดับพรีเมียม — สระกลมขนาด Ø 3.0 ม. ผนังแข็งหนา 10 ซม. ให้สุนัขได้มีจุดเล่นน้ำและคลายร้อนส่วนตัวในสวนวิลล่าและสนามหลังบ้าน',
     },
     labels: {},
     cats: { pool: 'สระน้ำเป่าลม' },
@@ -788,6 +821,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'Round Gray Inflatable Drop Stitch Swimming Pool',
       'hot-tub-square-rect': 'Square at Rectangular Drop-Stitch Soaking Pool na may Mga Built-In na Upuan',
       'hot-tub-round': 'Round Drop-Stitch Soaking Pool na may Mga Built-In na Upuan',
+      'drop-stitch-dog-pool': 'Premium na Inflatable Dog Pool na Drop Stitch',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -800,6 +834,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         'Insulated drop-stitch soaking pool na may built-in na upuan at 5 mm insulated bottom — parisukat at hugis-parihaba na mga modelo mula 1.5 × 1.5 × 0.8 m hanggang 3 × 2 × 1 m. Kumokonekta sa isang panlabas na pampainit (hindi kasama).',
       'hot-tub-round':
         'Compact round inflatable soaking pool na may built-in na upuan at 5 mm insulated bottom — ang online set ay ang fixed Ø 2 × 0.8 m na modelo (factory item RS2018, 10 cm wall). Mga pares sa isang panlabas na pampainit (hindi kasama ang pampainit).',
+      'drop-stitch-dog-pool':
+        'Premium na inflatable dog pool na Drop Stitch — bilog na pool na Ø 3.0 m na may matigas na 10 cm na dingding na nagbibigay sa mga aso ng pribadong lugar para magpalamig at maglaro sa tubig sa mga hardin ng villa at pribadong likod-bahay.',
     },
     labels: {},
     cats: { pool: 'Mga Inflatable Pool' },
@@ -835,6 +871,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'Круглий сірий надувний плавальний басейн',
       'hot-tub-square-rect': 'Квадратний і прямокутний басейн із вбудованими сидіннями',
       'hot-tub-round': 'Круглий басейн із вбудованими сидіннями',
+      'drop-stitch-dog-pool': 'Преміальний надувний басейн для собак Drop Stitch',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -847,6 +884,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         'Утеплений басейн із вбудованими сидіннями та ізольованим дном 5 мм — квадратні та прямокутні моделі від 1,5 × 1,5 × 0,8 м до 3 × 2 × 1 м. Підключається до зовнішнього обігрівача (не входить в комплект).',
       'hot-tub-round':
         'Компактний круглий надувний басейн з вбудованими сидіннями та утепленим дном 5 мм — онлайн набір фіксована модель Ø 2 × 0,8 м (заводська арт. RS2018, стінка 10 см). Поєднується із зовнішнім обігрівачем (обігрівач в комплект не входить).',
+      'drop-stitch-dog-pool':
+        'Преміальний надувний басейн для собак Drop Stitch — круглий басейн Ø 3,0 м з міцною стінкою 10 см, який дає собакам приватне місце для охолодження та ігор у воді в садах вілл і приватних дворах.',
     },
     labels: {},
     cats: { pool: 'Надувні басейни' },
@@ -858,6 +897,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'Dumaloq kulrang shishiriladigan tomchi tikuvli suzish havzasi',
       'hot-tub-square-rect': "O'rnatilgan o'rindiqli kvadrat va to'rtburchaklar cho'zilgan cho'milish havzasi",
       'hot-tub-round': 'Oʻrnatilgan oʻrindiqli dumaloq choʻzilgan suv havzasi',
+      'drop-stitch-dog-pool': 'Premium Drop Stitch puflanadigan itlar hovuzi',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -870,6 +910,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         "O'rnatilgan o'rindiqli va 5 mm izolyatsiyalangan pastki qismli izolyatsiyalangan tomchi tikish ho'llash hovuzi - 1,5 × 1,5 × 0,8 m dan 3 × 2 × 1 m gacha bo'lgan kvadrat va to'rtburchaklar modellar. Tashqi isitgichga ulanadi (qo'shilmaydi).",
       'hot-tub-round':
         "O'rnatilgan o'rindiqlari va 5 mm izolyatsiyalangan pastki qismi bo'lgan ixcham dumaloq shishiriladigan suv havzasi - onlayn to'plam Ø 2 × 0,8 m o'lchamdagi fiksatsiyalangan modeldir (RS2018 zavod elementi, devori 10 sm). Tashqi isitgich bilan juftlik (isitgich qo'shilmaydi).",
+      'drop-stitch-dog-pool':
+        "Premium Drop Stitch puflanadigan itlar hovuzi — itlarga villa bog'lari va xususiy hovlilarda shaxsiy salqinlash va suv o'yinlari joyini taqdim etuvchi 10 sm qattiq devorli Ø 3,0 m dumaloq hovuz.",
     },
     labels: {},
     cats: { pool: 'Puflanadigan basseynlar' },
