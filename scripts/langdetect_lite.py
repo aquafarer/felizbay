@@ -85,7 +85,7 @@ STOPWORDS = {
     "da": {"og", "i", "det", "at", "som", "på", "en", "for", "med", "til", "af", "er", "den", "de", "et"},
 }
 
-_LETTER_RE = re.compile(r"[a-zA-Zà-ÿÀ-Ý\u0400-\u04FF\u0600-\u06FF\u0370-\u03FF]")
+_LETTER_RE = re.compile(r"[a-zA-Z\u00C0-\u024F\u0400-\u04FF\u0600-\u06FF\u0370-\u03FF]")
 
 # 非拉丁证据占比低于该阈值视为噪声（如英文正文里混入零星 CJK/希腊字母），
 # 不予判定，交给拉丁停止词统计；真实串台页的错误语种占比远高于此
@@ -114,7 +114,10 @@ def _non_latin_detect(text):
 
 
 def _latin_detect(text):
-    words = re.findall(r"[A-Za-zÀ-ÿ]+", text.lower())
+    # 拉丁词切分覆盖 Latin-1 + Latin Extended-A/B（U+00C0–U+024F），否则拉脱维亚语
+    # 的 ļ/ņ/ķ/ģ 等字母会把词切断（Atļauju -> "at"+"auju"），碎片误命中 en 停
+    # 止词 at/in/to，造成 lv/pl 等页面被误判成英文（A-X 误报）。
+    words = re.findall(r"[A-Za-z\u00C0-\u024F]+", text.lower())
     # 忽略单字母 token（评分标签 A/B/C、列表字母等）——它们会以噪声形式
     # 计入 en/pt 等语言的单字母停止词（如 'a'），导致 fr/es 等文本被误判
     words = [w for w in words if len(w) > 1]

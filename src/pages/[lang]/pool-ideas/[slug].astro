@@ -7,7 +7,7 @@ import Layout from '~/layouts/PageLayout.astro';
 import Icon from '~/components/ui/Icon.astro';
 import JsonLd from '~/components/common/JsonLd.astro';
 import { POOL_IDEAS } from '~/data/pool-ideas';
-import { guides } from '~/data/guides';
+import { getGuidesForLang } from '~/lib/guides-l10n';
 import { poolSeries } from '~/data/pool-catalog';
 import { findPoolIdeaForLang, getPoolIdeasForLang, tPoolIdea } from '~/lib/pool-ideas-l10n';
 import { localizeHref } from '~/i18n/routing';
@@ -72,7 +72,7 @@ const detailRendered = detailEntry ? await render(detailEntry) : undefined;
 const DetailContent = detailRendered?.Content;
 
 const guideBySlug: Record<string, { slug: string; title: string; description: string }> = {};
-for (const g of guides) guideBySlug[g.slug] = g;
+for (const g of getGuidesForLang(lang)) guideBySlug[g.slug] = g;
 const relatedGuideCards = (idea.relatedGuides ?? [])
   .map((gslug) => guideBySlug[gslug])
   .filter((g): g is { slug: string; title: string; description: string } => Boolean(g));
@@ -265,7 +265,7 @@ const productsHref = (href: string) => localizeHref(href, lang);
         <div class="grid gap-4 md:grid-cols-2">
           {relatedGuideCards.map((g) => (
             <a
-              href={`/guides/${g.slug}/`}
+              href={localizeHref(`/guides/${g.slug}/`, lang)}
               class="block p-5 bg-white dark:bg-slate-900 rounded-xl border border-gray-200 dark:border-slate-700 hover:shadow-md transition-shadow"
             >
               <h3 class="text-sm font-semibold text-gray-900 dark:text-slate-200">{g.title}</h3>

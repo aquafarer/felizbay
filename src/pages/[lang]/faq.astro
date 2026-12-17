@@ -8,8 +8,10 @@ import Tldr from '~/components/common/Tldr.astro';
 import { FAQS_BY_LANG } from '~/lib/faq-l10n';
 import { guides } from '~/data/guides';
 import { procurementGuides } from '~/data/procurement-guides';
+import { tGuide } from '~/lib/guides-l10n';
+import { localizeProductData } from '~/lib/product-l10n';
+import { localizeHref } from '~/i18n/routing';
 import { findProductsBySlugs } from '~/utils/products';
-import { getPermalink } from '~/utils/permalinks';
 import { languages, defaultLang } from '~/i18n/config';
 import { getUiForLang } from '~/i18n/generated/ui-all';
 import Icon from '~/components/ui/Icon.astro';
@@ -38,11 +40,12 @@ const relatedProductSlugs = [...new Set(faqs.flatMap((f) => f.relatedProducts))]
 const relatedProducts = await findProductsBySlugs(relatedProductSlugs);
 const productBySlug: Record<string, { title: string; href: string }> = {};
 for (const p of relatedProducts) {
-  productBySlug[p.slug] = { title: p.title, href: getPermalink(p.permalink, 'product') };
+  const localized = localizeProductData(p, lang || defaultLang);
+  productBySlug[p.slug] = { title: localized.title, href: localizeHref(`/products/${p.slug}/`, lang) };
 }
 
 const guideTitleBySlug: Record<string, string> = {};
-for (const g of [...guides, ...procurementGuides]) guideTitleBySlug[g.slug] = g.title;
+for (const g of [...guides, ...procurementGuides]) guideTitleBySlug[g.slug] = tGuide(lang, g.title);
 ---
 
 <Layout metadata={metadata}>
@@ -86,7 +89,7 @@ for (const g of [...guides, ...procurementGuides]) guideTitleBySlug[g.slug] = g.
                     {item.relatedGuides.map((slug) =>
                       guideTitleBySlug[slug] ? (
                         <a
-                          href={`/guides/${slug}/`}
+                          href={localizeHref(`/guides/${slug}/`, lang)}
                           class="px-3 py-1 text-sm bg-gray-50 dark:bg-slate-800 text-gray-600 dark:text-slate-300 rounded-full hover:bg-gray-100 dark:hover:bg-slate-700 transition-colors"
                         >
                           {guideTitleBySlug[slug]}

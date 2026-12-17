@@ -339,8 +339,47 @@ const metadata = merge(
     <div class="mt-10 text-center hidden" data-empty-state>
       <Icon name="tabler:package-off" class="w-12 h-12 mx-auto mb-4 text-gray-300 dark:text-slate-600" />
       <p class="text-lg text-gray-500 dark:text-slate-400">
-        {t('product.noMatch') || 'No pools match those filters — try clearing them.'}
+        {t('product.noMatch') || 'No pools match those filters 鈥?try clearing them.'}
       </p>
+    </div>
+
+    <!-- B2B framing links (parity with the EN products index) -->
+    <div class="mt-14 pt-10 border-t border-gray-100 dark:border-slate-800">
+      <h2 class="text-center text-lg font-bold font-heading dark:text-slate-100">
+        {t('product.businessCtaTitle') || 'Need more than a retail set?'}
+      </h2>
+      <div class="mt-6 grid gap-4 sm:grid-cols-3">
+        <a
+          href={langPrefix + '/products/specs/'}
+          class="group p-5 bg-white dark:bg-slate-900 rounded-2xl border border-gray-100 dark:border-slate-800 shadow-sm hover:shadow-md transition-shadow"
+        >
+          <Icon name="tabler:table" class="w-6 h-6 text-primary dark:text-blue-400 mb-2" />
+          <p class="text-sm font-semibold dark:text-slate-100">{t('nav.poolSpecs') || 'Full Factory Collection'}</p>
+          <p class="mt-1 text-xs text-gray-500 dark:text-slate-400">
+            {t('product.specsMatrix') || 'All factory sizes, wall thicknesses, packed weights and FOB Qingdao pricing.'}
+          </p>
+        </a>
+        <a
+          href={langPrefix + '/oem-odm/'}
+          class="group p-5 bg-white dark:bg-slate-900 rounded-2xl border border-gray-100 dark:border-slate-800 shadow-sm hover:shadow-md transition-shadow"
+        >
+          <Icon name="tabler:palette" class="w-6 h-6 text-primary dark:text-blue-400 mb-2" />
+          <p class="text-sm font-semibold dark:text-slate-100">{t('nav.oemOdm') || 'Customizable'}</p>
+          <p class="mt-1 text-xs text-gray-500 dark:text-slate-400">
+            {t('product.businessCtaDesc') || 'OEM / ODM — custom sizes, colors, logo printing and packaging.'}
+          </p>
+        </a>
+        <a
+          href={langPrefix + '/commercial-pools/'}
+          class="group p-5 bg-white dark:bg-slate-900 rounded-2xl border border-gray-100 dark:border-slate-800 shadow-sm hover:shadow-md transition-shadow"
+        >
+          <Icon name="tabler:building" class="w-6 h-6 text-primary dark:text-blue-400 mb-2" />
+          <p class="text-sm font-semibold dark:text-slate-100">{t('nav.commercialPools') || 'Commercial'}</p>
+          <p class="mt-1 text-xs text-gray-500 dark:text-slate-400">
+            {t('product.exploreBusiness') || 'Event-scale and commercial deployments for operators and venues.'}
+          </p>
+        </a>
+      </div>
     </div>
   </section>
 
