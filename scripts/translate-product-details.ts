@@ -27,6 +27,7 @@ const PAGE_L10N = path.join(ROOT, 'src/data/product-page-content.l10n.json');
 const FIELDS_L10N = path.join(ROOT, 'src/data/product-fields.l10n.json');
 const STRINGS_L10N = path.join(ROOT, 'src/data/product-strings.l10n.json');
 const PRODUCT_L10N_TS = path.join(ROOT, 'src/lib/product-l10n.ts');
+const MDX_L10N_JSON = path.join(ROOT, 'src/data/product-mdx.l10n.json');
 const CACHE_PATH = path.join(ROOT, '.cache/product-details-cache.json');
 const MDX_DIR = path.join(ROOT, 'src/content/products');
 const GOOGLE_URL = 'https://translate.googleapis.com/translate_a/single';
@@ -263,6 +264,37 @@ async function main(): Promise<void> {
 
   const title = String(fm.title || rec.name);
   const summary = String(fm.summary || rec.desc || '');
+
+  // Offline seeding: reuse already-translated MDX blocks for the product card
+  // (heading -> title, first intro sentence -> summary), so newly localized
+  // products do not keep an English card while the detail pipeline waits for
+  // translation quota.
+  if (args.includes('--seed-cards')) {
+    const mdxL10n = JSON.parse(fs.readFileSync(MDX_L10N_JSON, 'utf8')) as Record<string, Record<string, string>>;
+    const body = matter(fs.readFileSync(path.join(MDX_DIR, `${slug}.mdx`), 'utf8')).content.trim();
+    const blocks = body
+      .split(/\n{2,}/)
+      .map((b) => b.trim())
+      .filter(Boolean);
+    const headingKey = `## ${title}`;
+    const introKey = blocks.find((b) => !b.startsWith('#') && !b.startsWith('-'));
+    const firstSentence = (text: string): string => {
+      const match = text.match(/^[\s\S]*?[.!?。！？](?=\s|$)/);
+      return (match ? match[0] : text).trim();
+    };
+    let seeded = 0;
+    for (const lang of targets) {
+      const dict = mdxL10n[lang] || {};
+      const heading = dict[headingKey];
+      const intro = introKey ? dict[introKey] : undefined;
+      const cardTitle = heading ? heading.replace(/^#+\s*/, '').trim() : null;
+      const cardSummary = intro ? firstSentence(intro) : null;
+      if (cardTitle && insertProductL10n(lang, 'titles', slug, cardTitle)) seeded++;
+      if (cardSummary && insertProductL10n(lang, 'summaries', slug, cardSummary)) seeded++;
+    }
+    console.log(`[product-details] seeded ${seeded} card field(s) from MDX translations`);
+    return;
+  }
 
   const report = (lang: string): string => {
     const page = [...pageStrings].filter((s) => !(pageDict[lang] || {})[s]).length;

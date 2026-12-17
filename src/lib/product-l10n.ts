@@ -224,6 +224,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'Rond grijs opblaasbaar Drop Stitch zwembad',
       'hot-tub-square-rect': 'Vierkant en rechthoekig Drop Stitch dompelbad',
       'hot-tub-round': 'Rond Drop Stitch dompelbad met ingebouwde zitplaatsen',
+      'drop-stitch-dog-pool': 'Premium opblaasbaar hondenbad Drop Stitch',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -247,6 +248,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'Rund grå uppblåsbar Drop Stitch-pool',
       'hot-tub-square-rect': 'Fyrkantigt och rektangulärt Drop Stitch-spabad',
       'hot-tub-round': 'Runt Drop Stitch-spabad med inbyggda sittplatser',
+      'drop-stitch-dog-pool': 'Premium Drop Stitch uppblåsbar hundpool',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -270,6 +272,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'Rund grå oppblåsbar Drop Stitch-basseng',
       'hot-tub-square-rect': 'Firkantet og rektangulært Drop Stitch-spabad',
       'hot-tub-round': 'Rundt Drop Stitch-spabad med innebygde seter',
+      'drop-stitch-dog-pool': 'Premium Drop Stitch Oppblåsbart hundebasseng',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -293,6 +296,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'Rund grå oppustelig Drop Stitch-pool',
       'hot-tub-square-rect': 'Firkantet og rektangulært Drop Stitch-spabad',
       'hot-tub-round': 'Rundt Drop Stitch-spabad med indbyggede sæder',
+      'drop-stitch-dog-pool': 'Premium Drop Stitch oppustelig hundepool',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -316,6 +320,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'Pyöreä harmaa ilmatäytteinen Drop Stitch -allas',
       'hot-tub-square-rect': 'Neliö- ja suorakulmainen Drop Stitch -kylpyallas',
       'hot-tub-round': 'Pyöreä Drop Stitch -kylpyallas',
+      'drop-stitch-dog-pool': 'Ensiluokkainen Drop Stitch puhallettava koiranallas',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -339,6 +344,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'Στρογγυλή γκρι φουσκωτή πισίνα Drop Stitch',
       'hot-tub-square-rect': 'Τετράγωνη και ορθογώνια πισίνα εμβάπτισης Drop Stitch',
       'hot-tub-round': 'Στρογγυλή πισίνα εμβάπτισης Drop Stitch',
+      'drop-stitch-dog-pool': 'Κορυφαίας ποιότητας Drop Stitch φουσκωτή πισίνα για σκύλους',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -362,6 +368,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'Kulatý šedý nafukovací bazén Drop Stitch',
       'hot-tub-square-rect': 'Čtvercová a obdélníková koupací vana Drop Stitch',
       'hot-tub-round': 'Kulatá koupací vana Drop Stitch s vestavěnými sedátky',
+      'drop-stitch-dog-pool': 'Prémiový nafukovací bazén pro psy Drop Stitch',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -408,6 +415,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'Кръгъл сив надуваем плувен басейн с падащ шев',
       'hot-tub-square-rect': 'Квадратни и правоъгълни хидравлични басейни с вградени седалки',
       'hot-tub-round': 'Кръгъл падащ шев басейн за накисване с вградени седалки',
+      'drop-stitch-dog-pool': 'Висококачествен надуваем басейн за кучета Drop Stitch',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -500,6 +508,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'Okrugli sivi bazen za plivanje na napuhavanje',
       'hot-tub-square-rect': 'Kvadratni i pravokutni bazen za kupanje s ugrađenim sjedalima',
       'hot-tub-round': 'Okrugli bazen za kupanje s ugrađenim sjedalima',
+      'drop-stitch-dog-pool': 'Vrhunski Drop Stitch bazen na napuhavanje za pse',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -523,6 +532,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'Kerek szürke felfújható cseppöltésű úszómedence',
       'hot-tub-square-rect': 'Négyzet alakú és téglalap alakú cseppöltésű áztatómedence beépített ülésekkel',
       'hot-tub-round': 'Kerek cseppöltésű áztatómedence beépített ülésekkel',
+      'drop-stitch-dog-pool': 'Prémium Drop Stitch felfújható kutyamedence',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -546,6 +556,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'Kolam Renang Drop Stitch Tiup Bulat Abu-abu',
       'hot-tub-square-rect': 'Kolam Perendaman Drop-Stitch Persegi dan Persegi Panjang dengan Kursi Bawaan',
       'hot-tub-round': 'Kolam Perendaman Jahitan Bulat dengan Kursi Bawaan',
+      'drop-stitch-dog-pool': 'Kolam Renang Anjing Tiup Premium Drop Stitch',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -662,6 +673,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'hot-tub-square-rect':
         'Piscină de înmuiere pătrată și dreptunghiulară cu cusătură picătură cu scaune încorporate',
       'hot-tub-round': 'Piscină de înmuiere rotundă cu cusături încorporate cu scaune încorporate',
+      'drop-stitch-dog-pool': 'Piscină gonflabilă premium pentru câini Drop Stitch',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -685,6 +697,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'Okrúhly sivý nafukovací bazén typu drop Stitch',
       'hot-tub-square-rect': 'Štvorcový a obdĺžnikový bazén so vstavanými sedadlami',
       'hot-tub-round': 'Okrúhly bazén so vstavanými sedadlami',
+      'drop-stitch-dog-pool': 'Prémiový nafukovací bazén pre psov Drop Stitch',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -798,6 +811,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'Yuvarlak Gri Şişme Damla Dikiş Yüzme Havuzu',
       'hot-tub-square-rect': 'Yerleşik Koltuklu Kare ve Dikdörtgen Damla Dikiş Islatma Havuzu',
       'hot-tub-round': 'Yerleşik Koltuklu Yuvarlak Damla Dikişli Havuz',
+      'drop-stitch-dog-pool': 'Premium Drop Stitch Şişme Köpek Havuzu',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
