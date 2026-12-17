@@ -17,6 +17,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'Piscine gonflable ronde grise Drop Stitch',
       'hot-tub-square-rect': 'Piscine de trempage Drop Stitch carrée/rectangulaire',
       'hot-tub-round': 'Piscine de trempage Drop Stitch ronde',
+      'drop-stitch-dog-pool': 'Piscine pour chiens gonflable Drop Stitch premium',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -29,6 +30,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         'Piscine de trempage Drop Stitch isolée avec sièges intégrés et fond isolant de 5 mm — modèles carrés et rectangulaires de 1,5 × 1,5 × 0,8 m à 3 × 2 × 1 m. Se raccorde à un chauffage externe (non inclus).',
       'hot-tub-round':
         'Piscine de trempage gonflable ronde compacte avec sièges intégrés et fond isolant de 5 mm — modèles Drop Stitch de 1,8 m, 2,0 m et 2,3 m pour cours et terrasses à charge certifiée. S’utilise avec un chauffage externe (chauffage non inclus).',
+      'drop-stitch-dog-pool':
+        'Piscine pour chiens gonflable Drop Stitch premium — bassin rond de Ø 3,0 m avec une paroi ferme de 10 cm pour jardins de villa et arrière-cours privés.',
     },
     labels: {},
     cats: { pool: 'Piscines gonflables' },
@@ -40,6 +43,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'Rundes graues Drop Stitch Aufblaspool',
       'hot-tub-square-rect': 'Quadratisches und rechteckiges Drop-Stitch-Tauchbecken',
       'hot-tub-round': 'Rundes Drop-Stitch-Tauchbecken',
+      'drop-stitch-dog-pool': 'Premium Drop Stitch Aufblas-Hundepool',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -52,6 +56,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         'Isoliertes Drop-Stitch-Tauchbecken mit integrierten Sitzen und 5 mm isoliertem Boden — quadratische und rechteckige Modelle von 1,5 × 1,5 × 0,8 m bis 3 × 2 × 1 m. Anschluss an ein externes Heizgerät (Heizgerät nicht im Lieferumfang).',
       'hot-tub-round':
         'Kompaktes rundes Aufblas-Tauchbecken mit integrierten Sitzen und 5 mm isoliertem Boden — Drop-Stitch-Modelle mit 1,8 m, 2,0 m und 2,3 m Durchmesser für Höfe und belastbare Terrassen. Kombinierbar mit einem externen Heizgerät (Heizgerät nicht im Lieferumfang).',
+      'drop-stitch-dog-pool':
+        'Premium Drop Stitch Aufblas-Hundepool — rundes Becken mit Ø 3,0 m und fester 10-cm-Wand für Villengärten und private Gärten.',
     },
     labels: {},
     cats: { pool: 'Aufblasbare Pools' },
@@ -63,6 +69,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'Piscina hinchable redonda gris Drop Stitch',
       'hot-tub-square-rect': 'Piscina de inmersión Drop Stitch cuadrada/rectangular',
       'hot-tub-round': 'Piscina de inmersión Drop Stitch redonda',
+      'drop-stitch-dog-pool': 'Piscina para perros hinchable Drop Stitch premium',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -75,6 +82,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         'Piscina de inmersión Drop Stitch aislada con asientos integrados y fondo aislado de 5 mm — modelos cuadrados y rectangulares de 1,5 × 1,5 × 0,8 m a 3 × 2 × 1 m. Se conecta a un calentador externo (no incluido).',
       'hot-tub-round':
         'Piscina de inmersión hinchable redonda compacta con asientos integrados y fondo aislado de 5 mm — modelos Drop Stitch de 1,8 m, 2,0 m y 2,3 m para patios y terrazas con carga certificada. Se usa con un calentador externo (calentador no incluido).',
+      'drop-stitch-dog-pool':
+        'Piscina para perros hinchable Drop Stitch premium: baño redondo de Ø 3,0 m con una pared firme de 10 cm para jardines de villa y patios privados.',
     },
     labels: {},
     cats: { pool: 'Piscinas hinchables' },
@@ -86,6 +95,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'Piscina insuflável redonda cinzenta Drop Stitch',
       'hot-tub-square-rect': 'Piscina de imersão Drop Stitch quadrada e retangular',
       'hot-tub-round': 'Piscina de imersão Drop Stitch redonda',
+      'drop-stitch-dog-pool': 'Piscina para cães insuflável Drop Stitch premium',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -98,6 +108,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         'Piscina de imersão Drop Stitch isolada com assentos integrados e fundo isolado de 5 mm — modelos quadrados e retangulares de 1,5 × 1,5 × 0,8 m a 3 × 2 × 1 m. Liga-se a um aquecedor externo (não incluído).',
       'hot-tub-round':
         'Piscina de imersão insuflável redonda compacta com assentos integrados e fundo isolado de 5 mm — modelos Drop Stitch de 1,8 m, 2,0 m e 2,3 m para pátios e terraços com carga certificada. Utiliza-se com um aquecedor externo (aquecedor não incluído).',
+      'drop-stitch-dog-pool':
+        'Piscina para cães insuflável Drop Stitch premium — tanque redondo de Ø 3,0 m com parede firme de 10 cm para jardins de moradia e quintais privados.',
     },
     labels: {},
     cats: { pool: 'Piscinas infláveis' },
@@ -109,6 +121,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'Piscina gonfiabile rotonda grigia Drop Stitch',
       'hot-tub-square-rect': 'Vasca di immersione Drop Stitch quadrata/rettangolare',
       'hot-tub-round': 'Piscina di immersione Drop Stitch rotonda',
+      'drop-stitch-dog-pool': 'Piscina per cani gonfiabile Drop Stitch premium',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -121,6 +134,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         'Piscina di immersione Drop Stitch isolata con sedili integrati e fondo isolato da 5 mm — modelli quadrati e rettangolari da 1,5 × 1,5 × 0,8 m a 3 × 2 × 1 m. Si collega a un riscaldatore esterno (non incluso).',
       'hot-tub-round':
         'Piscina di immersione gonfiabile rotonda compatta con sedili integrati e fondo isolato da 5 mm — modelli Drop Stitch da 1,8 m, 2,0 m e 2,3 m per cortili e terrazze a carico certificato. Si usa con un riscaldatore esterno (riscaldatore non incluso).',
+      'drop-stitch-dog-pool':
+        'Piscina per cani gonfiabile Drop Stitch premium — vasca rotonda da Ø 3,0 m con parete solida da 10 cm per giardini di ville e cortili privati.',
     },
     labels: {},
     cats: { pool: 'Piscine gonfiabili' },
@@ -132,6 +147,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'Круглый серый надувной бассейн Drop Stitch',
       'hot-tub-square-rect': 'Квадратная и прямоугольная купель Drop Stitch',
       'hot-tub-round': 'Круглая купель Drop Stitch',
+      'drop-stitch-dog-pool': 'Премиальный надувной бассейн для собак Drop Stitch',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -144,6 +160,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         'Утеплённая купель Drop Stitch со встроенными сиденьями и утеплённым дном 5 мм — квадратные и прямоугольные модели от 1,5 × 1,5 × 0,8 м до 3 × 2 × 1 м. Подключается к внешнему нагревателю (нагреватель не входит в комплект).',
       'hot-tub-round':
         'Компактная круглая надувная купель со встроенными сиденьями и утеплённым дном 5 мм — модели Drop Stitch диаметром 1,8, 2,0 и 2,3 м для дворов и террас с подтверждённой несущей способностью. Работает с внешним нагревателем (нагреватель не входит в комплект).',
+      'drop-stitch-dog-pool':
+        'Премиальный надувной бассейн для собак Drop Stitch — круглая чаша Ø 3,0 м с прочной стенкой 10 см для садов частных вилл и задних дворов.',
     },
     labels: {},
     cats: { pool: 'Надувные бассейны' },
@@ -155,6 +173,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'Okrągły szary dmuchany basen Drop Stitch',
       'hot-tub-square-rect': 'Kwadratowa/prostokątna wanna do zanurzania Drop Stitch',
       'hot-tub-round': 'Okrągła wanna do zanurzania Drop Stitch',
+      'drop-stitch-dog-pool': 'Premium dmuchany basen dla psów Drop Stitch',
     },
     summaries: {
       'rectangular-drop-stitch-pool':
@@ -167,6 +186,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         'Izolowana wanna do zanurzania Drop Stitch z wbudowanymi siedziskami i izolowanym dnem 5 mm — modele kwadratowe i prostokątne od 1,5 × 1,5 × 0,8 m do 3 × 2 × 1 m. Podłącza się do zewnętrznego podgrzewacza (nie w zestawie).',
       'hot-tub-round':
         'Kompaktowa okrągła dmuchana wanna do zanurzania z wbudowanymi siedziskami i izolowanym dnem 5 mm — modele Drop Stitch o średnicy 1,8 m, 2,0 m i 2,3 m na podwórka i tarasy o potwierdzonej nośności. Współpracuje z zewnętrznym podgrzewaczem (podgrzewacz nie w zestawie).',
+      'drop-stitch-dog-pool':
+        'Premium dmuchany basen dla psów Drop Stitch — okrągły basen Ø 3,0 m ze sztywną ścianą 10 cm do ogrodów willowych i prywatnych podwórek.',
     },
     labels: {},
     cats: { pool: 'Baseny nadmuchiwane' },
@@ -178,6 +199,7 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
       'round-grey-drop-stitch-pool': 'مسبح رمادي قابل للنفخ دائري Drop Stitch',
       'hot-tub-square-rect': 'حوض نقع مربع ومستطيل Drop Stitch',
       'hot-tub-round': 'حوض نقع دائري Drop Stitch',
+      'drop-stitch-dog-pool': 'مسبح كلاب قابل للنفخ Drop Stitch فاخر',
     },
     summaries: {
       'rectangular-drop-stitch-pool': 'مسبح عائلي مستطيل قابل للنفخ Drop Stitch — نفخ سريع، جدران صلبة، تخزين مدمج.',
@@ -189,6 +211,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         'حوض نقع Drop Stitch معزول بمقاعد مدمجة وقاع معزول بسماكة 5 مم — نماذج مربعة ومستطيلة من 1.5 × 1.5 × 0.8 م إلى 3 × 2 × 1 م. يتصل بمدفأة خارجية (غير مضمّنة).',
       'hot-tub-round':
         'حوض نقع دائري مدمج قابل للنفخ بمقاعد مدمجة وقاع معزول بسماكة 5 مم — طرز Drop Stitch بأقطار 1.8 و2.0 و2.3 م للأفنية والأسطح ذات الحمل المعتمد. يعمل مع مدفأة خارجية (المدفأة غير مضمّنة).',
+      'drop-stitch-dog-pool':
+        'مسبح كلاب قابل للنفخ Drop Stitch فاخر — حوض دائري بقطر 3.0 م بجدار صلب بسماكة 10 سم لحدائق الفيلات والفناء الخلفية الخاصة.',
     },
     labels: {},
     cats: { pool: 'مسابح قابلة للنفخ' },

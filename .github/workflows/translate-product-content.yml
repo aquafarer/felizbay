@@ -1,0 +1,78 @@
+name: Translate product content
+
+# Fills the product localization dictionaries when a product MDX or one of the
+# product detail records gains new copy:
+#   - src/data/product-mdx.l10n.json          (MDX body blocks)
+#   - src/data/product-page-content.l10n.json (PDP assurance/fit/setup/support)
+#   - src/data/product-fields.l10n.json       (definition/audience/comparison)
+#   - src/data/product-strings.l10n.json      (spec labels/values, alts, safety)
+#   - src/lib/product-l10n.ts                 (card title + summary)
+# Runs on GitHub runners (Google translate reachable); falls back to MyMemory
+# when Google is blocked. Resume-safe: web translations are cached in
+# .cache/*-cache.json (gitignored, runner-local).
+
+on:
+  workflow_dispatch:
+    inputs:
+      lang:
+        description: 'Target language (e.g. de) or "all"'
+        required: true
+        default: 'all'
+      product:
+        description: 'Product slug (optional, e.g. drop-stitch-dog-pool)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Build script arguments
+        id: args
+        run: |
+          args=""
+          if [ "${{ github.event.inputs.lang }}" != "all" ]; then
+            args="$args --lang=${{ github.event.inputs.lang }}"
+          fi
+          if [ -n "${{ github.event.inputs.product }}" ]; then
+            args="$args --product=${{ github.event.inputs.product }}"
+          fi
+          echo "value=$args" >> "$GITHUB_OUTPUT"
+
+      - name: Translate product MDX bodies
+        run: node scripts/translate-product-mdx.mjs ${{ steps.args.outputs.value }}
+
+      - name: Translate product detail dictionaries
+        run: npx tsx scripts/translate-product-details.ts ${{ steps.args.outputs.value }}
+
+      - name: Verify JSON + formatting
+        run: |
+          for f in src/data/product-mdx.l10n.json src/data/product-page-content.l10n.json src/data/product-fields.l10n.json src/data/product-strings.l10n.json; do
+            node -e "JSON.parse(require('fs').readFileSync('$f','utf8'))"
+          done
+          npx prettier -w src/data/product-mdx.l10n.json src/data/product-page-content.l10n.json src/data/product-fields.l10n.json src/data/product-strings.l10n.json src/lib/product-l10n.ts
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add src/data/product-mdx.l10n.json src/data/product-page-content.l10n.json src/data/product-fields.l10n.json src/data/product-strings.l10n.json src/lib/product-l10n.ts
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "chore(i18n): fill product content translations (${{ github.event.inputs.lang }})"
+            git push
+          fi
