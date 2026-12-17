@@ -186,24 +186,7 @@ function main() {
 
   const byLocale = new Map(LANGS.map((l) => [l, []]));
   const skipped = { enMirror: 0, prefix: 0, redirect: 0, noindex: 0, folded: 0, thin: 0 };
-  const pagesIndexed = {
-    en: 0,
-    fr: 0,
-    de: 0,
-    es: 0,
-    pt: 0,
-    it: 0,
-    ar: 0,
-    ru: 0,
-    pl: 0,
-    nl: 0,
-    sv: 0,
-    no: 0,
-    el: 0,
-    fi: 0,
-    da: 0,
-    cs: 0,
-  };
+  const pagesIndexed = Object.fromEntries(LANGS.map((l) => [l, 0]));
 
   for (const file of files) {
     const rel = path.relative(DIST, file).replaceAll('\\', '/');

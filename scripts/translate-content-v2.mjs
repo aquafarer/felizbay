@@ -339,14 +339,15 @@ async function translateRecord(rec, lang) {
   return out;
 }
 
-function loadBusinessSource() {
+async function loadBusinessSource() {
   const src = fs.readFileSync(BIZ_EN, 'utf8');
   const stripped = src
     .replace(/^import .*$/gm, '')
     .replace(/export const businessArticles[^=]*=/, 'const businessArticles =');
   fs.mkdirSync(path.dirname(BIZ_TMP), { recursive: true });
   fs.writeFileSync(BIZ_TMP, `${stripped}\nexport { businessArticles };\n`, 'utf8');
-  return import(pathToFileURL(BIZ_TMP).href).then((m) => m.businessArticles);
+  const m = await import(pathToFileURL(BIZ_TMP).href);
+  return m.businessArticles;
 }
 
 function writeBusinessTs(records, lang) {

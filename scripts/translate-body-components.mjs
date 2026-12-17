@@ -741,7 +741,7 @@ function extractSegments(compSrc) {
   return segments;
 }
 
-function applyTranslations(compSrc, lang, sourceLang, dict) {
+function applyTranslations(compSrc, lang, _sourceLang, dict) {
   let misses = 0;
   let eligible = 0;
   const lookup = (decoded) => {
@@ -769,7 +769,7 @@ function applyTranslations(compSrc, lang, sourceLang, dict) {
   if (hasFm) {
     newFm = kvReplace(fm, lookup);
     // 组件默认 lang 指向自身语言（页面显式传 lang，这里只改默认值）
-    newFm = newFm.replace(/(lang\s*=\s*)(['"])([a-z]{2})\2/, (m0, a, q) => `${a}${q}${lang}${q}`);
+    newFm = newFm.replace(/(lang\s*=\s*)(['"])([a-z]{2})\2/, (_m0, a, q) => `${a}${q}${lang}${q}`);
   }
   const newTpl = transformTemplate(tpl, visit);
   return {

@@ -22,8 +22,8 @@ import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const require = createRequire(path.join(ROOT, 'package.json'));
-const YAML = require('yaml');
+const runtimeRequire = createRequire(path.join(ROOT, 'package.json'));
+const YAML = runtimeRequire('yaml');
 const PAGES = path.join(ROOT, 'src/data/pages');
 const LANGS = ['fr', 'de', 'es', 'pt', 'ar', 'it', 'ru', 'pl', 'nl', 'sv', 'no', 'el', 'fi', 'da'];
 const DRY = process.argv.includes('--dry');
