@@ -21,11 +21,13 @@ import { fileURLToPath } from 'node:url';
 import matter from 'gray-matter';
 import { PRODUCT_PAGE_DETAILS } from '../src/data/product-page-content';
 import { products } from '../src/data/products';
+import { poolAccessories } from '../src/data/pool-catalog';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const PAGE_L10N = path.join(ROOT, 'src/data/product-page-content.l10n.json');
 const FIELDS_L10N = path.join(ROOT, 'src/data/product-fields.l10n.json');
 const STRINGS_L10N = path.join(ROOT, 'src/data/product-strings.l10n.json');
+const FAQ_L10N = path.join(ROOT, 'src/data/faq.l10n.json');
 const PRODUCT_L10N_TS = path.join(ROOT, 'src/lib/product-l10n.ts');
 const MDX_L10N_JSON = path.join(ROOT, 'src/data/product-mdx.l10n.json');
 const CACHE_PATH = path.join(ROOT, '.cache/product-details-cache.json');
@@ -233,6 +235,7 @@ async function main(): Promise<void> {
   const pageDict = loadJson(PAGE_L10N);
   const fieldDict = loadJson(FIELDS_L10N);
   const stringDict = loadJson(STRINGS_L10N);
+  const faqDict = loadJson(FAQ_L10N);
   const langs = Object.keys(pageDict);
   const onlyLang = flag('lang');
   const targets = onlyLang ? [onlyLang] : langs;
@@ -263,6 +266,18 @@ async function main(): Promise<void> {
   }
   const gallery = Array.isArray(fm.gallery) ? (fm.gallery as Array<{ alt?: string }>) : [];
   for (const g of gallery) if (g.alt) stringStrings.add(g.alt);
+  for (const acc of poolAccessories) {
+    stringStrings.add(acc.name);
+    stringStrings.add(acc.spec);
+  }
+
+  const faqStrings = new Set<string>();
+  if (Array.isArray(rec.ai_faq)) {
+    for (const item of rec.ai_faq) {
+      faqStrings.add(item.q);
+      faqStrings.add(item.a);
+    }
+  }
 
   const title = String(fm.title || rec.name);
   const summary = String(fm.summary || rec.desc || '');
@@ -277,6 +292,7 @@ async function main(): Promise<void> {
       page?: Record<string, string>;
       fields?: Record<string, string>;
       strings?: Record<string, string>;
+      faq?: Record<string, string>;
     };
     const lang = pack.lang;
     let applied = 0;
@@ -290,6 +306,7 @@ async function main(): Promise<void> {
     put(PAGE_L10N, pageDict, pack.page);
     put(FIELDS_L10N, fieldDict, pack.fields);
     put(STRINGS_L10N, stringDict, pack.strings);
+    put(FAQ_L10N, faqDict, pack.faq);
     console.log(`[product-details] applied ${applied} hand translation(s) for ${lang}`);
     return;
   }
@@ -329,10 +346,11 @@ async function main(): Promise<void> {
     const page = [...pageStrings].filter((s) => !(pageDict[lang] || {})[s]).length;
     const fields = [...fieldStrings].filter((s) => !(fieldDict[lang] || {})[s]).length;
     const strings = [...stringStrings].filter((s) => !(stringDict[lang] || {})[s]).length;
+    const faq = [...faqStrings].filter((s) => !(faqDict[lang] || {})[s]).length;
     const l10n = fs.readFileSync(PRODUCT_L10N_TS, 'utf8');
     const block = l10n.slice(l10n.indexOf(`\n  ${lang}: {`), l10n.indexOf('\n  },', l10n.indexOf(`\n  ${lang}: {`)));
     const hasTitle = block.includes(`'${slug}':`);
-    return `${lang}: page=${page}/${pageStrings.size} fields=${fields}/${fieldStrings.size} strings=${strings}/${stringStrings.size} card=${hasTitle ? 'ok' : 'missing'}`;
+    return `${lang}: page=${page}/${pageStrings.size} fields=${fields}/${fieldStrings.size} strings=${strings}/${stringStrings.size} faq=${faq}/${faqStrings.size} card=${hasTitle ? 'ok' : 'missing'}`;
   };
 
   if (REPORT) {
@@ -347,8 +365,9 @@ async function main(): Promise<void> {
     const missingPage = [...pageStrings].filter((s) => !(pageDict[lang] || {})[s]);
     const missingFields = [...fieldStrings].filter((s) => !(fieldDict[lang] || {})[s]);
     const missingStrings = [...stringStrings].filter((s) => !(stringDict[lang] || {})[s]);
+    const missingFaq = [...faqStrings].filter((s) => !(faqDict[lang] || {})[s]);
     console.log(
-      `\n--- ${lang}: page=${missingPage.length} fields=${missingFields.length} strings=${missingStrings.length} ---`
+      `\n--- ${lang}: page=${missingPage.length} fields=${missingFields.length} strings=${missingStrings.length} faq=${missingFaq.length} ---`
     );
 
     for (const text of missingPage) {
@@ -378,6 +397,17 @@ async function main(): Promise<void> {
       const t = await translateText(text, lang);
       if (t) {
         ensureEntry(STRINGS_L10N, stringDict, lang, text, t);
+        console.log(' OK');
+      } else {
+        console.log(' skipped');
+      }
+      await new Promise((r) => setTimeout(r, RATE_MS));
+    }
+    for (const text of missingFaq) {
+      process.stdout.write('  faq...');
+      const t = await translateText(text, lang);
+      if (t) {
+        ensureEntry(FAQ_L10N, faqDict, lang, text, t);
         console.log(' OK');
       } else {
         console.log(' skipped');
