@@ -212,11 +212,13 @@ function insertProductL10n(lang: string, section: 'titles' | 'summaries', slug: 
   if (langIdx === -1) return false;
   const langEnd = src.indexOf('\n  },', langIdx);
   if (langEnd === -1) return false;
-  if (src.slice(langIdx, langEnd).includes(`'${slug}':`)) return false;
   const sectionIdx = src.indexOf(`    ${section}: {`, langIdx);
   if (sectionIdx === -1 || sectionIdx > langEnd) return false;
   const end = src.indexOf('    },', sectionIdx);
   if (end === -1) return false;
+  // Scope the duplicate check to this section: a title entry must not block
+  // the matching summary insertion in the same language block.
+  if (src.slice(sectionIdx, end).includes(`'${slug}':`)) return false;
   const escaped = value.replace(/\\/g, '\\\\').replace(/'/g, "\\'");
   const entry = section === 'titles' ? `      '${slug}': '${escaped}',\n` : `      '${slug}':\n        '${escaped}',\n`;
   src = src.slice(0, end) + entry + src.slice(end);

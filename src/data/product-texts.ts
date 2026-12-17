@@ -228,4 +228,10 @@ export const productTexts: Record<string, Record<string, ProductTexts>> = {
       desc: 'مسبح كلاب قابل للنفخ Drop Stitch فاخر — حوض دائري بقطر 3.0 م بجدار صلب بسماكة 10 سم لحدائق الفيلات والفناء الخلفية الخاصة.',
     },
   },
+  nl: {
+    'drop-stitch-dog-pool': {
+      name: 'Premium opblaasbare Drop Stitch-hondenpool',
+      desc: 'Premium opblaasbare Drop Stitch-hondenpool — rond bassin van Ø 3,0 m met een stevige wand van 10 cm voor villatuinen en privé-achtertuinen.',
+    },
+  },
 };

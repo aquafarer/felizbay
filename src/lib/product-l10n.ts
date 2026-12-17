@@ -237,6 +237,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         'Geïsoleerd Drop Stitch dompelbad met ingebouwde zitplaatsen en 5 mm geïsoleerde bodem — vierkante en rechthoekige modellen van 1,5 × 1,5 × 0,8 m tot 3 × 2 × 1 m. Aansluitbaar op een externe verwarming (niet inbegrepen).',
       'hot-tub-round':
         'Compact rond opblaasbaar dompelbad met ingebouwde zitplaatsen en 5 mm geïsoleerde bodem — Drop Stitch modellen van 1,8 m, 2,0 m en 2,3 m voor binnenplaatsen en draagkrachtige terrassen. Te combineren met een externe verwarming (verwarming niet inbegrepen).',
+      'drop-stitch-dog-pool':
+        'Het Felizbay Premium Drop Stitch Opblaasbare Hondenbad tovert een villatuin of privé-achtertuin om tot een privé-waterspeelplek speciaal voor honden.',
     },
     labels: {},
     cats: { pool: 'Opblaasbare zwembaden' },
@@ -261,6 +263,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         'Isolerat Drop Stitch-spabad med inbyggda sittplatser och 5 mm isolerad botten — fyrkantiga och rektangulära modeller från 1,5 × 1,5 × 0,8 m till 3 × 2 × 1 m. Ansluts till en extern värmare (värmaren ingår ej).',
       'hot-tub-round':
         'Kompakt runt uppblåsbart spabad med inbyggda sittplatser och 5 mm isolerad botten — Drop Stitch-modeller på 1,8 m, 2,0 m och 2,3 m för gårdar och belastningsgodkända terrasser. Kombineras med en extern värmare (värmaren ingår ej).',
+      'drop-stitch-dog-pool':
+        'Den Felizbay högkvalitativa Drop Stitch uppblåsbara hundpoolen förvandlar en villaträdgård eller privat bakgård till en privat plats för vattenlek avsedd för hundar.',
     },
     labels: {},
     cats: { pool: 'Uppblåsbara pooler' },
@@ -285,6 +289,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         'Isolert Drop Stitch-spabad med innebygde seter og 5 mm isolert bunn — firkantede og rektangulære modeller fra 1,5 × 1,5 × 0,8 m til 3 × 2 × 1 m. Kobles til en ekstern varmer (varmer er ikke inkludert).',
       'hot-tub-round':
         'Kompakt rundt oppblåsbart spabad med innebygde seter og 5 mm isolert bunn — Drop Stitch-modeller på 1,8 m, 2,0 m og 2,3 m for gårdsrom og terrasser med dokumentert bæreevne. Kombineres med en ekstern varmer (varmeren er ikke inkludert).',
+      'drop-stitch-dog-pool':
+        'Det Felizbay Premium Drop Stitch oppblåsbare hundebassenget forvandler en villahage eller privat bakgård til et privat vannlekested laget for hunder.',
     },
     labels: {},
     cats: { pool: 'Oppblåsbare bassenger' },
@@ -309,6 +315,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         'Isoleret Drop Stitch-spabad med indbyggede sæder og 5 mm isoleret bund — firkantede og rektangulære modeller fra 1,5 × 1,5 × 0,8 m til 3 × 2 × 1 m. Tilsluttes et eksternt varmelegeme (varmelegeme er ikke inkluderet).',
       'hot-tub-round':
         'Kompakt rundt oppusteligt spabad med indbyggede sæder og 5 mm isoleret bund — Drop Stitch-modeller på 1,8 m, 2,0 m og 2,3 m til gårdspladser og terrasser med godkendt bæreevne. Kombineres med et eksternt varmelegeme (varmelegemet er ikke inkluderet).',
+      'drop-stitch-dog-pool':
+        'Felizbay Premium Drop Stitch oppustelige hundepool forvandler en villahave eller en privat baghave til et privat vandlegeområde, der er skabt til hunde.',
     },
     labels: {},
     cats: { pool: 'Oppustelige pools' },
@@ -333,6 +341,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         'Eristetty Drop Stitch -kylpyallas sisäänrakennetuilla istuimilla ja 5 mm:n eristetyllä pohjalla — neliö- ja suorakulmaiset mallit mitoista 1,5 × 1,5 × 0,8 m mittoon 3 × 2 × 1 m. Liitetään erilliseen lämmittimeen (lämmitin ei sisälly).',
       'hot-tub-round':
         'Kompakti pyöreä ilmatäytteinen kylpyallas sisäänrakennetuilla istuimilla ja 5 mm:n eristetyllä pohjalla — 1,8 m, 2,0 m ja 2,3 m Drop Stitch -mallit pihoille ja sallitun kuorman kestäville terasseille. Toimii yhdessä erillisen lämmittimen kanssa (lämmitin ei sisälly toimitukseen).',
+      'drop-stitch-dog-pool':
+        'Felizbay Premium Drop Stitch -koiran puhallettava uima-allas muuttaa huvilan puutarhan tai yksityisen takapihan koirille tarkoitetuksi yksityiseksi vesileikkipaikaksi.',
     },
     labels: {},
     cats: { pool: 'Ilmatäytteiset altaat' },
@@ -357,6 +367,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         'Μονωμένη πισίνα εμβάπτισης Drop Stitch με ενσωματωμένα καθίσματα και μονωμένο πάτο 5 mm — τετράγωνα και ορθογώνια μοντέλα από 1,5 × 1,5 × 0,8 m έως 3 × 2 × 1 m. Συνδέεται με εξωτερικό θερμαντήρα (δεν περιλαμβάνεται).',
       'hot-tub-round':
         'Συμπαγής στρογγυλή φουσκωτή πισίνα εμβάπτισης με ενσωματωμένα καθίσματα και μονωμένο πάτο 5 mm — μοντέλα Drop Stitch διαμέτρου 1,8 m, 2,0 m και 2,3 m για αυλές και βεράντες με πιστοποιημένη αντοχή. Συνδυάζεται με εξωτερικό θερμαντήρα (δεν περιλαμβάνεται).',
+      'drop-stitch-dog-pool':
+        'Η Felizbay Πρεμιούμ Drop Stitch Φουσκωτή Πισίνα για Σκύλους μετατρέπει τον κήπο μιας βίλας ή μια ιδιωτική αυλή σε έναν ιδιωτικό χώρο παιχνιδιού στο νερό, ειδικά σχεδιασμένο για σκύλους.',
     },
     labels: {},
     cats: { pool: 'Φουσκωτές πισίνες' },
@@ -381,6 +393,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         'Tepelně izolovaná koupací vana Drop Stitch s vestavěnými sedátky a 5 mm izolovaným dnem — čtvercové a obdélníkové modely od 1,5 × 1,5 × 0,8 m do 3 × 2 × 1 m. Připojuje se k externímu topení (topení není součástí).',
       'hot-tub-round':
         'Kompaktní kulatá nafukovací koupací vana s vestavěnými sedátky a 5 mm izolovaným dnem — modely Drop Stitch o průměru 1,8 m, 2,0 m a 2,3 m pro dvorky a terasy s ověřenou únosností. Používá se s externím topením (topení není součástí dodávky).',
+      'drop-stitch-dog-pool':
+        'Prémiový nafukovací bazén pro psy Felizbay Drop Stitch promění zahradu vily nebo soukromý dvorek v soukromé místo pro vodní hrátky určené pro psy.',
     },
     labels: {},
     cats: { pool: 'Nafukovací bazény' },
@@ -533,6 +547,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         'Izolirani bazen za kupanje s ugrađenim sjedalima i 5 mm izoliranim dnom — kvadratni i pravokutni modeli od 1,5 × 1,5 × 0,8 m do 3 × 2 × 1 m. Spaja se na vanjski grijač (nije uključen).',
       'hot-tub-round':
         'Kompaktni okrugli bazen za kupanje na napuhavanje s ugrađenim sjedalima i dnom s izolacijom od 5 mm — online set je fiksni model Ø 2 × 0,8 m (tvornička stavka RS2018, 10 cm stijenke). Spaja se s vanjskim grijačem (grijač nije uključen).',
+      'drop-stitch-dog-pool':
+        'Felizbay Premium Drop Stitch bazen na napuhavanje za pse pretvara vrt vile ili privatno dvorište u privatno mjesto za igru u vodi namijenjeno psima.',
     },
     labels: {},
     cats: { pool: 'Bazeni na napuhavanje' },
@@ -557,6 +573,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         'Szigetelt varrással ellátott áztatómedence beépített ülésekkel és 5 mm-es szigetelt fenékkel – négyzet és téglalap alakú modellek 1,5 × 1,5 × 0,8 m-től 3 × 2 × 1 m-ig. Külső fűtőtesthez csatlakoztatható (nem tartozék).',
       'hot-tub-round':
         'Kompakt kerek, felfújható áztatómedence beépített ülőfelületekkel és 5 mm-es szigetelt fenékkel – az online készlet a fix Ø 2 × 0,8 m-es modell (RS2018 gyári cikk, 10 cm-es fal). Külső fűtéssel párosítható (a fűtőelem nem tartozék).',
+      'drop-stitch-dog-pool':
+        'A(z) Felizbay prémium Drop Stitch felfújható kutyamedence egy villa kertjét vagy privát hátsó udvart a kutyáknak kialakított privát vízi játszótérré varázsolja.',
     },
     labels: {},
     cats: { pool: 'Felfújható medencék' },
@@ -581,6 +599,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         'Kolam rendam jahitan lepas berinsulasi dengan tempat duduk internal dan dasar berinsulasi 5 mm — model persegi dan persegi panjang dari 1,5 × 1,5 × 0,8 m hingga 3 × 2 × 1 m. Terhubung ke pemanas eksternal (tidak termasuk).',
       'hot-tub-round':
         'Kolam rendam tiup bundar kompak dengan tempat duduk internal dan alas berinsulasi 5 mm — perangkat online adalah model tetap Ø 2 × 0,8 m (item pabrik RS2018, dinding 10 cm). Pasangkan dengan pemanas eksternal (pemanas tidak termasuk).',
+      'drop-stitch-dog-pool':
+        'Kolam Anjing Tiup Felizbay Premium Drop Stitch mengubah taman vila atau halaman belakang pribadi menjadi tempat bermain air pribadi yang dibuat untuk anjing.',
     },
     labels: {},
     cats: { pool: 'Kolam Tiup' },
@@ -710,6 +730,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         'Piscină izolată cu cusătură, cu scaune încorporate și fund izolat de 5 mm — modele pătrate și dreptunghiulare de la 1,5 × 1,5 × 0,8 m până la 3 × 2 × 1 m. Se conectează la un încălzitor extern (nu este inclus).',
       'hot-tub-round':
         'Piscina gonflabilă rotundă compactă cu scaune încorporate și fund izolat de 5 mm — setul online este modelul fix Ø 2 × 0,8 m (articol din fabrică RS2018, perete de 10 cm). Perechi cu un încălzitor extern (încălzitor nu este inclus).',
+      'drop-stitch-dog-pool':
+        'Piscina gonflabilă premium Felizbay Drop Stitch pentru câini transformă grădina unei vile sau curtea privată într-un loc privat de joacă în apă, conceput pentru câini.',
     },
     labels: {},
     cats: { pool: 'Piscine gonflabile' },
@@ -734,6 +756,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         'Izolovaný ponorný bazén so zabudovanými sedadlami a 5 mm izolovaným dnom – štvorcové a obdĺžnikové modely od 1,5 × 1,5 × 0,8 m do 3 × 2 × 1 m. Pripája sa k externému ohrievaču (nie je súčasťou dodávky).',
       'hot-tub-round':
         'Kompaktný okrúhly nafukovací bazénik so zabudovanými sedadlami a 5 mm izolovaným dnom — online set je pevný model Ø 2 × 0,8 m (výrobná položka RS2018, 10 cm stena). Pár s externým ohrievačom (ohrievač nie je súčasťou dodávky).',
+      'drop-stitch-dog-pool':
+        'Prémiový Felizbay nafukovací bazén pre psov Drop Stitch premení záhradu pri vile alebo súkromný dvor na súkromné miesto na vodné hry určené pre psov.',
     },
     labels: {},
     cats: { pool: 'Nafukovacie bazény' },
@@ -860,6 +884,8 @@ export const PRODUCT_L10N: Record<string, ProductL10n> = {
         "Yerleşik koltuklara ve 5 mm yalıtımlı tabana sahip yalıtımlı damla dikişli ıslatma havuzu — 1,5 × 1,5 × 0,8 m'den 3 × 2 × 1 m'ye kadar kare ve dikdörtgen modeller. Harici bir ısıtıcıya bağlanır (dahil değildir).",
       'hot-tub-round':
         'Yerleşik koltuklara ve 5 mm yalıtımlı tabana sahip kompakt yuvarlak şişme havuz — çevrimiçi set, sabit Ø 2 × 0,8 m modelidir (fabrika ürünü RS2018, 10 cm duvar). Harici bir ısıtıcıyla eşleşir (ısıtıcı dahil değildir).',
+      'drop-stitch-dog-pool':
+        'Felizbay Premium Drop Stitch Şişme Köpek Havuzu, bir villa bahçesini veya özel arka bahçeyi köpekler için tasarlanmış özel bir su oyun alanına dönüştürür.',
     },
     labels: {},
     cats: { pool: 'Şişme Havuzlar' },
