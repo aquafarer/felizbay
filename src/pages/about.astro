@@ -37,6 +37,17 @@ const origin = about.origin || {};
 const philosophy = about.philosophy || {};
 const design = about.design || {};
 
+const production = page.production_section ?? {};
+const productionCards = production.cards ?? [];
+const globalOps = page.global_ops_section ?? {};
+
+const productionIconPaths: string[] = [
+  'M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z',
+  'M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.066 2.573c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.573 1.066c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.066-2.573c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065zM15 12a3 3 0 11-6 0 3 3 0 016 0z',
+  'M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4',
+  'M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z',
+];
+
 const metadata = {
   title: localizePageTitle(page, `About ${SITE.name} — Inflatable Swimming Pool Manufacturer`),
   description: localizePageDescription(
@@ -139,6 +150,49 @@ const faqSchema = JSON.stringify({
           </div>
         ))}
       </div>
+    </div>
+  </section>
+
+  <!-- Production Line Advantages -->
+  <section class="bg-gray-50 dark:bg-slate-900/50 py-24 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-sm font-semibold text-[#06b6d4] tracking-[0.15em] uppercase">{production.tagline}</span>
+        <h2 class="mt-4 text-3xl md:text-4xl font-bold text-gray-900 dark:text-slate-100">{production.title}</h2>
+        <p class="mt-4 text-lg text-gray-500 dark:text-slate-400">{production.description}</p>
+      </div>
+      <div class="grid md:grid-cols-2 gap-8">
+        {productionCards.map((card: any, ci: number) => (
+          <div class="bg-white dark:bg-slate-800 rounded-2xl p-8 border border-gray-200 dark:border-slate-700">
+            <div class="w-14 h-14 bg-sky-100 dark:bg-sky-900/30 rounded-xl flex items-center justify-center mb-5">
+              <svg class="w-7 h-7 text-sky-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d={productionIconPaths[ci] || productionIconPaths[0]}
+                />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold mb-3 text-gray-900 dark:text-slate-100">{card.title}</h3>
+            <ul class="space-y-2 text-sm text-gray-500 dark:text-slate-400">
+              {(card.items || []).map((item: string) => (
+                <li class="flex gap-2">
+                  <span class="text-[#06b6d4] mt-0.5">&#10003;</span> {item}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Global Operation Architecture -->
+  <section class="bg-sky-600 text-white py-24 px-6">
+    <div class="max-w-6xl mx-auto text-center">
+      <span class="text-sm font-medium text-white/80 tracking-wide uppercase">{globalOps.tagline}</span>
+      <h2 class="mt-4 text-3xl md:text-4xl font-semibold leading-tight" set:html={globalOps.title_html} />
+      <p class="mt-6 max-w-4xl mx-auto text-lg text-white/80 leading-relaxed" set:html={globalOps.description_html} />
     </div>
   </section>
 
