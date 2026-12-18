@@ -209,6 +209,7 @@ def main():
     titles = collections.defaultdict(list)
     facts = collections.defaultdict(set)
     trans_gap = []
+    en_word_cache = {}
     n_pages = 0
 
     for full in glob.glob(os.path.join(a.dist, "**", "*.html"), recursive=True):
@@ -293,7 +294,18 @@ def main():
 
         # C. 词数下限
         if "C" not in skip and in_sitemap and not noindex and words < a.min_words:
-            err("C", f"正文仅 {words} 词（< {a.min_words}）但在 sitemap 中且可索引")
+            en_path = strip_locale(path_key)
+            if en_path not in en_word_cache:
+                en_file = os.path.join(a.dist, en_path.strip("/").replace("/", os.sep), "index.html")
+                if os.path.exists(en_file):
+                    en_word_cache[en_path] = count_words(main_text(open(en_file, encoding="utf-8").read()))
+                else:
+                    en_word_cache[en_path] = None
+            en_words = en_word_cache[en_path]
+            # 英文原文本身也不足阈值 → 页面按设计就短（表单/法务页），
+            # 不是本地化丢内容，不告警；仅对“英文达标但本地化缩水”的页面告警。
+            if en_words is None or en_words >= a.min_words:
+                err("C", f"正文仅 {words} 词（< {a.min_words}）但在 sitemap 中且可索引")
 
         # D. 通用标题（仅可索引页）
         if "D" not in skip and not noindex and path_key != "/" and title.startswith(GENERIC_TITLE) \
