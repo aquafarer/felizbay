@@ -221,6 +221,39 @@ Chosen 2026-10 over GA4: no cookies → no 37-language consent banner (GDPR), si
 
 **Do NOT translate:** Technical terms (Drop-Stitch/PVC/OEM/ISO/FAQ/WhatsApp/Felizbay) stay as-is in all languages. Cognates matching EN are also preserved.
 
+### Product Content Translation Pipeline (2026-12)
+
+Product PDP copy is split across five build-time dictionaries plus the card
+titles/summaries in `src/lib/product-l10n.ts`. Two scripts fill them:
+
+| Script                                 | Scope                                                                                                       | Output files                                                                                                                          |
+| -------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `scripts/translate-product-mdx.mjs`    | MDX body blocks (blank-line split)                                                                          | `src/data/product-mdx.l10n.json`                                                                                                      |
+| `scripts/translate-product-details.ts` | PDP assurance/fit/setup/support, product fields, spec strings, accessories, product FAQ, card title/summary | `product-page-content.l10n.json`, `product-fields.l10n.json`, `product-strings.l10n.json`, `faq.l10n.json`, `src/lib/product-l10n.ts` |
+
+Both use Google first (works on CI runners) and MyMemory as fallback,
+cache results in gitignored `.cache/*-cache.json`, and exit `2` when the
+MyMemory daily quota is exhausted (re-run later; cached strings are skipped).
+
+```bash
+npx tsx scripts/translate-product-details.ts --report --product=drop-stitch-dog-pool   # coverage audit
+npx tsx scripts/translate-product-details.ts --product=drop-stitch-dog-pool --lang=de  # fill one locale
+npx tsx scripts/translate-product-details.ts --product=drop-stitch-dog-pool --seed-cards  # reuse MDX heading/intro for card title/summary
+npx tsx scripts/translate-product-details.ts --product=drop-stitch-dog-pool --apply-pack=scripts/l10n-packs/dog-pool-de.json
+```
+
+**Hand-review packs:** `scripts/l10n-packs/<product>-<lang>.json` is
+`{ lang, page:{EN:TR}, fields:{…}, strings:{…}, faq:{…} }`. `--apply-pack`
+only fills missing keys (never overwrites reviewed text), so packs and MT
+results can coexist. For scripts without letter case (ar/th/he/fa), the
+all-caps guard must run on **restored** text — placeholders themselves are
+Latin and would otherwise discard valid translations.
+
+**Audit bar:** `--report` must show `page=0`, `fields=0`, `faq=0`,
+`card=ok` for every locale; a `strings=1` leftover is expected (`4–6 PSI`
+stays EN). `.github/workflows/translate-product-content.yml` runs both
+scripts on a runner and commits the five outputs.
+
 ## Iron Rule — Encoding / Garbled Text
 
 Every page modification **must** be checked for garbled text (mojibake) across **all 37 languages** (16 localized incl. EN, rest EN-fallback) before committing:
