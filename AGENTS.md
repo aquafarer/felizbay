@@ -256,12 +256,14 @@ scripts on a runner and commits the five outputs.
 
 **Known parity gaps (2026-12 structural audit):** localized PDPs now render
 the Product Definition section, `/about/` renders production/global-ops, and
-localized `/products/` cards use `h3` — all matched to EN. Still missing on
-the 36 localized pages: the EN `sr-only` `data-ai-block` summaries on
-`/products/` (catalog paragraph) and `/products/compare/` (comparison-table
-definition); closing them needs 2×36 new translated strings. The remaining
-C-gate warnings (69) are translation compression on pages whose EN source is
-≥400 words, not missing sections.
+localized `/products/` cards use `h3` — all matched to EN. The EN `sr-only`
+`data-ai-block` summaries on `/products/` (catalog paragraph) and
+`/products/compare/` (comparison-table definition) are now localized via
+`src/data/ai-blocks.l10n.json` + `tAiBlock()`; the blocks render only where a
+translation exists, so resume `node scripts/generate-ai-blocks.mjs` after the
+MyMemory quota resets to fill the remaining locales (13/36 as of 2026-12).
+The remaining C-gate warnings (69) are translation compression on pages whose
+EN source is ≥400 words, not missing sections.
 
 ## Iron Rule — Encoding / Garbled Text
 

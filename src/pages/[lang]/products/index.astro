@@ -15,6 +15,7 @@ import type { MetaData } from '~/types';
 import { languages, defaultLang } from '~/i18n/config';
 import { getUiForLang } from '~/i18n/generated/ui-all';
 import { localizeProductData } from '~/lib/product-l10n';
+import { tAiBlock } from '~/lib/ai-blocks-l10n';
 
 export async function getStaticPaths() {
   return Object.keys(languages).map((lang) => ({ params: { lang } }));
@@ -28,6 +29,7 @@ const totalCount = products.length;
 const hidden = !isProductsEnabled() || !isProductsListEnabled();
 
 const langPrefix = lang && lang !== 'en' ? `/${lang}` : '';
+const aiCatalog = tAiBlock('catalog', lang);
 
 /** Filter tags per product slug — By Shape / By Use / By Space / By Features */
 const filterTags: Record<string, string[]> = {
@@ -381,6 +383,12 @@ const metadata = merge(
         </a>
       </div>
     </div>
+
+    {aiCatalog && (
+      <section class="sr-only" data-ai-block="definition" aria-hidden="true">
+        <p>{aiCatalog}</p>
+      </section>
+    )}
   </section>
 
   <script>
