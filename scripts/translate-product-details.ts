@@ -128,13 +128,15 @@ async function translateText(text: string, lang: string): Promise<string | null>
       const data = await res.json();
       if (Array.isArray(data) && data[0]) {
         const out = clean(data[0].map((seg: string[]) => seg[0]).join(''));
-        if (out && out !== preserved && !(out.toUpperCase() === out && /[a-z]/.test(preserved))) {
-          googleFailStreak = 0;
+        if (out && out !== preserved) {
           const done = restoreTerms(out, placeholders);
-          cache[ck] = done;
-          apiCalls++;
-          saveCache();
-          return done;
+          if (done !== text && !(/[A-Za-z]/.test(done) && done.toUpperCase() === done && /[a-z]/.test(preserved))) {
+            googleFailStreak = 0;
+            cache[ck] = done;
+            apiCalls++;
+            saveCache();
+            return done;
+          }
         }
       }
     } catch {
@@ -166,8 +168,11 @@ async function translateText(text: string, lang: string): Promise<string | null>
     process.exit(2);
   }
   if (!out || out === preserved) return null;
-  if (out.toUpperCase() === out && /[a-z]/.test(preserved)) return null;
   out = restoreTerms(out, placeholders);
+  // Check the restored text: placeholders contain Latin letters and would
+  // otherwise trip the all-caps guard for scripts without letter case (ar/th/he).
+  if (out === text) return null;
+  if (/[A-Za-z]/.test(out) && out.toUpperCase() === out && /[a-z]/.test(preserved)) return null;
   cache[ck] = out;
   apiCalls++;
   saveCache();
