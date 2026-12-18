@@ -50,6 +50,30 @@ LOCALES = {
 # 跨语言 canonical 折叠是本站设计（本地页 → EN 根），G 检查时两边都去语言前缀比较
 STRIP_LOCALE = (LOCALES - {"en"}) | {"zh"}
 
+# 近缘语言组：组内语言共用同一外来词/拼写是正常本地化，不应触发
+# “跨语言重复 title（可能未翻译）”告警（如 da/no Kontakt、cs/sk FAQ、
+# es/pt Para empresas、fr/nl/ro Contact）。
+CLOSE_LOCALE_GROUPS = [
+    {"da", "no"},
+    {"cs", "sk"},
+    {"hr", "sr", "bg"},
+    {"es", "pt"},
+    {"id", "ms"},
+    {"fr", "nl", "ro"},
+]
+
+
+def is_cognate_title(title, paths):
+    locales = {locale_of(p) for p in paths}
+    if len(locales) <= 1:
+        return True
+    for group in CLOSE_LOCALE_GROUPS:
+        if locales <= group:
+            return True
+    # 去掉品牌后缀后只剩一个词（Contact / Kontakt / Контакт）的标题是合法共用词。
+    base = re.split(r"\s*[|—–-]\s*Felizbay\b", title)[0].strip()
+    return len(base.split()) <= 1
+
 # 泰文字符区间（无词间空格文字，见 count_words）
 THAI_CHARS = re.compile(r"[\u0E00-\u0E7F]")
 
@@ -325,6 +349,8 @@ def main():
             if len(paths) > 1 and not same_page_diff_locale:
                 errors.append(f"[E] 重复 title（{len(paths)} 个页面）：{t[:70]!r} → {paths[:4]}")
             elif len(paths) > 1:
+                if is_cognate_title(t, paths):
+                    continue
                 warnings.append(f"[E] 跨语言重复 title（可能未翻译）：{t[:60]!r} → {paths[:4]}")
 
     # 事实一致性
