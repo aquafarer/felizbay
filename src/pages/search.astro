@@ -25,7 +25,7 @@ const q = Astro.url.searchParams.get('q') || '';
     </div>
 
     <div id="search-filters" class="hidden mb-6 flex flex-wrap gap-2" data-search-filters></div>
-    <script type="application/json" id="search-news-locales" set:html={JSON.stringify(NEWS_LOCALES)} />
+    <script type="application/json" id="search-page-news-locales" set:html={JSON.stringify(NEWS_LOCALES)} />
     <div id="search-results" class="space-y-4">
       {q && (
         <p class="text-gray-500 dark:text-gray-400" id="loading">Searching...</p>
@@ -85,7 +85,7 @@ const q = Astro.url.searchParams.get('q') || '';
         }));
 
         const NEWS_LOCALES_SET = JSON.parse(
-          document.getElementById('search-news-locales')?.textContent || '[]'
+          document.getElementById('search-page-news-locales')?.textContent || '[]'
         );
         function localizedHref(m) {
           if (m.type === 'article' && NEWS_LOCALES_SET.indexOf(lang) === -1) return m.url;

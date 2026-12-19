@@ -115,7 +115,7 @@ const rows = Object.keys(grouped)
 
   <div class="flex flex-col max-w-2xl mx-auto rounded-lg backdrop-blur border border-gray-200 dark:border-gray-700 bg-white dark:bg-slate-900 shadow p-4 sm:p-6 lg:p-8 w-full">
     <form
-      id={id}
+      id={`${id}-form`}
       method="POST"
       action="/api/contact"
       class="space-y-7"
