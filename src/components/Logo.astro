@@ -8,7 +8,7 @@ const logoImage = branding?.logo_image?.trim() || '';
 const logoAlt = branding?.logo_alt?.trim() || `${siteName} logo`;
 ---
 
-<a href="/" class="flex items-center gap-2 group" aria-label={`${siteName} home`}>
+<span class="flex items-center gap-2 group">
   {logoImage ? (
     <img
       src={logoImage}
@@ -27,4 +27,4 @@ const logoAlt = branding?.logo_alt?.trim() || `${siteName} logo`;
   <span class="self-center text-xl md:text-xl font-bold text-gray-900 whitespace-nowrap dark:text-white tracking-tight">
     {siteName}
   </span>
-</a>
+</span>
