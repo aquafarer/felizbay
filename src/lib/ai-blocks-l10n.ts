@@ -5,7 +5,7 @@
 // (never render EN sr-only text on a localized page).
 import data from '~/data/ai-blocks.l10n.json';
 
-export type AiBlockKey = 'catalog' | 'compare';
+export type AiBlockKey = 'catalog' | 'compare' | 'catalogExtra' | 'catalogNote';
 
 const DICT = data as Record<string, Record<string, string>>;
 

@@ -261,8 +261,8 @@ localized `/products/` cards use `h3` — all matched to EN. The EN `sr-only`
 `/products/compare/` (comparison-table definition) are localized in all 36
 languages via `src/data/ai-blocks.l10n.json` + `tAiBlock()`; re-run
 `node scripts/generate-ai-blocks.mjs` when those EN strings change.
-The remaining C-gate warnings (61) are translation compression on pages whose
-EN source is ≥400 words, not missing sections.
+The remaining C-gate warnings (34 as of 2026-12) are translation compression on
+pages whose EN source is ≥400 words, not missing sections.
 
 ## Iron Rule — Encoding / Garbled Text
 

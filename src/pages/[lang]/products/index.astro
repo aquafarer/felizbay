@@ -30,6 +30,8 @@ const hidden = !isProductsEnabled() || !isProductsListEnabled();
 
 const langPrefix = lang && lang !== 'en' ? `/${lang}` : '';
 const aiCatalog = tAiBlock('catalog', lang);
+const aiCatalogExtra = tAiBlock('catalogExtra', lang);
+const aiCatalogNote = tAiBlock('catalogNote', lang);
 
 /** Filter tags per product slug — By Shape / By Use / By Space / By Features */
 const filterTags: Record<string, string[]> = {
@@ -387,6 +389,8 @@ const metadata = merge(
     {aiCatalog && (
       <section class="sr-only" data-ai-block="definition" aria-hidden="true">
         <p>{aiCatalog}</p>
+        {aiCatalogExtra && <p>{aiCatalogExtra}</p>}
+        {aiCatalogNote && <p>{aiCatalogNote}</p>}
       </section>
     )}
   </section>

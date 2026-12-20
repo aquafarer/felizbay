@@ -57,6 +57,10 @@ export const EN = {
     'Felizbay product catalog: premium drop-stitch inflatable swimming pools in rectangular and round shapes plus SPA soaking tubs. Quick tool-free setup, puncture-resistant reinforced material, compact off-season storage, and safety-conscious design referencing EN 16582-1 and ASTM F2666. Retail and wholesale inquiries welcome at info@felizbay.com.',
   compare:
     'Felizbay retail product comparison table: compare shape, color, wall material, pressure, and retail price across the single-piece retail pools. Wholesale-only collections quoted FOB Qingdao (price basis 20 pcs per item) are listed separately and are not price-compared against retail products.',
+  catalogExtra:
+    'Every retail set ships as a single fixed-size package that includes the electric pump, repair kit, and storage bag, so the pool is ready to use without extra purchases. Wholesale and project collections are quoted FOB Qingdao with a 20-piece price basis and support custom sizes, colors, and private-label packaging. Compare shape, wall thickness, packed weight, water capacity, and off-season storage before choosing the model that fits your space.',
+  catalogNote:
+    'Ask our team for a specification sheet, the current FOB price list, or a production sample before confirming a wholesale or private-label program.',
 };
 
 const PROTECT = [
