@@ -2959,6 +2959,25 @@ GROUP CO.,LTD` 等任意空白断点，通用正则 `/QINGDAO[ \t\r\n]+VATRAD[ \
 
 ---
 
+### 19.55 dog-pool 产品 36 语言全链本地化 + 模板结构一致性审计（2026-12-20）
+
+**背景**：`drop-stitch-dog-pool` 于 §19.41 上线时仅有 8 个语种的产品文本，PDP 详情/规格/FAQ/配件与 MDX 正文大量缺失；构建期 `fold-untranslated-canonical` 折叠 17 个语种页面，SEO 闸门 X 告警 28 条、E 10 条，另有若干本地化模板与 EN 结构不一致。
+
+**实现**：
+
+- **翻译管线**：新增 `scripts/translate-product-details.ts`（`--report` / `--lang` / `--product` / `--seed-cards` / `--apply-pack`）与 `scripts/translate-product-mdx.mjs`，覆盖 5 本字典：`product-page-content`、`product-fields`、`product-strings`（含 `poolAccessories`）、`faq.l10n`、`product-l10n.ts`（卡片标题/摘要），以及 MDX 正文 9 个块。Google→MyMemory 双通道、`.cache/*-cache.json` 续跑、配额耗尽 exit 2。
+- **人工审校包**：`scripts/l10n-packs/dog-pool-<lang>.json`（36 个，`{lang,page,fields,strings,faq}`）；`--apply-pack` 只补空缺、不覆盖已有译文，与机翻结果可共存。
+- **全量补齐**：dog-pool 36 语种的 cards、PDP 详情、规格/配件、FAQ、MDX 全部完成（`fold-canonical` 17→0）；其余 5 个核心产品补齐 720 条 `product-strings` 缺口（图库 alt、规格值）。
+- **AI 摘要**：`src/data/ai-blocks.l10n.json` + `tAiBlock()` 为本地化 `/products/`、`/products/compare/` 补 3 段 sr-only `data-ai-block` 文案（catalog / catalogExtra / catalogNote / compare，36 语言），并新增 `scripts/generate-ai-blocks.mjs` 续跑脚本。
+- **结构一致性修复**：本地化 PDP 补 `Product Definition` 区块；EN `/about/` 补 `production_section` 与 `global_ops_section`（此前仅本地化版渲染）；本地化 `/products/` 卡片标题 `h2→h3`；Logo 移除内层 `<a href="/">`（嵌套锚点 + 本地化页 Logo 跳根站）；contact `#form` 与 search `search-news-locales` 重复 ID 消除；Header/AI chat/search 输入框补 `aria-label`。
+- **闸门加固**：`langdetect_lite.py` 拉丁词切分扩到 `U+00C0–U+024F`（修复 lv 假阳性）；`05_ci_gate.py` 增加近缘语言同题豁免、英文基线词数判定（EN 本身 <400 的表单/法务页不再逐语言告警）、Windows UTF-8 输出修复。
+
+**验证**：`npm run check` 0 errors；build EXIT=0，3262 页、validate-dist PASS、audit-links 0 real issues、`folded=0`；SEO 闸门翻译缺口 0、X=0、E=0，仅余 34 条 C（译文紧凑导致，EN 原文 ≥400 词）。关键提交：`865670f`（PDP 定义区块）、`c3de823`（EN about 补块）、`398b1e0`（卡片 h3）、`5ee3314`（Logo 嵌套锚点）、`9933321`（重复 ID）、`1d33471`（输入框标签）、`62081a0`（AI 摘要 36 语）、`dc1f220`（products AI 摘要扩展）。
+
+**已知限制**：① 手工 pack 与机翻混用，非拉丁语（ar/fa/he/kk/th/uk/uz 等）文本仍建议母语审订；② MyMemory 免费配额按 IP/24h 限制，批量翻译需分批或走 CI（`translate-product-content.yml`）；③ 剩余 34 条 C 告警属内容扩写排期，非代码缺陷。
+
+---
+
 ## 20. 业务交接：询盘回访模板与待解锁清单 (2026-11-14)
 
 本章为业务侧（销售/管理员）提供两份可直接使用的材料：**询盘回访邮件模板**（配合 `/keystatic/contact-submissions` 使用）与**待解锁数据项的实施方案映射**。技术侧红线：所有未发布数据（蓝/灰零售 SKU 尺寸、灰款溢价原因、加热器兼容清单、B2B 产能）**一律不得在回访中口头补造**，按模板的边界话术处理。
