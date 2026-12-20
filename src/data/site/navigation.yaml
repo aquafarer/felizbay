@@ -5,8 +5,6 @@ header:
   links:
     - text: Shop Pools
       href: /products/
-    - text: Find Your Pool
-      href: /find-your-pool/
     - text: Pool Ideas
       links:
         - text: Backyard Pools for Families
@@ -42,8 +40,8 @@ header:
         - text: Quality Control
           href: /quality-control/
   actions:
-    - text: 'Shop Pools'
-      href: '/products/'
+    - text: 'Find Your Pool'
+      href: '/find-your-pool/'
       variant: 'primary'
 
 footer:
