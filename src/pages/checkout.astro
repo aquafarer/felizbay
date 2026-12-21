@@ -174,9 +174,19 @@ const metadata = {
         <div id="checkout-items" class="mt-4 space-y-3 text-sm text-gray-600 dark:text-slate-400">
           Loading cart…
         </div>
-        <div class="mt-5 flex items-center justify-between border-t border-gray-200 pt-4 dark:border-slate-800">
-          <span class="text-sm text-gray-600 dark:text-slate-400">Subtotal</span>
-          <span id="checkout-total" class="text-lg font-semibold text-gray-900 dark:text-slate-100"></span>
+        <div class="mt-5 space-y-2 border-t border-gray-200 pt-4 dark:border-slate-800">
+          <div class="flex items-center justify-between text-sm text-gray-600 dark:text-slate-400">
+            <span>Subtotal</span>
+            <span id="checkout-subtotal"></span>
+          </div>
+          <div class="flex items-center justify-between text-sm text-gray-600 dark:text-slate-400">
+            <span>Shipping</span>
+            <span id="checkout-shipping">Enter a country</span>
+          </div>
+          <div class="flex items-center justify-between border-t border-gray-200 pt-2 dark:border-slate-800">
+            <span class="text-sm text-gray-600 dark:text-slate-400">Total</span>
+            <span id="checkout-total" class="text-lg font-semibold text-gray-900 dark:text-slate-100"></span>
+          </div>
         </div>
         <a href="/cart/" class="mt-4 block text-center text-xs text-sky-600 hover:underline dark:text-sky-400">
           Edit cart
@@ -212,11 +222,26 @@ const metadata = {
     error?: string;
   }
 
+  interface ShippingQuoteResponse {
+    quote?: {
+      available: boolean;
+      amountCents: number;
+      currency: string;
+      reason: string;
+    };
+    error?: string;
+  }
+
   const form = document.getElementById('checkout-form') as HTMLFormElement | null;
   const statusBox = document.getElementById('checkout-status') as HTMLElement | null;
   const itemsBox = document.getElementById('checkout-items') as HTMLElement | null;
+  const subtotalBox = document.getElementById('checkout-subtotal') as HTMLElement | null;
+  const shippingBox = document.getElementById('checkout-shipping') as HTMLElement | null;
   const totalBox = document.getElementById('checkout-total') as HTMLElement | null;
   const submit = document.getElementById('checkout-submit') as HTMLButtonElement | null;
+  let subtotalCents = 0;
+  let currency = 'USD';
+  let shippingCents = 0;
 
   function money(cents: number, currency: string): string {
     return new Intl.NumberFormat('en-US', { style: 'currency', currency }).format(cents / 100);
@@ -232,15 +257,51 @@ const metadata = {
     return (document.getElementById(id) as HTMLInputElement | null)?.value.trim() ?? '';
   }
 
+  async function refreshQuote(): Promise<void> {
+    const countryCode = readValue('countryCode').toUpperCase();
+    if (!shippingBox || !totalBox) return;
+    if (!/^[A-Z]{2}$/.test(countryCode) || subtotalCents <= 0) {
+      shippingCents = 0;
+      shippingBox.textContent = 'Enter a country';
+      totalBox.textContent = money(subtotalCents, currency);
+      return;
+    }
+    try {
+      const response = await fetch('/api/shipping/quote', {
+        method: 'POST',
+        credentials: 'same-origin',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ countryCode }),
+      });
+      const data = (await response.json().catch(() => ({}))) as ShippingQuoteResponse;
+      if (response.ok && data.quote?.available) {
+        shippingCents = data.quote.amountCents;
+        shippingBox.textContent = money(shippingCents, data.quote.currency || currency);
+        totalBox.textContent = money(subtotalCents + shippingCents, data.quote.currency || currency);
+      } else {
+        shippingCents = 0;
+        shippingBox.textContent = 'Quote required';
+        totalBox.textContent = '—';
+      }
+    } catch {
+      shippingBox.textContent = 'Quote unavailable';
+      totalBox.textContent = '—';
+    }
+  }
+
   async function loadSummary(): Promise<void> {
     try {
       const response = await fetch('/api/cart', { credentials: 'same-origin' });
       const data = (await response.json()) as CartResponse;
       const cart = data.cart;
       if (!cart || !itemsBox || !totalBox) return;
+      currency = cart.currency;
+      subtotalCents = cart.subtotalCents;
       if (cart.items.length === 0) {
         itemsBox.innerHTML =
           '<p>Your cart is empty. <a class="text-sky-600 hover:underline" href="/products/">Browse pools</a></p>';
+        subtotalCents = 0;
+        if (subtotalBox) subtotalBox.textContent = money(0, cart.currency);
         totalBox.textContent = money(0, cart.currency);
         if (submit) submit.disabled = true;
         return;
@@ -251,7 +312,9 @@ const metadata = {
             `<div class="flex justify-between gap-3"><span>${item.name} × ${item.quantity}</span><span>${money(item.lineTotalCents, cart.currency)}</span></div>`
         )
         .join('');
+      if (subtotalBox) subtotalBox.textContent = money(cart.subtotalCents, cart.currency);
       totalBox.textContent = money(cart.subtotalCents, cart.currency);
+      await refreshQuote();
     } catch {
       setStatus('Could not load your cart. Please refresh the page.');
     }
@@ -306,5 +369,6 @@ const metadata = {
   }
 
   track('begin_checkout', { step: 'load' });
+  document.getElementById('countryCode')?.addEventListener('change', () => void refreshQuote());
   void loadSummary();
 </script>
