@@ -64,6 +64,14 @@ export interface ProductInventory {
   quantity?: number;
 }
 
+export interface ProductVerification {
+  price: VerificationStatus;
+  dimensions: VerificationStatus;
+  capacity: VerificationStatus;
+  shipping: VerificationStatus;
+  compatibility: VerificationStatus;
+}
+
 export interface CommerceProduct {
   productId: string;
   slug: string;
@@ -82,6 +90,7 @@ export interface CommerceProduct {
   inventory: ProductInventory;
   includedAccessories: string[];
   compatibleEquipment: string[];
+  verification: ProductVerification;
   verified: VerificationStatus;
   missingData: string[];
 }

@@ -6,7 +6,9 @@
       "slug": "rectangular-drop-stitch-pool",
       "name": "Rectangular Drop Stitch Inflatable Swimming Pool",
       "channel": "wholesale",
-      "factorySeriesIds": ["rect-square"],
+      "factorySeriesIds": [
+        "rect-square"
+      ],
       "factoryModelIds": [
         "SR220815",
         "SR230815",
@@ -33,11 +35,29 @@
       "dimensions": {},
       "capacity": {},
       "shipping": {},
-      "inventory": { "tracked": false, "inStock": true },
-      "includedAccessories": ["1000W electric air pump", "Full-coverage cover", "Repair kit"],
+      "inventory": {
+        "tracked": false,
+        "inStock": true
+      },
+      "includedAccessories": [
+        "1000W electric air pump",
+        "Full-coverage cover",
+        "Repair kit"
+      ],
       "compatibleEquipment": [],
       "verified": "pending",
-      "missingData": ["packedDimensions", "packedWeightKg"]
+      "missingData": [
+        "packedDimensions",
+        "packedWeightKg",
+        "compatibleEquipment"
+      ],
+      "verification": {
+        "price": "verified",
+        "dimensions": "not_applicable",
+        "capacity": "not_applicable",
+        "shipping": "pending",
+        "compatibility": "pending"
+      }
     },
     {
       "productId": "round-blue-drop-stitch-pool",
@@ -46,19 +66,31 @@
       "channel": "retail",
       "retailSku": "FZ-POOL-RND-BLUE",
       "checkoutName": "Round Blue Inflatable Drop Stitch Swimming Pool",
-      "factorySeriesIds": ["round"],
+      "factorySeriesIds": [
+        "round"
+      ],
       "factoryModelIds": [],
       "image": "/images/pools/round-blue-pool-studio.webp",
       "retail": {
-        "price": { "amount": 299, "currency": "USD" },
+        "price": {
+          "amount": 299,
+          "currency": "USD"
+        },
         "enabled": true,
         "note": "Includes 1000W electric air pump, repair kit, and storage bag."
       },
       "dimensions": {},
       "capacity": {},
       "shipping": {},
-      "inventory": { "tracked": false, "inStock": true },
-      "includedAccessories": ["1000W electric air pump", "Repair kit", "Storage bag"],
+      "inventory": {
+        "tracked": false,
+        "inStock": true
+      },
+      "includedAccessories": [
+        "1000W electric air pump",
+        "Repair kit",
+        "Storage bag"
+      ],
       "compatibleEquipment": [],
       "verified": "pending",
       "missingData": [
@@ -70,7 +102,14 @@
         "packedDimensions",
         "packedWeightKg",
         "compatibleEquipment"
-      ]
+      ],
+      "verification": {
+        "price": "verified",
+        "dimensions": "pending",
+        "capacity": "pending",
+        "shipping": "pending",
+        "compatibility": "pending"
+      }
     },
     {
       "productId": "round-grey-drop-stitch-pool",
@@ -79,19 +118,31 @@
       "channel": "retail",
       "retailSku": "FZ-POOL-RND-GREY",
       "checkoutName": "Round Grey Inflatable Drop Stitch Swimming Pool",
-      "factorySeriesIds": ["round"],
+      "factorySeriesIds": [
+        "round"
+      ],
       "factoryModelIds": [],
       "image": "/images/pools/round-grey-pool-white-bg.webp",
       "retail": {
-        "price": { "amount": 399, "currency": "USD" },
+        "price": {
+          "amount": 399,
+          "currency": "USD"
+        },
         "enabled": true,
         "note": "Includes 1000W electric air pump, repair kit, and storage bag. Optional fitted cover available."
       },
       "dimensions": {},
       "capacity": {},
       "shipping": {},
-      "inventory": { "tracked": false, "inStock": true },
-      "includedAccessories": ["1000W electric air pump", "Repair kit", "Storage bag"],
+      "inventory": {
+        "tracked": false,
+        "inStock": true
+      },
+      "includedAccessories": [
+        "1000W electric air pump",
+        "Repair kit",
+        "Storage bag"
+      ],
       "compatibleEquipment": [],
       "verified": "pending",
       "missingData": [
@@ -104,14 +155,23 @@
         "packedWeightKg",
         "coverSku",
         "compatibleEquipment"
-      ]
+      ],
+      "verification": {
+        "price": "verified",
+        "dimensions": "pending",
+        "capacity": "pending",
+        "shipping": "pending",
+        "compatibility": "pending"
+      }
     },
     {
       "productId": "hot-tub-square-rect",
       "slug": "hot-tub-square-rect",
       "name": "Square and Rectangular Drop-Stitch Soaking Pool with Built-In Seats",
       "channel": "wholesale",
-      "factorySeriesIds": ["hot-tub-square-rect"],
+      "factorySeriesIds": [
+        "hot-tub-square-rect"
+      ],
       "factoryModelIds": [
         "SS151508",
         "SS181808",
@@ -130,11 +190,28 @@
       "dimensions": {},
       "capacity": {},
       "shipping": {},
-      "inventory": { "tracked": false, "inStock": true },
-      "includedAccessories": ["Built-in inflatable seats", "5 mm insulated thermal bottom"],
+      "inventory": {
+        "tracked": false,
+        "inStock": true
+      },
+      "includedAccessories": [
+        "Built-in inflatable seats",
+        "5 mm insulated thermal bottom"
+      ],
       "compatibleEquipment": [],
       "verified": "pending",
-      "missingData": ["packedDimensions", "packedWeightKg", "heaterModelCompatibility"]
+      "missingData": [
+        "packedDimensions",
+        "packedWeightKg",
+        "heaterModelCompatibility"
+      ],
+      "verification": {
+        "price": "verified",
+        "dimensions": "not_applicable",
+        "capacity": "not_applicable",
+        "shipping": "pending",
+        "compatibility": "pending"
+      }
     },
     {
       "productId": "hot-tub-round",
@@ -143,11 +220,18 @@
       "channel": "retail",
       "retailSku": "FZ-SPA-RND",
       "checkoutName": "Round Drop-Stitch Soaking Pool with Built-In Seats",
-      "factorySeriesIds": ["hot-tub-round"],
-      "factoryModelIds": ["RS2018"],
+      "factorySeriesIds": [
+        "hot-tub-round"
+      ],
+      "factoryModelIds": [
+        "RS2018"
+      ],
       "image": "/images/pools/round-spa-tub.webp",
       "retail": {
-        "price": { "amount": 499, "currency": "USD" },
+        "price": {
+          "amount": 499,
+          "currency": "USD"
+        },
         "enabled": true,
         "note": "Fixed retail set: Ø 2 × 0.8 m model (item RS2018, 10 cm wall), single-piece purchase."
       },
@@ -163,8 +247,15 @@
       },
       "capacity": {},
       "shipping": {},
-      "inventory": { "tracked": false, "inStock": true },
-      "includedAccessories": ["1000W electric air pump", "Repair kit", "Storage bag"],
+      "inventory": {
+        "tracked": false,
+        "inStock": true
+      },
+      "includedAccessories": [
+        "1000W electric air pump",
+        "Repair kit",
+        "Storage bag"
+      ],
       "compatibleEquipment": [
         "External heating units",
         "Sand filter pumps (38 mm standard port)",
@@ -178,7 +269,14 @@
         "packedDimensions",
         "packedWeightKg",
         "heaterModelCompatibility"
-      ]
+      ],
+      "verification": {
+        "price": "verified",
+        "dimensions": "verified",
+        "capacity": "pending",
+        "shipping": "pending",
+        "compatibility": "pending"
+      }
     },
     {
       "productId": "drop-stitch-dog-pool",
@@ -195,7 +293,10 @@
       },
       "capacity": {},
       "shipping": {},
-      "inventory": { "tracked": false, "inStock": true },
+      "inventory": {
+        "tracked": false,
+        "inStock": true
+      },
       "includedAccessories": [],
       "compatibleEquipment": [],
       "verified": "pending",
@@ -208,7 +309,14 @@
         "packedWeightKg",
         "includedAccessories",
         "compatibleEquipment"
-      ]
+      ],
+      "verification": {
+        "price": "not_applicable",
+        "dimensions": "verified",
+        "capacity": "pending",
+        "shipping": "pending",
+        "compatibility": "pending"
+      }
     }
   ]
 }

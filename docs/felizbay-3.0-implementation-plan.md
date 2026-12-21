@@ -45,6 +45,8 @@
 
 ## PR-03 · 规格与安全证据
 
+状态：已完成（2026-12-21）。落地文件：`src/data/product-evidence.ts`（7 份公开报告 + 10 条声明证据状态）、`scripts/validate-product-evidence.ts`（`npm run validate:evidence`，已接入 `npm run check`）；两套 PDP 在 Material Compliance & Testing 卡片展示适用报告 PDF 链接；`product-commerce.json` 新增字段级 `verification`（price/dimensions/capacity/shipping/compatibility）。
+
 范围：
 
 - 为 `product-compliance.ts` / `product-page-content.ts` 增加证据引用（报告 ID、型号、条件、验证日期），新增 `ContentEvidence` TS 类型与校验。

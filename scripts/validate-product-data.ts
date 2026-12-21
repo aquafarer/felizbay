@@ -84,49 +84,92 @@ const seenProductIds = new Set<string>();
 const seenSlugs = new Set<string>();
 const seenSkus = new Set<string>();
 
-function checkVerifiedFields(product: CommerceProduct): void {
-  const missingCore: string[] = [];
+function groupGaps(
+  product: CommerceProduct
+): Record<'dimensions' | 'capacity' | 'shipping' | 'price' | 'compatibility', string[]> {
   const dimensions = product.dimensions;
+  const gaps: Record<'dimensions' | 'capacity' | 'shipping' | 'price' | 'compatibility', string[]> = {
+    dimensions: [],
+    capacity: [],
+    shipping: [],
+    price: [],
+    compatibility: [],
+  };
+
   const hasFootprint =
     dimensions.outerDiameterM !== undefined ||
     (dimensions.outerLengthM !== undefined && dimensions.outerWidthM !== undefined);
-  if (!hasFootprint) missingCore.push('outerDimensions');
-  if (dimensions.heightM === undefined) missingCore.push('heightM');
-  if (product.capacity.waterVolumeL === undefined) missingCore.push('waterVolumeL');
-  if (product.capacity.filledWeightKg === undefined) missingCore.push('filledWeightKg');
-  if (product.shipping.packedWeightKg === undefined) missingCore.push('packedWeightKg');
+  if (!hasFootprint) gaps.dimensions.push('outerDimensions');
+  if (dimensions.heightM === undefined) gaps.dimensions.push('heightM');
+
+  if (product.capacity.waterVolumeL === undefined) gaps.capacity.push('waterVolumeL');
+  if (product.capacity.filledWeightKg === undefined) gaps.capacity.push('filledWeightKg');
+
+  if (product.shipping.packedWeightKg === undefined) gaps.shipping.push('packedWeightKg');
   if (
     product.shipping.packedLengthCm === undefined ||
     product.shipping.packedWidthCm === undefined ||
     product.shipping.packedHeightCm === undefined
   ) {
-    missingCore.push('packedDimensions');
+    gaps.shipping.push('packedDimensions');
   }
 
-  if (product.verified === 'verified') {
-    if (product.missingData.length > 0) {
-      errors.push(
-        `${product.productId}: verified product still declares missingData (${product.missingData.join(', ')})`
-      );
-    }
-    if (missingCore.length > 0) {
-      errors.push(`${product.productId}: verified product is missing ${missingCore.join(', ')}`);
-    }
-    return;
+  if (product.channel === 'retail') {
+    if (!product.retailSku) gaps.price.push('retailSku');
+    if (!product.retail || !(product.retail.price.amount > 0)) gaps.price.push('retailPrice');
+  } else if (product.verification.price === 'verified' && product.wholesale?.fobFromUsd === undefined) {
+    gaps.price.push('fobFromUsd');
   }
 
-  if (product.verified === 'pending') {
-    if (product.missingData.length === 0) {
-      errors.push(`${product.productId}: pending product must declare at least one missingData item`);
+  if (product.compatibleEquipment.length === 0) gaps.compatibility.push('compatibleEquipment');
+  if (product.missingData.some((key) => key.toLowerCase().includes('heater'))) {
+    gaps.compatibility.push('heaterModelCompatibility');
+  }
+
+  return gaps;
+}
+
+function checkVerifiedFields(product: CommerceProduct): void {
+  const gaps = groupGaps(product);
+  const groups = ['dimensions', 'capacity', 'shipping', 'price', 'compatibility'] as const;
+
+  for (const group of groups) {
+    const status = product.verification[group];
+    if (status === 'verified' && gaps[group].length > 0) {
+      errors.push(`${product.productId}: verification.${group}=verified but missing ${gaps[group].join(', ')}`);
     }
-    if (product.channel === 'retail') {
-      for (const key of missingCore) {
-        if (
-          !product.missingData.includes(key) &&
-          !(key === 'outerDimensions' && product.missingData.includes('outerDiameterM'))
-        ) {
-          warnings.push(`${product.productId}: pending retail product does not list ${key} in missingData`);
-        }
+    if (status === 'pending' && gaps[group].length === 0) {
+      warnings.push(`${product.productId}: verification.${group}=pending but no ${group} field is missing`);
+    }
+  }
+
+  const anyPending = groups.some((group) => product.verification[group] === 'pending');
+  if (product.verified === 'verified' && anyPending) {
+    errors.push(`${product.productId}: verified product still has a pending field group`);
+  }
+  if (product.verified === 'pending' && !anyPending) {
+    errors.push(`${product.productId}: pending product has no pending field group`);
+  }
+  if (product.verified === 'not_applicable' && groups.some((group) => product.verification[group] === 'verified')) {
+    warnings.push(`${product.productId}: not_applicable product carries verified field groups`);
+  }
+
+  if (product.verified === 'pending' && product.missingData.length === 0) {
+    errors.push(`${product.productId}: pending product must declare at least one missingData item`);
+  }
+  if (product.verified === 'verified' && product.missingData.length > 0) {
+    errors.push(
+      `${product.productId}: verified product still declares missingData (${product.missingData.join(', ')})`
+    );
+  }
+
+  if (product.channel === 'retail') {
+    for (const key of gaps.dimensions) {
+      if (
+        !product.missingData.includes(key) &&
+        !(key === 'outerDimensions' && product.missingData.includes('outerDiameterM'))
+      ) {
+        warnings.push(`${product.productId}: pending retail product does not list ${key} in missingData`);
       }
     }
   }

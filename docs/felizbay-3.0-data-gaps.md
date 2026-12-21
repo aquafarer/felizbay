@@ -79,6 +79,8 @@
 
 ## 4. 验证与状态规则
 
-- `verified: 'verified' | 'pending' | 'not_applicable'` 为必填；`pending` 时：PDP 显示“待确认”、Finder 不匹配、Offer/Feed 不输出数值、AI 不据此推荐。
+- `product-commerce.json` 现按字段组记录 `verification`：`price / dimensions / capacity / shipping / compatibility`，并保留产品级 `verified` 汇总；字段组为 `pending` 时不得输出确定值。
+- 公开证据登记在 `src/data/product-evidence.ts`：当前 7 份报告（4 份破坏性测试、3 份批次实验室报告）已与 `rect-square` / `SR341220` 关联；其余 3 个零售产品尚无公开报告，证据覆盖为 0。
+- `verified: 'verified' | 'pending' | 'not_applicable'` 为必填；`pending` 时：不得把该字段标注为 confirmed，Finder 不自动匹配（现有 “Insufficient data” 状态保留），Offer/Feed 不输出未确认数值，AI 不据此推荐。
 - 校验脚本（PR-02）规则：SKU 唯一、价格>0、币种合法、图片存在、零售价与 FOB 分离、单位/型号受保护、缺失字段不得从 `pool-catalog` 自动推断。
 - 多语言：SKU、型号、尺寸单位、价格不参与翻译；现有翻译管线 `PRESERVE_PATTERNS` 需覆盖 `product-commerce` 输出。
