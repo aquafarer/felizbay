@@ -1,3 +1,10 @@
+import { recommendPools, type AdvisorInput } from '../../src/lib/advisor/product-matcher';
+import { checkCompatibility, type EquipmentType } from '../../src/lib/advisor/compatibility';
+import { calculateForProduct, calculatePool } from '../../src/lib/advisor/calculator';
+import { personalShoppingGuide } from '../../src/lib/advisor/shopping-guide';
+import { commerceProducts } from '../../src/data/product-commerce';
+import { getEvidenceForProduct } from '../../src/data/product-evidence';
+
 export interface Env {
   AI: AiLike;
   VECTORIZE: VectorizeLike;
@@ -1010,7 +1017,20 @@ async function runReindexSlice(env: Env, opts: { force?: boolean; reset?: boolea
 // No PII: answer values are whitelisted coarse bucket ids; free-text inputs
 // (e.g. delivery country) are never sent by the client and never stored here.
 
-const TRACK_TYPES: ReadonlySet<string> = new Set(['quiz_filter', 'result_click', 'no_match']);
+const TRACK_TYPES: ReadonlySet<string> = new Set([
+  'quiz_filter',
+  'result_click',
+  'no_match',
+  'advisor_open',
+  'question_submitted',
+  'recommendation_shown',
+  'product_clicked',
+  'comparison_opened',
+  'add_to_cart',
+  'checkout_started',
+  'purchase_completed',
+  'rfq_submitted',
+]);
 const TRACK_ANSWER_KEYS: ReadonlySet<string> = new Set([
   'use',
   'space',
@@ -1020,6 +1040,8 @@ const TRACK_ANSWER_KEYS: ReadonlySet<string> = new Set([
   'purpose',
   'dims',
   'target',
+  'status',
+  'sku',
 ]);
 
 function sanitizeTrackAnswers(value: unknown): string {
@@ -1097,6 +1119,139 @@ async function runCronSweep(env: Env): Promise<void> {
   }
 }
 
+function stringValue(value: unknown, max = 80): string {
+  return typeof value === 'string' ? value.trim().slice(0, max) : '';
+}
+
+function numberValue(value: unknown): number | undefined {
+  const number = typeof value === 'number' ? value : typeof value === 'string' ? Number(value) : Number.NaN;
+  return Number.isFinite(number) ? number : undefined;
+}
+
+function recordAdvisorEvent(env: Env, ctx: ExecutionContext, type: string, answers: string): void {
+  if (!env.DB) return;
+  ctx.waitUntil(
+    env.DB.prepare(
+      'INSERT INTO advisor_event (event_type, product_slug, lang, answers, created_at) VALUES (?, ?, ?, ?, ?)'
+    )
+      .bind(type, null, 'en', answers.slice(0, 400), Date.now())
+      .run()
+      .catch((error: unknown) => console.error('[advisor] event insert failed:', error))
+  );
+}
+
+async function handleRecommend(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
+  if (request.method !== 'POST') return json({ error: 'Method not allowed' }, 405);
+  const body = await readBody(request);
+  const purpose = body.purpose === 'business' ? 'business' : body.purpose === 'personal' ? 'personal' : undefined;
+  const useValues = ['swim', 'soak', 'cold', 'fitness', 'pets', 'entertain'] as const;
+  const use = useValues.find((value) => value === body.use);
+  const rawSpace = body.space && typeof body.space === 'object' ? (body.space as Record<string, unknown>) : {};
+  const input: AdvisorInput = {
+    ...(purpose ? { purpose } : {}),
+    ...(use ? { use } : {}),
+    ...(numberValue(rawSpace.lengthM) ? { space: { lengthM: numberValue(rawSpace.lengthM) } } : {}),
+    ...(body.heated === true ? { heated: true } : {}),
+    ...(body.jets === true ? { jets: true } : {}),
+    ...(numberValue(body.budgetUsd) ? { budgetUsd: numberValue(body.budgetUsd) } : {}),
+  };
+  if (input.space) {
+    const width = numberValue(rawSpace.widthM);
+    const diameter = numberValue(rawSpace.diameterM);
+    if (width) input.space.widthM = width;
+    if (diameter) input.space.diameterM = diameter;
+  }
+
+  const result = recommendPools(input);
+  recordAdvisorEvent(
+    env,
+    ctx,
+    'recommendation_shown',
+    JSON.stringify({ purpose: purpose ?? '', use: use ?? '', status: result.status })
+  );
+  return json(result);
+}
+
+async function handleCompare(request: Request): Promise<Response> {
+  if (request.method !== 'POST') return json({ error: 'Method not allowed' }, 405);
+  const body = await readBody(request);
+  const requested = Array.isArray(body.skus) ? body.skus : [];
+  const keys = requested
+    .filter((value): value is string => typeof value === 'string')
+    .map((value) => value.trim())
+    .filter(Boolean)
+    .slice(0, 4);
+  if (keys.length === 0) return json({ error: 'Provide up to 4 product identifiers.' }, 400);
+
+  const products = [];
+  const unknown: string[] = [];
+  for (const key of keys) {
+    const product = commerceProducts.find(
+      (candidate) => candidate.productId === key || candidate.retailSku === key || candidate.slug === key
+    );
+    if (!product) {
+      unknown.push(key);
+      continue;
+    }
+    products.push({
+      productId: product.productId,
+      sku: product.retailSku ?? null,
+      name: product.name,
+      slug: product.slug,
+      url: `/products/${product.slug}/`,
+      priceCents: product.retail ? Math.round(product.retail.price.amount * 100) : null,
+      currency: product.retail?.price.currency ?? null,
+      channel: product.channel,
+      dimensions: product.dimensions,
+      capacity: product.capacity,
+      includedAccessories: product.includedAccessories,
+      compatibleEquipment: product.compatibleEquipment,
+      verification: product.verification,
+      evidenceIds: product.productId ? getEvidenceForProduct(product.productId).map((item) => item.id) : [],
+    });
+  }
+  return json({ products, unknown });
+}
+
+async function handleCompatibility(request: Request): Promise<Response> {
+  if (request.method !== 'POST') return json({ error: 'Method not allowed' }, 405);
+  const body = await readBody(request);
+  const productIdOrSku = stringValue(body.productIdOrSku);
+  const equipmentValues: EquipmentType[] = ['heater', 'filter', 'bubble', 'cover', 'jets', 'massage'];
+  const equipment = equipmentValues.find((value) => value === body.equipment);
+  if (!productIdOrSku || !equipment) {
+    return json({ error: 'Provide productIdOrSku and a valid equipment type.' }, 400);
+  }
+  return json(checkCompatibility({ productIdOrSku, equipment, model: stringValue(body.model) }));
+}
+
+async function handleCalculate(request: Request): Promise<Response> {
+  if (request.method !== 'POST') return json({ error: 'Method not allowed' }, 405);
+  const body = await readBody(request);
+  const productIdOrSku = stringValue(body.productIdOrSku);
+  if (productIdOrSku) {
+    return json(
+      calculateForProduct(productIdOrSku, numberValue(body.fillRatio) ?? 0.8, numberValue(body.flowLitersPerMinute))
+    );
+  }
+  return json(
+    calculatePool({
+      diameterM: numberValue(body.diameterM),
+      lengthM: numberValue(body.lengthM),
+      widthM: numberValue(body.widthM),
+      heightM: numberValue(body.heightM),
+      wallThicknessM: numberValue(body.wallThicknessM),
+      fillRatio: numberValue(body.fillRatio),
+      flowLitersPerMinute: numberValue(body.flowLitersPerMinute),
+    })
+  );
+}
+
+function handleShoppingGuide(request: Request): Response {
+  if (request.method !== 'POST') return json({ error: 'Method not allowed' }, 405);
+  return json(personalShoppingGuide());
+}
+
 export default {
   async fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
     const url = new URL(request.url);
@@ -1121,6 +1276,21 @@ export default {
           return await handleAsk(request, env, ctx);
         case '/search':
           return await handleSearch(request, env, ctx);
+        case '/recommend':
+        case '/ai/recommend':
+          return await handleRecommend(request, env, ctx);
+        case '/compare':
+        case '/ai/compare':
+          return await handleCompare(request);
+        case '/compatibility':
+        case '/ai/compatibility':
+          return await handleCompatibility(request);
+        case '/calculate':
+        case '/ai/calculate':
+          return await handleCalculate(request);
+        case '/shopping-guide':
+        case '/ai/shopping-guide':
+          return handleShoppingGuide(request);
         case '/embed':
           return await handleEmbed(request, env, ctx);
         case '/track':

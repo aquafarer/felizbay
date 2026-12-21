@@ -1,4 +1,4 @@
-﻿# Felizbay 鈥?Astro 7 Multilingual Platform
+# Felizbay 鈥?Astro 7 Multilingual Platform
 
 Multilingual (37 languages) water sports equipment site for **Felizbay**, built on [Astro 7](https://astro.build) (Vite 8 / Rolldown, Rust compiler), pure static generation (`output: 'static'`), deployed to **Cloudflare Pages + 5 Workers**.
 
@@ -47,7 +47,7 @@ Read in this order to grasp the whole system fastest (鈮?0 minutes):
 | Tailwind theme & utilities           | `src/assets/styles/tailwind.css` (@theme/@variant/@plugin), colors/fonts in `src/components/CustomStyles.astro`                                                          |
 | SEO/GEO files                        | `src/pages/search-index.json.ts` (static search), `scripts/generate-sitemaps.mjs`, `scripts/geo-build.mjs`                                                               |
 | Workers (6)                          | `workers/{contact,commerce,ai,admin,news,automation}-worker/` (+ `workers/shared/`); routes in each `wrangler.toml`                                                      |
-| D1 migrations                        | `migrations/` (0000-0012: init, news, rate_limit, inquiry, advisor, commerce, payment, inventory, customer, attribution), applied by CI / `wrangler d1 migrations apply` |
+| D1 migrations                        | `migrations/` (0000-0013: init, news, rate_limit, inquiry, advisor, commerce, payment, inventory, customer, attribution), applied by CI / `wrangler d1 migrations apply` |
 | CI/CD                                | `.github/workflows/{ci,deploy,seo-gate}.yml`                                                                                                                             |
 | Static quality gates                 | `scripts/validate-dist.mjs`, `scripts/fold-untranslated-canonical.mjs`, `scripts/05_ci_gate.py`                                                                          |
 | Image dimension SSOT                 | `src/data/site/image-dimensions.json` (rebuilt by `scripts/generate-image-dimensions.mjs`; injected at build via `vendor/integration/img-dimensions.ts`)                 |
@@ -222,7 +222,7 @@ All locale URLs use **path-based** format: `felizbay.com/fr/products`, `felizbay
 鈹? 鈹? 鈹斺攢鈹€ geo-score.ts
 鈹? 鈹斺攢鈹€ wrangler.toml
 鈹溾攢鈹€ workers/shared/ # Shared worker code (auth.ts, schema.ts, news-render.ts, client.ts, assert-admin.ts)
-鈹溾攢鈹€ migrations/ # D1 migrations 0000-0012 (inquiry, news, rate_limit, advisor_event, better-auth tables)
+鈹溾攢鈹€ migrations/ # D1 migrations 0000-0013 (inquiry, news, rate_limit, advisor_event, better-auth tables)
 鈹溾攢鈹€ docs/ # technical-audit-2026-10.md (audit + inquiry test record), ai-visibility-baseline.md (AI visibility protocol)
 鈹溾攢鈹€ scripts/ # Build & utility scripts (60+ files)
 鈹溾攢鈹€ .github/workflows/ci.yml # PR quality gate (check + build + worker dry-runs)

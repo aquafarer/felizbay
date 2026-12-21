@@ -97,6 +97,8 @@
 
 ## PR-09 · AI Advisor 3.0
 
+状态：结构化 API 已完成（2026-12-21）。新增 `src/lib/advisor/{product-matcher,compatibility,calculator,shopping-guide}.ts` 与 ai-worker 端点 `/api/ai/recommend|compare|compatibility|calculate|shopping-guide`；推荐只使用 3 个零售 SKU 的已发布事实，缺尺寸返回 insufficient_data，jets 返回 no_match，商业项目返回 project_review_required；计算器输出 estimated 与假设。`0013_advisor_funnel.sql` 扩展 advisor_event 事件类型，推荐请求写入 recommendation_shown。已验证 5 个端点 200、加热场景只返回 SPA、体积计算与兼容性 needs_confirmation、事件落库。
+
 范围：`src/lib/advisor/{product-matcher,compatibility,calculator}.ts` 确定性实现；ai-worker 新 API；推荐响应含 evidence；扩 `advisor_event` 事件；严格使用 `product-commerce` 的 verified 数据。
 
 验收（对应整改文档）：不推荐不存在 SKU；不编造尺寸/认证；不兼容配件不推荐；无法确认时明确提示；每条推荐可追溯到数据字段；旧 `/api/ask` 兼容。

@@ -51,8 +51,8 @@ workers/
   admin-worker/                 # 升级：订单/CRM/归因只读看板
   automation-worker/            # 升级：GEO 监测与报告
 migrations/
-  0006_commerce_core.sql  0007_payment_events.sql  0008_inventory.sql  0011_order_confirmation.sql
-  0009_customer_data.sql  0010_marketing_attribution.sql  0011_order_confirmation.sql  0012_crm_pipeline.sql
+  0006_commerce_core.sql  0007_payment_events.sql  0008_inventory.sql
+  0009_customer_data.sql  0010_marketing_attribution.sql  0011_order_confirmation.sql  0012_crm_pipeline.sql  0013_advisor_funnel.sql
 scripts/
   validate-product-data.mjs  validate-commerce.mjs  validate-merchant-feed.mjs
   prod-commerce-smoke.mjs  seo-quality-audit.mjs  i18n-quality-audit.mjs
