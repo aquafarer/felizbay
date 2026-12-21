@@ -73,7 +73,7 @@
 
 ## PR-06 · 结账与支付
 
-状态：核心链路已完成（2026-12-21）。新增 `/cart/`、`/checkout/`、`/order-confirmation/`（noindex），commerce-worker 增加 `POST /api/checkout/session`、`GET /api/orders/:number?token=`、`POST /api/webhooks/payment`；`orders` 增加 `cart_id`/`public_token`（0011）；PDP/卡片/粘性条 Buy Now 改为加入购物车。已本地验证：无 Stripe key 返回 503、无运费报价返回 409、配置报价后假 key 创建订单返回 502、HMAC 签名 webhook 首次 200/重复 duplicate、订单查询错误 token 404、金额与 currency 校验。账户订单页与真实 Stripe Sandbox 端到端待配置 secrets 后联调；`CHECKOUT_ENABLED` 仍为 false，避免未配置时暴露支付入口。
+状态：核心链路已完成（2026-12-21）。新增 `/cart/`、`/checkout/`、`/order-confirmation/`（noindex），commerce-worker 增加 `POST /api/checkout/session`、`GET /api/orders/:number?token=`、`POST /api/webhooks/payment`；`orders` 增加 `cart_id`/`public_token`（0011）；PDP/卡片/粘性条 Buy Now 改为加入购物车。已本地验证：无 Stripe key 返回 503、无运费报价返回 409、配置报价后假 key 创建订单返回 502、HMAC 签名 webhook 首次 200/重复 duplicate、订单查询错误 token 404、金额与 currency 校验。账户订单页已补（`/account/orders/`，EN-only + noindex）；真实 Stripe Sandbox 端到端待配置 secrets 后联调；`CHECKOUT_ENABLED` 仍为 false，避免未配置时暴露支付入口。
 
 范围：`/cart`、`/checkout`、`/order-confirmation/[orderNumber]`、账户订单页；Payment Adapter（Stripe Sandbox 优先）；`POST /api/checkout/session`；`POST /api/webhooks/payment` 验签+幂等；订单状态机；PDP CTA 由数据驱动启用。
 

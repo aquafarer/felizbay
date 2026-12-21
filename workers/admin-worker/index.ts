@@ -65,6 +65,10 @@ export default {
         }
         return auth.handler(request);
       }
+      if (path === '/api/account/orders' && request.method === 'GET') {
+        return await handleAccountOrders(request, env, db);
+      }
+
       if (path.startsWith('/api/admin/')) {
         const admin = await assertAdmin(env, db, request);
         if (!admin) return json({ error: 'Unauthorized' }, 401);
@@ -101,6 +105,73 @@ function isInternalRef(ref: string): boolean {
   return /^https?:\/\/(www\.)?Felizbay\.com\//i.test(ref);
 }
 
+interface AccountOrderRow {
+  id: string;
+  order_number: string;
+  status: string;
+  payment_status: string;
+  total_cents: number;
+  currency: string;
+  created_at: number;
+}
+
+async function handleAccountOrders(request: Request, env: Env, db: DB): Promise<Response> {
+  const auth = createAuth(env, db);
+  const session = await auth.api.getSession({
+    headers: request.headers,
+    query: { disableCookieCache: true },
+  });
+  if (!session?.user?.email) return json({ error: 'Unauthorized' }, 401);
+
+  const result = await env.DB.prepare(
+    `SELECT id, order_number, status, payment_status, total_cents, currency, created_at
+     FROM orders WHERE lower(email) = lower(?1) ORDER BY created_at DESC LIMIT 50`
+  )
+    .bind(session.user.email)
+    .all();
+  const orders = (result.results ?? []) as AccountOrderRow[];
+  const items = new Map<string, Array<{ name: string; sku: string; quantity: number; totalCents: number; currency: string }>>();
+
+  if (orders.length > 0) {
+    const placeholders = orders.map((_, index) => `?${index + 1}`).join(',');
+    const itemRows = await env.DB.prepare(
+      `SELECT order_id, product_name, sku, quantity, total_cents, currency
+       FROM order_item WHERE order_id IN (${placeholders}) ORDER BY created_at ASC`
+    )
+      .bind(...orders.map((order) => order.id))
+      .all();
+    for (const row of (itemRows.results ?? []) as Array<{
+      order_id: string;
+      product_name: string;
+      sku: string;
+      quantity: number;
+      total_cents: number;
+      currency: string;
+    }>) {
+      const list = items.get(row.order_id) ?? [];
+      list.push({
+        name: row.product_name,
+        sku: row.sku,
+        quantity: row.quantity,
+        totalCents: row.total_cents,
+        currency: row.currency,
+      });
+      items.set(row.order_id, list);
+    }
+  }
+
+  return json({
+    orders: orders.map((order) => ({
+      number: order.order_number,
+      status: order.status,
+      paymentStatus: order.payment_status,
+      totalCents: order.total_cents,
+      currency: order.currency,
+      createdAt: new Date(order.created_at * 1000).toISOString(),
+      items: items.get(order.id) ?? [],
+    })),
+  });
+}
 async function handleAdmin(request: Request, env: Env, path: string, admin: AdminUser, db: DB): Promise<Response> {
   // ---- DB-backed admin surface (better-auth users + D1 inquiries) ----
   if (path === '/api/admin/me' && request.method === 'GET') {

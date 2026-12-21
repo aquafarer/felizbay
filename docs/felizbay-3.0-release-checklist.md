@@ -38,7 +38,7 @@ npm run smoke:commerce # 新增 5 项 commerce/advisor smoke（部署对应 Work
 2. **运费**：`SHIPPING_RATES_JSON` 注入已审核费率；补 3 个零售 SKU 的 `packedWeightKg`，否则结账按设计返回 409 要求人工报价。
 3. **产品尺寸**：蓝/灰款外径/高度、容量/满载重量；SPA 包装重量与加热器/过滤型号兼容。
 4. **`CHECKOUT_ENABLED`**：Sandbox 验收通过后再改为 `true`；Merchant Feed 会随之为 3 个 SKU 生成条目。
-5. **账号订单页**：PR-06 核心未包含账户订单列表；如上线需要，先补 `/account/orders` 与登录态合并购物车。
+5. **账号订单页**：已补 `/account/orders/`（EN-only + noindex，按登录邮箱匹配订单）；登录态合并购物车仍未实现。
 6. **本地化交易页**：`/cart` `/checkout` `/order-confirmation` 为 EN-only + noindex；37 语言 PDP 的 Buy Now 指向根路径。若要求本地化交易体验，需扩展 `[lang]` 交易页与字典。
 
 ## 4. 发布步骤

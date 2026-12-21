@@ -183,6 +183,7 @@ function main() {
     p === '/cart/' ||
     p === '/checkout/' ||
     p === '/order-confirmation/' ||
+    p.startsWith('/account/') ||
     /^\/(keystatic|internal|login|register|admin)\//.test(p) ||
     /^\/en\/(keystatic|internal|login|register|admin)\//.test(p) ||
     /\/search\/$/.test(p);

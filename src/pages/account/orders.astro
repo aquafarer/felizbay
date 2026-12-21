@@ -1,0 +1,130 @@
+---
+import PageLayout from '~/layouts/PageLayout.astro';
+import { SITE } from 'astrowind:config';
+
+const metadata = {
+  title: `Your Orders | ${SITE.name}`,
+  description: 'Review your Felizbay order history.',
+  robots: { index: false, follow: false },
+};
+---
+
+<PageLayout metadata={metadata}>
+  <section class="max-w-4xl mx-auto px-4 sm:px-6 py-10 md:py-14">
+    <div class="flex flex-wrap items-center justify-between gap-3">
+      <div>
+        <h1 class="text-3xl md:text-4xl font-bold tracking-tight text-gray-900 dark:text-slate-100">Your Orders</h1>
+        <p class="mt-2 text-gray-600 dark:text-slate-400">Orders paid with the same email as your account.</p>
+      </div>
+      <a
+        id="login-link"
+        href="/login/"
+        class="hidden rounded-full border border-gray-300 px-4 py-2 text-sm font-semibold dark:border-slate-700"
+      >
+        Sign in
+      </a>
+    </div>
+
+    <div
+      id="account-status"
+      class="mt-6 rounded-lg border border-gray-200 p-5 text-sm text-gray-600 dark:border-slate-800 dark:text-slate-300"
+    >
+      Loading your account…
+    </div>
+    <div id="account-orders" class="mt-6 space-y-4"></div>
+  </section>
+</PageLayout>
+
+<script>
+  interface OrderItem {
+    name: string;
+    sku: string;
+    quantity: number;
+    totalCents: number;
+    currency: string;
+  }
+
+  interface AccountOrder {
+    number: string;
+    status: string;
+    paymentStatus: string;
+    totalCents: number;
+    currency: string;
+    createdAt: string;
+    items: OrderItem[];
+  }
+
+  interface AccountOrdersResponse {
+    orders?: AccountOrder[];
+    error?: string;
+  }
+
+  const statusBox = document.getElementById('account-status') as HTMLElement | null;
+  const list = document.getElementById('account-orders') as HTMLElement | null;
+  const loginLink = document.getElementById('login-link') as HTMLElement | null;
+
+  function money(cents: number, currency: string): string {
+    return new Intl.NumberFormat('en-US', { style: 'currency', currency }).format(cents / 100);
+  }
+
+  function escapeHtml(value: string): string {
+    return value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+
+  function showLogin(): void {
+    if (statusBox) {
+      statusBox.innerHTML =
+        '<p>Please sign in with the email used at checkout to see your orders.</p>' +
+        '<a class="mt-3 inline-block text-sm font-semibold text-sky-600 hover:underline dark:text-sky-400" href="/login/">Sign in</a>';
+    }
+    loginLink?.classList.remove('hidden');
+  }
+
+  async function load(): Promise<void> {
+    try {
+      const sessionResponse = await fetch('/api/auth/get-session', { credentials: 'same-origin' });
+      const session = (await sessionResponse.json().catch(() => ({}))) as { user?: { email?: string } };
+      if (!session.user?.email) {
+        showLogin();
+        return;
+      }
+      const response = await fetch('/api/account/orders', { credentials: 'same-origin' });
+      if (response.status === 401) {
+        showLogin();
+        return;
+      }
+      const data = (await response.json().catch(() => ({}))) as AccountOrdersResponse;
+      if (!response.ok) throw new Error(data.error || 'Could not load orders.');
+      const orders = data.orders ?? [];
+      statusBox?.remove();
+      if (!list) return;
+      if (orders.length === 0) {
+        list.innerHTML =
+          '<div class="rounded-xl border border-dashed border-gray-300 p-8 text-center text-sm text-gray-600 dark:border-slate-700 dark:text-slate-400">No orders yet. <a class="text-sky-600 hover:underline dark:text-sky-400" href="/products/">Browse retail sets</a></div>';
+        return;
+      }
+      list.innerHTML = orders
+        .map(
+          (order) =>
+            `<article class="rounded-xl border border-gray-200 dark:border-slate-800 p-5">` +
+            `<div class="flex flex-wrap items-center justify-between gap-2">` +
+            `<div><p class="font-mono text-xs text-gray-500">${escapeHtml(order.number)}</p>` +
+            `<p class="mt-1 text-sm text-gray-500">${escapeHtml(new Date(order.createdAt).toLocaleDateString())}</p></div>` +
+            `<span class="rounded-full bg-gray-100 px-3 py-1 text-xs font-semibold capitalize text-gray-700 dark:bg-slate-800 dark:text-slate-200">${escapeHtml(order.status.replace(/_/g, ' '))}</span>` +
+            `</div><ul class="mt-4 space-y-1 text-sm text-gray-600 dark:text-slate-400">${order.items
+              .map(
+                (item) =>
+                  `<li class="flex justify-between gap-3"><span>${escapeHtml(item.name)} × ${item.quantity}</span><span>${money(item.totalCents, item.currency)}</span></li>`
+              )
+              .join('')}</ul>` +
+            `<div class="mt-4 flex justify-between border-t border-gray-200 pt-3 text-sm dark:border-slate-800">` +
+            `<span>Total</span><span class="font-semibold text-gray-900 dark:text-slate-100">${money(order.totalCents, order.currency)}</span></div></article>`
+        )
+        .join('');
+    } catch {
+      if (statusBox) statusBox.textContent = 'Could not load your orders. Please try again.';
+    }
+  }
+
+  void load();
+</script>
