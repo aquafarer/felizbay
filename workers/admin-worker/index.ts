@@ -330,6 +330,74 @@ async function handleAdmin(request: Request, env: Env, path: string, admin: Admi
     return new Response(object.body, { status: 200, headers });
   }
 
+  // ---- Marketing attribution dashboard ----
+  if (path === '/api/admin/marketing/stats' && request.method === 'GET') {
+    const days = Math.min(180, Math.max(1, Number(urlParam(request, 'days') || 30) || 30));
+    const since = Math.floor(Date.now() / 1000) - days * 86400;
+    const [orders, leads, topProducts, sources, events] = await Promise.all([
+      env.DB.prepare(
+        `SELECT COUNT(*) AS orders, COALESCE(SUM(total_cents), 0) AS revenue_cents
+         FROM orders WHERE payment_status = 'paid' AND created_at >= ?1`
+      )
+        .bind(since)
+        .all(),
+      env.DB.prepare(`SELECT status, COUNT(*) AS count FROM lead GROUP BY status`).all(),
+      env.DB.prepare(
+        `SELECT oi.sku, oi.product_name, SUM(oi.quantity) AS units, SUM(oi.total_cents) AS revenue_cents
+         FROM order_item oi JOIN orders o ON o.id = oi.order_id
+         WHERE o.payment_status = 'paid' AND o.created_at >= ?1
+         GROUP BY oi.sku ORDER BY revenue_cents DESC LIMIT 10`
+      )
+        .bind(since)
+        .all(),
+      env.DB.prepare(
+        `SELECT COALESCE(NULLIF(oa.source, ''), 'direct') AS source,
+                COALESCE(NULLIF(oa.medium, ''), 'none') AS medium,
+                COALESCE(NULLIF(oa.campaign, ''), '') AS campaign,
+                COUNT(*) AS orders, COALESCE(SUM(o.total_cents), 0) AS revenue_cents
+         FROM order_attribution oa JOIN orders o ON o.id = oa.order_id
+         WHERE o.payment_status = 'paid' AND o.created_at >= ?1
+         GROUP BY source, medium, campaign ORDER BY revenue_cents DESC LIMIT 20`
+      )
+        .bind(since)
+        .all(),
+      env.DB.prepare(
+        `SELECT COUNT(*) AS count FROM analytics_event WHERE event_name = 'purchase' AND created_at >= ?1`
+      )
+        .bind(since)
+        .all(),
+    ]);
+    const orderRow = (orders.results?.[0] ?? {}) as { orders?: number; revenue_cents?: number };
+    const revenueCents = Number(orderRow.revenue_cents ?? 0);
+    const orderCount = Number(orderRow.orders ?? 0);
+    return json({
+      windowDays: days,
+      orders: orderCount,
+      revenueCents,
+      aovCents: orderCount > 0 ? Math.round(revenueCents / orderCount) : 0,
+      purchaseEvents: Number((events.results?.[0] as { count?: number } | undefined)?.count ?? 0),
+      leads: leads.results ?? [],
+      topProducts: topProducts.results ?? [],
+      sources: sources.results ?? [],
+    });
+  }
+
+  if (path === '/api/admin/marketing/attribution' && request.method === 'GET') {
+    const days = Math.min(180, Math.max(1, Number(urlParam(request, 'days') || 90) || 90));
+    const since = Math.floor(Date.now() / 1000) - days * 86400;
+    const rows = await env.DB.prepare(
+      `SELECT COALESCE(NULLIF(source, ''), 'direct') AS source,
+              COALESCE(NULLIF(medium, ''), 'none') AS medium,
+              campaign, model, COUNT(*) AS orders
+       FROM order_attribution oa JOIN orders o ON o.id = oa.order_id
+       WHERE o.payment_status = 'paid' AND o.created_at >= ?1
+       GROUP BY source, medium, campaign, model ORDER BY orders DESC LIMIT 100`
+    )
+      .bind(since)
+      .all();
+    return json({ windowDays: days, rows: rows.results ?? [] });
+  }
+
   // ---- News (D1) ----
   if (path === '/api/admin/news' && request.method === 'GET') {
     return await listNews(request, db);

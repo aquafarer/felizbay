@@ -257,9 +257,14 @@ const metadata = {
     }
   }
 
+  function track(eventName: string, metadata?: Record<string, string>): void {
+    window.dispatchEvent(new CustomEvent('fb:commerce', { detail: { eventName, metadata } }));
+  }
+
   form?.addEventListener('submit', async (event) => {
     event.preventDefault();
     if (!form.reportValidity()) return;
+    track('add_shipping_info', { step: 'submit' });
     if (submit) submit.disabled = true;
     if (statusBox) statusBox.classList.add('hidden');
 
@@ -300,5 +305,6 @@ const metadata = {
     setStatus('Payment was canceled. Your cart is unchanged.');
   }
 
+  track('begin_checkout', { step: 'load' });
   void loadSummary();
 </script>

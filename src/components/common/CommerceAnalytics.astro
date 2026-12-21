@@ -1,0 +1,88 @@
+---
+/**
+ * Privacy-safe commerce analytics bridge.
+ *
+ * Stores only an anonymous session id in localStorage, coarse device/locale,
+ * landing path and UTM fields. No email, address, IP or free-form text is sent.
+ * Other pages emit `fb:commerce` events with a small, fixed payload.
+ */
+---
+
+<script>
+  interface CommerceEventDetail {
+    eventName: string;
+    productId?: string;
+    sku?: string;
+    orderId?: string;
+    valueCents?: number;
+    currency?: string;
+    metadata?: Record<string, string>;
+  }
+
+  const STORAGE_KEY = 'fb_analytics_session';
+  let sessionPromise: Promise<string> | null = null;
+
+  function sessionId(): string {
+    try {
+      const existing = localStorage.getItem(STORAGE_KEY);
+      if (existing && /^[A-Za-z0-9_-]{8,64}$/.test(existing)) return existing;
+      const created = crypto.randomUUID().replace(/-/g, '').slice(0, 32);
+      localStorage.setItem(STORAGE_KEY, created);
+      return created;
+    } catch {
+      return '';
+    }
+  }
+
+  function deviceType(): 'desktop' | 'tablet' | 'mobile' {
+    if (window.innerWidth < 768) return 'mobile';
+    if (window.innerWidth < 1024) return 'tablet';
+    return 'desktop';
+  }
+
+  function ensureSession(): Promise<string> {
+    if (sessionPromise) return sessionPromise;
+    const id = sessionId();
+    if (!id) return Promise.resolve('');
+    const url = new URL(window.location.href);
+    const utm = (key: string): string => url.searchParams.get(`utm_${key}`) || '';
+    sessionPromise = fetch('/api/analytics/session', {
+      method: 'POST',
+      credentials: 'same-origin',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        sessionId: id,
+        locale: document.documentElement.lang || 'en',
+        deviceType: deviceType(),
+        landingPath: url.pathname.slice(0, 300),
+        referrerHost: document.referrer ? new URL(document.referrer).host.slice(0, 120) : '',
+        utm_source: utm('source'),
+        utm_medium: utm('medium'),
+        utm_campaign: utm('campaign'),
+        utm_content: utm('content'),
+        utm_term: utm('term'),
+      }),
+    })
+      .then((response) => (response.ok ? id : ''))
+      .catch(() => '');
+    return sessionPromise;
+  }
+
+  async function send(detail: CommerceEventDetail): Promise<void> {
+    const id = await ensureSession();
+    if (!id || !detail.eventName) return;
+    await fetch('/api/analytics/event', {
+      method: 'POST',
+      credentials: 'same-origin',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ sessionId: id, ...detail }),
+    }).catch(() => {});
+  }
+
+  window.addEventListener('fb:commerce', (event) => {
+    const detail = (event as CustomEvent<CommerceEventDetail>).detail;
+    if (detail) void send(detail);
+  });
+
+  if (navigator.doNotTrack !== '1') void ensureSession();
+</script>

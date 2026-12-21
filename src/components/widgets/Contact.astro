@@ -522,6 +522,9 @@ const rows = Object.keys(grouped)
             return;
           }
           showStatus(statusEl, successMsg, 'success');
+          window.dispatchEvent(
+            new CustomEvent('fb:commerce', { detail: { eventName: 'generate_lead', metadata: { step: 'contact' } } })
+          );
           console.log('Contact form success:', result);
           formEl.reset();
         } catch (fetchErr) {

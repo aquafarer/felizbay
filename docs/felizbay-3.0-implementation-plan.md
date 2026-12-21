@@ -113,6 +113,8 @@
 
 ## PR-11 · 营销归因与看板
 
+状态：第一方归因已完成（2026-12-21）。新增 `CommerceAnalytics.astro`（匿名 localStorage session，无 PII）、commerce-worker `POST /api/analytics/session|event`、结账写入 order_attribution、webhook 支付成功写 purchase 事件；admin-worker 增加 `/api/admin/marketing/stats|attribution`，后台新增 `/keystatic/marketing/`。已验证 session/event 落库、UTM/设备/国家字段、事件计数；admin API dry-run 通过。GA4 ecommerce 仍为可选，本期事件先落 D1。
+
 范围：GA4 ecommerce 事件（可选）+ D1 事件表；first/last touch；admin 看板（Revenue/Orders/AOV/Top Products/Leads/AI assisted）；零售与 B2B 金额分栏。
 
 验收：事件无 PII；订单/询盘可归因；看板数字与 D1 一致；AI 来源不并入 Direct。

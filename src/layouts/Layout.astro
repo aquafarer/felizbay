@@ -10,6 +10,7 @@ import ApplyColorMode from '~/components/common/ApplyColorMode.astro';
 import Metadata from '~/components/common/Metadata.astro';
 import Analytics from '~/components/common/Analytics.astro';
 import CloudflareAnalytics from '~/components/common/CloudflareAnalytics.astro';
+import CommerceAnalytics from '~/components/common/CommerceAnalytics.astro';
 import BasicScripts from '~/components/common/BasicScripts.astro';
 import AIChat from '~/components/widgets/AIChat.astro';
 import JsonLd from '~/components/common/JsonLd.astro';
@@ -140,6 +141,7 @@ const isRootOnlyRoute = isRootOnlyRouteFn(pathWithoutLang);
     <Metadata {...metadata} seoSettings={seo} />
     <Analytics id={seo.googleAnalyticsId} />
     <CloudflareAnalytics />
+    <CommerceAnalytics />
     {fontPreloads.map((f) => (
       <link rel="preload" href={f} as="font" type="font/woff2" crossorigin />
     ))}

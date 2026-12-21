@@ -1,0 +1,159 @@
+---
+import AdminLayout from '~/layouts/AdminLayout.astro';
+export const prerender = true;
+---
+
+<AdminLayout title="Marketing" active="marketing">
+  <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+    <div>
+      <h1 class="text-xl font-bold">Marketing & Attribution</h1>
+      <p class="text-sm text-gray-500 dark:text-gray-400 mt-1">
+        Paid orders, leads and first-party attribution from D1. No PII is stored in analytics events.
+      </p>
+    </div>
+    <select
+      id="days"
+      class="rounded-md border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-900 px-3 py-1.5 text-sm"
+    >
+      <option value="7">Last 7 days</option>
+      <option value="30" selected>
+        Last 30 days
+      </option>
+      <option value="90">Last 90 days</option>
+      <option value="180">Last 180 days</option>
+    </select>
+  </div>
+
+  <div id="marketing-cards" class="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+    <div class="rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 p-5">
+      <p class="text-xs uppercase tracking-wide text-gray-500">Loading…</p>
+    </div>
+  </div>
+
+  <div class="mt-6 grid gap-6 xl:grid-cols-2">
+    <section class="rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 p-5">
+      <h2 class="font-semibold">Revenue by source</h2>
+      <div class="mt-3 overflow-x-auto">
+        <table class="min-w-full text-sm">
+          <thead class="text-left text-gray-500">
+            <tr>
+              <th class="py-2 pr-4">Source</th>
+              <th class="py-2 pr-4">Medium</th>
+              <th class="py-2 pr-4">Campaign</th>
+              <th class="py-2 pr-4">Orders</th>
+              <th class="py-2">Revenue</th>
+            </tr>
+          </thead>
+          <tbody id="source-rows">
+            <tr>
+              <td colspan="5" class="py-4 text-gray-400">
+                Loading…
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 p-5">
+      <h2 class="font-semibold">Top products</h2>
+      <div class="mt-3 overflow-x-auto">
+        <table class="min-w-full text-sm">
+          <thead class="text-left text-gray-500">
+            <tr>
+              <th class="py-2 pr-4">Product</th>
+              <th class="py-2 pr-4">Units</th>
+              <th class="py-2">Revenue</th>
+            </tr>
+          </thead>
+          <tbody id="product-rows">
+            <tr>
+              <td colspan="3" class="py-4 text-gray-400">
+                Loading…
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <p class="mt-6 text-xs text-gray-500 dark:text-gray-400">
+    Orders without a first-party session are grouped as <code>direct</code>. AI/assistant referrals are stored with
+    their referrer/UTM source, not merged into direct.
+  </p>
+
+  <script is:inline>
+    (function () {
+      const cards = document.getElementById('marketing-cards');
+      const sourceRows = document.getElementById('source-rows');
+      const productRows = document.getElementById('product-rows');
+      const days = document.getElementById('days');
+
+      function money(cents) {
+        return new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' }).format(
+          (Number(cents) || 0) / 100
+        );
+      }
+
+      function escapeHtml(value) {
+        return String(value ?? '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function card(label, value, note) {
+        return `<div class="rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 p-5">
+          <p class="text-xs uppercase tracking-wide text-gray-500">${label}</p>
+          <p class="mt-2 text-2xl font-bold">${value}</p>
+          <p class="mt-1 text-xs text-gray-400">${note}</p>
+        </div>`;
+      }
+
+      async function load() {
+        const windowDays = encodeURIComponent(days.value);
+        try {
+          const response = await fetch(`/api/admin/marketing/stats?days=${windowDays}`, { credentials: 'same-origin' });
+          if (response.status === 401) return window.location.replace('/login');
+          if (!response.ok) throw new Error();
+          const data = await response.json();
+          const leadCount = (data.leads || []).reduce((sum, row) => sum + Number(row.count || 0), 0);
+          cards.innerHTML = [
+            card('Paid revenue', money(data.revenueCents), `${data.windowDays} day window`),
+            card('Paid orders', String(data.orders || 0), `AOV ${money(data.aovCents)}`),
+            card('Purchase events', String(data.purchaseEvents || 0), 'first-party analytics'),
+            card('Leads', String(leadCount), 'CRM pipeline'),
+          ].join('');
+
+          const sources = data.sources || [];
+          sourceRows.innerHTML = sources.length
+            ? sources
+                .map(
+                  (row) =>
+                    `<tr class="border-t border-gray-100 dark:border-gray-800"><td class="py-2 pr-4">${escapeHtml(row.source)}</td><td class="py-2 pr-4">${escapeHtml(row.medium)}</td><td class="py-2 pr-4">${escapeHtml(row.campaign || '—')}</td><td class="py-2 pr-4">${row.orders}</td><td class="py-2">${money(row.revenue_cents)}</td></tr>`
+                )
+                .join('')
+            : '<tr><td colspan="5" class="py-4 text-gray-400">No attributed orders yet.</td></tr>';
+
+          const products = data.topProducts || [];
+          productRows.innerHTML = products.length
+            ? products
+                .map(
+                  (row) =>
+                    `<tr class="border-t border-gray-100 dark:border-gray-800"><td class="py-2 pr-4">${escapeHtml(row.product_name || row.sku)}</td><td class="py-2 pr-4">${row.units}</td><td class="py-2">${money(row.revenue_cents)}</td></tr>`
+                )
+                .join('')
+            : '<tr><td colspan="3" class="py-4 text-gray-400">No paid products yet.</td></tr>';
+        } catch {
+          cards.innerHTML =
+            '<div class="rounded-xl border border-red-200 p-5 text-sm text-red-600">Could not load marketing data.</div>';
+        }
+      }
+
+      days.addEventListener('change', load);
+      load();
+    })();
+  </script>
+</AdminLayout>

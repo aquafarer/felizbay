@@ -752,6 +752,133 @@ async function cleanupExpiredReservations(db: D1Database): Promise<void> {
   }
 }
 
+const ANALYTICS_EVENTS = new Set([
+  'view_item',
+  'view_item_list',
+  'select_item',
+  'add_to_cart',
+  'remove_from_cart',
+  'begin_checkout',
+  'add_shipping_info',
+  'add_payment_info',
+  'purchase',
+  'generate_lead',
+  'advisor_recommendation',
+]);
+
+function validSessionId(value: unknown): string {
+  return typeof value === 'string' && /^[A-Za-z0-9_-]{8,64}$/.test(value) ? value : '';
+}
+
+function safeMetadata(value: unknown): string {
+  if (!value || typeof value !== 'object' || Array.isArray(value)) return '{}';
+  const allowed = ['sku', 'status', 'reason', 'source', 'step'];
+  const out: Record<string, string> = {};
+  const row = value as Record<string, unknown>;
+  for (const key of allowed) {
+    if (typeof row[key] === 'string') out[key] = row[key].slice(0, 80);
+  }
+  const serialized = JSON.stringify(out);
+  return serialized.length <= 1000 ? serialized : '{}';
+}
+
+async function handleAnalyticsSession(request: Request, env: Env, db: D1Database): Promise<Response> {
+  const cors = corsHeaders(request);
+  if ((request.method || '').toUpperCase() !== 'POST') return json({ error: 'Method not allowed.' }, 405, cors);
+  if (!isAllowedOrigin(request, env)) return json({ error: 'Origin not allowed.' }, 403, cors);
+  const body = await readJsonBody(request);
+  const id = validSessionId(body?.sessionId);
+  if (!id) return json({ error: 'Invalid session id.' }, 400, cors);
+  const country = cleanText(body?.countryCode, 2).toUpperCase();
+  const locale = cleanText(body?.locale, 8) || 'en';
+  const device = ['desktop', 'tablet', 'mobile'].includes(String(body?.deviceType))
+    ? String(body?.deviceType)
+    : 'unknown';
+  const landingPath = cleanText(body?.landingPath, 300).startsWith('/') ? cleanText(body?.landingPath, 300) : '';
+  const referrerHost = cleanText(body?.referrerHost, 120);
+  const utm = ['source', 'medium', 'campaign', 'content', 'term'].map((key) => cleanText(body?.[`utm_${key}`], 120));
+
+  await db
+    .prepare(
+      `INSERT INTO analytics_session (
+        id, locale, country_code, device_type, landing_path, referrer_host,
+        utm_source, utm_medium, utm_campaign, utm_content, utm_term
+      ) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11)
+      ON CONFLICT(id) DO UPDATE SET
+        last_seen_at = unixepoch(),
+        locale = excluded.locale,
+        country_code = COALESCE(NULLIF(excluded.country_code, ''), analytics_session.country_code),
+        device_type = excluded.device_type,
+        landing_path = COALESCE(NULLIF(excluded.landing_path, ''), analytics_session.landing_path),
+        referrer_host = COALESCE(NULLIF(excluded.referrer_host, ''), analytics_session.referrer_host),
+        utm_source = COALESCE(NULLIF(excluded.utm_source, ''), analytics_session.utm_source),
+        utm_medium = COALESCE(NULLIF(excluded.utm_medium, ''), analytics_session.utm_medium),
+        utm_campaign = COALESCE(NULLIF(excluded.utm_campaign, ''), analytics_session.utm_campaign),
+        utm_content = COALESCE(NULLIF(excluded.utm_content, ''), analytics_session.utm_content),
+        utm_term = COALESCE(NULLIF(excluded.utm_term, ''), analytics_session.utm_term)`
+    )
+    .bind(id, locale, country, device, landingPath, referrerHost, ...utm)
+    .run();
+
+  return json({ ok: true }, 200, cors);
+}
+
+async function isAnalyticsRateLimited(db: D1Database, request: Request): Promise<boolean> {
+  const windowStart = Math.floor(Date.now() / 1000 / CART_RATE_LIMIT_WINDOW_SECONDS);
+  const key = `analytics:${clientIp(request)}:${windowStart}`;
+  try {
+    await db
+      .prepare(
+        `INSERT INTO rate_limit (key, count) VALUES (?1, 1)
+         ON CONFLICT(key) DO UPDATE SET count = count + 1, updated_at = unixepoch()`
+      )
+      .bind(key)
+      .run();
+    const row = (await db.prepare('SELECT count FROM rate_limit WHERE key = ?1').bind(key).first()) as {
+      count: number;
+    } | null;
+    return (row?.count ?? 0) > 600;
+  } catch {
+    return false;
+  }
+}
+
+async function handleAnalyticsEvent(request: Request, env: Env, db: D1Database): Promise<Response> {
+  const cors = corsHeaders(request);
+  if ((request.method || '').toUpperCase() !== 'POST') return json({ error: 'Method not allowed.' }, 405, cors);
+  if (!isAllowedOrigin(request, env)) return json({ error: 'Origin not allowed.' }, 403, cors);
+  if (await isAnalyticsRateLimited(db, request)) return json({ error: 'Too many events.' }, 429, cors);
+
+  const body = await readJsonBody(request);
+  const sessionId = validSessionId(body?.sessionId);
+  const eventName = cleanText(body?.eventName, 40);
+  if (!sessionId || !ANALYTICS_EVENTS.has(eventName)) return json({ error: 'Invalid event.' }, 400, cors);
+  const session = await db.prepare('SELECT id FROM analytics_session WHERE id = ?1').bind(sessionId).first();
+  if (!session) return json({ error: 'Unknown analytics session.' }, 400, cors);
+
+  const value = Number(body?.valueCents);
+  const valueCents = Number.isInteger(value) && value >= 0 ? value : null;
+  const currency = cleanText(body?.currency, 3).toUpperCase();
+  await db
+    .prepare(
+      `INSERT INTO analytics_event (session_id, event_name, product_id, sku, order_id, value_cents, currency, locale, metadata_json)
+       VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9)`
+    )
+    .bind(
+      sessionId,
+      eventName,
+      cleanText(body?.productId, 80) || null,
+      cleanText(body?.sku, 64) || null,
+      cleanText(body?.orderId, 80) || null,
+      valueCents,
+      /^[A-Z]{3}$/.test(currency) ? currency : null,
+      cleanText(body?.locale, 8) || 'en',
+      safeMetadata(body?.metadata)
+    )
+    .run();
+  return json({ ok: true }, 200, cors);
+}
+
 async function handleCheckoutSession(request: Request, env: Env, db: D1Database): Promise<Response> {
   const cors = corsHeaders(request);
   if ((request.method || '').toUpperCase() !== 'POST') {
@@ -796,7 +923,8 @@ async function handleCheckoutSession(request: Request, env: Env, db: D1Database)
   const orderNumber = newOrderNumber();
   const publicToken = randomToken();
   const now = Math.floor(Date.now() / 1000);
-  const metadata = JSON.stringify({ cartId: context.cart.id, source: 'web' });
+  const analyticsSessionId = validSessionId(body.analyticsSessionId);
+  const metadata = JSON.stringify({ cartId: context.cart.id, source: 'web', analyticsSessionId });
   const statements: D1PreparedStatement[] = [
     db
       .prepare(
@@ -861,6 +989,20 @@ async function handleCheckoutSession(request: Request, env: Env, db: D1Database)
           cart.currency.toUpperCase()
         )
     ),
+    ...(analyticsSessionId
+      ? [
+          db
+            .prepare(
+              `INSERT OR IGNORE INTO order_attribution (order_id, first_touch_event_id, last_touch_event_id, model, source, medium, campaign)
+               SELECT ?1,
+                 (SELECT MIN(id) FROM analytics_event WHERE session_id = ?2),
+                 (SELECT MAX(id) FROM analytics_event WHERE session_id = ?2),
+                 'last', utm_source, utm_medium, utm_campaign
+               FROM analytics_session WHERE id = ?2`
+            )
+            .bind(orderId, analyticsSessionId),
+        ]
+      : []),
   ];
 
   try {
@@ -1042,6 +1184,15 @@ async function handleStripeWebhook(request: Request, env: Env, db: D1Database): 
   let eventStatus = 'ignored';
   let processPayment = false;
   let cancelPayment = false;
+  let analyticsSessionId = '';
+  if (order) {
+    try {
+      const metadata = JSON.parse(order.metadata_json) as Record<string, unknown>;
+      analyticsSessionId = validSessionId(metadata.analyticsSessionId);
+    } catch {
+      analyticsSessionId = '';
+    }
+  }
 
   if (order && (eventType === 'checkout.session.completed' || eventType === 'payment_intent.succeeded')) {
     const amount = typeof object.amount_total === 'number' ? object.amount_total : order.total_cents;
@@ -1127,6 +1278,17 @@ async function handleStripeWebhook(request: Request, env: Env, db: D1Database): 
         .prepare(`UPDATE inventory_reservation SET status = 'committed', updated_at = unixepoch() WHERE order_id = ?1 AND status = 'held'`)
         .bind(order.id)
     );
+    if (analyticsSessionId) {
+      statements.push(
+        db.prepare(`INSERT OR IGNORE INTO analytics_session (id, locale) VALUES (?1, 'en')`).bind(analyticsSessionId),
+        db
+          .prepare(
+            `INSERT INTO analytics_event (session_id, event_name, order_id, value_cents, currency, locale)
+             VALUES (?1, 'purchase', ?2, ?3, ?4, 'en')`
+          )
+          .bind(analyticsSessionId, order.id, order.total_cents, order.currency)
+      );
+    }
   }
 
   if (cancelPayment && order) {
@@ -1180,6 +1342,12 @@ const worker = {
       }
       if (path === '/api/shipping/quote') {
         return await handleShippingQuote(request, env, env.DB);
+      }
+      if (path === '/api/analytics/session') {
+        return await handleAnalyticsSession(request, env, env.DB);
+      }
+      if (path === '/api/analytics/event') {
+        return await handleAnalyticsEvent(request, env, env.DB);
       }
       if (path.startsWith('/api/orders/')) {
         return await handleOrderLookup(request, env, env.DB);
