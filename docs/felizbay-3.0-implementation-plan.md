@@ -73,13 +73,15 @@
 
 ## PR-06 · 结账与支付
 
-状态：核心链路已完成（2026-12-21）。新增 `/cart/`、`/checkout/`、`/order-confirmation/`（noindex），commerce-worker 增加 `POST /api/checkout/session`、`GET /api/orders/:number?token=`、`POST /api/webhooks/payment`；`orders` 增加 `cart_id`/`public_token`（0011）；PDP/卡片/粘性条 Buy Now 改为加入购物车。已本地验证：无 Stripe key 返回 503、假 key 创建订单后返回 502、HMAC 签名 webhook 首次 200/重复 duplicate、订单查询错误 token 404、金额与 currency 校验。账户订单页与真实 Stripe Sandbox 端到端待配置 secrets 后联调；`CHECKOUT_ENABLED` 仍为 false，避免未配置时暴露支付入口。
+状态：核心链路已完成（2026-12-21）。新增 `/cart/`、`/checkout/`、`/order-confirmation/`（noindex），commerce-worker 增加 `POST /api/checkout/session`、`GET /api/orders/:number?token=`、`POST /api/webhooks/payment`；`orders` 增加 `cart_id`/`public_token`（0011）；PDP/卡片/粘性条 Buy Now 改为加入购物车。已本地验证：无 Stripe key 返回 503、无运费报价返回 409、配置报价后假 key 创建订单返回 502、HMAC 签名 webhook 首次 200/重复 duplicate、订单查询错误 token 404、金额与 currency 校验。账户订单页与真实 Stripe Sandbox 端到端待配置 secrets 后联调；`CHECKOUT_ENABLED` 仍为 false，避免未配置时暴露支付入口。
 
 范围：`/cart`、`/checkout`、`/order-confirmation/[orderNumber]`、账户订单页；Payment Adapter（Stripe Sandbox 优先）；`POST /api/checkout/session`；`POST /api/webhooks/payment` 验签+幂等；订单状态机；PDP CTA 由数据驱动启用。
 
 验收：Sandbox 端到端下单；webhook 重放不重复订单/扣库存；服务端金额为准；移动端可用；`CHECKOUT_ENABLED` 与 Stripe 配置一致。
 
 ## PR-07 · 库存与配送
+
+状态：框架已完成（2026-12-21）。新增 `src/data/product-shipping.ts`（无编造费率；默认返回 quoteRequired）、`POST /api/shipping/quote`、结账运费写入订单与 Stripe shipping option；库存按 SKU 预留/提交/释放，订单过期清理；`SHIPPING_RATES_JSON` 可注入已审核费率。已验证费率公式（base + ceil(kg)×perKg）、无费率/无重量返回 quoteRequired、结账在无报价时返回 409。当前 3 个零售 SKU 的 `packedWeightKg` 仍为 pending，因此生产结账会明确要求运费报价，而不是免运费或猜测价格。
 
 范围：库存表与保留/释放；`product-shipping.ts` 规则；`/api/shipping/quote`；结账页运费；缺货/超卖保护。
 

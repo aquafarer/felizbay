@@ -11,13 +11,15 @@
  * Prices are always read from src/data/product-commerce.ts; the client amount
  * is never trusted. The cart token lives in an HttpOnly SameSite=Lax cookie.
  */
-import { CHECKOUT_CATALOG, type CheckoutCatalogEntry } from '../../src/data/product-commerce';
+import { CHECKOUT_CATALOG, commerceProducts, type CheckoutCatalogEntry } from '../../src/data/product-commerce';
+import { cartShippingWeightKg, parseShippingRates, quoteShipping } from '../../src/data/product-shipping';
 
 interface Env {
   DB: D1Database;
   SITE_ORIGIN?: string;
   STRIPE_SECRET_KEY?: string;
   STRIPE_WEBHOOK_SECRET?: string;
+  SHIPPING_RATES_JSON?: string;
 }
 
 const CART_COOKIE = 'fb_cart';
@@ -233,6 +235,7 @@ async function cleanupExpired(db: D1Database): Promise<void> {
         `DELETE FROM cart WHERE status = 'expired' OR (status = 'active' AND expires_at < unixepoch() - 604800)`
       )
       .run();
+    await cleanupExpiredReservations(db);
   } catch (error) {
     console.error('[commerce] cart cleanup failed:', error);
   }
@@ -572,7 +575,8 @@ async function createStripeSession(
   orderNumber: string,
   token: string,
   email: string,
-  cart: CartView
+  cart: CartView,
+  shippingCents: number
 ): Promise<{ id: string; url: string } | null> {
   if (!env.STRIPE_SECRET_KEY) return null;
   const params: Array<[string, string]> = [
@@ -584,6 +588,14 @@ async function createStripeSession(
     ['success_url', `${origin}/order-confirmation/?order=${encodeURIComponent(orderNumber)}&token=${token}`],
     ['cancel_url', `${origin}/checkout/?canceled=1`],
   ];
+  if (shippingCents > 0) {
+    params.push(
+      ['shipping_options[0][shipping_rate_data][type]', 'fixed_amount'],
+      ['shipping_options[0][shipping_rate_data][fixed_amount][amount]', String(shippingCents)],
+      ['shipping_options[0][shipping_rate_data][fixed_amount][currency]', cart.currency.toLowerCase()],
+      ['shipping_options[0][shipping_rate_data][display_name]', 'Standard shipping']
+    );
+  }
   cart.items.forEach((item, index) => {
     params.push(
       [`line_items[${index}][quantity]`, String(item.quantity)],
@@ -610,6 +622,136 @@ async function createStripeSession(
   return { id: data.id, url: data.url };
 }
 
+function quoteForCart(env: Env, countryCode: string, cart: CartView) {
+  const weightKg = cartShippingWeightKg(cart.items);
+  return quoteShipping({
+    countryCode,
+    weightKg: weightKg ?? 0,
+    subtotalCents: cart.subtotalCents,
+    rates: parseShippingRates(env.SHIPPING_RATES_JSON),
+  });
+}
+
+async function handleShippingQuote(request: Request, env: Env, db: D1Database): Promise<Response> {
+  const cors = corsHeaders(request);
+  if ((request.method || '').toUpperCase() !== 'POST') {
+    return json({ error: 'Method not allowed.' }, 405, { ...cors, Allow: 'POST, OPTIONS' });
+  }
+  if (!isAllowedOrigin(request, env)) return json({ error: 'Origin not allowed.' }, 403, cors);
+  const body = await readJsonBody(request);
+  const countryCode = cleanText(body?.countryCode, 2).toUpperCase();
+  if (!validCountry(countryCode)) return json({ error: 'A valid country code is required.' }, 400, cors);
+
+  const context = await resolveCart(db, request, false);
+  const cart = context ? await buildCartView(db, context.cart) : emptyCart();
+  const quote = quoteForCart(env, countryCode, cart);
+  return json(
+    {
+      quote: {
+        available: quote.available,
+        quoteRequired: quote.quoteRequired,
+        amountCents: quote.amountCents,
+        currency: cart.currency,
+        zone: quote.zone,
+        minDays: quote.minDays,
+        maxDays: quote.maxDays,
+        reason: quote.reason,
+      },
+      weightKg: cartShippingWeightKg(cart.items),
+    },
+    200,
+    cors
+  );
+}
+
+interface InventoryReservationRow {
+  sku: string;
+  quantity: number;
+}
+
+async function reserveInventory(db: D1Database, cart: CartView, orderId: string): Promise<boolean> {
+  const reserved: InventoryReservationRow[] = [];
+  for (const item of cart.items) {
+    const product = commerceProducts.find((candidate) => candidate.retailSku === item.sku);
+    if (!product || product.inventory.tracked !== true) continue;
+
+    const row = (await db
+      .prepare('SELECT quantity_available, quantity_reserved, track_inventory, allow_backorder FROM inventory_item WHERE sku = ?1')
+      .bind(item.sku)
+      .first()) as
+      | { quantity_available: number; quantity_reserved: number; track_inventory: number; allow_backorder: number }
+      | null;
+    if (!row || row.track_inventory !== 1) continue;
+
+    const result = await db
+      .prepare(
+        `UPDATE inventory_item SET quantity_reserved = quantity_reserved + ?2, updated_at = unixepoch()
+         WHERE sku = ?1 AND (quantity_available - quantity_reserved >= ?2 OR allow_backorder = 1)`
+      )
+      .bind(item.sku, item.quantity)
+      .run();
+    if ((result.meta?.changes ?? 0) === 0) {
+      await releaseInventoryRows(db, orderId, reserved);
+      return false;
+    }
+    reserved.push({ sku: item.sku, quantity: item.quantity });
+    await db
+      .prepare(
+        `INSERT INTO inventory_reservation (id, sku, order_id, quantity, status, expires_at)
+         VALUES (?1, ?2, ?3, ?4, 'held', unixepoch() + 900)`
+      )
+      .bind(`res_${crypto.randomUUID()}`, item.sku, orderId, item.quantity)
+      .run();
+  }
+  return true;
+}
+
+async function releaseInventoryRows(db: D1Database, orderId: string, rows: InventoryReservationRow[]): Promise<void> {
+  for (const row of rows) {
+    await db
+      .prepare(
+        `UPDATE inventory_item SET quantity_reserved = MAX(0, quantity_reserved - ?2), updated_at = unixepoch()
+         WHERE sku = ?1`
+      )
+      .bind(row.sku, row.quantity)
+      .run();
+  }
+  await db
+    .prepare(`UPDATE inventory_reservation SET status = 'released' WHERE order_id = ?1 AND status = 'held'`)
+    .bind(orderId)
+    .run();
+}
+
+async function releaseOrderInventory(db: D1Database, orderId: string): Promise<void> {
+  const rows = (await db
+    .prepare(`SELECT sku, quantity FROM inventory_reservation WHERE order_id = ?1 AND status = 'held'`)
+    .bind(orderId)
+    .all()) as { results?: InventoryReservationRow[] };
+  await releaseInventoryRows(db, orderId, rows.results ?? []);
+}
+
+async function cleanupExpiredReservations(db: D1Database): Promise<void> {
+  try {
+    const rows = (await db
+      .prepare(`SELECT sku, quantity FROM inventory_reservation WHERE status = 'held' AND expires_at < unixepoch()`)
+      .all()) as { results?: InventoryReservationRow[] };
+    for (const row of rows.results ?? []) {
+      await db
+        .prepare(
+          `UPDATE inventory_item SET quantity_reserved = MAX(0, quantity_reserved - ?2), updated_at = unixepoch()
+           WHERE sku = ?1`
+        )
+        .bind(row.sku, row.quantity)
+        .run();
+    }
+    await db
+      .prepare(`UPDATE inventory_reservation SET status = 'expired' WHERE status = 'held' AND expires_at < unixepoch()`)
+      .run();
+  } catch (error) {
+    console.error('[commerce] reservation cleanup failed:', error);
+  }
+}
+
 async function handleCheckoutSession(request: Request, env: Env, db: D1Database): Promise<Response> {
   const cors = corsHeaders(request);
   if ((request.method || '').toUpperCase() !== 'POST') {
@@ -632,6 +774,22 @@ async function handleCheckoutSession(request: Request, env: Env, db: D1Database)
   if (!context) return json({ error: 'Your cart is empty.' }, 400, cors);
   const cart = await buildCartView(db, context.cart);
   if (cart.items.length === 0) return json({ error: 'Your cart is empty.' }, 400, cors);
+  const shipping = quoteForCart(env, address.countryCode, cart);
+  if (!shipping.available) {
+    return json(
+      {
+        error: 'Shipping for this destination requires a quote before checkout.',
+        shippingQuote: {
+          quoteRequired: shipping.quoteRequired,
+          reason: shipping.reason,
+          zone: shipping.zone,
+        },
+      },
+      409,
+      cors
+    );
+  }
+  const totalCents = cart.subtotalCents + shipping.amountCents;
 
   const origin = siteOrigin(request, env);
   const orderId = `ord_${crypto.randomUUID()}`;
@@ -646,7 +804,7 @@ async function handleCheckoutSession(request: Request, env: Env, db: D1Database)
           id, order_number, email, status, payment_status, fulfillment_status, currency,
           subtotal_cents, shipping_cents, tax_cents, discount_cents, total_cents,
           locale, country_code, metadata_json, cart_id, public_token, created_at, updated_at
-        ) VALUES (?1, ?2, ?3, 'pending_payment', 'unpaid', 'unfulfilled', ?4, ?5, 0, 0, 0, ?5, ?6, ?7, ?8, ?9, ?10, ?11, ?11)`
+        ) VALUES (?1, ?2, ?3, 'pending_payment', 'unpaid', 'unfulfilled', ?4, ?5, ?6, 0, 0, ?7, ?8, ?9, ?10, ?11, ?12, ?13, ?13)`
       )
       .bind(
         orderId,
@@ -654,6 +812,8 @@ async function handleCheckoutSession(request: Request, env: Env, db: D1Database)
         email,
         cart.currency.toUpperCase(),
         cart.subtotalCents,
+        shipping.amountCents,
+        totalCents,
         cleanText(body.locale, 8) || 'en',
         address.countryCode,
         metadata,
@@ -710,8 +870,26 @@ async function handleCheckoutSession(request: Request, env: Env, db: D1Database)
     return json({ error: 'Could not create the order.' }, 500, cors);
   }
 
-  const session = await createStripeSession(env, origin, orderId, orderNumber, publicToken, email, cart);
+  if (!(await reserveInventory(db, cart, orderId))) {
+    await db
+      .prepare(`UPDATE orders SET status = 'cancelled', payment_status = 'failed', updated_at = unixepoch() WHERE id = ?1`)
+      .bind(orderId)
+      .run();
+    return json({ error: 'One or more items are out of stock.' }, 409, cors);
+  }
+
+  const session = await createStripeSession(
+    env,
+    origin,
+    orderId,
+    orderNumber,
+    publicToken,
+    email,
+    cart,
+    shipping.amountCents
+  );
   if (!session) {
+    await releaseOrderInventory(db, orderId);
     await db
       .prepare(`UPDATE orders SET status = 'payment_failed', payment_status = 'failed', updated_at = unixepoch() WHERE id = ?1`)
       .bind(orderId)
@@ -724,7 +902,7 @@ async function handleCheckoutSession(request: Request, env: Env, db: D1Database)
       `INSERT INTO payment (id, order_id, provider, provider_payment_id, status, amount_cents, currency)
        VALUES (?1, ?2, 'stripe', ?3, 'pending', ?4, ?5)`
     )
-    .bind(`pay_${crypto.randomUUID()}`, orderId, session.id, cart.subtotalCents, cart.currency.toUpperCase())
+    .bind(`pay_${crypto.randomUUID()}`, orderId, session.id, totalCents, cart.currency.toUpperCase())
     .run();
 
   return json({ url: session.url, orderNumber }, 200, { ...cors, 'Set-Cookie': context.setCookie });
@@ -929,6 +1107,26 @@ async function handleStripeWebhook(request: Request, env: Env, db: D1Database): 
           .bind(order.cart_id)
       );
     }
+    statements.push(
+      db
+        .prepare(
+          `UPDATE inventory_item SET
+             quantity_available = MAX(0, quantity_available - COALESCE((
+               SELECT quantity FROM inventory_reservation
+               WHERE order_id = ?1 AND sku = inventory_item.sku AND status = 'held'
+             ), 0)),
+             quantity_reserved = MAX(0, quantity_reserved - COALESCE((
+               SELECT quantity FROM inventory_reservation
+               WHERE order_id = ?1 AND sku = inventory_item.sku AND status = 'held'
+             ), 0)),
+             updated_at = unixepoch()
+           WHERE sku IN (SELECT sku FROM inventory_reservation WHERE order_id = ?1 AND status = 'held')`
+        )
+        .bind(order.id),
+      db
+        .prepare(`UPDATE inventory_reservation SET status = 'committed', updated_at = unixepoch() WHERE order_id = ?1 AND status = 'held'`)
+        .bind(order.id)
+    );
   }
 
   if (cancelPayment && order) {
@@ -942,6 +1140,20 @@ async function handleStripeWebhook(request: Request, env: Env, db: D1Database): 
         .prepare(
           `UPDATE payment SET status = 'failed', updated_at = unixepoch() WHERE order_id = ?1 AND status = 'pending'`
         )
+        .bind(order.id),
+      db
+        .prepare(
+          `UPDATE inventory_item SET
+             quantity_reserved = MAX(0, quantity_reserved - COALESCE((
+               SELECT quantity FROM inventory_reservation
+               WHERE order_id = ?1 AND sku = inventory_item.sku AND status = 'held'
+             ), 0)),
+             updated_at = unixepoch()
+           WHERE sku IN (SELECT sku FROM inventory_reservation WHERE order_id = ?1 AND status = 'held')`
+        )
+        .bind(order.id),
+      db
+        .prepare(`UPDATE inventory_reservation SET status = 'released', updated_at = unixepoch() WHERE order_id = ?1 AND status = 'held'`)
         .bind(order.id)
     );
   }
@@ -965,6 +1177,9 @@ const worker = {
       }
       if (path === '/api/checkout/session') {
         return await handleCheckoutSession(request, env, env.DB);
+      }
+      if (path === '/api/shipping/quote') {
+        return await handleShippingQuote(request, env, env.DB);
       }
       if (path.startsWith('/api/orders/')) {
         return await handleOrderLookup(request, env, env.DB);
