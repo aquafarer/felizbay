@@ -73,6 +73,8 @@
 
 ## PR-06 · 结账与支付
 
+状态：核心链路已完成（2026-12-21）。新增 `/cart/`、`/checkout/`、`/order-confirmation/`（noindex），commerce-worker 增加 `POST /api/checkout/session`、`GET /api/orders/:number?token=`、`POST /api/webhooks/payment`；`orders` 增加 `cart_id`/`public_token`（0011）；PDP/卡片/粘性条 Buy Now 改为加入购物车。已本地验证：无 Stripe key 返回 503、假 key 创建订单后返回 502、HMAC 签名 webhook 首次 200/重复 duplicate、订单查询错误 token 404、金额与 currency 校验。账户订单页与真实 Stripe Sandbox 端到端待配置 secrets 后联调；`CHECKOUT_ENABLED` 仍为 false，避免未配置时暴露支付入口。
+
 范围：`/cart`、`/checkout`、`/order-confirmation/[orderNumber]`、账户订单页；Payment Adapter（Stripe Sandbox 优先）；`POST /api/checkout/session`；`POST /api/webhooks/payment` 验签+幂等；订单状态机；PDP CTA 由数据驱动启用。
 
 验收：Sandbox 端到端下单；webhook 重放不重复订单/扣库存；服务端金额为准；移动端可用；`CHECKOUT_ENABLED` 与 Stripe 配置一致。
@@ -85,7 +87,7 @@
 
 ## PR-08 · B2B CRM / RFQ
 
-范围：`0011_crm_pipeline.sql`（lead/activity/product_interest/source/assignment）；询价表单新增结构化字段（business type/country/factory SKU/quantity/target price/private label/packaging/certs/delivery/file）；RFQ 编号；后台 `keystatic/crm/*`；CSV/报价记录。
+范围：`0012_crm_pipeline.sql`（lead/activity/product_interest/source/assignment）；询价表单新增结构化字段（business type/country/factory SKU/quantity/target price/private label/packaging/certs/delivery/file）；RFQ 编号；后台 `keystatic/crm/*`；CSV/报价记录。
 
 验收：提交生成 RFQ；Lead 状态流转；后台鉴权；原 `inquiry` 数据不丢；无公开 CRM API。
 

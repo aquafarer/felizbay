@@ -16,6 +16,8 @@ import { CHECKOUT_CATALOG, type CheckoutCatalogEntry } from '../../src/data/prod
 interface Env {
   DB: D1Database;
   SITE_ORIGIN?: string;
+  STRIPE_SECRET_KEY?: string;
+  STRIPE_WEBHOOK_SECRET?: string;
 }
 
 const CART_COOKIE = 'fb_cart';
@@ -64,6 +66,45 @@ interface CartView {
 interface CartContext {
   cart: CartRow;
   setCookie: string;
+}
+
+interface OrderRow {
+  id: string;
+  order_number: string;
+  email: string;
+  status: string;
+  payment_status: string;
+  total_cents: number;
+  currency: string;
+  cart_id: string | null;
+  public_token: string | null;
+  metadata_json: string;
+  created_at: number;
+}
+
+interface OrderItemRow {
+  product_name: string;
+  product_slug: string;
+  sku: string;
+  quantity: number;
+  unit_amount_cents: number;
+  total_cents: number;
+  currency: string;
+}
+
+interface StripeEvent {
+  id?: string;
+  type?: string;
+  data?: {
+    object?: {
+      id?: string;
+      amount_total?: number;
+      currency?: string;
+      payment_status?: string;
+      client_reference_id?: string;
+      metadata?: Record<string, string>;
+    };
+  };
 }
 
 const JSON_HEADERS: Record<string, string> = {
@@ -442,10 +483,496 @@ async function handleCart(request: Request, env: Env, db: D1Database): Promise<R
   return json({ error: 'Not found.' }, 404, cors);
 }
 
+function cleanText(value: unknown, maxLength = 200): string {
+  if (typeof value !== 'string') return '';
+  let result = '';
+  for (let i = 0; i < value.length; i++) {
+    const code = value.charCodeAt(i);
+    if (code >= 32 && code !== 127) result += value[i];
+  }
+  return result.trim().slice(0, maxLength);
+}
+
+function validEmail(value: string): boolean {
+  return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(value) && value.length <= 200;
+}
+
+function validCountry(value: string): boolean {
+  return /^[A-Z]{2}$/.test(value);
+}
+
+function newOrderNumber(): string {
+  const now = new Date();
+  const month = `${now.getUTCFullYear()}${String(now.getUTCMonth() + 1).padStart(2, '0')}`;
+  const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+  const bytes = crypto.getRandomValues(new Uint8Array(6));
+  let suffix = '';
+  for (const byte of bytes) suffix += alphabet[byte % alphabet.length];
+  return `FB-${month}-${suffix}`;
+}
+
+function siteOrigin(request: Request, env: Env): string {
+  return (env.SITE_ORIGIN || new URL(request.url).origin).replace(/\/+$/, '');
+}
+
+async function isCheckoutRateLimited(db: D1Database, request: Request): Promise<boolean> {
+  const windowStart = Math.floor(Date.now() / 1000 / CART_RATE_LIMIT_WINDOW_SECONDS);
+  const key = `checkout:${clientIp(request)}:${windowStart}`;
+  try {
+    await db
+      .prepare(
+        `INSERT INTO rate_limit (key, count) VALUES (?1, 1)
+         ON CONFLICT(key) DO UPDATE SET count = count + 1, updated_at = unixepoch()`
+      )
+      .bind(key)
+      .run();
+    const row = (await db.prepare('SELECT count FROM rate_limit WHERE key = ?1').bind(key).first()) as {
+      count: number;
+    } | null;
+    return (row?.count ?? 0) > 20;
+  } catch (error) {
+    console.error('[commerce] checkout rate limit check failed (allowing):', error);
+    return false;
+  }
+}
+
+interface CheckoutAddress {
+  name: string;
+  line1: string;
+  line2: string;
+  city: string;
+  region: string;
+  postalCode: string;
+  countryCode: string;
+  phone: string;
+}
+
+function readAddress(value: unknown): CheckoutAddress | null {
+  if (!value || typeof value !== 'object' || Array.isArray(value)) return null;
+  const raw = value as Record<string, unknown>;
+  const address: CheckoutAddress = {
+    name: cleanText(raw.name, 200),
+    line1: cleanText(raw.line1, 300),
+    line2: cleanText(raw.line2, 300),
+    city: cleanText(raw.city, 120),
+    region: cleanText(raw.region, 120),
+    postalCode: cleanText(raw.postalCode, 40),
+    countryCode: cleanText(raw.countryCode, 2).toUpperCase(),
+    phone: cleanText(raw.phone, 60),
+  };
+  if (!address.name || !address.line1 || !address.city || !address.postalCode) return null;
+  if (!validCountry(address.countryCode)) return null;
+  return address;
+}
+
+async function createStripeSession(
+  env: Env,
+  origin: string,
+  orderId: string,
+  orderNumber: string,
+  token: string,
+  email: string,
+  cart: CartView
+): Promise<{ id: string; url: string } | null> {
+  if (!env.STRIPE_SECRET_KEY) return null;
+  const params: Array<[string, string]> = [
+    ['mode', 'payment'],
+    ['customer_email', email],
+    ['client_reference_id', orderId],
+    ['metadata[order_id]', orderId],
+    ['metadata[order_number]', orderNumber],
+    ['success_url', `${origin}/order-confirmation/?order=${encodeURIComponent(orderNumber)}&token=${token}`],
+    ['cancel_url', `${origin}/checkout/?canceled=1`],
+  ];
+  cart.items.forEach((item, index) => {
+    params.push(
+      [`line_items[${index}][quantity]`, String(item.quantity)],
+      [`line_items[${index}][price_data][currency]`, cart.currency.toLowerCase()],
+      [`line_items[${index}][price_data][unit_amount]`, String(item.unitAmountCents)],
+      [`line_items[${index}][price_data][product_data][name]`, item.name],
+      [`line_items[${index}][price_data][product_data][images][0]`, `${origin}${item.image}`]
+    );
+  });
+
+  const response = await fetch('https://api.stripe.com/v1/checkout/sessions', {
+    method: 'POST',
+    headers: {
+      Authorization: `Bearer ${env.STRIPE_SECRET_KEY}`,
+      'Content-Type': 'application/x-www-form-urlencoded',
+    },
+    body: new URLSearchParams(params).toString(),
+  });
+  const data = (await response.json().catch(() => null)) as { id?: string; url?: string; error?: unknown } | null;
+  if (!response.ok || !data?.id || !data.url) {
+    console.error('[commerce] stripe session failed:', data?.error ?? response.status);
+    return null;
+  }
+  return { id: data.id, url: data.url };
+}
+
+async function handleCheckoutSession(request: Request, env: Env, db: D1Database): Promise<Response> {
+  const cors = corsHeaders(request);
+  if ((request.method || '').toUpperCase() !== 'POST') {
+    return json({ error: 'Method not allowed.' }, 405, { ...cors, Allow: 'POST, OPTIONS' });
+  }
+  if (!isAllowedOrigin(request, env)) return json({ error: 'Origin not allowed.' }, 403, cors);
+  if (!env.STRIPE_SECRET_KEY) return json({ error: 'Checkout is not configured.' }, 503, cors);
+  if (await isCheckoutRateLimited(db, request)) {
+    return json({ error: 'Too many checkout attempts. Try again later.' }, 429, { ...cors, 'Retry-After': '3600' });
+  }
+
+  const body = await readJsonBody(request);
+  if (!body) return json({ error: 'Invalid JSON body.' }, 400, cors);
+  const email = cleanText(body.email, 200).toLowerCase();
+  const address = readAddress(body.address);
+  if (!validEmail(email)) return json({ error: 'A valid email is required.' }, 400, cors);
+  if (!address) return json({ error: 'A complete shipping address is required.' }, 400, cors);
+
+  const context = await resolveCart(db, request, false);
+  if (!context) return json({ error: 'Your cart is empty.' }, 400, cors);
+  const cart = await buildCartView(db, context.cart);
+  if (cart.items.length === 0) return json({ error: 'Your cart is empty.' }, 400, cors);
+
+  const origin = siteOrigin(request, env);
+  const orderId = `ord_${crypto.randomUUID()}`;
+  const orderNumber = newOrderNumber();
+  const publicToken = randomToken();
+  const now = Math.floor(Date.now() / 1000);
+  const metadata = JSON.stringify({ cartId: context.cart.id, source: 'web' });
+  const statements: D1PreparedStatement[] = [
+    db
+      .prepare(
+        `INSERT INTO orders (
+          id, order_number, email, status, payment_status, fulfillment_status, currency,
+          subtotal_cents, shipping_cents, tax_cents, discount_cents, total_cents,
+          locale, country_code, metadata_json, cart_id, public_token, created_at, updated_at
+        ) VALUES (?1, ?2, ?3, 'pending_payment', 'unpaid', 'unfulfilled', ?4, ?5, 0, 0, 0, ?5, ?6, ?7, ?8, ?9, ?10, ?11, ?11)`
+      )
+      .bind(
+        orderId,
+        orderNumber,
+        email,
+        cart.currency.toUpperCase(),
+        cart.subtotalCents,
+        cleanText(body.locale, 8) || 'en',
+        address.countryCode,
+        metadata,
+        context.cart.id,
+        publicToken,
+        now
+      ),
+    db
+      .prepare(
+        `INSERT INTO order_address (
+          id, order_id, address_type, name, line1, line2, city, region, postal_code, country_code, phone, email
+        ) VALUES (?1, ?2, 'shipping', ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11)`
+      )
+      .bind(
+        `addr_${crypto.randomUUID()}`,
+        orderId,
+        address.name,
+        address.line1,
+        address.line2,
+        address.city,
+        address.region,
+        address.postalCode,
+        address.countryCode,
+        address.phone,
+        email
+      ),
+    ...cart.items.map((item) =>
+      db
+        .prepare(
+          `INSERT INTO order_item (
+            id, order_id, product_id, product_slug, product_name, sku,
+            quantity, unit_amount_cents, total_cents, currency
+          ) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10)`
+        )
+        .bind(
+          `oi_${crypto.randomUUID()}`,
+          orderId,
+          item.productId,
+          item.slug,
+          item.name,
+          item.sku,
+          item.quantity,
+          item.unitAmountCents,
+          item.lineTotalCents,
+          cart.currency.toUpperCase()
+        )
+    ),
+  ];
+
+  try {
+    await db.batch(statements);
+  } catch (error) {
+    console.error('[commerce] order creation failed:', error);
+    return json({ error: 'Could not create the order.' }, 500, cors);
+  }
+
+  const session = await createStripeSession(env, origin, orderId, orderNumber, publicToken, email, cart);
+  if (!session) {
+    await db
+      .prepare(`UPDATE orders SET status = 'payment_failed', payment_status = 'failed', updated_at = unixepoch() WHERE id = ?1`)
+      .bind(orderId)
+      .run();
+    return json({ error: 'Could not start payment. Please try again.' }, 502, cors);
+  }
+
+  await db
+    .prepare(
+      `INSERT INTO payment (id, order_id, provider, provider_payment_id, status, amount_cents, currency)
+       VALUES (?1, ?2, 'stripe', ?3, 'pending', ?4, ?5)`
+    )
+    .bind(`pay_${crypto.randomUUID()}`, orderId, session.id, cart.subtotalCents, cart.currency.toUpperCase())
+    .run();
+
+  return json({ url: session.url, orderNumber }, 200, { ...cors, 'Set-Cookie': context.setCookie });
+}
+
+async function handleOrderLookup(request: Request, env: Env, db: D1Database): Promise<Response> {
+  if ((request.method || '').toUpperCase() !== 'GET') return json({ error: 'Method not allowed.' }, 405);
+  const url = new URL(request.url);
+  const prefix = '/api/orders/';
+  const orderNumber = decodeURIComponent(url.pathname.slice(prefix.length)).replace(/\/+$/, '');
+  const token = url.searchParams.get('token') || '';
+  if (!orderNumber || !token) return json({ error: 'Order not found.' }, 404);
+
+  const order = (await db
+    .prepare(
+      `SELECT id, order_number, email, status, payment_status, total_cents, currency,
+              cart_id, public_token, metadata_json, created_at
+       FROM orders WHERE order_number = ?1 AND public_token = ?2`
+    )
+    .bind(orderNumber, token)
+    .first()) as OrderRow | null;
+  if (!order) return json({ error: 'Order not found.' }, 404);
+
+  const items = (await db
+    .prepare(
+      `SELECT product_name, product_slug, sku, quantity, unit_amount_cents, total_cents, currency
+       FROM order_item WHERE order_id = ?1 ORDER BY created_at ASC`
+    )
+    .bind(order.id)
+    .all()) as { results?: OrderItemRow[] };
+
+  return json({
+    order: {
+      number: order.order_number,
+      email: order.email,
+      status: order.status,
+      paymentStatus: order.payment_status,
+      totalCents: order.total_cents,
+      currency: order.currency,
+      createdAt: order.created_at,
+      items: (items.results ?? []).map((item) => ({
+        name: item.product_name,
+        slug: item.product_slug,
+        sku: item.sku,
+        quantity: item.quantity,
+        unitAmountCents: item.unit_amount_cents,
+        totalCents: item.total_cents,
+        currency: item.currency,
+      })),
+    },
+  });
+}
+
+function hexBytes(value: string): Uint8Array | null {
+  if (!/^[0-9a-f]{64}$/i.test(value)) return null;
+  const bytes = new Uint8Array(value.length / 2);
+  for (let i = 0; i < bytes.length; i++) bytes[i] = Number.parseInt(value.slice(i * 2, i * 2 + 2), 16);
+  return bytes;
+}
+
+async function verifyStripeSignature(payload: string, header: string, secret: string): Promise<boolean> {
+  const parts = header.split(',').map((part) => part.trim());
+  const timestamp = parts.find((part) => part.startsWith('t='))?.slice(2);
+  const signatures = parts.filter((part) => part.startsWith('v1=')).map((part) => part.slice(3));
+  if (!timestamp || signatures.length === 0) return false;
+  const timestampSeconds = Number(timestamp);
+  if (!Number.isFinite(timestampSeconds) || Math.abs(Date.now() / 1000 - timestampSeconds) > 300) return false;
+
+  const encoder = new TextEncoder();
+  const key = await crypto.subtle.importKey(
+    'raw',
+    encoder.encode(secret),
+    { name: 'HMAC', hash: 'SHA-256' },
+    false,
+    ['verify']
+  );
+  const signed = encoder.encode(`${timestamp}.${payload}`);
+  for (const signature of signatures) {
+    const bytes = hexBytes(signature);
+    if (!bytes) continue;
+    if (await crypto.subtle.verify('HMAC', key, bytes, signed)) return true;
+  }
+  return false;
+}
+
+async function sha256Hex(value: string): Promise<string> {
+  const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(value));
+  return Array.from(new Uint8Array(digest))
+    .map((byte) => byte.toString(16).padStart(2, '0'))
+    .join('');
+}
+
+async function handleStripeWebhook(request: Request, env: Env, db: D1Database): Promise<Response> {
+  if ((request.method || '').toUpperCase() !== 'POST') return json({ error: 'Method not allowed.' }, 405);
+  if (!env.STRIPE_WEBHOOK_SECRET) return json({ error: 'Webhook is not configured.' }, 503);
+
+  const payload = await request.text();
+  if (payload.length > 512 * 1024) return json({ error: 'Payload too large.' }, 413);
+  const signature = request.headers.get('Stripe-Signature') || '';
+  if (!(await verifyStripeSignature(payload, signature, env.STRIPE_WEBHOOK_SECRET))) {
+    return json({ error: 'Invalid signature.' }, 400);
+  }
+
+  let event: StripeEvent;
+  try {
+    event = JSON.parse(payload) as StripeEvent;
+  } catch {
+    return json({ error: 'Invalid JSON.' }, 400);
+  }
+  const eventId = event.id || '';
+  const eventType = event.type || '';
+  if (!eventId || !eventType) return json({ error: 'Invalid event.' }, 400);
+
+  const existing = await db
+    .prepare('SELECT id FROM payment_event WHERE provider = ?1 AND provider_event_id = ?2')
+    .bind('stripe', eventId)
+    .first();
+  if (existing) return json({ received: true, duplicate: true });
+
+  const object = event.data?.object ?? {};
+  const metadata = object.metadata ?? {};
+  const orderId = metadata.order_id || object.client_reference_id || '';
+  const order = orderId
+    ? ((await db
+        .prepare(
+          `SELECT id, order_number, email, status, payment_status, total_cents, currency,
+                  cart_id, public_token, metadata_json, created_at
+           FROM orders WHERE id = ?1`
+        )
+        .bind(orderId)
+        .first()) as OrderRow | null)
+    : null;
+
+  const payloadHash = await sha256Hex(payload);
+  const eventIdRow = `evt_${crypto.randomUUID()}`;
+  const statements: D1PreparedStatement[] = [];
+  let eventStatus = 'ignored';
+  let processPayment = false;
+  let cancelPayment = false;
+
+  if (order && (eventType === 'checkout.session.completed' || eventType === 'payment_intent.succeeded')) {
+    const amount = typeof object.amount_total === 'number' ? object.amount_total : order.total_cents;
+    const currency = (object.currency || order.currency).toUpperCase();
+    if (amount !== order.total_cents || currency !== order.currency) {
+      console.error('[commerce] webhook amount mismatch:', { orderId: order.id, amount, currency });
+      eventStatus = 'failed';
+    } else if (eventType === 'payment_intent.succeeded' || object.payment_status === 'paid' || !object.payment_status) {
+      eventStatus = 'processed';
+      processPayment = true;
+    }
+  } else if (order && eventType === 'checkout.session.expired') {
+    eventStatus = 'processed';
+    cancelPayment = true;
+  }
+
+  statements.push(
+    db
+      .prepare(
+        `INSERT INTO payment_event (
+          id, provider, provider_event_id, event_type, order_id, amount_cents, currency,
+          status, payload_hash, processed_at
+        ) VALUES (?1, 'stripe', ?2, ?3, ?4, ?5, ?6, ?7, ?8, unixepoch())`
+      )
+      .bind(
+        eventIdRow,
+        eventId,
+        eventType,
+        order?.id ?? null,
+        typeof object.amount_total === 'number' ? object.amount_total : null,
+        (object.currency || null)?.toUpperCase() ?? null,
+        eventStatus,
+        payloadHash
+      )
+  );
+
+  if (processPayment && order) {
+    statements.push(
+      db
+        .prepare(
+          `UPDATE orders SET status = 'paid', payment_status = 'paid', paid_at = unixepoch(), updated_at = unixepoch()
+           WHERE id = ?1`
+        )
+        .bind(order.id),
+      db
+        .prepare(
+          `INSERT INTO payment (id, order_id, provider, provider_payment_id, status, amount_cents, currency)
+           VALUES (?1, ?2, 'stripe', ?3, 'paid', ?4, ?5)
+           ON CONFLICT(provider, provider_payment_id) DO UPDATE SET status = 'paid', updated_at = unixepoch()`
+        )
+        .bind(
+          `pay_${crypto.randomUUID()}`,
+          order.id,
+          object.id || eventId,
+          order.total_cents,
+          order.currency
+        )
+    );
+    if (order.cart_id) {
+      statements.push(
+        db
+          .prepare(`UPDATE cart SET status = 'converted', updated_at = unixepoch() WHERE id = ?1 AND status = 'active'`)
+          .bind(order.cart_id)
+      );
+    }
+  }
+
+  if (cancelPayment && order) {
+    statements.push(
+      db
+        .prepare(
+          `UPDATE orders SET status = 'cancelled', payment_status = 'failed', updated_at = unixepoch() WHERE id = ?1`
+        )
+        .bind(order.id),
+      db
+        .prepare(
+          `UPDATE payment SET status = 'failed', updated_at = unixepoch() WHERE order_id = ?1 AND status = 'pending'`
+        )
+        .bind(order.id)
+    );
+  }
+
+  try {
+    await db.batch(statements);
+  } catch (error) {
+    console.error('[commerce] webhook write failed:', error);
+    return json({ error: 'Webhook processing failed.' }, 500);
+  }
+
+  return json({ received: true });
+}
+
 const worker = {
   async fetch(request: Request, env: Env): Promise<Response> {
     try {
-      return await handleCart(request, env, env.DB);
+      const path = new URL(request.url).pathname.replace(/\/+$/, '');
+      if (path === '/api/cart' || path.startsWith('/api/cart/')) {
+        return await handleCart(request, env, env.DB);
+      }
+      if (path === '/api/checkout/session') {
+        return await handleCheckoutSession(request, env, env.DB);
+      }
+      if (path.startsWith('/api/orders/')) {
+        return await handleOrderLookup(request, env, env.DB);
+      }
+      if (path === '/api/webhooks/payment') {
+        return await handleStripeWebhook(request, env, env.DB);
+      }
+      return json({ error: 'Not found.' }, 404);
     } catch (error) {
       console.error('[commerce] unhandled error:', error);
       return json({ error: 'Commerce service unavailable.' }, 500);

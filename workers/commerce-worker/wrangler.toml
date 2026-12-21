@@ -3,7 +3,16 @@ main = "index.ts"
 compatibility_date = "2026-07-08"
 compatibility_flags = ["nodejs_compat"]
 
-routes = [{ pattern = "felizbay.com/api/cart*", zone_name = "felizbay.com" }]
+routes = [
+  { pattern = "felizbay.com/api/cart*", zone_name = "felizbay.com" },
+  { pattern = "felizbay.com/api/checkout/session*", zone_name = "felizbay.com" },
+  { pattern = "felizbay.com/api/orders/*", zone_name = "felizbay.com" },
+  { pattern = "felizbay.com/api/webhooks/payment*", zone_name = "felizbay.com" },
+]
+
+# Secrets (set via `wrangler secret put`, NOT here):
+#   STRIPE_SECRET_KEY        — Stripe Sandbox/live secret key
+#   STRIPE_WEBHOOK_SECRET    — signing secret for /api/webhooks/payment
 
 [vars]
 SITE_ORIGIN = "https://felizbay.com"

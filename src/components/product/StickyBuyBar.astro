@@ -1,6 +1,6 @@
 ---
 /**
- * Mobile sticky buy bar (per2.txt §十六) — price + Add to Cart fixed at the
+ * Mobile sticky buy bar (per2.txt 搂鍗佸叚) 鈥?price + Add to Cart fixed at the
  * bottom of the viewport on small screens. Desktop unaffected.
  * Rendered only for retail products (sku + price present).
  */
@@ -23,8 +23,8 @@ const show = Boolean(sku && price);
         <p class="text-lg font-bold leading-tight text-gray-900 dark:text-slate-100">{price}</p>
         <p class="text-[10px] uppercase tracking-wider text-gray-400 dark:text-slate-500">{priceLabel}</p>
       </div>
-      <form method="POST" action="/api/checkout" class="shrink-0">
-        <input type="hidden" name="sku" value={sku} />
+      <form method="GET" action="/cart/" class="shrink-0">
+        <input type="hidden" name="add" value={sku} />
         {lang && <input type="hidden" name="lang" value={lang} />}
         <button
           type="submit"

@@ -580,8 +580,8 @@ const specGroups = detailV2
           {/* CTA Buttons */}
           <div class="flex flex-col sm:flex-row gap-3 pt-2">
             {product.sku && product.price?.amount && CHECKOUT_ENABLED ? (
-              <form method="POST" action="/api/checkout" class="flex-1">
-                <input type="hidden" name="sku" value={product.sku} />
+              <form method="GET" action="/cart/" class="flex-1">
+                <input type="hidden" name="add" value={product.sku} />
                 <button
                   type="submit"
                   class="inline-flex w-full items-center justify-center gap-2 px-8 py-3.5 bg-gray-900 dark:bg-slate-700 text-white font-semibold rounded-full hover:bg-gray-800 dark:hover:bg-slate-600 transition-all shadow-lg hover:shadow-xl hover:-translate-y-0.5 text-sm"
@@ -1060,8 +1060,8 @@ const specGroups = detailV2
       </p>
       <div class="flex flex-wrap items-center justify-center gap-4">
         {product.sku && product.price?.amount && CHECKOUT_ENABLED ? (
-          <form method="POST" action="/api/checkout">
-            <input type="hidden" name="sku" value={product.sku} />
+          <form method="GET" action="/cart/">
+            <input type="hidden" name="add" value={product.sku} />
             <button
               type="submit"
               class="inline-flex items-center gap-2 px-8 py-4 bg-white text-gray-900 font-semibold rounded-full hover:bg-gray-100 transition-all shadow-xl hover:shadow-2xl hover:-translate-y-0.5"

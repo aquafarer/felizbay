@@ -1,0 +1,144 @@
+---
+import PageLayout from '~/layouts/PageLayout.astro';
+import { SITE } from 'astrowind:config';
+
+const metadata = {
+  title: `Order Confirmation | ${SITE.name}`,
+  description: 'Review the status of your Felizbay order.',
+  robots: { index: false, follow: false },
+};
+---
+
+<PageLayout metadata={metadata}>
+  <section class="max-w-3xl mx-auto px-4 sm:px-6 py-10 md:py-14">
+    <div id="confirmation-status" class="rounded-xl border border-gray-200 p-6 dark:border-slate-800" role="status">
+      <h1 class="text-2xl font-bold text-gray-900 dark:text-slate-100">Checking your order…</h1>
+      <p class="mt-2 text-sm text-gray-600 dark:text-slate-400">Please wait while we load the order status.</p>
+    </div>
+
+    <div id="confirmation-body" class="mt-8 hidden">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-sky-600 dark:text-sky-400">Order</p>
+          <p id="order-number" class="text-xl font-bold text-gray-900 dark:text-slate-100"></p>
+        </div>
+        <span
+          id="order-status"
+          class="inline-flex rounded-full bg-gray-100 px-3 py-1 text-xs font-semibold text-gray-700 dark:bg-slate-800 dark:text-slate-200"
+        ></span>
+      </div>
+
+      <div id="order-items" class="mt-8 space-y-3"></div>
+
+      <div class="mt-6 flex items-center justify-between border-t border-gray-200 pt-4 dark:border-slate-800">
+        <span class="text-sm text-gray-600 dark:text-slate-400">Total</span>
+        <span id="order-total" class="text-lg font-semibold text-gray-900 dark:text-slate-100"></span>
+      </div>
+
+      <p class="mt-6 text-sm text-gray-600 dark:text-slate-400">
+        A receipt is sent to the email used at checkout. Questions about this order?
+        <a href="/contact/" class="text-sky-600 hover:underline dark:text-sky-400">
+          Contact us
+        </a>
+        .
+      </p>
+      <a
+        href="/products/"
+        class="mt-6 inline-block text-sm font-semibold text-sky-600 hover:underline dark:text-sky-400"
+      >
+        Continue shopping
+      </a>
+    </div>
+  </section>
+</PageLayout>
+
+<script>
+  interface OrderItem {
+    name: string;
+    slug: string;
+    sku: string;
+    quantity: number;
+    totalCents: number;
+    currency: string;
+  }
+
+  interface Order {
+    number: string;
+    status: string;
+    paymentStatus: string;
+    totalCents: number;
+    currency: string;
+    items: OrderItem[];
+  }
+
+  interface OrderResponse {
+    order?: Order;
+    error?: string;
+  }
+
+  const statusBox = document.getElementById('confirmation-status') as HTMLElement | null;
+  const body = document.getElementById('confirmation-body') as HTMLElement | null;
+  const numberBox = document.getElementById('order-number') as HTMLElement | null;
+  const statusBadge = document.getElementById('order-status') as HTMLElement | null;
+  const itemsBox = document.getElementById('order-items') as HTMLElement | null;
+  const totalBox = document.getElementById('order-total') as HTMLElement | null;
+
+  function money(cents: number, currency: string): string {
+    return new Intl.NumberFormat('en-US', { style: 'currency', currency }).format(cents / 100);
+  }
+
+  function escapeHtml(value: string): string {
+    return value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+
+  function fail(message: string): void {
+    if (statusBox) {
+      statusBox.innerHTML =
+        '<h1 class="text-2xl font-bold text-gray-900 dark:text-slate-100">Order not found</h1>' +
+        `<p class="mt-2 text-sm text-gray-600 dark:text-slate-400">${escapeHtml(message)}</p>` +
+        '<a href="/contact/" class="mt-4 inline-block text-sm font-semibold text-sky-600 hover:underline dark:text-sky-400">Contact support</a>';
+    }
+  }
+
+  async function load(): Promise<void> {
+    const params = new URLSearchParams(window.location.search);
+    const order = params.get('order') || '';
+    const token = params.get('token') || '';
+    if (!order || !token) {
+      fail('This confirmation link is incomplete. Open the link from your order email.');
+      return;
+    }
+
+    try {
+      const response = await fetch(`/api/orders/${encodeURIComponent(order)}?token=${encodeURIComponent(token)}`, {
+        credentials: 'same-origin',
+      });
+      const data = (await response.json().catch(() => ({}))) as OrderResponse;
+      if (!response.ok || !data.order) {
+        fail(data.error || 'We could not find this order.');
+        return;
+      }
+      const value = data.order;
+      if (numberBox) numberBox.textContent = value.number;
+      if (statusBadge) statusBadge.textContent = value.status.replace(/_/g, ' ');
+      if (itemsBox) {
+        itemsBox.innerHTML = value.items
+          .map(
+            (item) =>
+              `<div class="flex items-start justify-between gap-4 rounded-lg border border-gray-200 p-4 dark:border-slate-800">` +
+              `<div><p class="font-medium text-gray-900 dark:text-slate-100">${escapeHtml(item.name)}</p>` +
+              `<p class="mt-1 text-xs text-gray-500 dark:text-slate-400">${escapeHtml(item.sku)} · Qty ${item.quantity}</p></div>` +
+              `<p class="font-semibold text-gray-900 dark:text-slate-100">${money(item.totalCents, item.currency)}</p></div>`
+          )
+          .join('');
+      }
+      if (totalBox) totalBox.textContent = money(value.totalCents, value.currency);
+      statusBox?.remove();
+      body?.classList.remove('hidden');
+    } catch {
+      fail('We could not load this order. Please try again or contact support.');
+    }
+  }
+
+  void load();
+</script>

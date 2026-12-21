@@ -180,6 +180,9 @@ function main() {
   const entityLocs = new Set([...entityXml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname));
   const intentionalNoindex = (p) =>
     p === '/404.html' ||
+    p === '/cart/' ||
+    p === '/checkout/' ||
+    p === '/order-confirmation/' ||
     /^\/(keystatic|internal|login|register|admin)\//.test(p) ||
     /^\/en\/(keystatic|internal|login|register|admin)\//.test(p) ||
     /\/search\/$/.test(p);

@@ -133,7 +133,7 @@
 │   ├── contact-worker/      # 联系表单 (D1 + Turnstile + Resend)
 │   ├── news-worker/         # D1 驱动的新闻/RSS/新闻 sitemap
 │   └── shared/              # 共享代码 (auth.ts, schema.ts, client.ts, news-render.ts, assert-admin.ts)
- ├── migrations/              # D1 迁移 0000–0010 (init, news, rate_limit, inquiry, advisor, commerce, payment, inventory, customer, attribution)
+ ├── migrations/              # D1 迁移 0000–0011 (init, news, rate_limit, inquiry, advisor, commerce, payment, inventory, customer, attribution, order confirmation)
 ├── functions/
 │   └── _middleware.ts       # Cloudflare Pages Functions 中间件
 ├── scripts/                 # 构建/部署/工具脚本 (~60 个)

@@ -1,0 +1,212 @@
+---
+import PageLayout from '~/layouts/PageLayout.astro';
+import { SITE } from 'astrowind:config';
+import { CHECKOUT_ENABLED } from '~/data/site/checkout';
+
+const metadata = {
+  title: `Shopping Cart | ${SITE.name}`,
+  description: 'Review the retail sets in your Felizbay cart before checkout.',
+  robots: { index: false, follow: false },
+};
+---
+
+<PageLayout metadata={metadata}>
+  <section class="max-w-4xl mx-auto px-4 sm:px-6 py-10 md:py-14">
+    <h1 class="text-3xl md:text-4xl font-bold tracking-tight text-gray-900 dark:text-slate-100">Your Cart</h1>
+    <p class="mt-3 text-gray-600 dark:text-slate-400">
+      Retail sets ship as single pieces. Prices are confirmed on the server before payment.
+    </p>
+
+    <div
+      id="cart-status"
+      class="mt-4 hidden rounded-lg border border-amber-200 dark:border-amber-900/50 bg-amber-50 dark:bg-amber-950/30 px-4 py-3 text-sm text-amber-900 dark:text-amber-200"
+      role="status"
+    ></div>
+
+    <div id="cart-items" class="mt-8 space-y-3" aria-live="polite">
+      <p class="text-sm text-gray-500 dark:text-slate-400">Loading cart…</p>
+    </div>
+
+    <div id="cart-summary" class="mt-8 hidden rounded-xl border border-gray-200 dark:border-slate-800 p-6">
+      <div class="flex items-center justify-between text-sm text-gray-600 dark:text-slate-400">
+        <span>Subtotal</span>
+        <span id="cart-subtotal" class="text-lg font-semibold text-gray-900 dark:text-slate-100"></span>
+      </div>
+      <p class="mt-2 text-xs text-gray-500 dark:text-slate-500">
+        Shipping and taxes are confirmed before dispatch. No charge is made until payment is completed.
+      </p>
+      {CHECKOUT_ENABLED ? (
+        <a
+          id="checkout-link"
+          href="/checkout/"
+          class="mt-5 inline-flex w-full items-center justify-center rounded-full bg-gray-900 px-6 py-3 text-sm font-semibold text-white hover:bg-gray-800 dark:bg-slate-700 dark:hover:bg-slate-600"
+        >
+          Continue to Checkout
+        </a>
+      ) : (
+        <p class="mt-5 rounded-lg bg-gray-50 px-4 py-3 text-sm text-gray-600 dark:bg-slate-800/60 dark:text-slate-300">
+          Online checkout is not enabled yet. Your cart is saved in this browser.
+        </p>
+      )}
+      <a href="/products/" class="mt-4 block text-center text-sm text-sky-600 hover:underline dark:text-sky-400">
+        Continue shopping
+      </a>
+    </div>
+
+    <noscript>
+      <p class="mt-6 text-sm text-gray-600 dark:text-slate-400">JavaScript is required to view and edit the cart.</p>
+    </noscript>
+  </section>
+</PageLayout>
+
+<script>
+  interface CartItem {
+    sku: string;
+    productId: string;
+    slug: string;
+    name: string;
+    image: string;
+    unitAmountCents: number;
+    quantity: number;
+    lineTotalCents: number;
+  }
+
+  interface CartView {
+    currency: string;
+    itemCount: number;
+    subtotalCents: number;
+    items: CartItem[];
+  }
+
+  interface CartResponse {
+    cart?: CartView;
+    error?: string;
+  }
+
+  const itemsRoot = document.getElementById('cart-items') as HTMLElement | null;
+  const statusBox = document.getElementById('cart-status') as HTMLElement | null;
+  const summary = document.getElementById('cart-summary') as HTMLElement | null;
+  const subtotal = document.getElementById('cart-subtotal') as HTMLElement | null;
+
+  function money(cents: number, currency: string): string {
+    return new Intl.NumberFormat('en-US', { style: 'currency', currency }).format(cents / 100);
+  }
+
+  function escapeHtml(value: string): string {
+    return value
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function setStatus(message: string, visible = true): void {
+    if (!statusBox) return;
+    statusBox.textContent = message;
+    statusBox.classList.toggle('hidden', !visible);
+  }
+
+  async function request(path: string, options?: RequestInit): Promise<CartResponse> {
+    const response = await fetch(path, {
+      credentials: 'same-origin',
+      headers: { 'Content-Type': 'application/json' },
+      ...options,
+    });
+    const data = (await response.json().catch(() => ({}))) as CartResponse;
+    if (!response.ok) throw new Error(data.error || 'Cart request failed.');
+    return data;
+  }
+
+  function render(cart: CartView): void {
+    if (!itemsRoot || !summary || !subtotal) return;
+    if (cart.items.length === 0) {
+      itemsRoot.innerHTML =
+        '<div class="rounded-xl border border-dashed border-gray-300 dark:border-slate-700 p-10 text-center">' +
+        '<p class="text-gray-600 dark:text-slate-400">Your cart is empty.</p>' +
+        '<a href="/products/" class="mt-4 inline-block text-sm font-semibold text-sky-600 hover:underline dark:text-sky-400">Browse retail sets</a>' +
+        '</div>';
+      summary.classList.add('hidden');
+      return;
+    }
+
+    itemsRoot.innerHTML = cart.items
+      .map(
+        (item) =>
+          `<article class="flex gap-4 rounded-xl border border-gray-200 p-4 dark:border-slate-800">` +
+          `<img src="${escapeHtml(item.image)}" alt="" width="96" height="96" class="h-24 w-24 rounded-lg object-cover" loading="lazy">` +
+          `<div class="flex min-w-0 flex-1 flex-col">` +
+          `<a href="/products/${escapeHtml(item.slug)}/" class="font-semibold text-gray-900 hover:underline dark:text-slate-100">${escapeHtml(item.name)}</a>` +
+          `<p class="mt-1 text-xs text-gray-500 dark:text-slate-400">${escapeHtml(item.sku)}</p>` +
+          `<div class="mt-auto flex items-center justify-between gap-3 pt-3">` +
+          `<div class="inline-flex items-center rounded-full border border-gray-300 dark:border-slate-700">` +
+          `<button type="button" data-action="dec" data-sku="${escapeHtml(item.sku)}" aria-label="Decrease quantity" class="px-3 py-1.5 text-lg leading-none">−</button>` +
+          `<span class="min-w-8 text-center text-sm">${item.quantity}</span>` +
+          `<button type="button" data-action="inc" data-sku="${escapeHtml(item.sku)}" aria-label="Increase quantity" class="px-3 py-1.5 text-lg leading-none">+</button>` +
+          `</div>` +
+          `<div class="text-right"><p class="font-semibold text-gray-900 dark:text-slate-100">${money(item.lineTotalCents, cart.currency)}</p>` +
+          `<button type="button" data-action="remove" data-sku="${escapeHtml(item.sku)}" class="mt-1 text-xs text-gray-500 hover:text-red-600 dark:text-slate-400">Remove</button></div>` +
+          `</div></div></article>`
+      )
+      .join('');
+    subtotal.textContent = money(cart.subtotalCents, cart.currency);
+    summary.classList.remove('hidden');
+  }
+
+  async function loadCart(): Promise<void> {
+    try {
+      const data = await request('/api/cart');
+      render(data.cart ?? { currency: 'USD', itemCount: 0, subtotalCents: 0, items: [] });
+    } catch (error) {
+      setStatus(error instanceof Error ? error.message : 'Could not load the cart.');
+    }
+  }
+
+  async function updateQuantity(sku: string, quantity: number): Promise<void> {
+    try {
+      if (quantity <= 0) {
+        await request(`/api/cart/items/${encodeURIComponent(sku)}`, { method: 'DELETE' });
+      } else {
+        await request(`/api/cart/items/${encodeURIComponent(sku)}`, {
+          method: 'PUT',
+          body: JSON.stringify({ quantity }),
+        });
+      }
+      await loadCart();
+    } catch (error) {
+      setStatus(error instanceof Error ? error.message : 'Could not update the cart.');
+    }
+  }
+
+  itemsRoot?.addEventListener('click', (event) => {
+    const target = event.target as HTMLElement | null;
+    const button = target?.closest('button[data-action]') as HTMLButtonElement | null;
+    if (!button) return;
+    const sku = button.dataset.sku || '';
+    const action = button.dataset.action || '';
+    const row = button.closest('article');
+    const quantityText = row?.querySelector('span.min-w-8')?.textContent || '1';
+    const quantity = Number.parseInt(quantityText, 10) || 1;
+    if (action === 'remove') void updateQuantity(sku, 0);
+    if (action === 'dec') void updateQuantity(sku, quantity - 1);
+    if (action === 'inc') void updateQuantity(sku, quantity + 1);
+  });
+
+  async function addFromQuery(): Promise<void> {
+    const url = new URL(window.location.href);
+    const sku = url.searchParams.get('add');
+    if (!sku) return;
+    try {
+      await request('/api/cart/items', { method: 'POST', body: JSON.stringify({ sku, quantity: 1 }) });
+    } catch (error) {
+      setStatus(error instanceof Error ? error.message : 'Could not add this item.');
+    }
+    url.searchParams.delete('add');
+    window.history.replaceState({}, '', `${url.pathname}${url.search}`);
+  }
+
+  void (async () => {
+    await addFromQuery();
+    await loadCart();
+  })();
+</script>
