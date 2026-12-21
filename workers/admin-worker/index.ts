@@ -1,5 +1,5 @@
 import * as yaml from 'js-yaml';
-import { desc, asc, eq, count, and, or, sql, gt, gte, isNotNull } from 'drizzle-orm';
+import { desc, asc, eq, count, and, or, like, sql, gt, gte, isNotNull, type SQL } from 'drizzle-orm';
 import { createDb, type DB } from '../shared/client';
 import { createAuth, type AuthEnv } from '../shared/auth';
 import { assertAdmin, type AdminUser } from '../shared/assert-admin';
@@ -7,10 +7,17 @@ import {
   user,
   session as sessionTable,
   inquiry,
+  lead,
+  leadActivity,
+  leadProductInterest,
+  leadSource,
+  quotation,
   newPost,
   advisorEvent,
   INQUIRY_STATUSES,
+  LEAD_STATUSES,
   type InquiryStatus,
+  type LeadStatus,
 } from '../shared/schema';
 import type { News } from '../shared/schema';
 import { applyRuleToText, scanFile, shouldScanPath, validateRule, type RefactorRule } from './link-refactor';
@@ -143,6 +150,124 @@ async function handleAdmin(request: Request, env: Env, path: string, admin: Admi
 
   if (path === '/api/admin/inquiries.csv' && request.method === 'GET') {
     return await exportInquiriesCsv(db);
+  }
+
+  // ---- B2B CRM (lead, activity, product interest, quotation) ----
+  if (path === '/api/admin/leads' && request.method === 'GET') {
+    const page = Math.max(0, Number(urlParam(request, 'page') || 0) || 0);
+    const pageSize = Math.min(200, Math.max(1, Number(urlParam(request, 'pageSize') || 30) || 30));
+    const status = urlParam(request, 'status') || '';
+    const q = (urlParam(request, 'q') || '').trim().slice(0, 100);
+    const conditions: SQL[] = [];
+    if (status && LEAD_STATUSES.includes(status as LeadStatus)) conditions.push(eq(lead.status, status));
+    if (q) {
+      const needle = `%${q}%`;
+      conditions.push(or(like(lead.email, needle), like(lead.name, needle), like(lead.company, needle), like(lead.rfqNumber, needle)));
+    }
+    const where = conditions.length > 0 ? and(...conditions) : undefined;
+    const [rows, [{ c: total }]] = await Promise.all([
+      db
+        .select()
+        .from(lead)
+        .where(where)
+        .orderBy(desc(lead.createdAt))
+        .limit(pageSize)
+        .offset(page * pageSize),
+      db.select({ c: count() }).from(lead).where(where),
+    ]);
+    return json({ rows, total: Number(total), status: status || 'all' });
+  }
+
+  if (path === '/api/admin/leads/detail' && request.method === 'GET') {
+    const id = urlParam(request, 'id') || '';
+    if (!id) return json({ error: 'Missing id' }, 400);
+    const [rows, activities, interests, sources, quotations] = await Promise.all([
+      db.select().from(lead).where(eq(lead.id, id)).limit(1),
+      db.select().from(leadActivity).where(eq(leadActivity.leadId, id)).orderBy(desc(leadActivity.createdAt)).limit(100),
+      db.select().from(leadProductInterest).where(eq(leadProductInterest.leadId, id)),
+      db.select().from(leadSource).where(eq(leadSource.leadId, id)),
+      db.select().from(quotation).where(eq(quotation.leadId, id)).orderBy(desc(quotation.createdAt)),
+    ]);
+    if (!rows[0]) return json({ error: 'Not found' }, 404);
+    return json({ lead: rows[0], activities, interests, sources, quotations });
+  }
+
+  if (path === '/api/admin/leads/status' && request.method === 'POST') {
+    const { id, status } = (await request.json()) as { id?: string; status?: string };
+    if (!id || !LEAD_STATUSES.includes(status as LeadStatus)) return json({ error: 'Invalid status' }, 400);
+    await db.update(lead).set({ status, updatedAt: new Date() }).where(eq(lead.id, id));
+    await db.insert(leadActivity).values({
+      id: crypto.randomUUID(),
+      leadId: id,
+      activityType: 'status_change',
+      body: `Status changed to ${status}.`,
+      actor: admin.email,
+      createdAt: new Date(),
+    });
+    return json({ success: true });
+  }
+
+  if (path === '/api/admin/leads/activity' && request.method === 'POST') {
+    const body = (await request.json()) as { leadId?: string; type?: string; body?: string };
+    const allowed = ['note', 'email', 'call'];
+    if (!body.leadId || !body.type || !allowed.includes(body.type)) return json({ error: 'Invalid activity' }, 400);
+    const text = String(body.body || '').slice(0, 4000);
+    await db.insert(leadActivity).values({
+      id: crypto.randomUUID(),
+      leadId: body.leadId,
+      activityType: body.type,
+      body: text,
+      actor: admin.email,
+      createdAt: new Date(),
+    });
+    return json({ success: true });
+  }
+
+  if (path === '/api/admin/leads/quotation' && request.method === 'POST') {
+    const body = (await request.json()) as {
+      leadId?: string;
+      totalCents?: number;
+      currency?: string;
+      validUntil?: string;
+      notes?: string;
+    };
+    const totalCents = Number(body.totalCents);
+    const currency = String(body.currency || 'USD')
+      .toUpperCase()
+      .slice(0, 3);
+    if (!body.leadId || !Number.isInteger(totalCents) || totalCents < 0 || !/^[A-Z]{3}$/.test(currency)) {
+      return json({ error: 'Invalid quotation' }, 400);
+    }
+    const existing = await db.select({ c: count() }).from(quotation);
+    const quoteNumber = `QT-${new Date().getUTCFullYear()}${String(new Date().getUTCMonth() + 1).padStart(2, '0')}-${String(
+      Number(existing[0].c) + 1
+    ).padStart(4, '0')}`;
+    await db.insert(quotation).values({
+      id: crypto.randomUUID(),
+      leadId: body.leadId,
+      quoteNumber,
+      status: 'draft',
+      currency,
+      totalCents,
+      validUntil: String(body.validUntil || '').slice(0, 40),
+      notes: String(body.notes || '').slice(0, 4000),
+      createdAt: new Date(),
+      updatedAt: new Date(),
+    });
+    await db.update(lead).set({ status: 'quoted', updatedAt: new Date() }).where(eq(lead.id, body.leadId));
+    await db.insert(leadActivity).values({
+      id: crypto.randomUUID(),
+      leadId: body.leadId,
+      activityType: 'quotation',
+      body: `${quoteNumber} created for ${(totalCents / 100).toFixed(2)} ${currency}.`,
+      actor: admin.email,
+      createdAt: new Date(),
+    });
+    return json({ success: true, quoteNumber });
+  }
+
+  if (path === '/api/admin/leads.csv' && request.method === 'GET') {
+    return await exportLeadsCsv(db);
   }
 
   // ---- Pool Advisor GEO KPI (advisor_event, migration 0005) ----
@@ -802,6 +927,70 @@ async function exportInquiriesCsv(db: DB) {
     'Content-Type': 'text/csv; charset=utf-8',
     'Content-Disposition': `attachment; filename="inquiries-${new Date().toISOString().slice(0, 10)}.csv"`,
     // Exports contain PII — never let a shared cache/CDN retain them.
+    'Cache-Control': 'private, no-store',
+  });
+  return new Response(csv, { status: 200, headers: headersRes });
+}
+
+async function exportLeadsCsv(db: DB) {
+  const rows = await db.select().from(lead).orderBy(desc(lead.createdAt)).limit(5000);
+  const headers = [
+    'rfq_number',
+    'created_at',
+    'name',
+    'company',
+    'country',
+    'email',
+    'phone',
+    'business_type',
+    'status',
+    'owner_email',
+    'source',
+    'target_price',
+    'delivery_date',
+    'private_label',
+    'packaging',
+    'certifications',
+    'factory_models',
+    'estimated_value_cents',
+    'currency',
+    'notes',
+  ];
+  const esc = (v: unknown) => {
+    const s = String(v ?? '');
+    const guarded = /^[=+\-@\t\r]/.test(s) ? `'${s}` : s;
+    return /[",\n]/.test(guarded) ? `"${guarded.replace(/"/g, '""')}"` : guarded;
+  };
+  const lines = rows.map((r) =>
+    [
+      r.rfqNumber,
+      r.createdAt,
+      r.name,
+      r.company,
+      r.country,
+      r.email,
+      r.phone,
+      r.businessType,
+      r.status,
+      r.ownerEmail,
+      r.source,
+      r.targetPrice,
+      r.deliveryDate,
+      r.privateLabel ? 'yes' : 'no',
+      r.packaging,
+      r.certifications,
+      r.factoryModels,
+      r.estimatedValueCents,
+      r.currency,
+      r.notes,
+    ]
+      .map(esc)
+      .join(',')
+  );
+  const csv = '\ufeff' + headers.join(',') + '\n' + lines.join('\n');
+  const headersRes = new Headers({
+    'Content-Type': 'text/csv; charset=utf-8',
+    'Content-Disposition': `attachment; filename="leads-${new Date().toISOString().slice(0, 10)}.csv"`,
     'Cache-Control': 'private, no-store',
   });
   return new Response(csv, { status: 200, headers: headersRes });

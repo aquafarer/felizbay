@@ -29,30 +29,30 @@ Read in this order to grasp the whole system fastest (鈮?0 minutes):
 
 **Where each piece of architecture lives (file map):**
 
-| Topic                                | Location                                                                                                                                                                  |
-| ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Routing & redirects                  | `astro.config.ts` (routes + zh/ja/ko locale-removal redirects in the `redirects` object)                                                                                  |
-| Locale detection / middleware        | `functions/_middleware.ts` (Pages Functions), `src/i18n/utils.ts`                                                                                                         |
-| Languages (37) & degraded set        | `src/i18n/config.ts`, `src/i18n/root-only.ts`, `src/i18n/v2-converged.ts`                                                                                                 |
-| Navigation (YAML-driven, 37 langs)   | `src/navigation.ts`, `src/config.yaml`, per-lang overrides; editor at `src/pages/keystatic/navigation.astro`                                                              |
-| Site configuration                   | `src/config.yaml` (SITE/I18N/METADATA/APP_BLOG/UI/ANALYTICS) via `vendor/integration/`                                                                                    |
-| Content collections                  | `src/content.config.ts` (glob loader), posts in `src/data/post/`                                                                                                          |
-| Page content per language            | `src/data/pages/{lang}/` (translation YAML) 鈫?build-time `src/i18n/generated/pages/*.ts` 鈫?`src/i18n/page-content.ts` (`getPageContent`)                                |
-| Site-level YAML (`site-*` keys)      | `src/data/site/*.yaml` 鈫?build-time `src/i18n/generated/site-data.ts` (2.2 MiB; `content-v2*` excluded 鈥?see `src/data/content-v2.ts`)                                  |
-| Full build payload (JSON)            | `src/i18n/generated/page-content.json` (~6.8 MiB, gitignored; **never** emitted into `public/` 鈥?Pages 25 MiB limit)                                                     |
-| UI translations                      | `src/i18n/generated/ui-all.ts` + `src/i18n/generated/ui/{lang}.ts` (auto-generated); runtime copy at `public/data/i18n-config.json`                                       |
-| Product data (SSOT)                  | `src/data/products.ts` (63 products), translations in `product-texts.ts`                                                                                                  |
-| JSON-LD entity hub (single `@graph`) | `src/utils/schema-graph.ts` + `src/config/facts.json` (global blocks in `Layout.astro`)                                                                                   |
-| Shared page content components       | `src/components/randdcenter/*.en.astro` (EN fallback shared across languages)                                                                                             |
-| Tailwind theme & utilities           | `src/assets/styles/tailwind.css` (@theme/@variant/@plugin), colors/fonts in `src/components/CustomStyles.astro`                                                           |
-| SEO/GEO files                        | `src/pages/search-index.json.ts` (static search), `scripts/generate-sitemaps.mjs`, `scripts/geo-build.mjs`                                                                |
-| Workers (6)                          | `workers/{contact,commerce,ai,admin,news,automation}-worker/` (+ `workers/shared/`); routes in each `wrangler.toml`                                                       |
-| D1 migrations                        | `migrations/` (0000鈥?010: init, news, rate_limit, inquiry, advisor, commerce, payment, inventory, customer, attribution), applied by CI / `wrangler d1 migrations apply` |
-| CI/CD                                | `.github/workflows/{ci,deploy,seo-gate}.yml`                                                                                                                              |
-| Static quality gates                 | `scripts/validate-dist.mjs`, `scripts/fold-untranslated-canonical.mjs`, `scripts/05_ci_gate.py`                                                                           |
-| Image dimension SSOT                 | `src/data/site/image-dimensions.json` (rebuilt by `scripts/generate-image-dimensions.mjs`; injected at build via `vendor/integration/img-dimensions.ts`)                  |
-| R2 asset upload + auto-prune         | `scripts/fast-upload-r2.mjs` (uploads `public/` assets, prunes stale R2 objects each deploy)                                                                              |
-| Technical audit & test records       | `docs/technical-audit-2026-10.md` (audit + inquiry T1鈥揟5 + post-mortems), `docs/ai-visibility-baseline.md` (AI visibility protocol)                                     |
+| Topic                                | Location                                                                                                                                                                 |
+| ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Routing & redirects                  | `astro.config.ts` (routes + zh/ja/ko locale-removal redirects in the `redirects` object)                                                                                 |
+| Locale detection / middleware        | `functions/_middleware.ts` (Pages Functions), `src/i18n/utils.ts`                                                                                                        |
+| Languages (37) & degraded set        | `src/i18n/config.ts`, `src/i18n/root-only.ts`, `src/i18n/v2-converged.ts`                                                                                                |
+| Navigation (YAML-driven, 37 langs)   | `src/navigation.ts`, `src/config.yaml`, per-lang overrides; editor at `src/pages/keystatic/navigation.astro`                                                             |
+| Site configuration                   | `src/config.yaml` (SITE/I18N/METADATA/APP_BLOG/UI/ANALYTICS) via `vendor/integration/`                                                                                   |
+| Content collections                  | `src/content.config.ts` (glob loader), posts in `src/data/post/`                                                                                                         |
+| Page content per language            | `src/data/pages/{lang}/` (translation YAML) 鈫?build-time `src/i18n/generated/pages/*.ts` 鈫?`src/i18n/page-content.ts` (`getPageContent`)                               |
+| Site-level YAML (`site-*` keys)      | `src/data/site/*.yaml` 鈫?build-time `src/i18n/generated/site-data.ts` (2.2 MiB; `content-v2*` excluded 鈥?see `src/data/content-v2.ts`)                                 |
+| Full build payload (JSON)            | `src/i18n/generated/page-content.json` (~6.8 MiB, gitignored; **never** emitted into `public/` 鈥?Pages 25 MiB limit)                                                    |
+| UI translations                      | `src/i18n/generated/ui-all.ts` + `src/i18n/generated/ui/{lang}.ts` (auto-generated); runtime copy at `public/data/i18n-config.json`                                      |
+| Product data (SSOT)                  | `src/data/products.ts` (63 products), translations in `product-texts.ts`                                                                                                 |
+| JSON-LD entity hub (single `@graph`) | `src/utils/schema-graph.ts` + `src/config/facts.json` (global blocks in `Layout.astro`)                                                                                  |
+| Shared page content components       | `src/components/randdcenter/*.en.astro` (EN fallback shared across languages)                                                                                            |
+| Tailwind theme & utilities           | `src/assets/styles/tailwind.css` (@theme/@variant/@plugin), colors/fonts in `src/components/CustomStyles.astro`                                                          |
+| SEO/GEO files                        | `src/pages/search-index.json.ts` (static search), `scripts/generate-sitemaps.mjs`, `scripts/geo-build.mjs`                                                               |
+| Workers (6)                          | `workers/{contact,commerce,ai,admin,news,automation}-worker/` (+ `workers/shared/`); routes in each `wrangler.toml`                                                      |
+| D1 migrations                        | `migrations/` (0000-0012: init, news, rate_limit, inquiry, advisor, commerce, payment, inventory, customer, attribution), applied by CI / `wrangler d1 migrations apply` |
+| CI/CD                                | `.github/workflows/{ci,deploy,seo-gate}.yml`                                                                                                                             |
+| Static quality gates                 | `scripts/validate-dist.mjs`, `scripts/fold-untranslated-canonical.mjs`, `scripts/05_ci_gate.py`                                                                          |
+| Image dimension SSOT                 | `src/data/site/image-dimensions.json` (rebuilt by `scripts/generate-image-dimensions.mjs`; injected at build via `vendor/integration/img-dimensions.ts`)                 |
+| R2 asset upload + auto-prune         | `scripts/fast-upload-r2.mjs` (uploads `public/` assets, prunes stale R2 objects each deploy)                                                                             |
+| Technical audit & test records       | `docs/technical-audit-2026-10.md` (audit + inquiry T1鈥揟5 + post-mortems), `docs/ai-visibility-baseline.md` (AI visibility protocol)                                    |
 
 > **For AI agents:** always run `npm run check` + `npm run build` after changes and re-verify the gates listed in `AGENTS.md` (hreflang/canonical/link/translation-gap scans, zero U+FFFD).
 
@@ -222,7 +222,7 @@ All locale URLs use **path-based** format: `felizbay.com/fr/products`, `felizbay
 鈹? 鈹? 鈹斺攢鈹€ geo-score.ts
 鈹? 鈹斺攢鈹€ wrangler.toml
 鈹溾攢鈹€ workers/shared/ # Shared worker code (auth.ts, schema.ts, news-render.ts, client.ts, assert-admin.ts)
-鈹溾攢鈹€ migrations/ # D1 migrations 0000鈥?005 (inquiry, news, rate_limit, advisor_event, better-auth tables)
+鈹溾攢鈹€ migrations/ # D1 migrations 0000-0012 (inquiry, news, rate_limit, advisor_event, better-auth tables)
 鈹溾攢鈹€ docs/ # technical-audit-2026-10.md (audit + inquiry test record), ai-visibility-baseline.md (AI visibility protocol)
 鈹溾攢鈹€ scripts/ # Build & utility scripts (60+ files)
 鈹溾攢鈹€ .github/workflows/ci.yml # PR quality gate (check + build + worker dry-runs)

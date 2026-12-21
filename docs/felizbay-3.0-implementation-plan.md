@@ -89,6 +89,8 @@
 
 ## PR-08 · B2B CRM / RFQ
 
+状态：框架已完成（2026-12-21）。新增 `0012_crm_pipeline.sql`（lead/lead_activity/lead_product_interest/lead_source/quotation）；contact-worker 每次询价生成 `RFQ-YYYYMM-XXXX` 与 lead、兴趣、来源、活动记录；admin-worker 增加 leads 列表/详情/状态/活动/报价/CSV；后台新增 `/keystatic/crm/`。已验证：wholesale 提交写入 RFQ、target price、private label、工厂型号、来源与活动；contact/admin Worker dry-run 通过。公开表单的结构化新字段尚未在 37 语言表单 UI 暴露，API 已接受。
+
 范围：`0012_crm_pipeline.sql`（lead/activity/product_interest/source/assignment）；询价表单新增结构化字段（business type/country/factory SKU/quantity/target price/private label/packaging/certs/delivery/file）；RFQ 编号；后台 `keystatic/crm/*`；CSV/报价记录。
 
 验收：提交生成 RFQ；Lead 状态流转；后台鉴权；原 `inquiry` 数据不丢；无公开 CRM API。

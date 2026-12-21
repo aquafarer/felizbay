@@ -132,6 +132,116 @@ export type Inquiry = typeof inquiry.$inferSelect;
 export type InquiryStatus = 'new' | 'contacted' | 'quoted' | 'closed';
 export const INQUIRY_STATUSES: InquiryStatus[] = ['new', 'contacted', 'quoted', 'closed'];
 
+// B2B CRM: one lead per inquiry, with RFQ number and pipeline status.
+export const lead = sqliteTable(
+  'lead',
+  {
+    id: text('id').primaryKey(),
+    inquiryId: text('inquiry_id').references(() => inquiry.id, { onDelete: 'set null' }),
+    rfqNumber: text('rfq_number').notNull().unique(),
+    email: text('email').notNull(),
+    name: text('name').notNull().default(''),
+    company: text('company').notNull().default(''),
+    country: text('country').notNull().default(''),
+    phone: text('phone').notNull().default(''),
+    businessType: text('business_type').notNull().default('other'),
+    status: text('status').notNull().default('new'), // LeadStatus
+    ownerEmail: text('owner_email').notNull().default(''),
+    source: text('source').notNull().default(''),
+    locale: text('locale').notNull().default('en'),
+    targetPrice: text('target_price').notNull().default(''),
+    deliveryDate: text('delivery_date').notNull().default(''),
+    privateLabel: integer('private_label', { mode: 'boolean' }).notNull().default(false),
+    packaging: text('packaging').notNull().default(''),
+    certifications: text('certifications').notNull().default(''),
+    factoryModels: text('factory_models').notNull().default(''),
+    estimatedValueCents: integer('estimated_value_cents'),
+    currency: text('currency').notNull().default('USD'),
+    notes: text('notes').notNull().default(''),
+    createdAt: integer('created_at', { mode: 'timestamp_ms' }).notNull(),
+    updatedAt: integer('updated_at', { mode: 'timestamp_ms' }).notNull(),
+  },
+  (table) => [
+    index('lead_status_created_idx').on(table.status, table.createdAt),
+    index('lead_email_idx').on(table.email),
+    index('lead_owner_idx').on(table.ownerEmail),
+  ]
+);
+
+export type Lead = typeof lead.$inferSelect;
+export type LeadStatus = 'new' | 'qualified' | 'contacted' | 'quoted' | 'won' | 'lost' | 'closed';
+export const LEAD_STATUSES: LeadStatus[] = ['new', 'qualified', 'contacted', 'quoted', 'won', 'lost', 'closed'];
+
+export const leadActivity = sqliteTable(
+  'lead_activity',
+  {
+    id: text('id').primaryKey(),
+    leadId: text('lead_id')
+      .notNull()
+      .references(() => lead.id, { onDelete: 'cascade' }),
+    activityType: text('activity_type').notNull().default('note'),
+    body: text('body').notNull().default(''),
+    actor: text('actor').notNull().default(''),
+    createdAt: integer('created_at', { mode: 'timestamp_ms' }).notNull(),
+  },
+  (table) => [index('lead_activity_lead_created_idx').on(table.leadId, table.createdAt)]
+);
+
+export const leadProductInterest = sqliteTable(
+  'lead_product_interest',
+  {
+    id: text('id').primaryKey(),
+    leadId: text('lead_id')
+      .notNull()
+      .references(() => lead.id, { onDelete: 'cascade' }),
+    productInterest: text('product_interest').notNull().default(''),
+    factoryModel: text('factory_model').notNull().default(''),
+    sku: text('sku').notNull().default(''),
+    quantity: text('quantity').notNull().default(''),
+    targetPrice: text('target_price').notNull().default(''),
+    notes: text('notes').notNull().default(''),
+    createdAt: integer('created_at', { mode: 'timestamp_ms' }).notNull(),
+  },
+  (table) => [index('lead_product_interest_lead_idx').on(table.leadId)]
+);
+
+export const leadSource = sqliteTable(
+  'lead_source',
+  {
+    id: text('id').primaryKey(),
+    leadId: text('lead_id')
+      .notNull()
+      .references(() => lead.id, { onDelete: 'cascade' }),
+    source: text('source').notNull().default(''),
+    medium: text('medium').notNull().default(''),
+    campaign: text('campaign').notNull().default(''),
+    referrer: text('referrer').notNull().default(''),
+    landingPath: text('landing_path').notNull().default(''),
+    createdAt: integer('created_at', { mode: 'timestamp_ms' }).notNull(),
+  },
+  (table) => [index('lead_source_lead_idx').on(table.leadId)]
+);
+
+export const quotation = sqliteTable(
+  'quotation',
+  {
+    id: text('id').primaryKey(),
+    leadId: text('lead_id')
+      .notNull()
+      .references(() => lead.id, { onDelete: 'cascade' }),
+    quoteNumber: text('quote_number').notNull().unique(),
+    status: text('status').notNull().default('draft'),
+    currency: text('currency').notNull().default('USD'),
+    totalCents: integer('total_cents').notNull().default(0),
+    validUntil: text('valid_until').notNull().default(''),
+    notes: text('notes').notNull().default(''),
+    createdAt: integer('created_at', { mode: 'timestamp_ms' }).notNull(),
+    updatedAt: integer('updated_at', { mode: 'timestamp_ms' }).notNull(),
+  },
+  (table) => [index('quotation_lead_idx').on(table.leadId)]
+);
+
+
 // News posts (English-only canonical content; per-language chrome is applied
 // by the news-worker when rendering /news and /{lang}/news routes).
 export const newPost = sqliteTable(

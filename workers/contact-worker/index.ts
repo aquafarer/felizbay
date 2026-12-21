@@ -1,5 +1,5 @@
 import { createDb } from '../shared/client';
-import { inquiry } from '../shared/schema';
+import { inquiry, lead, leadActivity, leadProductInterest, leadSource } from '../shared/schema';
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const SPAM_KEYWORDS = /\b(viagra|cialis|crypto airdrop|investment opportunity|casino|betting)\b/i;
@@ -169,6 +169,15 @@ function normalizeInquiryType(value: string): InquiryType {
   return (INQUIRY_TYPES as readonly string[]).includes(value) ? (value as InquiryType) : 'other';
 }
 
+function makeRfqNumber(date: Date): string {
+  const month = `${date.getUTCFullYear()}${String(date.getUTCMonth() + 1).padStart(2, '0')}`;
+  const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+  const bytes = crypto.getRandomValues(new Uint8Array(4));
+  let suffix = '';
+  for (const byte of bytes) suffix += alphabet[byte % alphabet.length];
+  return `RFQ-${month}-${suffix}`;
+}
+
 const EMAIL_TYPE_TAG: Record<InquiryType, string> = {
   retail: 'RETAIL',
   wholesale: 'WHOLESALE',
@@ -191,6 +200,17 @@ interface ParsedSubmission {
     | 'orderVolume'
     | 'productInterest'
     | 'customization'
+    | 'targetPrice'
+    | 'deliveryDate'
+    | 'privateLabel'
+    | 'packaging'
+    | 'certifications'
+    | 'factoryModels'
+    | 'source'
+    | 'medium'
+    | 'campaign'
+    | 'referrer'
+    | 'landingPath'
     | 'subject'
     | 'message',
     string
@@ -241,6 +261,17 @@ async function parseSubmission(request: Request): Promise<ParsedSubmission | nul
       orderVolume: s(raw.orderVolume, 40),
       productInterest: s(raw.productInterest, 100),
       customization: s(raw.customization, 100),
+      targetPrice: s(raw.targetPrice, 100),
+      deliveryDate: s(raw.deliveryDate, 40),
+      privateLabel: s(raw.privateLabel, 20),
+      packaging: s(raw.packaging, 200),
+      certifications: s(raw.certifications, 200),
+      factoryModels: s(raw.factoryModels, 300),
+      source: s(raw.source || raw.utm_source, 100),
+      medium: s(raw.medium || raw.utm_medium, 100),
+      campaign: s(raw.campaign || raw.utm_campaign, 100),
+      referrer: s(raw.referrer, 400),
+      landingPath: s(raw.landingPath, 300),
       subject: s(raw.subject, 200),
       message: s(raw.message, 4000),
     },
@@ -390,6 +421,68 @@ export default {
       return json({ success: false, error: 'Could not store submission' }, 500);
     }
 
+    // B2B CRM: every inquiry gets an RFQ number and a lead row, so sales can
+    // qualify, assign, add activities and record quotations without touching
+    // the raw submission table. Failure here must not lose the inquiry.
+    let rfqNumber = '';
+    try {
+      const leadId = crypto.randomUUID();
+      rfqNumber = makeRfqNumber(receivedAt);
+      await db.insert(lead).values({
+        id: leadId,
+        inquiryId: id,
+        rfqNumber,
+        email: fields.email.toLowerCase(),
+        name: `${fields.firstName} ${fields.lastName}`.trim(),
+        company: fields.companyName,
+        country: fields.country,
+        phone: fields.tel,
+        businessType: inquiryType,
+        status: 'new',
+        source: fields.source,
+        locale: parsed.locale,
+        targetPrice: fields.targetPrice,
+        deliveryDate: fields.deliveryDate,
+        privateLabel: ['1', 'true', 'yes', 'on'].includes(fields.privateLabel.toLowerCase()),
+        packaging: fields.packaging,
+        certifications: fields.certifications,
+        factoryModels: fields.factoryModels,
+        notes: fields.customization,
+        createdAt: receivedAt,
+        updatedAt: receivedAt,
+      });
+      await db.insert(leadActivity).values({
+        id: crypto.randomUUID(),
+        leadId,
+        activityType: 'note',
+        body: 'Lead created from contact form.',
+        actor: 'system',
+        createdAt: receivedAt,
+      });
+      await db.insert(leadProductInterest).values({
+        id: crypto.randomUUID(),
+        leadId,
+        productInterest: fields.productInterest,
+        factoryModel: fields.factoryModels,
+        quantity: fields.orderVolume,
+        targetPrice: fields.targetPrice,
+        notes: fields.customization,
+        createdAt: receivedAt,
+      });
+      await db.insert(leadSource).values({
+        id: crypto.randomUUID(),
+        leadId,
+        source: fields.source,
+        medium: fields.medium,
+        campaign: fields.campaign,
+        referrer: fields.referrer,
+        landingPath: fields.landingPath,
+        createdAt: receivedAt,
+      });
+    } catch (e) {
+      console.error('Lead creation failed:', e);
+    }
+
     if (env.CONTACT_RESEND_API_KEY && env.CONTACT_FROM_EMAIL) {
       const fromName = env.CONTACT_FROM_NAME || 'Felizbay Contact';
       const from = `${fromName} <${env.CONTACT_FROM_EMAIL}>`;
@@ -441,6 +534,6 @@ export default {
       return json({ success: false, error: 'Contact service not configured.' }, 500);
     }
 
-    return json({ success: true, id, receivedAt: receivedAt.toISOString() });
+    return json({ success: true, id, rfqNumber: rfqNumber || null, receivedAt: receivedAt.toISOString() });
   },
 };
