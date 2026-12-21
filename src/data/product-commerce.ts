@@ -96,6 +96,7 @@ export interface CommerceProduct {
 }
 
 export interface CheckoutCatalogEntry {
+  productId: string;
   name: string;
   slug: string;
   unitAmount: number;
@@ -128,6 +129,7 @@ export const CHECKOUT_CATALOG: Record<string, CheckoutCatalogEntry> = Object.fro
     return [
       sku,
       {
+        productId: product.productId,
         name: product.checkoutName ?? product.name,
         slug: product.slug,
         unitAmount: Math.round(offer.price.amount * 100),

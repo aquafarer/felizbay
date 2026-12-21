@@ -2,7 +2,7 @@
 
 > 最后更新: 2026-10-21 (P6 WebP 图片迁移: 15 张 >100KB 产品图转 WebP 1600px q82, 18.5MB→0.85MB; 蜜罐误伤修复: Contact.astro 页面 JS 提交前删除 email_confirm 字段, 事故复盘见 docs/technical-audit-2026-10.md §2.1; R2 自动 prune: fast-upload-r2.mjs 每次 deploy 自动清理本地已删除的 R2 对象; www→apex 301: Cloudflare Redirect Rule 单跳路径保留; 完整审计记录见 docs/technical-audit-2026-10.md)
 > 项目路径: `D:\Github\Felizbay`
-> 在线网址: https://felizbay.com (Cloudflare Pages + 5 Workers)
+> 在线网址: https://felizbay.com (Cloudflare Pages + 6 Workers)
 > 构建命令: `npm run build` → 输出到 `dist/` 目录
 > 部署命令: `npx wrangler pages deploy dist/ --project-name felizbay`
 
@@ -125,14 +125,15 @@
 │   ├── content.config.ts    # Astro Content Collections 定义
 │   └── utils/
 │       └── products.ts      # 产品工具函数
-├── workers/                 # Cloudflare Workers (5 个)
+├── workers/                 # Cloudflare Workers (6 个)
 │   ├── admin-worker/        # better-auth 认证 + GitHub CRUD + D1 查询
 │   ├── ai-worker/           # AI 问答/嵌入/向量检索 + 知识库重建 (Vectorize ai-index-v2)
 │   ├── automation-worker/   # 每日 cron: D1 清理 + IndexNow + GEO 流水线
+│   ├── commerce-worker/     # 匿名购物车 API (D1 cart/cart_item, 服务端价格重算)
 │   ├── contact-worker/      # 联系表单 (D1 + Turnstile + Resend)
 │   ├── news-worker/         # D1 驱动的新闻/RSS/新闻 sitemap
 │   └── shared/              # 共享代码 (auth.ts, schema.ts, client.ts, news-render.ts, assert-admin.ts)
- ├── migrations/              # D1 迁移 0000–0005 (初始化, news, rate_limit, inquiry_ip, inquiry_routing, advisor_event)
+ ├── migrations/              # D1 迁移 0000–0010 (init, news, rate_limit, inquiry, advisor, commerce, payment, inventory, customer, attribution)
 ├── functions/
 │   └── _middleware.ts       # Cloudflare Pages Functions 中间件
 ├── scripts/                 # 构建/部署/工具脚本 (~60 个)
@@ -828,6 +829,7 @@ Cloudflare CDN (全球边缘网络)
 API / 动态请求
   ├─ ai-worker → Vectorize + R2
   ├─ admin-worker → better-auth + GitHub CRUD + D1
+  ├─ commerce-worker → D1 购物车 (服务端价格重算, 匿名 cookie)
   ├─ contact-worker → D1 + Turnstile + Resend
   ├─ news-worker → D1 (news/rss)
   └─ automation-worker → D1 清理 + IndexNow + R2 (定时任务)

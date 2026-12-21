@@ -1,0 +1,18 @@
+name = "felizbay-commerce"
+main = "index.ts"
+compatibility_date = "2026-07-08"
+compatibility_flags = ["nodejs_compat"]
+
+routes = [{ pattern = "felizbay.com/api/cart*", zone_name = "felizbay.com" }]
+
+[vars]
+SITE_ORIGIN = "https://felizbay.com"
+
+# Shared cart/order database (migrations in ../../migrations, 0006+ are
+# commerce tables). The worker only reads catalog prices from
+# src/data/product-commerce.ts and never trusts client amounts.
+[[d1_databases]]
+binding = "DB"
+database_name = "Felizbay-db"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+migrations_dir = "../../migrations"

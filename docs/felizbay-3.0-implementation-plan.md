@@ -65,6 +65,8 @@
 
 ## PR-05 · 购物车与交易 API
 
+状态：已完成（2026-12-21）。落地 `workers/commerce-worker/`（`GET /api/cart`、`POST /api/cart/items`、`PUT/DELETE /api/cart/items/:sku`、`DELETE /api/cart`），匿名 HttpOnly cookie、同源校验、D1 限流、服务端按 `product-commerce.ts` 重算价格、`PUT` 幂等、过期购物车清理；`deploy-workers` 与 README/TECH worker 清单已更新。本地集成测试通过：加购累计、重复 PUT 幂等、未知 SKU/数量/跨源 4xx、删除清空、cookie 延续。
+
 范围：`workers/commerce-worker` 路由：`GET /api/cart`、`POST /api/cart/items`、`PATCH/DELETE /api/cart/items/:id`；匿名 session + 过期清理；限流；服务端价格重算；重复请求幂等。
 
 验收（对应整改文档）：游客可加购/改数量/删除；服务端校验价格；重复请求不重复添加；过期购物车可清理；API 限流生效。

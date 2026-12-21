@@ -20,6 +20,7 @@
     "deploy:r2cors": "npx wrangler r2 bucket cors set felizbay-assets --file scripts/r2-cors.json",
     "deploy:pages": "npx wrangler pages deploy dist/ --project-name felizbay",
     "deploy:worker-contact": "npx wrangler deploy -c workers/contact-worker/wrangler.toml",
+    "deploy:worker-commerce": "npx wrangler deploy -c workers/commerce-worker/wrangler.toml",
     "deploy:worker-ai": "npx wrangler deploy -c workers/ai-worker/wrangler.toml",
     "deploy:worker-admin": "npx wrangler deploy -c workers/admin-worker/wrangler.toml",
     "deploy:worker-news": "npx wrangler deploy -c workers/news-worker/wrangler.toml",
