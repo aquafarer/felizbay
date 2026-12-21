@@ -1,38 +1,8 @@
+import { CHECKOUT_CATALOG } from '../../src/data/product-commerce';
+
 interface CheckoutEnv {
   STRIPE_SECRET_KEY?: string;
 }
-
-interface CatalogEntry {
-  name: string;
-  slug: string;
-  unitAmount: number;
-  currency: string;
-  image: string;
-}
-
-const PRODUCT_CATALOG: Record<string, CatalogEntry> = {
-  'FZ-POOL-RND-BLUE': {
-    name: 'Round Blue Inflatable Drop Stitch Swimming Pool',
-    slug: 'round-blue-drop-stitch-pool',
-    unitAmount: 29900,
-    currency: 'usd',
-    image: '/images/pools/round-blue-pool-studio.webp',
-  },
-  'FZ-POOL-RND-GREY': {
-    name: 'Round Grey Inflatable Drop Stitch Swimming Pool',
-    slug: 'round-grey-drop-stitch-pool',
-    unitAmount: 39900,
-    currency: 'usd',
-    image: '/images/pools/round-grey-pool-studio.webp',
-  },
-  'FZ-SPA-RND': {
-    name: 'Round Drop-Stitch Soaking Pool with Built-In Seats',
-    slug: 'hot-tub-round',
-    unitAmount: 49900,
-    currency: 'usd',
-    image: '/images/pools/round-spa-tub.webp',
-  },
-};
 
 const SUPPORTED_LANGS = new Set([
   'en',
@@ -91,7 +61,7 @@ export const onRequestPost: (...args: any[]) => any = async (context: any) => {
     }
   }
 
-  const entry = PRODUCT_CATALOG[sku];
+  const entry = CHECKOUT_CATALOG[sku];
   if (!entry) {
     return Response.json({ error: 'Unknown product SKU.' }, { status: 400 });
   }

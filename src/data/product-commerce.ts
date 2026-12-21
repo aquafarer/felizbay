@@ -1,0 +1,134 @@
+/**
+ * Retail / wholesale commerce view — the single source for purchasable data.
+ *
+ * `product-commerce.json` holds only structured commerce facts (price, SKU,
+ * dimensions, packing, inventory, verification status). Marketing copy stays in
+ * `products.ts`, factory specifications stay in `pool-catalog.ts`, and MDX
+ * frontmatter stays the page-level source for display copy.
+ *
+ * Rules enforced by scripts/validate-product-data.ts:
+ * - retail price and factory FOB price never share a field;
+ * - a missing value stays missing (`verified: 'pending'` + `missingData`);
+ * - the Stripe checkout catalog and the merchant feed read this file, so a
+ *   price change has exactly one source.
+ */
+import commerceData from './product-commerce.json';
+
+export type CommerceChannel = 'retail' | 'wholesale';
+export type VerificationStatus = 'verified' | 'pending' | 'not_applicable';
+
+export interface Money {
+  amount: number;
+  currency: 'USD';
+}
+
+export interface RetailOffer {
+  price: Money;
+  enabled: boolean;
+  note?: string;
+}
+
+export interface WholesaleReference {
+  fobFromUsd?: number;
+  incoterm?: string;
+  priceBasis?: string;
+}
+
+export interface ProductDimensions {
+  outerDiameterM?: number;
+  outerLengthM?: number;
+  outerWidthM?: number;
+  innerDiameterM?: number;
+  innerLengthM?: number;
+  innerWidthM?: number;
+  heightM?: number;
+  wallThicknessCm?: number;
+}
+
+export interface ProductCapacity {
+  recommendedFillHeightM?: number;
+  waterVolumeL?: number;
+  filledWeightKg?: number;
+}
+
+export interface ProductShipping {
+  packedLengthCm?: number;
+  packedWidthCm?: number;
+  packedHeightCm?: number;
+  packedWeightKg?: number;
+}
+
+export interface ProductInventory {
+  tracked: boolean;
+  inStock: boolean;
+  quantity?: number;
+}
+
+export interface CommerceProduct {
+  productId: string;
+  slug: string;
+  name: string;
+  channel: CommerceChannel;
+  retailSku?: string;
+  checkoutName?: string;
+  factorySeriesIds: string[];
+  factoryModelIds: string[];
+  image: string;
+  retail?: RetailOffer;
+  wholesale?: WholesaleReference;
+  dimensions: ProductDimensions;
+  capacity: ProductCapacity;
+  shipping: ProductShipping;
+  inventory: ProductInventory;
+  includedAccessories: string[];
+  compatibleEquipment: string[];
+  verified: VerificationStatus;
+  missingData: string[];
+}
+
+export interface CheckoutCatalogEntry {
+  name: string;
+  slug: string;
+  unitAmount: number;
+  currency: string;
+  image: string;
+}
+
+export const commerceProducts: readonly CommerceProduct[] = (
+  commerceData as unknown as { products: CommerceProduct[] }
+).products;
+
+export const retailProducts: readonly CommerceProduct[] = commerceProducts.filter(
+  (product) => product.channel === 'retail'
+);
+
+/** Retail products explicitly enabled for single-piece online checkout. */
+export const checkoutProducts: readonly CommerceProduct[] = retailProducts.filter(
+  (product) => product.retail?.enabled === true && Boolean(product.retailSku)
+);
+
+/**
+ * Catalog consumed by functions/api/checkout.ts and the merchant feed.
+ * Price is stored in USD dollars in JSON and converted to the smallest unit
+ * (cents) exactly once, here.
+ */
+export const CHECKOUT_CATALOG: Record<string, CheckoutCatalogEntry> = Object.fromEntries(
+  checkoutProducts.map((product) => {
+    const sku = product.retailSku as string;
+    const offer = product.retail as RetailOffer;
+    return [
+      sku,
+      {
+        name: product.checkoutName ?? product.name,
+        slug: product.slug,
+        unitAmount: Math.round(offer.price.amount * 100),
+        currency: offer.price.currency.toLowerCase(),
+        image: product.image,
+      },
+    ];
+  })
+);
+
+export function getCommerceProduct(productId: string): CommerceProduct | undefined {
+  return commerceProducts.find((product) => product.productId === productId);
+}

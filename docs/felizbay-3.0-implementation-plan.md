@@ -28,6 +28,8 @@
 
 ## PR-02 · 产品数据 SSOT 与校验
 
+状态：已完成（2026-12-21）。落地文件：`src/data/product-commerce.json`（结构化 commerce 数据，6 产品）、`src/data/product-commerce.ts`（类型与 CHECKOUT_CATALOG 派生）、`scripts/validate-product-data.ts`（`npm run validate:commerce`，已接入 `npm run check`）；`functions/api/checkout.ts` 与 `scripts/generate-merchant-feed.mjs` 改为读取同一数据源。
+
 范围：
 
 - 新增 `src/data/product-commerce.ts`（架构文档 §2.1 字段），映射现有 6 个 `products.ts` ID 与 MDX `sku/price/specs`；未确认字段显式 `verified: 'pending'`。

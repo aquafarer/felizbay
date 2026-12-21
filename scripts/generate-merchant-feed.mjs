@@ -6,8 +6,9 @@
  *
  * Eligibility gate (per 如何用GoogleMerchantCenter对接商品数据.txt):
  *   ONLY products with a live Stripe checkout entry land in the feed.
- *   The eligibility list is the PRODUCT_CATALOG in functions/api/checkout.ts —
- *   the single place that defines what the site can actually sell online.
+ *   The eligibility list is the `retail` entries in
+ *   src/data/product-commerce.json (retail.enabled=true) — the same file
+ *   functions/api/checkout.ts imports, so feed and checkout can never drift.
  *   OEM / wholesale / inquiry-only pages (hot-tub SPA pages publish FOB
  *   wholesale prices, no sku, no checkout) are excluded by design.
  *
@@ -39,19 +40,20 @@ function readCheckoutEnabled() {
   return m[1] === 'true';
 }
 
-/** Parse PRODUCT_CATALOG from functions/api/checkout.ts (single eligibility source). */
-function parseCheckoutCatalog() {
-  const src = readFileSync(path.join(ROOT, 'functions/api/checkout.ts'), 'utf8');
-  const block = src.slice(src.indexOf('PRODUCT_CATALOG'), src.indexOf('};', src.indexOf('PRODUCT_CATALOG')));
+/** Read the enabled retail offers from src/data/product-commerce.json. */
+function readCommerceCatalog() {
+  const file = path.join(ROOT, 'src/data/product-commerce.json');
+  const data = JSON.parse(readFileSync(file, 'utf8'));
   const entries = {};
-  const re =
-    /'(FZ-[A-Z0-9-]+)':\s*\{[\s\S]*?name:\s*'([^']+)'[\s\S]*?slug:\s*'([^']+)'[\s\S]*?unitAmount:\s*(\d+)[\s\S]*?currency:\s*'([^']+)'[\s\S]*?image:\s*'([^']+)'/g;
-  let m;
-  while ((m = re.exec(block))) {
-    entries[m[1]] = { name: m[2], slug: m[3], unitAmount: Number(m[4]), currency: m[5], image: m[6] };
-  }
-  if (Object.keys(entries).length === 0) {
-    throw new Error('Failed to parse PRODUCT_CATALOG from functions/api/checkout.ts');
+  for (const product of data.products) {
+    if (!product.retailSku || !product.retail || product.retail.enabled !== true) continue;
+    entries[product.retailSku] = {
+      name: product.checkoutName || product.name,
+      slug: product.slug,
+      unitAmount: Math.round(product.retail.price.amount * 100),
+      currency: String(product.retail.price.currency).toLowerCase(),
+      image: product.image,
+    };
   }
   return entries;
 }
@@ -96,7 +98,7 @@ const xmlEscape = (s) =>
     .replace(/"/g, '&quot;')
     .replace(/'/g, '&apos;');
 
-const catalog = parseCheckoutCatalog();
+const catalog = readCommerceCatalog();
 
 // Checkout disabled → nothing is purchasable online → emit an empty (but valid)
 // feed so Google Merchant Center drops the items instead of serving buyable
@@ -120,6 +122,13 @@ if (!readCheckoutEnabled()) {
 const errors = [];
 const warnings = [];
 const items = [];
+
+if (Object.keys(catalog).length === 0) {
+  console.error(
+    '[merchant-feed] CHECKOUT_ENABLED=true but src/data/product-commerce.json has no enabled retail offers.'
+  );
+  process.exit(1);
+}
 
 for (const [sku, entry] of Object.entries(catalog)) {
   const mdx = readMdxFrontmatter(entry.slug);
