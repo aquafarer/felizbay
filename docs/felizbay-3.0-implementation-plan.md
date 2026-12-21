@@ -1,0 +1,122 @@
+# Felizbay 3.0 — 实施计划（12 个 PR）
+
+> 依据 `docs/felizbay-3.0-audit.md` 与 `docs/felizbay-3.0-architecture.md`。
+> 每个 PR 独立可回滚；不合并多个领域。合并前必须通过：`npm run check`、`npm run build`、相关新增测试；发布前追加 `prod-smoke`。
+
+## 执行顺序与依赖
+
+| PR    | 主题                 | 优先级 | 依赖     | 主要文件                                                                     |
+| ----- | -------------------- | ------ | -------- | ---------------------------------------------------------------------------- |
+| PR-01 | 审计与基线           | P0     | —        | `docs/felizbay-3.0-*.md`（本次交付）                                         |
+| PR-02 | 产品数据 SSOT + 校验 | P0     | PR-01    | `src/data/product-commerce.ts`、`scripts/validate-product-data.mjs`          |
+| PR-03 | 规格与安全证据关联   | P0     | PR-02    | `product-compliance.ts`、`product-page-content.ts`、证据 JSON                |
+| PR-04 | Commerce 数据库迁移  | P0     | PR-02    | `migrations/0006–0010`、`workers/shared/schema`                              |
+| PR-05 | 购物车/交易 API      | P0     | PR-04    | `workers/commerce-worker/*`                                                  |
+| PR-06 | 结账与支付           | P0     | PR-05    | `src/pages/{cart,checkout,order-confirmation}`、commerce-worker              |
+| PR-07 | 库存与配送           | P1     | PR-05    | `product-shipping.ts`、inventory 表、`/api/shipping/quote`                   |
+| PR-08 | B2B CRM / RFQ        | P1     | PR-04    | `migrations/0011_crm_pipeline.sql`、contact/admin worker、keystatic/crm      |
+| PR-09 | AI Advisor 3.0       | P1     | PR-02/03 | `workers/ai-worker/*`、`src/lib/advisor/*`                                   |
+| PR-10 | SEO/GEO 质量治理     | P1     | PR-01/03 | `scripts/seo-quality-audit.mjs`、`i18n-quality-audit.mjs`、automation-worker |
+| PR-11 | 营销归因与看板       | P2     | PR-04/06 | `0012_marketing_attribution.sql`、admin-worker、analytics                    |
+| PR-12 | 回归与性能           | P0     | 全部     | `scripts/prod-commerce-smoke.mjs`、CI、性能优化                              |
+
+## PR-01 · 审计与基线（已完成）
+
+交付：4 份文档；记录 6 个零售产品、3 个可购 SKU、单件 Stripe 但默认关闭、无购物车/订单、无 CRM/AI 结构化 API、无电商归因。
+
+验收：文档与源码一致；不改源码。
+
+## PR-02 · 产品数据 SSOT 与校验
+
+范围：
+
+- 新增 `src/data/product-commerce.ts`（架构文档 §2.1 字段），映射现有 6 个 `products.ts` ID 与 MDX `sku/price/specs`；未确认字段显式 `verified: 'pending'`。
+- 新增 `scripts/validate-product-data.mjs`：SKU 唯一、价格>0、币种合法、图片存在、零售价≠FOB、尺寸/容量/重量不互相替代、兼容关系必须引用有效工厂型号、缺数据不得自动补全。
+- 将 `functions/api/checkout.ts` 的 `PRODUCT_CATALOG` 改为读取同一数据源（构建产物或生成文件），消除价格双源。
+- 不修改公开页面行为（本 PR 仅数据层 + 校验）。
+
+验收：
+
+- 6 个零售产品可读；3 个可购 SKU 正常；48 工厂 SKU 不丢失。
+- 零售价与 FOB 无交叉引用；`validate-product-data` 0 error。
+- 现有 `npm run check`/`build`/`validate-dist`/Merchant Feed（关闭态）保持通过。
+
+## PR-03 · 规格与安全证据
+
+范围：
+
+- 为 `product-compliance.ts` / `product-page-content.ts` 增加证据引用（报告 ID、型号、条件、验证日期），新增 `ContentEvidence` TS 类型与校验。
+- PDP 仅对已验证规格展示“confirmed”；未验证显示提示，不出现在 Offer/Merchant Feed。
+- 压力/承重/电气/认证声明必须绑定 SKU 与报告；禁止跨型号复用测试结论。
+
+验收：证据覆盖率报表；无证据主张为 0；PDP/JSON-LD 不再输出未验证数值。
+
+## PR-04 · Commerce 数据库
+
+范围：新增 `0006_commerce_core.sql`（cart/cart_item/orders/order_item/order_address）、`0007_payment_events.sql`、`0008_inventory.sql`、`0009_customer_data.sql`、`0010_marketing_attribution.sql`；`workers/shared/schema` 同步类型。
+
+验收：本地 D1 迁移可重复执行；外键/唯一索引（provider_event_id）；不影响现有 inquiry/rate_limit/advisor_event。
+
+## PR-05 · 购物车与交易 API
+
+范围：`workers/commerce-worker` 路由：`GET /api/cart`、`POST /api/cart/items`、`PATCH/DELETE /api/cart/items/:id`；匿名 session + 过期清理；限流；服务端价格重算；重复请求幂等。
+
+验收（对应整改文档）：游客可加购/改数量/删除；服务端校验价格；重复请求不重复添加；过期购物车可清理；API 限流生效。
+
+## PR-06 · 结账与支付
+
+范围：`/cart`、`/checkout`、`/order-confirmation/[orderNumber]`、账户订单页；Payment Adapter（Stripe Sandbox 优先）；`POST /api/checkout/session`；`POST /api/webhooks/payment` 验签+幂等；订单状态机；PDP CTA 由数据驱动启用。
+
+验收：Sandbox 端到端下单；webhook 重放不重复订单/扣库存；服务端金额为准；移动端可用；`CHECKOUT_ENABLED` 与 Stripe 配置一致。
+
+## PR-07 · 库存与配送
+
+范围：库存表与保留/释放；`product-shipping.ts` 规则；`/api/shipping/quote`；结账页运费；缺货/超卖保护。
+
+验收：库存扣减与回滚正确；运费按国家/重量计算；并发下单不超卖。
+
+## PR-08 · B2B CRM / RFQ
+
+范围：`0011_crm_pipeline.sql`（lead/activity/product_interest/source/assignment）；询价表单新增结构化字段（business type/country/factory SKU/quantity/target price/private label/packaging/certs/delivery/file）；RFQ 编号；后台 `keystatic/crm/*`；CSV/报价记录。
+
+验收：提交生成 RFQ；Lead 状态流转；后台鉴权；原 `inquiry` 数据不丢；无公开 CRM API。
+
+## PR-09 · AI Advisor 3.0
+
+范围：`src/lib/advisor/{product-matcher,compatibility,calculator}.ts` 确定性实现；ai-worker 新 API；推荐响应含 evidence；扩 `advisor_event` 事件；严格使用 `product-commerce` 的 verified 数据。
+
+验收（对应整改文档）：不推荐不存在 SKU；不编造尺寸/认证；不兼容配件不推荐；无法确认时明确提示；每条推荐可追溯到数据字段；旧 `/api/ask` 兼容。
+
+## PR-10 · SEO/GEO 质量治理
+
+范围：`seo-quality-audit.mjs`（100 分制内部指标）、`i18n-quality-audit.mjs`（缺译/hreflang/单位/SKU 不变性/英文残留）、证据结构与页面评分接入；automation-worker 增加 brand-mention/citation/product-accuracy 报告；自动内容审核状态机。
+
+验收：审计脚本可重复；现有 sitemap/hreflang/canonical 0 回归；自动生成内容不直接发布；基线 26 问题×6 平台保留。
+
+## PR-11 · 营销归因与看板
+
+范围：GA4 ecommerce 事件（可选）+ D1 事件表；first/last touch；admin 看板（Revenue/Orders/AOV/Top Products/Leads/AI assisted）；零售与 B2B 金额分栏。
+
+验收：事件无 PII；订单/询盘可归因；看板数字与 D1 一致；AI 来源不并入 Direct。
+
+## PR-12 · 回归与性能
+
+范围：扩展 `prod-smoke`（不删除现有 60 项）；`prod-commerce-smoke`（Sandbox/幂等/webhook）；移动端性能优化（延迟加载 AI、减少首屏 JS、AVIF/WebP）。
+
+验收门槛：
+
+- TypeScript 0 error；Build 成功；现有 smoke 全通过；产品数据无冲突；sitemap/hreflang/canonical 无回归；0 新增断链；Sandbox 支付通过；订单幂等通过；无未处理 Critical/High 安全问题；移动端结账实机通过；AI 固定测试集通过；回滚方案演练通过。
+
+## 发布策略
+
+- 分支：`main` 生产、`develop` 集成、`feature/*` 功能；支付先 Sandbox。
+- 环境隔离：D1/R2/Workers 开发与生产分离；禁止开发环境操作生产订单。
+- 分阶段上线：PR-02/03 先数据与证据 → PR-04/05/06 交易 → PR-08/09 B2B/AI → PR-10/11 治理与归因 → PR-12 回归。
+- 每次发布保留 `validate-dist`、`audit-links`、SEO gate、Worker dry-run 作为硬门槛。
+
+## 当前阻塞（需要业务/工厂输入）
+
+1. 蓝色/灰色零售款精确外径/内径/高度、容量、包装尺寸/重量（工厂确认）。
+2. RS2018 包装内容与加热器/过滤/按摩兼容清单（型号级）。
+3. 目标市场支付与物流方案（Stripe 开户资格、配送国家/运费）。
+4. 证据文件（测试报告/认证编号）与 SKU 的对应关系。
