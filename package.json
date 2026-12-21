@@ -44,6 +44,7 @@
     "check:links": "node scripts/audit-dist-links.mjs",
     "validate": "node scripts/validate-dist.mjs",
     "smoke": "node scripts/prod-smoke.mjs",
+    "smoke:commerce": "node scripts/prod-smoke.mjs --commerce",
     "indexnow": "node scripts/indexnow.mjs",
     "fix": "npm run fix:eslint && npm run fix:prettier",
     "fix:eslint": "eslint --fix .",

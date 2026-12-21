@@ -502,6 +502,68 @@ const CHECKS = [
   },
 ];
 
+// Opt-in checks for the commerce/advisor release. They are NOT part of the
+// default 60-check production smoke until the corresponding workers/routes are
+// deployed; run with --commerce after deploying commerce-worker + ai-worker.
+const COMMERCE_CHECKS = [
+  {
+    path: '/cart/',
+    markers: ['Your Cart', 'noindex'],
+    desc: 'commerce: cart page renders and is noindex',
+  },
+  {
+    path: '/checkout/',
+    markers: ['Checkout', 'noindex'],
+    desc: 'commerce: checkout page renders and is noindex',
+  },
+  {
+    path: '/api/cart',
+    contentType: 'application/json',
+    validate: (res) => {
+      try {
+        const body = JSON.parse(res.body);
+        if (!body.cart || !Array.isArray(body.cart.items)) return { ok: false, reason: 'cart shape invalid' };
+        return { ok: true };
+      } catch {
+        return { ok: false, reason: 'cart response is not JSON' };
+      }
+    },
+    desc: 'commerce: cart API returns JSON',
+  },
+  {
+    path: '/api/ai/shopping-guide',
+    method: 'POST',
+    body: { audience: 'personal' },
+    validate: (res) => {
+      try {
+        const body = JSON.parse(res.body);
+        if (!Array.isArray(body.steps) || body.steps.length === 0) return { ok: false, reason: 'guide steps missing' };
+        return { ok: true };
+      } catch {
+        return { ok: false, reason: 'guide response is not JSON' };
+      }
+    },
+    desc: 'advisor: shopping guide API returns steps',
+  },
+  {
+    path: '/api/ai/calculate',
+    method: 'POST',
+    body: { productIdOrSku: 'FZ-SPA-RND' },
+    validate: (res) => {
+      try {
+        const body = JSON.parse(res.body);
+        if (body.status !== 'estimated' || !(body.waterVolumeL > 0)) {
+          return { ok: false, reason: `unexpected calculation: ${res.body.slice(0, 120)}` };
+        }
+        return { ok: true };
+      } catch {
+        return { ok: false, reason: 'calculation response is not JSON' };
+      }
+    },
+    desc: 'advisor: SPA volume calculation returns an estimate',
+  },
+];
+
 /** Request helper with redirect following (max 3 hops) and a hard timeout.
  *  Supports GET (default) and JSON-body POST. `follow: false` returns the
  *  first response (status + location) un-followed. */
@@ -591,9 +653,10 @@ const runCheck = async (check) => {
 };
 
 const main = async () => {
-  console.log(`[prod-smoke] base: ${BASE}, checks: ${CHECKS.length}, timeout: ${TIMEOUT_MS}ms`);
+  const checks = args.includes('--commerce') ? [...CHECKS, ...COMMERCE_CHECKS] : CHECKS;
+  console.log(`[prod-smoke] base: ${BASE}, checks: ${checks.length}, timeout: ${TIMEOUT_MS}ms`);
   const results = [];
-  const queue = [...CHECKS];
+  const queue = [...checks];
   const worker = async () => {
     while (queue.length > 0) {
       const check = queue.shift();
