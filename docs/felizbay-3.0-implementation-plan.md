@@ -105,6 +105,8 @@
 
 ## PR-10 · SEO/GEO 质量治理
 
+状态：审计与基线已完成（2026-12-21）。新增 `scripts/seo-quality-audit.mjs`（100 分制页面评分，排除交易/admin/noindex）与 `scripts/i18n-quality-audit.mjs`（37 UI 字典 parity、产品 SKU 不变性、hreflang 覆盖）；新增 `docs/felizbay-3.0-seo-geo-baseline.md`。实测：3,073 可索引页平均 99.2/100、6 页低于 70；UI key 缺失 0、SKU 差异 0。外部 AI 平台引用/品牌提及监测仍需平台 API 或人工采样，未在本期伪造自动化结果。
+
 范围：`seo-quality-audit.mjs`（100 分制内部指标）、`i18n-quality-audit.mjs`（缺译/hreflang/单位/SKU 不变性/英文残留）、证据结构与页面评分接入；automation-worker 增加 brand-mention/citation/product-accuracy 报告；自动内容审核状态机。
 
 验收：审计脚本可重复；现有 sitemap/hreflang/canonical 0 回归；自动生成内容不直接发布；基线 26 问题×6 平台保留。
