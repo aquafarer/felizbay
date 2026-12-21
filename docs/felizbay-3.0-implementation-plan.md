@@ -57,6 +57,8 @@
 
 ## PR-04 · Commerce 数据库
 
+状态：已完成（2026-12-21）。落地迁移：`0006_commerce_core.sql`（cart/cart_item/orders/order_item/order_address）、`0007_payment_events.sql`（payment/payment_event/refund）、`0008_inventory.sql`（inventory_item/inventory_reservation）、`0009_customer_data.sql`（customer/customer_address）、`0010_marketing_attribution.sql`（analytics_session/analytics_event/order_attribution）。本地 D1 全量迁移可重复执行；已验证金额合计 CHECK、webhook 幂等唯一索引、库存占用 CHECK。Drizzle 类型随 PR-05 commerce-worker 一并引入。
+
 范围：新增 `0006_commerce_core.sql`（cart/cart_item/orders/order_item/order_address）、`0007_payment_events.sql`、`0008_inventory.sql`、`0009_customer_data.sql`、`0010_marketing_attribution.sql`；`workers/shared/schema` 同步类型。
 
 验收：本地 D1 迁移可重复执行；外键/唯一索引（provider_event_id）；不影响现有 inquiry/rate_limit/advisor_event。
