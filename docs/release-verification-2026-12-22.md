@@ -5,12 +5,12 @@
 
 ## 1. Git 版本
 
-| 项目        | 值                                                                          |
-| ----------- | --------------------------------------------------------------------------- |
-| Local HEAD  | `3b3c3e710ec57b4af10cf8b6e33cb1a47a2ab5bb`                                  |
-| origin/main | 同上                                                                        |
-| 同步状态    | `git rev-list --left-right --count origin/main...main` = `0 0`              |
-| 最近提交    | `3b3c3e7 fix: harden GSC retries, automation cleanup auth and health smoke` |
+| 项目        | 值                                                                                |
+| ----------- | --------------------------------------------------------------------------------- |
+| Local HEAD  | `776bd35ceb9251b90c7295dc96d5c1b7858e3c3e`                                        |
+| origin/main | 同上                                                                              |
+| 同步状态    | `git rev-list --left-right --count origin/main...main` = `0 0`                    |
+| 最近提交    | `776bd35 feat: generate SEO tasks from real GSC data and smoke deployed commerce` |
 
 验证命令：
 
