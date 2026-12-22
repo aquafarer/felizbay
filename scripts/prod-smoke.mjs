@@ -507,6 +507,19 @@ const CHECKS = [
 // deployed; run with --commerce after deploying commerce-worker + ai-worker.
 const COMMERCE_CHECKS = [
   {
+    path: '/api/health',
+    contentType: 'application/json',
+    validate: (res) => {
+      try {
+        const body = JSON.parse(res.body);
+        return body.ok === true ? { ok: true } : { ok: false, reason: 'health ok flag missing' };
+      } catch {
+        return { ok: false, reason: 'health response is not JSON' };
+      }
+    },
+    desc: 'operations: health endpoint returns a minimal JSON status',
+  },
+  {
     path: '/cart/',
     markers: ['Your Cart', 'noindex'],
     desc: 'commerce: cart page renders and is noindex',

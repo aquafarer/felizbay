@@ -300,14 +300,14 @@ Two layers of locale detection:
 
 **Two workflows:**
 
-| Workflow     | Trigger        | Steps                                                                                                                                                                                                                                |
-| ------------ | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `ci.yml`     | Pull requests  | npm ci → `npm run check` → `npm run build` (with `PUBLIC_TURNSTILE_SITE_KEY`) → worker dry-run bundles (admin/contact/news/automation)                                                                                               |
-| `deploy.yml` | Push to `main` | credential guard → npm ci → `npm run check` → `npm run build` → R2 upload → Pages deploy → D1 migrations + news seed → `wrangler secret bulk` (contact + admin) → `npm run deploy:workers` (5 workers in parallel) → CDN cache purge |
+| Workflow     | Trigger        | Steps                                                                                                                                                                                                |
+| ------------ | -------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `ci.yml`     | Pull requests  | npm ci → `npm run check` → `npm run build` (with `PUBLIC_TURNSTILE_SITE_KEY`) → commerce/evidence tests → 6 worker dry-run bundles                                                                   |
+| `deploy.yml` | Push to `main` | credential guard → npm ci → `npm run check` → `npm run build` → R2 upload → D1 migrations + schema check → secrets/Vectorize → `npm run deploy:workers` (6 workers) → Pages deploy → CDN cache purge |
 
 **First-time setup (creating Cloudflare resources, domain migration, third-party keys, GitHub secrets):** see [`SETUP.md`](./SETUP.md) — CI only deploys into pre-existing resources (Pages project, R2 buckets, D1 database, zone).
 
-**Required Secrets:** `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_ZONE_ID`, `CF_PROD_D1_ID`, `TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY`, `RESEND_API_KEY`, `CONTACT_EMAIL_TO`, `CONTACT_FROM_EMAIL`, `BETTER_AUTH_SECRET`, `ADMIN_EMAILS`, `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`
+**Required Secrets:** `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_ZONE_ID`, `CF_PROD_D1_ID`, `TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY`, `RESEND_API_KEY`, `CONTACT_EMAIL_TO`, `CONTACT_FROM_EMAIL`, `BETTER_AUTH_SECRET`, `ADMIN_EMAILS`, `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`; commerce/automation optional: `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, `SHIPPING_RATES_JSON`, `ORDER_FROM_EMAIL`, `AUTOMATION_API_TOKEN`, `GSC_CLIENT_ID`, `GSC_CLIENT_SECRET`, `GSC_REFRESH_TOKEN`, `GSC_SITE_URL`.
 
 The deploy workflow degrades gracefully: if the Cloudflare secrets are not configured, the build still runs and only the Cloudflare steps are skipped (via the `guard` step).
 

@@ -82,8 +82,16 @@ export default {
         case '/indexnow':
           return await indexnowHandler(env, request);
         case '/cleanup-db': {
-          if (env.CLEANUP_TOKEN && url.searchParams.get('token') !== env.CLEANUP_TOKEN)
-            return json({ error: 'Unauthorized' }, 401);
+          const cleanupToken = url.searchParams.get('token') || '';
+          const authorized =
+            isAuthorized(request, env) ||
+            (Boolean(env.CLEANUP_TOKEN) && safeEqual(cleanupToken, env.CLEANUP_TOKEN as string));
+          if (!authorized) {
+            return json(
+              { error: env.CLEANUP_TOKEN || env.AUTOMATION_API_TOKEN ? 'Unauthorized' : 'Automation API token not configured' },
+              env.CLEANUP_TOKEN || env.AUTOMATION_API_TOKEN ? 401 : 503
+            );
+          }
           return json(await dbCleanup(env));
         }
         default:

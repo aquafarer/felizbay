@@ -10,7 +10,7 @@ npm run check          # Astro/ESLint/Prettier/产品数据/证据/i18n
 npm run build          # SSG + validate-dist + merchant feed + sitemap + audit-links
 npm run audit:quality  # SEO 评分 + i18n parity（依赖 dist）
 npm run smoke          # 现有 60 项生产 smoke（不删除旧断言）
-npm run smoke:commerce # 新增 5 项 commerce/advisor smoke（部署对应 Worker 后）
+npm run smoke:commerce # 新增 6 项 commerce/advisor/health smoke（部署对应 Worker 后）
 ```
 
 已知基线：`check` 0 error；build 3,262 页、0 断链；SEO 平均 99.2/100；i18n UI key 缺失 0。
@@ -46,7 +46,7 @@ npm run smoke:commerce # 新增 5 项 commerce/advisor smoke（部署对应 Work
 1. 合并前：`npm run check` + `npm run build` + `npm run audit:quality`。
 2. D1：`wrangler d1 migrations apply Felizbay-db --remote`（0006–0013），先备份/确认迁移清单。
 3. 部署：`npm run deploy:pages` + 6 个 Worker（`deploy:workers`）；commerce-worker 配置 secrets。
-4. 生产验收：`npm run smoke`（旧 60 项）+ `npm run smoke:commerce`（新 5 项）；Sandbox 下单/退款/重复 webhook。
+4. 生产验收：`npm run smoke`（旧 60 项）+ `npm run smoke:commerce`（新 6 项）；Sandbox 下单/退款/重复 webhook。
 5. 监控：D1 订单/支付事件、`analytics_event`、admin marketing/CRM 看板；确认无 5xx 峰值。
 
 ## 5. 回滚

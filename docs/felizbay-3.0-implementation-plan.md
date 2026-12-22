@@ -121,7 +121,7 @@
 
 ## PR-12 · 回归与性能
 
-状态：回归工具与发布清单已完成（2026-12-21）。`prod-smoke.mjs` 默认 60 项保持不变，新增 `--commerce` 5 项（cart/checkout 页、cart API、shopping-guide、calculate）；新增 `npm run smoke:commerce` 与 `docs/felizbay-3.0-release-checklist.md`。性能沿用现有 lazy-load、图片尺寸注入与静态 SSG；真实移动端支付/Sandbox 验收需部署 secrets 后执行。
+状态：回归工具与发布清单已完成（2026-12-21）。`prod-smoke.mjs` 默认 60 项保持不变，新增 `--commerce` 6 项（cart/checkout 页、cart API、shopping-guide、calculate）；新增 `npm run smoke:commerce` 与 `docs/felizbay-3.0-release-checklist.md`。性能沿用现有 lazy-load、图片尺寸注入与静态 SSG；真实移动端支付/Sandbox 验收需部署 secrets 后执行。
 
 范围：扩展 `prod-smoke`（不删除现有 60 项）；`prod-commerce-smoke`（Sandbox/幂等/webhook）；移动端性能优化（延迟加载 AI、减少首屏 JS、AVIF/WebP）。
 

@@ -35,6 +35,16 @@ async function getAccessToken(clientId: string, clientSecret: string, refreshTok
   return json.access_token;
 }
 
+async function fetchWithRetry(url: string, init: RequestInit, attempts = 3): Promise<Response> {
+  let response: Response | null = null;
+  for (let attempt = 1; attempt <= attempts; attempt++) {
+    response = await fetch(url, init);
+    if (response.ok || (response.status !== 429 && response.status < 500)) return response;
+    if (attempt < attempts) await new Promise((resolve) => setTimeout(resolve, 500 * attempt));
+  }
+  return response as Response;
+}
+
 async function fetchGscQueries(accessToken: string, siteUrl: string): Promise<GscRow[]> {
   const endDate = new Date().toISOString().split('T')[0];
   const startDate = new Date(Date.now() - 28 * 86400000).toISOString().split('T')[0];
@@ -44,7 +54,7 @@ async function fetchGscQueries(accessToken: string, siteUrl: string): Promise<Gs
 
   while (true) {
     const url = `https://searchconsole.googleapis.com/v1/sites/${encodeURIComponent(siteUrl)}/searchAnalytics/query`;
-    const res = await fetch(url, {
+    const res = await fetchWithRetry(url, {
       method: 'POST',
       headers: {
         Authorization: `Bearer ${accessToken}`,
@@ -104,8 +114,9 @@ export async function gscFetch(env: Env): Promise<Response> {
     const historyKey = 'analytics/gsc/history.json';
     const existing = await env.DATA_BUCKET.get(historyKey);
     const history = existing ? ((await existing.json()) as any[]) : [];
-    history.push(result);
-    await env.DATA_BUCKET.put(historyKey, JSON.stringify(history.slice(-365)));
+    const deduped = history.filter((row: any) => row.date !== today);
+    deduped.push(result);
+    await env.DATA_BUCKET.put(historyKey, JSON.stringify(deduped.slice(-365)));
 
     return new Response(JSON.stringify({ success: true, ...result }), {
       headers: { 'Content-Type': 'application/json' },
