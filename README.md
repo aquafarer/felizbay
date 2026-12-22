@@ -267,6 +267,7 @@ Two layers of locale detection:
 | `npm run check`           | Astro check + eslint + prettier + commerce/evidence + i18n |
 | `npm run verify:commerce` | Product commerce SSOT + evidence gates                     |
 | `npm run audit:quality`   | SEO score + i18n parity (requires dist)                    |
+| `npm run perf:budget`     | Static JS/CSS/image performance budget (requires dist)     |
 | `npm run smoke`           | Production smoke (60 checks)                               |
 | `npm run smoke:commerce`  | Opt-in commerce/advisor smoke (after workers deploy)       |
 

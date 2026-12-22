@@ -27,6 +27,17 @@ jobs:
           PUBLIC_TURNSTILE_SITE_KEY: ${{ secrets.TURNSTILE_SITE_KEY }}
           PUBLIC_CF_ANALYTICS_TOKEN: ${{ secrets.CF_ANALYTICS_TOKEN }}
 
+      - name: Performance budget
+        run: npm run perf:budget
+
+      - name: Upload performance report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: performance-audit
+          path: reports/performance-audit.json
+          retention-days: 7
+
       - name: Commerce data + evidence tests
         run: |
           npm run validate:commerce

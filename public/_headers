@@ -32,6 +32,38 @@
 /search/*
   Cache-Control: public, max-age=0, s-maxage=300
 
+/cart/*
+  Cache-Control: private, no-store
+  CDN-Cache-Control: no-store
+
+/checkout/*
+  Cache-Control: private, no-store
+  CDN-Cache-Control: no-store
+
+/order-confirmation/*
+  Cache-Control: private, no-store
+  CDN-Cache-Control: no-store
+
+/account/*
+  Cache-Control: private, no-store
+  CDN-Cache-Control: no-store
+
+/keystatic/*
+  Cache-Control: private, no-store
+  CDN-Cache-Control: no-store
+
+/admin/*
+  Cache-Control: private, no-store
+  CDN-Cache-Control: no-store
+
+/login/*
+  Cache-Control: private, no-store
+  CDN-Cache-Control: no-store
+
+/register/*
+  Cache-Control: private, no-store
+  CDN-Cache-Control: no-store
+
 # HSTS: site is HTTPS-only (www→apex 301, CF Always Use HTTPS).
 # Deliberately NO preload directive — semi-irreversible, add only after a
 # full-subdomain HTTPS audit. CSP intentionally absent: heavy inline scripts

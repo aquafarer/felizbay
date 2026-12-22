@@ -182,6 +182,7 @@ node scripts/geo-build.mjs              # 1. 构建地理数据 + llms.txt (37 �
 ```bash
 npm run check            # Astro/ESLint/Prettier + validate:commerce + validate:evidence + i18n gate
 npm run audit:quality    # seo-quality-audit + i18n-quality-audit（依赖 dist）
+npm run perf:budget      # JS/CSS/图片静态性能预算（依赖 dist）
 npm run verify:commerce  # 等价于 validate:commerce + validate:evidence（可选）
 npm run smoke            # 生产 60 项 smoke
 npm run smoke:commerce   # 部署 commerce/ai worker 后的 5 项 opt-in smoke
