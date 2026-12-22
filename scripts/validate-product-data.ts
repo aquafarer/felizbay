@@ -23,6 +23,7 @@ import {
   CHECKOUT_CATALOG,
   checkoutProducts,
   commerceProducts,
+  isRetailPurchasable,
   retailProducts,
   type CommerceProduct,
 } from '../src/data/product-commerce';
@@ -298,7 +299,7 @@ for (const [sku, entry] of Object.entries(CHECKOUT_CATALOG)) {
   if (!imageExists(entry.image)) errors.push(`checkout catalog ${sku}: image not found (${entry.image})`);
 }
 
-const expectedCheckout = retailProducts.filter((product) => product.retail?.enabled === true && product.retailSku);
+const expectedCheckout = retailProducts.filter(isRetailPurchasable);
 if (Object.keys(CHECKOUT_CATALOG).length !== expectedCheckout.length) {
   errors.push(
     `checkout catalog has ${Object.keys(CHECKOUT_CATALOG).length} entries, expected ${expectedCheckout.length}`

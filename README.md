@@ -185,12 +185,13 @@ All locale URLs use **path-based** format: `felizbay.com/fr/products`, `felizbay
 - **Endpoints:**
   - `POST /api/automation/run` — Run full automation pipeline
   - `POST /api/automation/geo-generate` — Generate GEO content (FAQ, comparisons, buying guides)
-  - `POST /api/automation/gsc-fetch` — Fetch Google Search Console data (mock)
+  - `POST /api/automation/gsc-fetch` — Fetch real Google Search Console data (OAuth refresh token + Search Analytics API); failures are explicit and never overwrite successful history
   - `POST /api/automation/rules/run` — Evaluate SEO rules against `seo/rules.json` from R2
   - `GET /api/automation/tasks/export?format=json|csv|md` — Export SEO tasks
   - `GET /api/automation/geo/score` — Run GEO scoring assessment
   - `POST /api/automation/indexnow` — Ping IndexNow for URL changes
   - `GET /api/automation/cleanup-db?token=...` — Daily D1 maintenance (purge expired better-auth sessions/verifications + `rate_limit` rows > 30 days + better-auth `rateLimit` rows older than 24 h); token-checked when `CLEANUP_TOKEN` is set
+- **Auth:** all manual automation endpoints require `Authorization: Bearer AUTOMATION_API_TOKEN`; the scheduled cron calls the functions directly and does not need the token.
 - **Vars:** `INDEXNOW_KEY`, `INDEXNOW_HOST`, `INDEXNOW_KEY_LOCATION`, `CLEANUP_TOKEN`
 - **Daily pipeline:** D1 cleanup → GEO pipeline (GSC fetch → Rule engine → GEO generator → Score report → R2)
 

@@ -16,6 +16,10 @@ export interface ShippingRate {
   minDays: number;
   maxDays: number;
   freeThresholdCents?: number;
+  /** Optional maximum chargeable weight; heavier carts require a manual quote. */
+  maxWeightKg?: number;
+  /** Optional ISO date when this reviewed rate expires. */
+  validUntil?: string;
 }
 
 export interface ShippingQuoteInput {
@@ -43,27 +47,45 @@ export function parseShippingRates(raw: string | undefined): ShippingRate[] {
     const parsed: unknown = JSON.parse(raw);
     if (!Array.isArray(parsed)) return [];
     const rates: ShippingRate[] = [];
+    const seenCountries = new Set<string>();
     for (const entry of parsed) {
       if (!entry || typeof entry !== 'object' || Array.isArray(entry)) continue;
       const row = entry as Record<string, unknown>;
       const countries = Array.isArray(row.countries)
-        ? row.countries.filter((value): value is string => typeof value === 'string').map((value) => value.toUpperCase())
+        ? [
+            ...new Set(
+              row.countries
+                .filter((value): value is string => typeof value === 'string')
+                .map((value) => value.toUpperCase())
+                .filter((value) => /^[A-Z]{2}$/.test(value) || value === '*')
+            ),
+          ]
         : [];
       const baseCents = Number(row.baseCents);
       const perKgCents = Number(row.perKgCents);
+      const minDays = Number(row.minDays);
+      const maxDays = Number(row.maxDays);
       if (!row.id || typeof row.id !== 'string' || countries.length === 0) continue;
       if (!Number.isInteger(baseCents) || baseCents < 0 || !Number.isInteger(perKgCents) || perKgCents < 0) continue;
+      if (!Number.isInteger(minDays) || minDays <= 0 || !Number.isInteger(maxDays) || maxDays < minDays) continue;
+      if (countries.every((country) => country !== '*' && seenCountries.has(country))) continue;
+      for (const country of countries) if (country !== '*') seenCountries.add(country);
       rates.push({
         id: row.id,
         countries,
         baseCents,
         perKgCents,
-        minDays: Number.isInteger(Number(row.minDays)) ? Number(row.minDays) : 0,
-        maxDays: Number.isInteger(Number(row.maxDays)) ? Number(row.maxDays) : 0,
+        minDays,
+        maxDays,
         freeThresholdCents:
           Number.isInteger(Number(row.freeThresholdCents)) && Number(row.freeThresholdCents) > 0
             ? Number(row.freeThresholdCents)
             : undefined,
+        maxWeightKg:
+          Number.isFinite(Number(row.maxWeightKg)) && Number(row.maxWeightKg) > 0
+            ? Number(row.maxWeightKg)
+            : undefined,
+        validUntil: typeof row.validUntil === 'string' && !Number.isNaN(Date.parse(row.validUntil)) ? row.validUntil : undefined,
       });
     }
     return rates;
@@ -96,6 +118,28 @@ export function quoteShipping(input: ShippingQuoteInput): ShippingQuote {
       minDays: rate.minDays,
       maxDays: rate.maxDays,
       reason: 'weight_unknown',
+    };
+  }
+  if (rate.validUntil && Date.now() > Date.parse(rate.validUntil)) {
+    return {
+      available: false,
+      quoteRequired: true,
+      amountCents: 0,
+      zone: rate.id,
+      minDays: rate.minDays,
+      maxDays: rate.maxDays,
+      reason: 'rate_expired',
+    };
+  }
+  if (rate.maxWeightKg && input.weightKg > rate.maxWeightKg) {
+    return {
+      available: false,
+      quoteRequired: true,
+      amountCents: 0,
+      zone: rate.id,
+      minDays: rate.minDays,
+      maxDays: rate.maxDays,
+      reason: 'over_weight',
     };
   }
   const amountCents =

@@ -15,24 +15,24 @@ interface GscRow {
   position: number;
 }
 
-async function getAccessToken(clientId: string, clientSecret: string, refreshToken: string): Promise<string | null> {
-  try {
-    const res = await fetch('https://oauth2.googleapis.com/token', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-      body: new URLSearchParams({
-        client_id: clientId,
-        client_secret: clientSecret,
-        refresh_token: refreshToken,
-        grant_type: 'refresh_token',
-      }),
-    });
-    if (!res.ok) return null;
-    const json: any = await res.json();
-    return json.access_token || null;
-  } catch {
-    return null;
+async function getAccessToken(clientId: string, clientSecret: string, refreshToken: string): Promise<string> {
+  const res = await fetch('https://oauth2.googleapis.com/token', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+    body: new URLSearchParams({
+      client_id: clientId,
+      client_secret: clientSecret,
+      refresh_token: refreshToken,
+      grant_type: 'refresh_token',
+    }),
+  });
+  if (!res.ok) {
+    const body = await res.text();
+    throw new Error(`GSC token failed: ${res.status} ${body.slice(0, 300)}`);
   }
+  const json: { access_token?: string } = await res.json();
+  if (!json.access_token) throw new Error('GSC token response has no access_token');
+  return json.access_token;
 }
 
 async function fetchGscQueries(accessToken: string, siteUrl: string): Promise<GscRow[]> {
@@ -58,7 +58,10 @@ async function fetchGscQueries(accessToken: string, siteUrl: string): Promise<Gs
         startRow,
       }),
     });
-    if (!res.ok) break;
+    if (!res.ok) {
+      const body = await res.text();
+      throw new Error(`GSC API failed: ${res.status} ${body.slice(0, 300)}`);
+    }
     const json: any = await res.json();
     const rows: any[] = json.rows || [];
     if (rows.length === 0) break;
@@ -90,13 +93,6 @@ export async function gscFetch(env: Env): Promise<Response> {
 
   try {
     const accessToken = await getAccessToken(env.GSC_CLIENT_ID, env.GSC_CLIENT_SECRET, env.GSC_REFRESH_TOKEN);
-    if (!accessToken) {
-      return new Response(JSON.stringify({ success: false, error: 'Failed to obtain GSC access token' }), {
-        status: 502,
-        headers: { 'Content-Type': 'application/json' },
-      });
-    }
-
     const queries = await fetchGscQueries(accessToken, env.GSC_SITE_URL);
     const totalClicks = queries.reduce((s, q) => s + q.clicks, 0);
     const totalImpressions = queries.reduce((s, q) => s + q.impressions, 0);

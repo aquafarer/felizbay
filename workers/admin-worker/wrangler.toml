@@ -7,6 +7,7 @@ routes = [
   { pattern = "felizbay.com/api/admin/*", zone_name = "felizbay.com" },
   { pattern = "felizbay.com/api/auth/*", zone_name = "felizbay.com" },
   { pattern = "felizbay.com/api/account/*", zone_name = "felizbay.com" },
+  { pattern = "felizbay.com/api/health", zone_name = "felizbay.com" },
 ]
 
 [vars]

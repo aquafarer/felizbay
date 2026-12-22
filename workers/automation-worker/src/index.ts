@@ -18,6 +18,20 @@ interface Env {
   INDEXNOW_HOST?: string;
   INDEXNOW_KEY_LOCATION?: string;
   CLEANUP_TOKEN?: string;
+  AUTOMATION_API_TOKEN?: string;
+}
+
+function safeEqual(a: string, b: string): boolean {
+  if (a.length !== b.length) return false;
+  let diff = 0;
+  for (let i = 0; i < a.length; i++) diff |= a.charCodeAt(i) ^ b.charCodeAt(i);
+  return diff === 0;
+}
+
+function isAuthorized(request: Request, env: Env): boolean {
+  if (!env.AUTOMATION_API_TOKEN) return false;
+  const auth = request.headers.get('Authorization') || '';
+  return auth.startsWith('Bearer ') && safeEqual(auth.slice(7).trim(), env.AUTOMATION_API_TOKEN);
 }
 
 function json(body: unknown, status = 200): Response {
@@ -36,6 +50,22 @@ export default {
     const path = url.pathname.replace(/^\/api\/automation/, '') || '/';
 
     try {
+      const protectedPaths = new Set([
+        '/run',
+        '/geo-generate',
+        '/gsc-fetch',
+        '/rules/run',
+        '/tasks/export',
+        '/geo/score',
+        '/indexnow',
+      ]);
+      if (protectedPaths.has(path) && !isAuthorized(request, env)) {
+        return json(
+          { error: env.AUTOMATION_API_TOKEN ? 'Unauthorized' : 'Automation API token not configured' },
+          env.AUTOMATION_API_TOKEN ? 401 : 503
+        );
+      }
+
       switch (path) {
         case '/run':
           return await cron(env);

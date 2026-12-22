@@ -53,6 +53,10 @@ export default {
     const db = createDb(env.DB);
 
     try {
+      if (path === '/api/health' && request.method === 'GET') {
+        return json({ ok: true, service: 'felizbay', timestamp: new Date().toISOString() });
+      }
+
       // better-auth owns all /api/auth/* endpoints (Google OAuth, email/password,
       // sessions, admin plugin). Admin-plugin endpoints are gated so a role
       // tampered in the DB (or stale cookie cache) cannot escalate.

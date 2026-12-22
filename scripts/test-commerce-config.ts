@@ -10,7 +10,7 @@ import {
   isRetailPurchasable,
   retailProducts,
 } from '../src/data/product-commerce';
-import { cartShippingWeightKg, quoteShipping } from '../src/data/product-shipping';
+import { cartShippingWeightKg, parseShippingRates, quoteShipping } from '../src/data/product-shipping';
 
 for (const product of checkoutProducts) {
   assert.equal(isRetailPurchasable(product), true, `${product.productId} in catalog must satisfy purchasable gate`);
@@ -79,6 +79,38 @@ assert.equal(
   cartShippingWeightKg([{ sku: 'FZ-POOL-RND-BLUE', quantity: 1 }]),
   null,
   'missing packed weight must be null'
+);
+
+const parsed = parseShippingRates(
+  JSON.stringify([
+    {
+      id: 'eu',
+      countries: ['de', 'X', 'DE'],
+      baseCents: 4900,
+      perKgCents: 500,
+      minDays: 3,
+      maxDays: 7,
+      maxWeightKg: 20,
+    },
+    { id: 'duplicate', countries: ['DE'], baseCents: 1, perKgCents: 1, minDays: 1, maxDays: 2 },
+  ])
+);
+assert.equal(parsed.length, 1, 'duplicate country rates are ignored');
+assert.deepEqual(parsed[0].countries, ['DE'], 'country codes are normalized and invalid entries dropped');
+assert.equal(
+  quoteShipping({ countryCode: 'DE', weightKg: 25, subtotalCents: 29900, rates: parsed }).reason,
+  'over_weight',
+  'over-weight shipments require a manual quote'
+);
+const expired = parseShippingRates(
+  JSON.stringify([
+    { id: 'old', countries: ['FR'], baseCents: 1, perKgCents: 1, minDays: 1, maxDays: 2, validUntil: '2020-01-01' },
+  ])
+);
+assert.equal(
+  quoteShipping({ countryCode: 'FR', weightKg: 5, subtotalCents: 100, rates: expired }).reason,
+  'rate_expired',
+  'expired rates require a fresh quote'
 );
 
 console.log('[commerce-config] OK — purchasable gate, catalog parity and shipping rules verified');
