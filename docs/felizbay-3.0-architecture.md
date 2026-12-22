@@ -3,29 +3,43 @@
 > 基于 2026-12-20 仓库审计。原则：保留 Astro 7 + Cloudflare Pages、37 语言、现有 Workers/D1/R2/Vectorize、Finder/Compare/AI Advisor、Sitemap/JSON-LD；只做增量扩展。
 > 不改变现有公开 URL 与 canonical/hreflang 行为。
 
+## 0. 实施状态（2026-12-21）
+
+- 已落地 6 个 Worker：新增 `commerce-worker`（购物车/结账/Stripe webhook/运费/库存/归因）；admin-worker 增加 `/api/account/*`、CRM、marketing。
+- D1 迁移 0000–0013；commerce/order/payment/inventory/customer/CRM/advisor funnel 表已建。
+- 交易页 `/cart/` `/checkout/` `/order-confirmation/` `/account/orders/` 为 EN-only + noindex；PDP/卡片 Buy Now 改为加购。
+- `CHECKOUT_ENABLED=false` 仍是总开关；Stripe Sandbox + 运费/包装重量未验证前不对外开单。
+- AI Advisor 已提供确定性 `/api/ai/recommend|compare|compatibility|calculate|shopping-guide`。
+- 归因：匿名 `analytics_session/event` + `order_attribution`；后台 `/keystatic/marketing/`。
+- 与计划差异：账户订单页已补；交易页未做 37 语言；外部 AI 引用监测仍为人工基线。
+
 ## 1. 现状架构（as-is）
 
 ```
 Browser
   └─ Cloudflare Pages (Astro 7 SSG, 3262 pages, 36 locales + EN)
-       ├─ /api/checkout        Pages Function → Stripe Checkout（单件，默认关闭）
+       ├─ /api/checkout        Pages Function → Stripe Checkout（legacy 单件，默认关闭）
        ├─ /api/ask?            Worker zone routes:
-       │     contact-worker    /api/contact（D1 inquiry + Resend + Turnstile + rate_limit）
-       │     ai-worker         /api/chat|ask|search|embed|track|reindex|quota|sitemap
-       │     admin-worker      /api/admin/*（better-auth）
+       │     contact-worker    /api/contact（D1 inquiry + RFQ/lead + Resend + Turnstile + rate_limit）
+       │     commerce-worker   /api/cart*, /api/checkout/session*, /api/shipping/quote*,
+       │                       /api/analytics/*, /api/orders/*, /api/webhooks/payment*
+       │     ai-worker         /api/chat|ask|search|embed|track|reindex|quota|sitemap + /api/ai/*
+       │     admin-worker      /api/admin/*, /api/auth/*, /api/account/*（better-auth）
        │     news-worker       /news, /rss.xml
        │     automation-worker cron + GEO tasks
-       ├─ Keystatic admin      /keystatic/*（内容 + inquiries + advisor stats + seo）
-       └─ D1: user/session/account, inquiry, rate_limit, advisor_event
+       ├─ Keystatic admin      /keystatic/*（内容 + inquiries + CRM + marketing + advisor stats + seo）
+       └─ D1: auth, inquiry, rate_limit, advisor_event, cart/orders/payment,
+              inventory, customer, analytics/attribution, lead/quotation
           R2: images/data/files · Vectorize: ai-index-v2
 ```
 
 数据来源：
 
-- 零售：`src/content/products/*.mdx`（sku/price/specs/gallery）+ `src/data/products.ts`（文案/FAQ/ai_specs）
+- 零售：`src/content/products/*.mdx`（sku/price/specs/gallery）+ `src/data/products.ts`（文案/FAQ/ai_specs）+ `src/data/product-commerce.json/.ts`（commerce SSOT，checkout/feed 共用）
 - 工厂：`src/data/pool-catalog.ts`（系列/SKU/尺寸/墙厚/重量/FOB）
 - PDP 结构化：`product-page-content.ts` + `product-page-content.l10n.json`
-- 兼容/合规：`product-compliance.ts`、MDX `Compatibility` spec（非结构化）
+- 证据/合规：`product-evidence.ts`（报告账本）+ `product-compliance.ts`（声明分组）
+- 运费：`product-shipping.ts`（费率/包装重量；缺数据 quoteRequired）
 
 ## 2. 目标架构（to-be，增量）
 
@@ -54,8 +68,9 @@ migrations/
   0006_commerce_core.sql  0007_payment_events.sql  0008_inventory.sql
   0009_customer_data.sql  0010_marketing_attribution.sql  0011_order_confirmation.sql  0012_crm_pipeline.sql  0013_advisor_funnel.sql
 scripts/
-  validate-product-data.mjs  validate-commerce.mjs  validate-merchant-feed.mjs
-  prod-commerce-smoke.mjs  seo-quality-audit.mjs  i18n-quality-audit.mjs
+  validate-product-data.ts  validate-product-evidence.ts
+  seo-quality-audit.mjs  i18n-quality-audit.mjs
+  prod-smoke.mjs --commerce (smoke:commerce)
 ```
 
 ### 2.1 产品数据分层（关键设计）
@@ -74,18 +89,18 @@ scripts/
 
 ### 2.2 零售交易（B2C）
 
-- `commerce-worker` 负责 `/api/cart`、`/api/checkout/session`、`/api/orders/:id`、`/api/webhooks/payment`、`/api/shipping/quote`。
-- 购物车允许匿名（`session_id` + 过期），结账时收集客户信息。
-- 服务端重新读取 `product-commerce.ts`（构建期快照或 D1 镜像）计算金额；绝不信任客户端金额。
+- `commerce-worker` 负责 `/api/cart*`、`/api/checkout/session`、`/api/orders/:number?token=`、`/api/webhooks/payment`、`/api/shipping/quote`、`/api/analytics/session|event`。
+- 购物车允许匿名（HttpOnly `fb_cart` token + 30 天过期），结账时收集邮箱/地址。
+- 服务端重新读取 `product-commerce.ts` 计算金额；绝不信任客户端金额。
 - Payment Adapter 接口隔离 Stripe/PayPal；webhook 验签 + 事件幂等（`payment_event.provider_event_id` 唯一）。
 - 订单状态：`pending_payment → payment_processing → paid → processing → shipped → delivered` + `cancelled/refund_pending/refunded/payment_failed`。
-- 现有 `functions/api/checkout.ts` 作为过渡：PR-06 完成后迁移/保留为 thin redirect，避免两套价格目录。
-- `CHECKOUT_ENABLED` 由环境/数据驱动（至少 `product-commerce.retail.enabled` + 全局开关），不再只靠源码常量。
+- 现有 `functions/api/checkout.ts` 保留为 legacy 单件入口；新流程统一走 commerce-worker，避免两套价格目录。
+- `CHECKOUT_ENABLED` 仍为全局总开关，并与 `product-commerce.retail.enabled` 共同决定购买入口。
 
 ### 2.3 B2B CRM
 
-- 保留 `inquiry` 为原始提交表；新增 `lead`、`lead_activity`、`lead_product_interest`、`lead_source`、`lead_assignment`。
-- 询价提交生成 `RFQ-YYYYMM-####`，关联所选工厂型号与数量；后台在 Keystatic 下扩展 `crm/*`，复用 admin-worker 鉴权。
+- 保留 `inquiry` 为原始提交表；新增 `lead`、`lead_activity`、`lead_product_interest`、`lead_source`、`quotation`。
+- 询价提交生成 `RFQ-YYYYMM-XXXX`，关联所选工厂型号与数量；后台在 Keystatic 下扩展 `crm/*`，复用 admin-worker 鉴权。
 - 报价仅存记录/PDF 元数据，不在前端暴露客户数据。
 
 ### 2.4 AI Advisor 3.0

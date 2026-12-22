@@ -41,6 +41,7 @@
     "audit:seo": "node scripts/seo-quality-audit.mjs",
     "audit:i18n": "node scripts/i18n-quality-audit.mjs",
     "audit:quality": "npm run audit:seo && npm run audit:i18n",
+    "verify:commerce": "npm run validate:commerce && npm run validate:evidence",
     "check:links": "node scripts/audit-dist-links.mjs",
     "validate": "node scripts/validate-dist.mjs",
     "smoke": "node scripts/prod-smoke.mjs",

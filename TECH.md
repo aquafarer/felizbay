@@ -1,6 +1,6 @@
 # Felizbay 网站技术架构文档
 
-> 最后更新: 2026-10-21 (P6 WebP 图片迁移: 15 张 >100KB 产品图转 WebP 1600px q82, 18.5MB→0.85MB; 蜜罐误伤修复: Contact.astro 页面 JS 提交前删除 email_confirm 字段, 事故复盘见 docs/technical-audit-2026-10.md §2.1; R2 自动 prune: fast-upload-r2.mjs 每次 deploy 自动清理本地已删除的 R2 对象; www→apex 301: Cloudflare Redirect Rule 单跳路径保留; 完整审计记录见 docs/technical-audit-2026-10.md)
+> 最后更新: 2026-12-21 (Felizbay 3.0 commerce stack: 6 Workers + D1 0000–0013; commerce/checkout/Stripe webhook/inventory/shipping, B2B CRM, AI Advisor APIs, first-party analytics, account orders; product commerce/evidence SSOT; SEO/i18n audits)
 > 项目路径: `D:\Github\Felizbay`
 > 在线网址: https://felizbay.com (Cloudflare Pages + 6 Workers)
 > 构建命令: `npm run build` → 输出到 `dist/` 目录
@@ -83,19 +83,25 @@
 │   │   ├── products.ts      # ProductRecord[] — 产品定义 (63 产品)
 │   │   ├── product-business-data.ts  # 产品商业标签 (use_case, bestFor, ROI 数据)
 │   │   ├── product-texts.ts # 产品多语言翻译文本
+│   │   ├── product-commerce.json/.ts # 零售/批发 commerce SSOT + CHECKOUT_CATALOG
+│   │   ├── product-evidence.ts # 公开报告/合规声明证据账本
+│   │   ├── product-shipping.ts # 运费规则/包装重量/quoteRequired
+│   │   ├── product-compliance.ts # CE/ISO/材料/测试声明分组
 │   │   ├── content-v2.ts    # 内容 v2 记录 (含 business-guide 文章)
 │   │   ├── knowledge-graph.ts # AI 知识图谱 (商业实体关系)
 │   │   ├── world-map-data.ts   # 全球客户地图 (7 区域, 50+ 国家)
 │   │   ├── factory-videos.ts   # 工厂视频数据 (8 阶段)
 │   │   ├── faq.ts           # FAQ 数据
 │   │   └── guides.ts        # 指南数据
+│   ├── lib/
+│   │   └── advisor/         # 确定性推荐/兼容/体积计算/购物指南
 │   ├── layouts/
 │   │   ├── Layout.astro     # 主布局 (调用 setLang)
 │   │   ├── PageLayout.astro # 页面布局
 │   │   ├── ProductLayout.astro
 │   │   └── ...
 │   ├── pages/
-│   │   ├── [lang]/          # 多语言路由 (37 语言, 降级语言 canonical 折叠, 全站 ~645 页面)
+│   │   ├── [lang]/          # 多语言路由 (37 语言, 降级语言 canonical 折叠, 全站 ~3,262 页面)
 │   │   │   ├── index.astro       # 首页 (每种语言)
 │   │   │   ├── products/
 │   │   │   │   ├── index.astro   # 产品列表
@@ -129,16 +135,18 @@
 │   ├── admin-worker/        # better-auth 认证 + GitHub CRUD + D1 查询
 │   ├── ai-worker/           # AI 问答/嵌入/向量检索 + 知识库重建 (Vectorize ai-index-v2)
 │   ├── automation-worker/   # 每日 cron: D1 清理 + IndexNow + GEO 流水线
-│   ├── commerce-worker/     # 匿名购物车 API (D1 cart/cart_item, 服务端价格重算)
+│   ├── commerce-worker/     # 购物车/结账/Webhook/运费/库存/归因 API
 │   ├── contact-worker/      # 联系表单 (D1 + Turnstile + Resend)
 │   ├── news-worker/         # D1 驱动的新闻/RSS/新闻 sitemap
 │   └── shared/              # 共享代码 (auth.ts, schema.ts, client.ts, news-render.ts, assert-admin.ts)
  ├── migrations/              # D1 迁移 0000–0013 (init, news, rate_limit, inquiry, advisor, commerce, payment, inventory, customer, attribution, order confirmation, CRM, advisor funnel)
 ├── functions/
 │   └── _middleware.ts       # Cloudflare Pages Functions 中间件
-├── scripts/                 # 构建/部署/工具脚本 (~60 个)
+├── scripts/                 # 构建/部署/工具脚本 (~60 个, 含 seo-quality-audit / i18n-quality-audit / validate-product-* )
 └── dist/                    # 构建输出 (静态文件)
 ```
+
+> 交易/账户页面：`src/pages/cart.astro`、`checkout.astro`、`order-confirmation.astro`、`account/orders.astro`（均为 EN-only + noindex）；归因桥 `src/components/common/CommerceAnalytics.astro`；AI 规则库 `src/lib/advisor/`。产品 commerce 数据在 `src/data/product-commerce.json/.ts`，证据在 `src/data/product-evidence.ts`，运费规则在 `src/data/product-shipping.ts`。
 
 ---
 
@@ -157,7 +165,7 @@ node scripts/geo-build.mjs              # 1. 构建地理数据 + llms.txt (37 �
   && node scripts/_gen-pages.cjs         # 5. 从 JSON 生成 pages/*.ts 模块 (~110 个)
   && node scripts/gen-icon-svgs.cjs      # 6. 生成图标 SVG
   && node scripts/generate-image-dimensions.mjs # 7. 解析全站图片宽高 (image-dimensions.json, CLS 修复)
-  && astro build                         # 8. Astro 构建 (生成 ~645 页面)
+  && astro build                         # 8. Astro 构建 (生成 ~3,262 页面)
   && node scripts/mirror-root-en.mjs     # 9. 镜像英文根级页面到 /en/
   && node scripts/generate-sitemaps.mjs  # 10. 生成各语言 sitemap
   && node scripts/generate-merchant-feed.mjs # 11. GMC 商品 Feed (门禁: MDX price×100==checkout unitAmount + 图片存在)
@@ -167,7 +175,17 @@ node scripts/geo-build.mjs              # 1. 构建地理数据 + llms.txt (37 �
   && node scripts/generate-ai-corpus.mjs # 15. AI 知识语料 → dist/ai-corpus/*.json + manifest (ai-worker /api/reindex 消费)
 ```
 
-构建结果: 约 **645 个页面** (37 语言; 降级语言 EN-fallback + canonical 折叠, 不复制整站), 输出到 `dist/` 目录。
+构建结果: 约 **3,262 个页面** (37 语言; 降级语言 EN-fallback + canonical 折叠, 不复制整站), 输出到 `dist/` 目录。
+
+**质量门禁（独立于 build）**:
+
+```bash
+npm run check            # Astro/ESLint/Prettier + validate:commerce + validate:evidence + i18n gate
+npm run audit:quality    # seo-quality-audit + i18n-quality-audit（依赖 dist）
+npm run verify:commerce  # 等价于 validate:commerce + validate:evidence（可选）
+npm run smoke            # 生产 60 项 smoke
+npm run smoke:commerce   # 部署 commerce/ai worker 后的 5 项 opt-in smoke
+```
 
 **Astro 7 注意事项**:
 
@@ -219,7 +237,7 @@ Header.astro / Footer.astro / 各页面
 2. **`setLang(lang)`** (`src/i18n/config.ts:38`)
    - 将指定语言的翻译数据**原地变异**到共享对象 `_ui` 上
    - 由 `Layout.astro:52` 调用
-   - **⚠️ 存在竞态问题**: 由于 `_ui` 是模块级可变对象, 在 Astro 静态构建的并行渲染中 (`output: 'static'`, ~645 页面), 一个页面的 `setLang()` 可能覆盖另一个页面的数据
+   - **⚠️ 存在竞态问题**: 由于 `_ui` 是模块级可变对象, 在 Astro 静态构建的并行渲染中 (`output: 'static'`, ~3,262 页面), 一个页面的 `setLang()` 可能覆盖另一个页面的数据
 
 3. **`getPageContent(lang, page)`** (`src/i18n/page-content.ts:13`)
    - 从缓存中获取页面内容数据 (由构建脚本生成)
@@ -512,7 +530,9 @@ rec (本地化 ProductRecord) → 页面各 section 渲染
   │   ├─ ai_use_cases[], ai_comparison, ai_faq[], ai_specs{}
   │   ├─ price{}, metadata{} (SEO)
   │   └→ 返回 frontmatter 对象
-  ├─ serializeFrontmatter(fm) → "---\n...\n---"
+  ├─ serializeFrontmatter(fm) → "---
+...
+---"
   ├─ content = frontmatter + body
   └─ POST /api/admin/update { content, sha, message }
 
@@ -588,7 +608,7 @@ PDP JSON-LD 按销售渠道分两支 (`src/pages/products/[slug].astro` 与 `src
                                 ↓
   ┌─────────────────────────────────────────────┐
   │  Astro 静态构建 (output: 'static')           │
-  │  并行渲染 ~645 个页面                        │
+  │  并行渲染 ~3,262 个页面                        │
   │  每个页面独立运行 frontmatter script         │
   └─────────────────────────────────────────────┘
                                 ↓
@@ -601,7 +621,7 @@ PDP JSON-LD 按销售渠道分两支 (`src/pages/products/[slug].astro` 与 `src
 ### 6.2 关键注意事项
 
 - **Astro `output: 'static'`**: 所有页面在构建时预渲染, 无 SSR
-- **并行渲染竞态**: ~645 页面同时渲染, `setLang()` 修改模块级 `_ui` 对象会导致数据竞争
+- **并行渲染竞态**: ~3,262 页面同时渲染, `setLang()` 修改模块级 `_ui` 对象会导致数据竞争
 - **解决方案**: 所有组件使用 `getUiForLang(locale)` 直接获取翻译, 不依赖 `_ui`
 - **`setLang()` 保留**: `Layout.astro` 仍调用 `setLang()`, 但仅为了向后兼容 (老代码可能仍引用 `ui`)
 
@@ -609,25 +629,34 @@ PDP JSON-LD 按销售渠道分两支 (`src/pages/products/[slug].astro` 与 `src
 
 ## 7. Cloudflare Workers
 
-项目有 **5 个独立的 Cloudflare Workers** (+ 共享代码目录 `workers/shared/`):
+项目有 **6 个独立的 Cloudflare Workers** (+ 共享代码目录 `workers/shared/`):
 
 > `seo-worker` (Felizbay-seo) 已于 2026-08-18 删除 — 其端点 (search/geo-score/page-inspect/seo/*) 均为硬编码演示响应, 无生产调用, 且 CI 不部署。
 
-| Worker     | 名称                  | 路由                                                                                   | 存储                 | 用途                                                                                                 |
-| ---------- | --------------------- | -------------------------------------------------------------------------------------- | -------------------- | ---------------------------------------------------------------------------------------------------- |
-| Admin      | `felizbay-admin`      | `/api/admin/*`, `/api/auth/*`                                                          | D1, R2 (data)        | better-auth 认证, GitHub CRUD, D1 查询, 询盘 CSV 导出 + 附件下载                                     |
-| AI         | `felizbay-ai`         | `/api/chat*`, `/api/ask*`, `/api/search*`, `/api/embed*`, `/api/reindex*`, `/api/ai/*` | Vectorize, R2 (data) | AI 问答/搜索/嵌入 + 知识库增量重建 (cron: 每天 3AM, corpus 哈希跳过) + R2 限流/答案缓存/每日嵌入预算 |
-| Automation | `felizbay-automation` | `/api/automation/*`                                                                    | R2 (data), D1        | 定时任务 (cron: 每天 2AM, D1 清理 + IndexNow)                                                        |
-| Contact    | `felizbay-contact`    | `/api/contact*`                                                                        | D1, R2 (data)        | 联系表单 (Turnstile + 限流 + D1 存储 + 可选附件上传 R2)                                              |
-| News       | `felizbay-news`       | `/{lang}/news*`, `/{lang}/rss.xml`, `/sitemap-news.xml`, `/llms/news*`                 | D1 (news 表)         | 新闻/RSS/新闻 sitemap (D1 驱动, 无静态页)                                                            |
+| Worker     | 名称                  | 路由                                                                                                                          | 存储                 | 用途                                                                                    |
+| ---------- | --------------------- | ----------------------------------------------------------------------------------------------------------------------------- | -------------------- | --------------------------------------------------------------------------------------- |
+| Admin      | `felizbay-admin`      | `/api/admin/*`, `/api/auth/*`, `/api/account/*`                                                                               | D1, R2 (data)        | better-auth 认证, GitHub CRUD, D1 查询, 询盘/CRM/营销 CSV, 账户订单历史                 |
+| AI         | `felizbay-ai`         | `/api/chat*`, `/api/ask*`, `/api/search*`, `/api/embed*`, `/api/reindex*`, `/api/ai/*`                                        | Vectorize, R2 (data) | AI 问答/搜索/嵌入 + Advisor 结构化推荐/比较/兼容/计算 + 知识库增量重建 (cron: 每天 3AM) |
+| Automation | `felizbay-automation` | `/api/automation/*`                                                                                                           | R2 (data), D1        | 定时任务 (cron: 每天 2AM, D1 清理 + IndexNow)                                           |
+| Commerce   | `felizbay-commerce`   | `/api/cart*`, `/api/checkout/session*`, `/api/shipping/quote*`, `/api/analytics/*`, `/api/orders/*`, `/api/webhooks/payment*` | D1                   | 匿名购物车, 服务端价格重算, Stripe Checkout/Webhook, 库存预留, 运费报价, 第一方归因     |
+| Contact    | `felizbay-contact`    | `/api/contact*`                                                                                                               | D1, R2 (data)        | 联系表单 (Turnstile + 限流 + D1 存储 + 可选附件上传 R2 + RFQ/Lead)                      |
+| News       | `felizbay-news`       | `/{lang}/news*`, `/{lang}/rss.xml`, `/sitemap-news.xml`, `/llms/news*`                                                        | D1 (news 表)         | 新闻/RSS/新闻 sitemap (D1 驱动, 无静态页)                                               |
 
-**D1 数据库 `Felizbay-db`** (admin/contact/news/automation 共享) 主要表:
+**D1 数据库 `Felizbay-db`** (全部 Worker 共享) 主要表:
 
 - `inquiry` — 联系表单提交 (IP/UA/语言/附件 R2 key `logoKey`)
 - `news` — 新闻文章 (news-worker + admin 撰写)
-- `rate_limit` — 联系表单按 IP 限流 (每 IP 每小时 5 次)
+- `rate_limit` — contact/cart/analytics 按 IP 固定窗口限流
 - `user` / `session` / `account` / `verification` / `rateLimit` — better-auth 会话管理与认证限流
-- 迁移位于 `migrations/`，由 `wrangler d1 migrations apply Felizbay-db` 应用 (CI 首次部署自动执行)
+- `advisor_event` — Pool Advisor/AI Advisor 漏斗事件 (0013 起含 recommendation_shown/purchase_completed 等)
+- `cart` / `cart_item` — 匿名购物车 (HttpOnly `fb_cart` cookie, 30 天过期)
+- `orders` / `order_item` / `order_address` — 订单快照、地址、`public_token` 确认页令牌
+- `payment` / `payment_event` / `refund` — Stripe 交易、webhook 幂等 (`provider_event_id` 唯一)、退款
+- `inventory_item` / `inventory_reservation` — SKU 可售/预留/提交/释放
+- `customer` / `customer_address` — 登录客户与地址
+- `analytics_session` / `analytics_event` / `order_attribution` — 无 PII 的第一方归因
+- `lead` / `lead_activity` / `lead_product_interest` / `lead_source` / `quotation` — B2B CRM/RFQ/报价
+- 迁移位于 `migrations/` (0000–0013)，由 `wrangler d1 migrations apply Felizbay-db` 应用 (CI 首次部署自动执行)
 
 ### 7.1 3MB Worker 限制
 
@@ -640,19 +669,20 @@ PDP JSON-LD 按销售渠道分两支 (`src/pages/products/[slug].astro` 与 `src
 - 检查 `import` 是否引入了大型库
 - 数据放在 R2 / D1，不要打包进 Worker
 - 考虑将大逻辑拆分为多个 Worker
-- 避免在 Worker 中 `import` 整个 Astro 项目的 `src/` 文件
+- 避免在 Worker 中 `import` 整个 Astro 项目；只允许 `src/data/product-commerce.ts`、`src/data/product-shipping.ts`、`src/lib/advisor/*` 这类无 Astro/UI 依赖的纯 TS 模块（commerce/ai worker 已这样做）
 
 ### 7.2 Worker 构建和部署
 
 ```bash
 # 部署单个 Worker
 npm run deploy:worker-contact
+npm run deploy:worker-commerce
 npm run deploy:worker-ai
 npm run deploy:worker-admin
 npm run deploy:worker-news
 npm run deploy:worker-automation
 
-# 部署所有 5 个 Worker (scripts/deploy-workers.mjs, 并行执行 ~5x 加速)
+# 部署所有 6 个 Worker (scripts/deploy-workers.mjs, 并行执行 ~6x 加速)
 npm run deploy:workers
 ```
 
@@ -687,6 +717,78 @@ npx wrangler secret put SESSION_SECRET --name felizbay-admin       # legacy HMAC
 
 - 登录页表单提交到 better-auth 端点 (`/api/auth/...`)，不再是自定义 `/api/auth/login` 的账号密码
 - 默认凭据不再存在——管理员通过 Google OAuth 或邮箱注册，邮箱必须在 `ADMIN_EMAILS` 中才会获得 admin 角色
+
+### 7.4 Commerce / CRM / Analytics 架构 (2026-12)
+
+**零售交易链路**
+
+```
+PDP / ProductCard / StickyBuyBar
+  └─ GET /cart/?add=<SKU>            （未启用支付时 CTA 仍由 CHECKOUT_ENABLED 隐藏）
+       └─ commerce-worker POST /api/cart/items
+            └─ D1 cart + cart_item   （价格始终读 src/data/product-commerce.ts）
+                 └─ /checkout/  POST /api/shipping/quote（按国家+包装重量）
+                      └─ POST /api/checkout/session
+                           ├─ D1 orders/order_item/order_address/order_attribution
+                           ├─ 库存 reservation（tracked SKU）
+                           └─ Stripe Checkout Session
+                                └─ /api/webhooks/payment（HMAC 验签 + provider_event_id 幂等）
+                                     ├─ orders.payment_status=paid
+                                     ├─ payment/refund 状态
+                                     ├─ inventory reservation committed
+                                     ├─ cart converted
+                                     └─ analytics_event purchase
+```
+
+**commerce-worker 端点**
+
+| 端点                         | 方法         | 说明                                                  |
+| ---------------------------- | ------------ | ----------------------------------------------------- |
+| `/api/cart`                  | GET          | 读取匿名购物车（无 cookie 时不创建）                  |
+| `/api/cart/items`            | POST         | 加购；服务端 SKU/价格校验                             |
+| `/api/cart/items/:sku`       | PUT / DELETE | 设置数量（幂等）/ 删除                                |
+| `/api/cart`                  | DELETE       | 清空                                                  |
+| `/api/shipping/quote`        | POST         | `{countryCode}` → 运费；无费率/重量返回 quoteRequired |
+| `/api/checkout/session`      | POST         | 创建订单 + Stripe Session；无运费报价/无库存返回 409  |
+| `/api/orders/:number?token=` | GET          | 静态订单确认页读取（token 不可枚举）                  |
+| `/api/webhooks/payment`      | POST         | Stripe 签名校验、金额/币种校验、幂等状态机            |
+| `/api/analytics/session`     | POST         | 匿名 analytics session upsert（无 PII）               |
+| `/api/analytics/event`       | POST         | 固定事件白名单 + 元数据白名单                         |
+
+**不变量**
+
+- 客户端金额不可信；购物车/订单/Stripe 金额全部由 `product-commerce.ts` 重算。
+- 零售价与 FOB 价分字段；`retail.enabled && CHECKOUT_ENABLED` 才展示购买入口。
+- 未验证尺寸不参与 Finder 自动匹配；AI Advisor 对缺数据返回 `insufficient_data`。
+- Stripe webhook 必须验签；`payment_event(provider, provider_event_id)` 唯一，重放返回 duplicate 200。
+- 订单 `total_cents = subtotal + shipping + tax - discount` 由 CHECKOUT 约束；当前 tax=0。
+- 购物车 token 在 HttpOnly + SameSite=Lax cookie；CORS 只允许站点源/本地开发源。
+- 分析事件不含邮箱、地址、IP 或自由文本；`analytics_event.metadata_json` 只存白名单键。
+
+**环境变量 / Secrets**
+
+```bash
+npx wrangler secret put STRIPE_SECRET_KEY --name felizbay-commerce
+npx wrangler secret put STRIPE_WEBHOOK_SECRET --name felizbay-commerce
+# 已审核运费费率（JSON 数组；缺省则结账要求人工报价）
+# npx wrangler secret put SHIPPING_RATES_JSON --name felizbay-commerce
+```
+
+**上线闸门**
+
+`src/data/site/checkout.ts` 的 `CHECKOUT_ENABLED` 仍是总开关；未配置 Stripe/运费/包装重量前保持 `false`，Merchant Feed 同时为空。真实 Sandbox 验收后再开启。
+
+**B2B CRM / 账户**
+
+- `contact-worker` 每次询价写 `inquiry`，并生成 `RFQ-YYYYMM-XXXX` 的 `lead`、兴趣、来源、活动。
+- `/keystatic/crm/` 提供 lead 列表/详情/状态/活动/报价；`/api/admin/leads*` (admin-gated)。
+- `/account/orders/` (EN-only, noindex) 通过 `/api/account/orders` 按登录邮箱读取最近 50 单；`/api/account/*` 路由在 admin-worker，使用 better-auth 会话（非 admin 权限）。
+
+**营销归因**
+
+- `CommerceAnalytics.astro` 用 localStorage 匿名 session；购物车/结账/联系表单派发 `fb:commerce` 事件。
+- `order_attribution` 记录 source/medium/campaign + first/last touch event id。
+- `/keystatic/marketing/` 读取 `/api/admin/marketing/stats|attribution`；无来源订单归为 `direct`，AI/assistant 来源保留其 referrer/UTM，不并入 direct。
 
 ---
 
@@ -805,6 +907,10 @@ guard (探测 CLOUDFLARE_API_TOKEN/ACCOUNT_ID → enabled=true|false)
 | `ADMIN_EMAILS`            | 管理员邮箱列表 (逗号分隔)                          | —                                              |
 | `GOOGLE_CLIENT_ID/SECRET` | Google OAuth 登录                                  | Google Cloud Console                           |
 | `SESSION_SECRET`          | legacy HMAC 回退 (缺省时回落到 BETTER_AUTH_SECRET) | `openssl rand -hex 32`                         |
+| `STRIPE_SECRET_KEY`       | commerce-worker Stripe Checkout/API                | Stripe Dashboard → Developers                  |
+| `STRIPE_WEBHOOK_SECRET`   | `/api/webhooks/payment` 签名校验                   | Stripe CLI / Dashboard webhook                 |
+| `SHIPPING_RATES_JSON`     | 已审核运费费率（可选；缺省要求人工报价）           | 业务确认的费率 JSON                            |
+| `REINDEX_TOKEN`           | ai-worker 知识库重建授权                           | `openssl rand -hex 32`                         |
 
 > 部署无需手动操作：push 到 `main` 自动完成构建、部署、D1 迁移、secret 同步与缓存清理。本地手动部署命令仍可用：`npm run deploy:all`。
 
@@ -828,8 +934,8 @@ Cloudflare CDN (全球边缘网络)
   ↓
 API / 动态请求
   ├─ ai-worker → Vectorize + R2
-  ├─ admin-worker → better-auth + GitHub CRUD + D1
-  ├─ commerce-worker → D1 购物车 (服务端价格重算, 匿名 cookie)
+  ├─ admin-worker → better-auth + GitHub CRUD + D1 + CRM/marketing/account
+  ├─ commerce-worker → D1 购物车/订单/Stripe webhook/运费/库存/归因
   ├─ contact-worker → D1 + Turnstile + Resend
   ├─ news-worker → D1 (news/rss)
   └─ automation-worker → D1 清理 + IndexNow + R2 (定时任务)
@@ -837,16 +943,16 @@ API / 动态请求
 
 ### 10.2 关键限制
 
-| 限制项               | 值                                | 说明                             |
-| -------------------- | --------------------------------- | -------------------------------- |
-| **Workers 编译大小** | **< 3 MB**                        | 每个 Worker 的 JS 必须小于 3MB   |
-| **Pages 部署**       | `npx wrangler pages deploy dist/` | 纯静态, 无 SSR                   |
-| **页面数量**         | ~645 页                           | 37 语言, 降级语言 canonical 折叠 |
-| **构建时间**         | ~2-3 分钟 (本地实测)              | ~645 页静态渲染 + GEO 生成       |
-| **Node 版本**        | >= 22.12.0                        | 项目强制要求                     |
-| **包管理**           | npm                               | `npm ci` (CI) / `npm install`    |
-| **静态输出**         | `dist/`                           | `output: 'static'`, 无适配器     |
-| **D1 数据库**        | `Felizbay-db`                     | inquiry/news/rate_limit/auth 表  |
+| 限制项               | 值                                | 说明                              |
+| -------------------- | --------------------------------- | --------------------------------- |
+| **Workers 编译大小** | **< 3 MB**                        | 每个 Worker 的 JS 必须小于 3MB    |
+| **Pages 部署**       | `npx wrangler pages deploy dist/` | 纯静态, 无 SSR                    |
+| **页面数量**         | ~3,262 页                         | 37 语言, 降级语言 canonical 折叠  |
+| **构建时间**         | ~2-3 分钟 (本地实测)              | ~3,262 页静态渲染 + GEO 生成      |
+| **Node 版本**        | >= 22.12.0                        | 项目强制要求                      |
+| **包管理**           | npm                               | `npm ci` (CI) / `npm install`     |
+| **静态输出**         | `dist/`                           | `output: 'static'`, 无适配器      |
+| **D1 数据库**        | `Felizbay-db`                     | commerce/order/CRM/analytics/auth |
 
 ### 10.3 部署命令
 
@@ -1371,11 +1477,11 @@ git -c http.proxy=http://127.0.0.1:10810 -c http.version=HTTP/1.1 `
 
 每次修改后，始终验证：
 
-1. `node i18n-tool.cjs check` 通过
-2. `npx esbuild src/i18n/config.ts --bundle --format=esm --outfile=NUL` 通过
-3. `node scripts/geo-build.mjs` 通过
-4. `npm run build` 构建成功
-5. 视觉检查：主页、博客、暗模式、移动菜单、联系表单
+1. `npm run check` 通过（Astro/ESLint/Prettier/validate:commerce/validate:evidence/i18n）
+2. `npm run build` 构建成功（含 validate-dist / merchant feed / sitemap / audit-links）
+3. 涉及内容/多语言：`npm run audit:quality`
+4. 涉及 commerce/CRM/advisor：`npm run verify:commerce`；部署后 `npm run smoke:commerce`
+5. 视觉检查：主页、博客、暗模式、移动菜单、联系表单、购物车/结账（启用支付时）
 
 ### 12.8 添加新内容清单 (参考 TROUBLESHOOTING.md §8)
 
@@ -1415,7 +1521,10 @@ git -c http.proxy=http://127.0.0.1:10810 -c http.version=HTTP/1.1 `
 ### 12.9 代码检查
 
 ```bash
-npm run check          # 全部检查 (astro + eslint + prettier + i18n)
+npm run check          # 全部检查 (astro + eslint + prettier + commerce/evidence + i18n)
+npm run verify:commerce # 产品 commerce + 证据门禁
+npm run audit:quality  # SEO/i18n 质量基线 (依赖 dist)
+npm run smoke:commerce # 部署后的 commerce/advisor smoke (opt-in)
 npm run check:astro    # 仅 astro check
 npm run check:eslint   # 仅 eslint
 npm run check:prettier # 仅 prettier
@@ -1623,6 +1732,8 @@ src/pages/keystatic/
 ├── github-token.astro              # GitHub Token 管理
 ├── hero-images.astro               # Hero 图片 (15 语言)
 ├── inquiries.astro                 # 联系表单提交记录 (D1, /api/admin/inquiries)
+├── crm.astro                       # B2B CRM / RFQ (lead/状态/活动/报价)
+├── marketing.astro                 # 营销归因看板 (orders/leads/top products/source)
 ├── languages.astro                 # 语言管理
 ├── learning-center.astro           # 学习中心 (15 语言)
 ├── link-refactor.astro             # 链接重构工具 (URL/名称批量改名)
@@ -2028,7 +2139,7 @@ RTL: `ar` + `he` (`Layout.astro` RTL_LANGS); 塞尔维亚语 = Latin 转写 "Srp
 
 ### 16.5 运行注意
 
-- **构建规模**: ~645 页 / 37 语言 (2026-10-16 删除 ja/ko/vi 后从 ~12,000 页回落, 页面由 page-content 模块化管线按页生成), Cloudflare Pages 20K 文件软限制内
+- **构建规模**: ~3,262 页 / 37 语言 (2026-10-16 删除 ja/ko/vi 后从 ~12,000 页回落, 页面由 page-content 模块化管线按页生成), Cloudflare Pages 20K 文件软限制内
 - **REMOVED_LOCALES**: 现为 `zh,vi,hi,ja,ko` — zh/vi/hi 为历史种子语言回收, ja/ko 为 2026-10-16 语言删除后永久 301 剥前缀 (Google 已缓存旧 URL, 权重回收); tr/th/id/cs/he/ro 曾 301→根路径 (2026-09-23 解除, 重新曝光安全 — 页面 noindex 直到毕业)
 - **checkGraphNodes WARN**: 每个新语言 ~数十条图节点名缺失警告, 非阻塞噪音, 毕业清单第 7 项清理
 - **切换器布局**: 弹窗 `grid-cols-4 sm:grid-cols-5` + `max-h-[65vh] overflow-y-auto`, 容器 `max-w-2xl`; 展示顺序 = `languages.yaml` 文件顺序 (用户指定)
@@ -2663,7 +2774,9 @@ image-dimensions 注册表随构建重生成（52→54：+logo-head.webp/+og-def
 
 - `HUB_TEXT` 接口的类型声明行 `hqTitle: string;` 误命中单行正则——分支条件必须含引号字符 `['"]`。
 - HEAD/CHINA 表漏 tr → `undefined` 写入成品（must 收集错误不中断 + write 照常执行的模式会放大污染；tr 补 'Genel Merkez'/'Çin'）。**改进方向**：查表 miss 应 throw 而非继续。
-- 公司 token 跨行断行（`refers to Aquafarer\n LLC`）致 5 个 privacy 漏替换——token 正则需 `\s*\n\s*` 形态兜底。
+- 公司 token 跨行断行（`refers to Aquafarer
+ LLC`）致 5 个 privacy 漏替换——token 正则需 `\s*
+\s*` 形态兜底。
 - 西里尔双形陷阱：Акуафарер（у）vs Аквафарер（к）——初版 gate 正则只含 у 形态，ru/uk 残留到第二轮扩展正则才暴露；最终 gate `/Aquafarer|Акуафарер|Аквафарер/` 双形齐备。
 - faq.l10n.json 键/值两侧、Latin/西里尔两侧分别处理；盘点脚本值侧只查了 Latin 段。
 - 隐藏 locative NM 变体（v Novém Mexiku、Naujojoje Meksikoje、Nyu Meksiko 空格形等）超出基础 NM 正则——NM_RE_EXT 扩到 26 形态。
@@ -2736,7 +2849,11 @@ image-dimensions 注册表随构建重生成（52→54：+logo-head.webp/+og-def
 **页脚链路**：navigation.yaml `footer.footNote` → navigation.ts `footerData.footNote` → Footer.astro navTextMap（EN 原文→`nav.footNote` 键）→ getUiForLang 按语言渲染；`{year}` 占位符由 Footer L113 替换为当前年份。新文案 `by AQUAFARER SPORTS FACTORY. © {year} AQUAFARER SPORTS FACTORY.` → 今日渲染即业主要的 `© 2026`，跨年自动前进；37 语言统一同文（品牌署名行不翻译）。ja 等 locale 无 `nav.footNote` 键属预存缺口（t() 回退 EN 原文=同文案，渲染一致；且 ja 本身在 REMOVED_LOCALES 不出页）。
 
 **执行**（`aquafarer-rebrand.mjs` 主批 + `aquafarer-fixup.mjs` 两轮）：① 先整体替换页脚全句（navigation.yaml + Footer.astro navTextMap 键）与 37 个 `nav.footNote` 值（`("nav\.footNote": ")[^"]*` 值正则）② 再泛替换 `/QINGDAO VATRAD GROUP CO\.,LTD/` → `AQUAFARER SPORTS FACTORY` ③ fixup 覆盖两类残留：privacy ×11 **跨行断名**（`QINGDAO VATRAD
-GROUP CO.,LTD` 等任意空白断点，通用正则 `/QINGDAO[ \t\r\n]+VATRAD[ \t\r\n]+GROUP[ \t\r\n]*CO\.,[ \t\r\n]*LTD/`——§19.38 同类坑复发）+ destructive-testing 混大小写 `Qingdao Vatrad Group` ×1。164 文件 +415/−420；prettier --write 83 文件归一（astro 长行重排）；mojibake 零（脚本内置前后对照，xlsx 二进制误报已排除）。
+GROUP CO.,LTD` 等任意空白断点，通用正则 `/QINGDAO[ \t\r
+]+VATRAD[ \t\r
+]+GROUP[ \t\r
+]*CO\.,[ \t\r
+]*LTD/`——§19.38 同类坑复发）+ destructive-testing 混大小写 `Qingdao Vatrad Group` ×1。164 文件 +415/−420；prettier --write 83 文件归一（astro 长行重排）；mojibake 零（脚本内置前后对照，xlsx 二进制误报已排除）。
 
 **验证**：build EXIT=0 全绿（validate-dist PASS、audit-links 0/0/0）；dist 932 文件 **VATRAD=0**、AQUAFARER SPORTS FACTORY ×3533、18 关键页（含 8 语言首页+contact/about/terms/privacy）新名+页脚行全中（ja/index.html 不存在属 REMOVED_LOCALES 预期）；`public/data/i18n-config.json`（148 处）与 `.well-known/entity.json`（2 处）再生干净；`npm run check` EXIT=0 零错误。生产侧验证因 CF WAF 对本机 IP 403 全域封锁暂缓（robots/静态资源同封，业主当日曾在后台操作，见下）。
 
