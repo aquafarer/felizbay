@@ -240,6 +240,10 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
 
+      - name: Production smoke (commerce/advisor/health)
+        if: steps.guard.outputs.enabled == 'true'
+        run: npm run smoke:commerce
+
       - name: Purge CDN cache
         if: steps.guard.outputs.enabled == 'true'
         continue-on-error: true
