@@ -44,6 +44,7 @@ import SpecTable from '~/components/product/SpecTable.astro';
 import SupportCards from '~/components/product/SupportCards.astro';
 import StickyBuyBar from '~/components/product/StickyBuyBar.astro';
 import { CHECKOUT_ENABLED } from '~/data/site/checkout';
+import { CHECKOUT_CATALOG } from '~/data/product-commerce';
 
 export async function getStaticPaths() {
   const paths: { params: { lang: string; slug: string }; props: any }[] = [];
@@ -132,6 +133,7 @@ const productCrumbs = [
 
 const specRows = product.specs ?? [];
 const productCompliance = getProductCompliance(product.category);
+const canCheckoutSku = Boolean(product.sku && CHECKOUT_CATALOG[product.sku]);
 const productEvidence = getEvidenceForProduct(product.slug);
 
 // ProductGroup (schema.org): real series → factory-size structure from the catalog.
@@ -163,7 +165,10 @@ const hasVariant =
         // Qingdao basis). Mirrors the public /products/specs/ price table.
         offers: {
           '@type': 'Offer',
-          availability: product.inStock === false ? 'https://schema.org/OutOfStock' : 'https://schema.org/InStock',
+          availability:
+            product.inStock === false || (Boolean(product.sku) && !canCheckoutSku)
+              ? 'https://schema.org/OutOfStock'
+              : 'https://schema.org/InStock',
           businessFunction: 'https://schema.org/Sell',
           price: it.fobUsd,
           priceCurrency: 'USD',
@@ -327,7 +332,10 @@ const viewLabel = trStr('View', lang || defaultLang) ?? 'View';
         ? {
             // Retail product (Stripe-checkout SKU): exact retail Offer.
             '@type': 'Offer',
-            availability: product.inStock === false ? 'https://schema.org/OutOfStock' : 'https://schema.org/InStock',
+            availability:
+              product.inStock === false || (Boolean(product.sku) && !canCheckoutSku)
+                ? 'https://schema.org/OutOfStock'
+                : 'https://schema.org/InStock',
             businessFunction: 'https://schema.org/Sell',
             url: String(url || ''),
             ...(product.price?.amount
@@ -346,7 +354,10 @@ const viewLabel = trStr('View', lang || defaultLang) ?? 'View';
             // Wholesale-only page (no checkout SKU): publish the FOB floor price
             // as AggregateOffer lowPrice — never as an exact retail price.
             '@type': 'AggregateOffer',
-            availability: product.inStock === false ? 'https://schema.org/OutOfStock' : 'https://schema.org/InStock',
+            availability:
+              product.inStock === false || (Boolean(product.sku) && !canCheckoutSku)
+                ? 'https://schema.org/OutOfStock'
+                : 'https://schema.org/InStock',
             businessFunction: 'https://schema.org/Sell',
             url: String(url || ''),
             // Verified wholesale terms: MOQ 20 pieces per item, FOB Qingdao basis.
@@ -572,7 +583,7 @@ const viewLabel = trStr('View', lang || defaultLang) ?? 'View';
                       ? `${t('product.retailPrice') || 'Retail price'} — SKU ${product.sku}`
                       : (trStr('Wholesale FOB price', lang || defaultLang) ?? 'Wholesale FOB price')}
                   </span>
-                  {product.inStock && (
+                  {product.inStock && canCheckoutSku && (
                     <span class="text-sm font-medium text-green-600">
                       {t('product.inStock') || 'Available to order'}
                     </span>
@@ -633,7 +644,7 @@ const viewLabel = trStr('View', lang || defaultLang) ?? 'View';
 
           {/* CTA Buttons */}
           <div class="flex flex-col sm:flex-row gap-3 pt-2">
-            {product.sku && product.price?.amount && CHECKOUT_ENABLED ? (
+            {product.sku && product.price?.amount && CHECKOUT_ENABLED && canCheckoutSku ? (
               <form method="GET" action="/cart/" class="flex-1">
                 <input type="hidden" name="add" value={product.sku} />
                 <input type="hidden" name="lang" value={lang} />
@@ -1139,7 +1150,7 @@ const viewLabel = trStr('View', lang || defaultLang) ?? 'View';
       <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-white mb-4">{product.title}</h2>
       <p class="text-lg text-white/70 mb-8 max-w-xl mx-auto">{t('cta.requestQuote')}</p>
       <div class="flex flex-wrap items-center justify-center gap-4">
-        {product.sku && product.price?.amount && CHECKOUT_ENABLED ? (
+        {product.sku && product.price?.amount && CHECKOUT_ENABLED && canCheckoutSku ? (
           <form method="GET" action="/cart/">
             <input type="hidden" name="add" value={product.sku} />
             <input type="hidden" name="lang" value={lang} />
@@ -1203,7 +1214,7 @@ const viewLabel = trStr('View', lang || defaultLang) ?? 'View';
     }
   </script>
   {/* Module 16 — Mobile Sticky Buy Bar (detail V2) */}
-  {isDetailV2 && CHECKOUT_ENABLED && (
+  {isDetailV2 && CHECKOUT_ENABLED && canCheckoutSku && (
     <StickyBuyBar
       price={product.price?.amount ? `$${product.price.amount}` : ''}
       priceLabel={product.sku ? detailUi['product.retailPrice'] : ''}

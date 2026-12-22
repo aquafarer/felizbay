@@ -27,6 +27,13 @@ jobs:
           PUBLIC_TURNSTILE_SITE_KEY: ${{ secrets.TURNSTILE_SITE_KEY }}
           PUBLIC_CF_ANALYTICS_TOKEN: ${{ secrets.CF_ANALYTICS_TOKEN }}
 
+      - name: Commerce data + evidence tests
+        run: |
+          npm run validate:commerce
+          npm run test:commerce
+          npm run validate:evidence
+          npm run test:evidence
+
       - name: Workers compile check (dry-run bundles)
         run: |
           npx wrangler deploy --dry-run -c workers/admin-worker/wrangler.toml
@@ -34,3 +41,4 @@ jobs:
           npx wrangler deploy --dry-run -c workers/news-worker/wrangler.toml
           npx wrangler deploy --dry-run -c workers/automation-worker/wrangler.toml
           npx wrangler deploy --dry-run -c workers/ai-worker/wrangler.toml
+          npx wrangler deploy --dry-run -c workers/commerce-worker/wrangler.toml

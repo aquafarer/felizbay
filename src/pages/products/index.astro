@@ -11,6 +11,7 @@ import { SITE } from 'astrowind:config';
 import { getProducts, isProductsEnabled, isProductsListEnabled } from '~/utils/products';
 import { PRODUCT_LIST, getCanonical } from '~/utils/permalinks';
 import type { MetaData } from '~/types';
+import { CHECKOUT_CATALOG } from '~/data/product-commerce';
 
 const products = await getProducts();
 const totalCount = products.length;
@@ -114,6 +115,7 @@ const cardData = await Promise.all(
       highlights,
       price: p.price?.amount ? (p.sku ? `$${p.price.amount}` : `From $${p.price.amount}`) : '',
       isRetail: Boolean(p.sku),
+      canCheckout: Boolean(p.sku && CHECKOUT_CATALOG[p.sku]),
       inStock: p.inStock,
       tags: filterTags[p.slug] ?? [],
       isSpa,
@@ -131,8 +133,9 @@ const catalogSections = [
   {
     id: 'retail',
     title: 'Retail — Buy Online',
-    intro:
-      'Fixed-size sets that ship directly to your door. Each set is one factory size at a fixed retail price — the exact package contents are listed on each product page. Every model in this section can be purchased as a single piece.',
+    intro: retailCards.some((card) => card.canCheckout)
+      ? 'Fixed-size sets that ship directly to your door. Each set is one factory size at a fixed retail price — the exact package contents are listed on each product page. Every verified model in this section can be purchased as a single piece.'
+      : 'Fixed-size sets listed for reference. Online checkout opens after dimensions, capacity and shipping are verified; the exact package contents are listed on each product page.',
     cards: retailCards,
   },
   {
@@ -307,7 +310,7 @@ const metadata = merge(
                         </span>
                       </span>
                     )}
-                    {card.isRetail && card.inStock && (
+                    {card.canCheckout && card.inStock && (
                       <span class="text-xs font-medium text-green-600">Available to order</span>
                     )}
                   </div>

@@ -758,7 +758,7 @@ PDP / ProductCard / StickyBuyBar
 **不变量**
 
 - 客户端金额不可信；购物车/订单/Stripe 金额全部由 `product-commerce.ts` 重算。
-- 零售价与 FOB 价分字段；`retail.enabled && CHECKOUT_ENABLED` 才展示购买入口。
+- 零售价与 FOB 价分字段；`CHECKOUT_ENABLED` + `isRetailPurchasable()` 同时为真才展示/放行购买。`isRetailPurchasable` 要求 product verified 且 price/dimensions/capacity/shipping 全验证；当前 3 个零售 SKU 均为 0 checkout-enabled。
 - 未验证尺寸不参与 Finder 自动匹配；AI Advisor 对缺数据返回 `insufficient_data`。
 - Stripe webhook 必须验签；`payment_event(provider, provider_event_id)` 唯一，重放返回 duplicate 200。
 - 订单 `total_cents = subtotal + shipping + tax - discount` 由 CHECKOUT 约束；当前 tax=0。

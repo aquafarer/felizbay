@@ -8,6 +8,7 @@
 | 项目                                   | 状态       | 验证方式                                 |
 | -------------------------------------- | ---------- | ---------------------------------------- |
 | Cart API（匿名、限流、价格重算）       | Code ready | `npm run check`；本地 cart smoke         |
+| Strict purchasable gate                | Code ready | `npm run test:commerce`；当前 0 SKU 通过 |
 | Checkout session + order               | Code ready | 本地 fake-key 502 订单落库；Sandbox 待验 |
 | Stripe webhook 验签/幂等               | Code ready | 本地 HMAC + replay test                  |
 | Shipping quote（quoteRequired）        | Code ready | 本地 quote test                          |

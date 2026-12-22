@@ -12,6 +12,7 @@ import { getCanonical, getPermalink } from '~/utils/permalinks';
 import { SITE } from 'astrowind:config';
 import { getProducts, isProductsEnabled, isProductsListEnabled } from '~/utils/products';
 import type { MetaData } from '~/types';
+import { CHECKOUT_CATALOG } from '~/data/product-commerce';
 import { languages, defaultLang } from '~/i18n/config';
 import { getUiForLang } from '~/i18n/generated/ui-all';
 import { localizeProductData } from '~/lib/product-l10n';
@@ -133,6 +134,7 @@ const cardData = await Promise.all(
           : `${p.price?.currency} ${p.price.amount}`
         : '',
       isRetail: Boolean(p.sku),
+      canCheckout: Boolean(p.sku && CHECKOUT_CATALOG[p.sku]),
       inStock: p.inStock,
       tags: filterTags[p.slug] ?? [],
     };
@@ -319,7 +321,7 @@ const metadata = merge(
                         </span>
                       </span>
                     )}
-                    {card.isRetail && card.inStock && (
+                    {card.canCheckout && card.inStock && (
                       <span class="text-xs font-medium text-green-600">
                         {t('product.inStock') || 'Available to order'}
                       </span>

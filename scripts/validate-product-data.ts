@@ -216,6 +216,16 @@ for (const product of commerceProducts) {
     if (product.retail) {
       if (product.retail.price.currency !== 'USD') errors.push(`${label}: retail currency must be USD`);
       if (!(product.retail.price.amount > 0)) errors.push(`${label}: retail price must be positive`);
+      if (product.retail.enabled === true && product.verified !== 'verified') {
+        errors.push(`${label}: retail enabled but product is not verified`);
+      }
+      if (product.retail.enabled === true) {
+        for (const group of ['price', 'dimensions', 'capacity', 'shipping'] as const) {
+          if (product.verification[group] !== 'verified') {
+            errors.push(`${label}: retail enabled but verification.${group} is ${product.verification[group]}`);
+          }
+        }
+      }
     }
   } else {
     if (product.retail || product.retailSku)

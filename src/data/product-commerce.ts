@@ -108,14 +108,27 @@ export const commerceProducts: readonly CommerceProduct[] = (
   commerceData as unknown as { products: CommerceProduct[] }
 ).products;
 
+/** Retail products with basic display data, regardless of checkout readiness. */
 export const retailProducts: readonly CommerceProduct[] = commerceProducts.filter(
   (product) => product.channel === 'retail'
 );
 
-/** Retail products explicitly enabled for single-piece online checkout. */
-export const checkoutProducts: readonly CommerceProduct[] = retailProducts.filter(
-  (product) => product.retail?.enabled === true && Boolean(product.retailSku)
-);
+/**
+ * Strict online-checkout gate. `retail.enabled` alone is not enough: price,
+ * dimensions, capacity and shipping must all be verified, and the product-level
+ * status must be verified. Keep this in sync with scripts/validate-product-data.ts.
+ */
+export function isRetailPurchasable(product: CommerceProduct): boolean {
+  if (product.channel !== 'retail') return false;
+  if (product.retail?.enabled !== true) return false;
+  if (!product.retailSku) return false;
+  if (product.verified !== 'verified') return false;
+  const requiredGroups = ['price', 'dimensions', 'capacity', 'shipping'] as const;
+  return requiredGroups.every((group) => product.verification[group] === 'verified');
+}
+
+/** Retail products explicitly enabled and fully verified for single-piece checkout. */
+export const checkoutProducts: readonly CommerceProduct[] = retailProducts.filter(isRetailPurchasable);
 
 /**
  * Catalog consumed by functions/api/checkout.ts and the merchant feed.

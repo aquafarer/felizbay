@@ -46,7 +46,9 @@ function readCommerceCatalog() {
   const data = JSON.parse(readFileSync(file, 'utf8'));
   const entries = {};
   for (const product of data.products) {
-    if (!product.retailSku || !product.retail || product.retail.enabled !== true) continue;
+    if (!product.retailSku || !product.retail || product.retail.enabled !== true || product.verified !== 'verified') {
+      continue;
+    }
     entries[product.retailSku] = {
       name: product.checkoutName || product.name,
       slug: product.slug,
