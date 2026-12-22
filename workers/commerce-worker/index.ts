@@ -789,6 +789,7 @@ async function handleAnalyticsSession(request: Request, env: Env, db: D1Database
   const cors = corsHeaders(request);
   if ((request.method || '').toUpperCase() !== 'POST') return json({ error: 'Method not allowed.' }, 405, cors);
   if (!isAllowedOrigin(request, env)) return json({ error: 'Origin not allowed.' }, 403, cors);
+  if (await isAnalyticsRateLimited(db, request)) return json({ error: 'Too many analytics requests.' }, 429, cors);
   const body = await readJsonBody(request);
   const id = validSessionId(body?.sessionId);
   if (!id) return json({ error: 'Invalid session id.' }, 400, cors);
@@ -1237,6 +1238,7 @@ async function handleStripeWebhook(request: Request, env: Env, db: D1Database, c
       analyticsSessionId = '';
     }
   }
+  const wasPaid = order?.payment_status === 'paid';
 
   if (order && (eventType === 'checkout.session.completed' || eventType === 'payment_intent.succeeded')) {
     const amount = typeof object.amount_total === 'number' ? object.amount_total : order.total_cents;
@@ -1371,7 +1373,7 @@ async function handleStripeWebhook(request: Request, env: Env, db: D1Database, c
     return json({ error: 'Webhook processing failed.' }, 500);
   }
 
-  if (processPayment && order) {
+  if (processPayment && order && !wasPaid) {
     if (ctx) ctx.waitUntil(sendOrderConfirmation(env, order));
     else void sendOrderConfirmation(env, order);
   }
