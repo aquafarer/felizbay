@@ -34,6 +34,8 @@ export interface AdvisorRecommendation {
   image: string;
   priceCents: number;
   currency: string;
+  /** False while dimensions/capacity/shipping verification is pending. */
+  purchasable: boolean;
   score: number;
   reasons: string[];
   limitations: string[];
@@ -54,9 +56,7 @@ const USE_TAGS: Record<string, AdvisorUse[]> = {
 };
 
 function retailProducts(): CommerceProduct[] {
-  return commerceProducts.filter(
-    (product) => product.channel === 'retail' && product.retail?.enabled === true && Boolean(product.retailSku)
-  );
+  return commerceProducts.filter((product) => product.channel === 'retail' && Boolean(product.retailSku));
 }
 
 function footprint(product: CommerceProduct): { diameter?: number; length?: number; width?: number } {
@@ -113,6 +113,9 @@ function limitationsFor(product: CommerceProduct, input: AdvisorInput): string[]
   }
   if (product.verification.compatibility === 'pending') {
     limitations.push('Equipment compatibility is confirmed per order');
+  }
+  if (product.retail?.enabled !== true) {
+    limitations.push('Online checkout is not open for this set yet — request product information or a quote');
   }
   if (input.heated && product.productId !== 'hot-tub-round') {
     limitations.push('No heater is included or supported on this retail set');
@@ -190,6 +193,7 @@ export function recommendPools(input: AdvisorInput): AdvisorResult {
       image: product.image,
       priceCents: Math.round((product.retail?.price.amount ?? 0) * 100),
       currency: product.retail?.price.currency ?? 'USD',
+      purchasable: product.retail?.enabled === true,
       score,
       reasons: reasonsFor(product, input),
       limitations: limitationsFor(product, input),
