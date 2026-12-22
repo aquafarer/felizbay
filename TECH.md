@@ -1740,6 +1740,7 @@ src/pages/keystatic/
 ├── navigation.astro                # 导航管理 (15 语言, 变更检测 → 重命名横幅)
 ├── news.astro                      # 新闻撰写 (写入 D1 news 表)
 ├── product-visuals.astro           # 产品图片映射 (15 语言)
+├── product-readiness.astro         # Retail Product Data Readiness 看板
 ├── proof-points.astro              # 营销数据点 (15 语言)
 ├── research.astro                  # 研究内容 (15 语言)
 ├── seo.astro                       # SEO 设置 (15 语言)

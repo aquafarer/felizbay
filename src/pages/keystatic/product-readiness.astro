@@ -1,0 +1,62 @@
+---
+import AdminLayout from '~/layouts/AdminLayout.astro';
+import { getRetailReadiness } from '~/data/product-readiness';
+
+export const prerender = true;
+
+const rows = getRetailReadiness();
+const ready = rows.filter((row) => row.readyForSale).length;
+---
+
+<AdminLayout title="Product Readiness" active="readiness">
+  <div class="mb-6">
+    <h1 class="text-xl font-bold">Retail Product Data Readiness</h1>
+    <p class="text-sm text-gray-500 dark:text-gray-400 mt-1">
+      Derived from <code>product-commerce</code>, verification groups and public evidence. A product is sale-ready only
+      when every group is verified.
+    </p>
+  </div>
+
+  <div class="mb-5 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 px-5 py-4 text-sm">
+    <strong>{ready}</strong> of <strong>{rows.length}</strong> retail SKUs are fully sale-ready. Missing
+    dimensions/capacity/shipping block Finder, checkout and AI recommendations.
+  </div>
+
+  <div class="overflow-x-auto rounded-lg border border-gray-200 dark:border-gray-800">
+    <table class="min-w-full divide-y divide-gray-200 dark:divide-gray-800 text-sm">
+      <thead class="bg-gray-50 dark:bg-gray-900">
+        <tr>
+          <th class="px-4 py-3 text-left font-medium">Product</th>
+          <th class="px-4 py-3 text-left font-medium">SKU</th>
+          <th class="px-4 py-3 text-right font-medium">Price</th>
+          <th class="px-4 py-3 text-center font-medium">Score</th>
+          <th class="px-4 py-3 text-center font-medium">Dimensions</th>
+          <th class="px-4 py-3 text-center font-medium">Capacity</th>
+          <th class="px-4 py-3 text-center font-medium">Shipping</th>
+          <th class="px-4 py-3 text-center font-medium">Compatibility</th>
+          <th class="px-4 py-3 text-center font-medium">Evidence</th>
+          <th class="px-4 py-3 text-left font-medium">Missing</th>
+        </tr>
+      </thead>
+      <tbody class="divide-y divide-gray-200 dark:divide-gray-800">
+        {rows.map((row) => (
+          <tr>
+            <td class="px-4 py-3 font-medium">{row.name}</td>
+            <td class="px-4 py-3 font-mono text-xs">{row.sku ?? '—'}</td>
+            <td class="px-4 py-3 text-right">{row.priceUsd !== null ? `$${row.priceUsd}` : '—'}</td>
+            <td class="px-4 py-3 text-center font-semibold">{row.score}%</td>
+            {[row.dimensions, row.capacity, row.shipping, row.compatibility, row.evidence].map((ok) => (
+              <td class="px-4 py-3 text-center">{ok ? '✅' : '—'}</td>
+            ))}
+            <td class="px-4 py-3 text-xs text-gray-500 dark:text-gray-400">{row.missing.join(', ') || '—'}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <p class="mt-4 text-xs text-gray-500 dark:text-gray-400">
+    Update the source data in <code>src/data/product-commerce.json</code> and <code>src/data/product-evidence.ts</code>;
+    run <code>npm run verify:commerce</code> after editing.
+  </p>
+</AdminLayout>

@@ -59,6 +59,24 @@ for (const evidence of PRODUCT_EVIDENCE) {
     errors.push(`${label}: issuedAt must be an ISO date (YYYY-MM-DD)`);
   }
   if (!evidence.scope || evidence.scope.length < 20) errors.push(`${label}: scope must state what the report covers`);
+  if (!['product', 'model', 'series', 'batch', 'material'].includes(evidence.scopeType)) {
+    errors.push(`${label}: invalid scopeType "${evidence.scopeType}"`);
+  }
+  if (evidence.scopeType === 'product' && evidence.productIds.length === 0) {
+    errors.push(`${label}: scopeType=product requires productIds`);
+  }
+  if (evidence.scopeType === 'model' && evidence.modelIds.length === 0) {
+    errors.push(`${label}: scopeType=model requires modelIds`);
+  }
+  if (
+    evidence.scopeType === 'series' &&
+    (evidence.seriesIds.length === 0 || evidence.seriesCoverageConfirmed !== true)
+  ) {
+    errors.push(`${label}: scopeType=series requires seriesIds and explicit seriesCoverageConfirmed=true`);
+  }
+  if (evidence.scopeType === 'batch' && evidence.productIds.length === 0) {
+    warnings.push(`${label}: batch report is not linked to a retail product (hidden from PDP by design)`);
+  }
 
   if (evidence.status === 'verified') {
     if (!evidence.filePath) errors.push(`${label}: verified report must have a public filePath`);

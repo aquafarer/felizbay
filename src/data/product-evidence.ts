@@ -14,10 +14,13 @@ import { getCommerceProduct, type CommerceProduct } from './product-commerce';
 
 export type EvidenceKind = 'type-test' | 'batch-test' | 'certificate' | 'declaration' | 'audit' | 'drawing';
 export type EvidenceStatus = 'verified' | 'pending';
+export type EvidenceScope = 'product' | 'model' | 'series' | 'batch' | 'material';
 
 export interface ProductEvidence {
   id: string;
   kind: EvidenceKind;
+  /** Strict matching scope; a series/model id alone never widens it. */
+  scopeType: EvidenceScope;
   title: string;
   reportNumber: string;
   issuer: string;
@@ -27,6 +30,8 @@ export interface ProductEvidence {
   seriesIds: string[];
   modelIds: string[];
   productIds: string[];
+  /** Only a report that explicitly covers a whole series may use scopeType='series'. */
+  seriesCoverageConfirmed?: boolean;
   standards: string[];
   filePath: string;
   status: EvidenceStatus;
@@ -46,6 +51,7 @@ export const PRODUCT_EVIDENCE: ProductEvidence[] = [
   {
     id: 'RPT-FB-QC-20261113-S1',
     kind: 'type-test',
+    scopeType: 'model',
     title: 'Raw Material & Fabric Destructive Test (Stage 1)',
     reportNumber: 'RPT-FB-QC-20261113-S1',
     issuer: 'Felizbay QC',
@@ -62,6 +68,7 @@ export const PRODUCT_EVIDENCE: ProductEvidence[] = [
   {
     id: 'RPT-FB-QC-20261113-S2',
     kind: 'type-test',
+    scopeType: 'model',
     title: 'Welding & Adhesive Limit and Overpressure Burst (Stage 2)',
     reportNumber: 'RPT-FB-QC-20261113-S2',
     issuer: 'Felizbay QC',
@@ -78,6 +85,7 @@ export const PRODUCT_EVIDENCE: ProductEvidence[] = [
   {
     id: 'RPT-FB-QC-20261113-S3',
     kind: 'type-test',
+    scopeType: 'model',
     title: 'Full-Load Hydrostatic Pressure & Dynamic Impact (Stage 3)',
     reportNumber: 'RPT-FB-QC-20261113-S3',
     issuer: 'Felizbay QC',
@@ -94,6 +102,7 @@ export const PRODUCT_EVIDENCE: ProductEvidence[] = [
   {
     id: 'RPT-FB-QC-20261113-FINAL',
     kind: 'type-test',
+    scopeType: 'model',
     title: 'Full-Process Destructive Test — Final Conclusion Report',
     reportNumber: 'RPT-FB-QC-20261113-FINAL',
     issuer: 'Felizbay QC',
@@ -110,6 +119,7 @@ export const PRODUCT_EVIDENCE: ProductEvidence[] = [
   {
     id: 'FL-TRT01',
     kind: 'batch-test',
+    scopeType: 'batch',
     title: 'Batch Tensile & Tear Resistance Report',
     reportNumber: 'FL-TRT01',
     issuer: 'AQUAFARER SPORTS FACTORY lab',
@@ -126,6 +136,7 @@ export const PRODUCT_EVIDENCE: ProductEvidence[] = [
   {
     id: 'FL-PST01',
     kind: 'batch-test',
+    scopeType: 'batch',
     title: 'Batch Seam Peel Strength Report',
     reportNumber: 'FL-PST01',
     issuer: 'AQUAFARER SPORTS FACTORY lab',
@@ -142,6 +153,7 @@ export const PRODUCT_EVIDENCE: ProductEvidence[] = [
   {
     id: 'FL-BPT01',
     kind: 'batch-test',
+    scopeType: 'batch',
     title: 'Batch Burst Pressure Report',
     reportNumber: 'FL-BPT01',
     issuer: 'AQUAFARER SPORTS FACTORY lab',
@@ -180,10 +192,24 @@ export const COMPLIANCE_CLAIM_EVIDENCE: ComplianceClaimEvidence[] = [
   { group: 'warranty', claim: '2 years against manufacturing defects', state: 'on_request', evidenceIds: [] },
 ];
 
-function appliesTo(product: CommerceProduct, evidence: ProductEvidence): boolean {
-  if (evidence.productIds.includes(product.productId)) return true;
-  if (evidence.modelIds.some((modelId) => product.factoryModelIds.includes(modelId))) return true;
-  return evidence.seriesIds.some((seriesId) => product.factorySeriesIds.includes(seriesId));
+export function evidenceAppliesToProduct(product: CommerceProduct, evidence: ProductEvidence): boolean {
+  switch (evidence.scopeType) {
+    case 'product':
+      return evidence.productIds.includes(product.productId);
+    case 'model':
+      return evidence.modelIds.some((modelId) => product.factoryModelIds.includes(modelId));
+    case 'series':
+      return (
+        evidence.seriesCoverageConfirmed === true &&
+        evidence.seriesIds.some((seriesId) => product.factorySeriesIds.includes(seriesId))
+      );
+    case 'batch':
+      return evidence.productIds.includes(product.productId);
+    case 'material':
+      return evidence.productIds.includes(product.productId);
+    default:
+      return false;
+  }
 }
 
 /** Verified, public reports that apply to a product (by id or slug). */
@@ -191,6 +217,7 @@ export function getEvidenceForProduct(productIdOrSlug: string): ProductEvidence[
   const product = getCommerceProduct(productIdOrSlug);
   if (!product) return [];
   return PRODUCT_EVIDENCE.filter(
-    (evidence) => evidence.status === 'verified' && Boolean(evidence.filePath) && appliesTo(product, evidence)
+    (evidence) =>
+      evidence.status === 'verified' && Boolean(evidence.filePath) && evidenceAppliesToProduct(product, evidence)
   );
 }

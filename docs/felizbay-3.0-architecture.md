@@ -10,6 +10,7 @@
 - 交易页 `/cart/` `/checkout/` `/order-confirmation/` `/account/orders/` 为 EN-only + noindex；PDP/卡片 Buy Now 改为加购。
 - `CHECKOUT_ENABLED=false` 仍是总开关；Stripe Sandbox + 运费/包装重量未验证前不对外开单。
 - AI Advisor 已提供确定性 `/api/ai/recommend|compare|compatibility|calculate|shopping-guide`。
+- 证据匹配改为严格 `scopeType`（product/model/series/batch/material）；新增 `/keystatic/product-readiness/` 与 `npm run test:evidence`。
 - 归因：匿名 `analytics_session/event` + `order_attribution`；后台 `/keystatic/marketing/`。
 - 与计划差异：账户订单页已补；交易页未做 37 语言；外部 AI 引用监测仍为人工基线。
 

@@ -45,7 +45,7 @@
 
 ## PR-03 · 规格与安全证据
 
-状态：已完成（2026-12-21）。落地文件：`src/data/product-evidence.ts`（7 份公开报告 + 10 条声明证据状态）、`scripts/validate-product-evidence.ts`（`npm run validate:evidence`，已接入 `npm run check`）；两套 PDP 在 Material Compliance & Testing 卡片展示适用报告 PDF 链接；`product-commerce.json` 新增字段级 `verification`（price/dimensions/capacity/shipping/compatibility）。
+状态：已完成（2026-12-21）。落地文件：`src/data/product-evidence.ts`（7 份公开报告 + 10 条声明证据状态）、`scripts/validate-product-evidence.ts`（`npm run validate:evidence`，已接入 `npm run check`）；两套 PDP 在 Material Compliance & Testing 卡片展示适用报告 PDF 链接；`product-commerce.json` 新增字段级 `verification`（price/dimensions/capacity/shipping/compatibility）；证据匹配改为严格 `scopeType`（product/model/series/batch/material），禁止 series 回退；新增 `npm run test:evidence` 回归测试；后台新增 `/keystatic/product-readiness/` 数据完整度看板。
 
 范围：
 
@@ -73,7 +73,7 @@
 
 ## PR-06 · 结账与支付
 
-状态：核心链路已完成（2026-12-21）。新增 `/cart/`、`/checkout/`、`/order-confirmation/`（noindex），commerce-worker 增加 `POST /api/checkout/session`、`GET /api/orders/:number?token=`、`POST /api/webhooks/payment`；`orders` 增加 `cart_id`/`public_token`（0011）；PDP/卡片/粘性条 Buy Now 改为加入购物车。已本地验证：无 Stripe key 返回 503、无运费报价返回 409、配置报价后假 key 创建订单返回 502、HMAC 签名 webhook 首次 200/重复 duplicate、订单查询错误 token 404、金额与 currency 校验。账户订单页已补（`/account/orders/`，EN-only + noindex）；真实 Stripe Sandbox 端到端待配置 secrets 后联调；`CHECKOUT_ENABLED` 仍为 false，避免未配置时暴露支付入口。
+状态：核心链路已完成（2026-12-21）；上线 gate 见 `docs/commerce-production-readiness.md`。新增 `/cart/`、`/checkout/`、`/order-confirmation/`（noindex），commerce-worker 增加 `POST /api/checkout/session`、`GET /api/orders/:number?token=`、`POST /api/webhooks/payment`；`orders` 增加 `cart_id`/`public_token`（0011）；PDP/卡片/粘性条 Buy Now 改为加入购物车。已本地验证：无 Stripe key 返回 503、无运费报价返回 409、配置报价后假 key 创建订单返回 502、HMAC 签名 webhook 首次 200/重复 duplicate、订单查询错误 token 404、金额与 currency 校验。账户订单页已补（`/account/orders/`，EN-only + noindex）；真实 Stripe Sandbox 端到端待配置 secrets 后联调；`CHECKOUT_ENABLED` 仍为 false，避免未配置时暴露支付入口。
 
 范围：`/cart`、`/checkout`、`/order-confirmation/[orderNumber]`、账户订单页；Payment Adapter（Stripe Sandbox 优先）；`POST /api/checkout/session`；`POST /api/webhooks/payment` 验签+幂等；订单状态机；PDP CTA 由数据驱动启用。
 

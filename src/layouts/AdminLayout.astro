@@ -13,6 +13,7 @@ interface Props {
     | 'submissions'
     | 'crm'
     | 'marketing'
+    | 'readiness'
     | 'links'
     | 'languages'
     | 'seo'
@@ -88,7 +89,10 @@ const groups: TabGroup[] = [
   },
   {
     label: 'Products',
-    children: [{ id: 'products', href: '/keystatic/products/', label: 'Products' }],
+    children: [
+      { id: 'products', href: '/keystatic/products/', label: 'Products' },
+      { id: 'readiness', href: '/keystatic/product-readiness/', label: 'Data Readiness' },
+    ],
   },
   {
     label: 'Technology',
