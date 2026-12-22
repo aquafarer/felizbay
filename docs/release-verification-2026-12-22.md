@@ -5,12 +5,12 @@
 
 ## 1. Git 版本
 
-| 项目        | 值                                                                            |
-| ----------- | ----------------------------------------------------------------------------- |
-| Local HEAD  | `70b5d0b241f94dc90d589ed510137a6d1cd2d80b`                                    |
-| origin/main | 同上                                                                          |
-| 同步状态    | `git rev-list --left-right --count origin/main...main` = `0 0`                |
-| 最近提交    | `70b5d0b fix: secure automation endpoints and validate shipping/GSC failures` |
+| 项目        | 值                                                                          |
+| ----------- | --------------------------------------------------------------------------- |
+| Local HEAD  | `3b3c3e710ec57b4af10cf8b6e33cb1a47a2ab5bb`                                  |
+| origin/main | 同上                                                                        |
+| 同步状态    | `git rev-list --left-right --count origin/main...main` = `0 0`              |
+| 最近提交    | `3b3c3e7 fix: harden GSC retries, automation cleanup auth and health smoke` |
 
 验证命令：
 
@@ -40,7 +40,7 @@ git show origin/main:.github/workflows/deploy.yml | grep -E 'SCHEMA|continue-on-
 | D1 migration version      | 代码为 0000–0013；远程是否已应用到 0013 未验证 |
 | Production build time     | 未验证                                         |
 
-> 在上线验收时，请从 Cloudflare Dashboard / `wrangler deployments list` 记录上述 SHA/version，并确认它等于 `70b5d0b` 或之后的发布提交。**GitHub main SHA 不等于 Pages 已部署 SHA。**
+> 在上线验收时，请从 Cloudflare Dashboard / `wrangler deployments list` 记录上述 SHA/version，并确认它等于 `3b3c3e7` 或之后的发布提交。**GitHub main SHA 不等于 Pages 已部署 SHA。**
 
 ## 3. 自动门禁（本地，2026-12-22）
 
