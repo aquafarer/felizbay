@@ -20,6 +20,9 @@ interface Env {
   STRIPE_SECRET_KEY?: string;
   STRIPE_WEBHOOK_SECRET?: string;
   SHIPPING_RATES_JSON?: string;
+  RESEND_API_KEY?: string;
+  ORDER_FROM_EMAIL?: string;
+  ORDER_FROM_NAME?: string;
 }
 
 const CART_COOKIE = 'fb_cart';
@@ -1137,7 +1140,48 @@ async function sha256Hex(value: string): Promise<string> {
     .join('');
 }
 
-async function handleStripeWebhook(request: Request, env: Env, db: D1Database): Promise<Response> {
+async function sendOrderConfirmation(env: Env, order: OrderRow): Promise<void> {
+  if (!env.RESEND_API_KEY || !env.ORDER_FROM_EMAIL) {
+    console.warn('[commerce] order confirmation email skipped: RESEND_API_KEY/ORDER_FROM_EMAIL not configured');
+    return;
+  }
+  const items = (await env.DB.prepare(
+    `SELECT product_name, sku, quantity, total_cents, currency FROM order_item WHERE order_id = ?1 ORDER BY created_at ASC`
+  )
+    .bind(order.id)
+    .all()) as { results?: Array<{ product_name: string; sku: string; quantity: number; total_cents: number; currency: string }> };
+
+  const rows = (items.results ?? [])
+    .map(
+      (item) =>
+        `<tr><td style="padding:6px 0">${item.product_name} (${item.sku}) × ${item.quantity}</td><td style="padding:6px 0;text-align:right">${(
+          item.total_cents / 100
+        ).toFixed(2)} ${item.currency}</td></tr>`
+    )
+    .join('');
+  const html = `<div style="font-family:system-ui,sans-serif;max-width:560px;margin:auto">
+    <h1 style="font-size:20px">Order confirmed</h1>
+    <p>Thank you. We received your payment for order <strong>${order.order_number}</strong>.</p>
+    <table style="width:100%;border-collapse:collapse">${rows}</table>
+    <p style="margin-top:12px"><strong>Total: ${(order.total_cents / 100).toFixed(2)} ${order.currency}</strong></p>
+    <p style="font-size:13px;color:#555">We will send dispatch details once your order ships. Reply to this email for order support.</p>
+  </div>`;
+
+  const response = await fetch('https://api.resend.com/emails', {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      from: `${env.ORDER_FROM_NAME || 'Felizbay'} <${env.ORDER_FROM_EMAIL}>`,
+      to: order.email,
+      subject: `Order ${order.order_number} confirmed — Felizbay`,
+      html,
+      text: `Order ${order.order_number} confirmed. Total: ${(order.total_cents / 100).toFixed(2)} ${order.currency}.`,
+    }),
+  });
+  if (!response.ok) console.error('[commerce] order confirmation email failed:', response.status);
+}
+
+async function handleStripeWebhook(request: Request, env: Env, db: D1Database, ctx?: ExecutionContext): Promise<Response> {
   if ((request.method || '').toUpperCase() !== 'POST') return json({ error: 'Method not allowed.' }, 405);
   if (!env.STRIPE_WEBHOOK_SECRET) return json({ error: 'Webhook is not configured.' }, 503);
 
@@ -1327,11 +1371,16 @@ async function handleStripeWebhook(request: Request, env: Env, db: D1Database): 
     return json({ error: 'Webhook processing failed.' }, 500);
   }
 
+  if (processPayment && order) {
+    if (ctx) ctx.waitUntil(sendOrderConfirmation(env, order));
+    else void sendOrderConfirmation(env, order);
+  }
+
   return json({ received: true });
 }
 
 const worker = {
-  async fetch(request: Request, env: Env): Promise<Response> {
+  async fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
     try {
       const path = new URL(request.url).pathname.replace(/\/+$/, '');
       if (path === '/api/cart' || path.startsWith('/api/cart/')) {
@@ -1353,7 +1402,7 @@ const worker = {
         return await handleOrderLookup(request, env, env.DB);
       }
       if (path === '/api/webhooks/payment') {
-        return await handleStripeWebhook(request, env, env.DB);
+        return await handleStripeWebhook(request, env, env.DB, ctx);
       }
       return json({ error: 'Not found.' }, 404);
     } catch (error) {

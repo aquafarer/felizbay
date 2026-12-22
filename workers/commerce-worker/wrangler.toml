@@ -14,7 +14,10 @@ routes = [
 
 # Secrets (set via `wrangler secret put`, NOT here):
 #   STRIPE_SECRET_KEY        — Stripe Sandbox/live secret key
-#   STRIPE_WEBHOOK_SECRET    — signing secret for /api/webhooks/payment\n#   SHIPPING_RATES_JSON      — reviewed shipping rates JSON (base/per-kg by country); omit to require a manual quote
+#   STRIPE_WEBHOOK_SECRET    — signing secret for /api/webhooks/payment
+#   RESEND_API_KEY           — optional order confirmation email
+#   ORDER_FROM_EMAIL         — verified Resend sender (with ORDER_FROM_NAME)
+#   SHIPPING_RATES_JSON      — reviewed shipping rates JSON (base/per-kg by country); omit to require a manual quote
 
 [vars]
 SITE_ORIGIN = "https://felizbay.com"

@@ -17,19 +17,19 @@
 
 ## Gate 1 — External configuration
 
-| 项目           | 必须完成                                       | 状态                    |
-| -------------- | ---------------------------------------------- | ----------------------- |
-| Stripe         | 正式/Sandbox account、API key、webhook secret  | ⏳ 未配置               |
-| Orders         | Sandbox 真单、paid 状态、退款测试              | ⏳ 未验证               |
-| Shipping       | 美国/EU/UK 目标市场费率，`SHIPPING_RATES_JSON` | ⏳ 缺费率               |
-| Packaging      | 3 个零售 SKU 包装尺寸/重量                     | ⏳ 缺数据               |
-| Inventory      | 实际库存或明确的按单生产规则                   | ⏳ 缺规则               |
-| Tax            | 目标市场税费计算与展示                         | ⏳ 未实现               |
-| Returns        | 退货地址/费用/退款流程                         | ⏳ 文案有，流程未联调   |
-| Email          | 订单确认、支付失败、发货通知                   | ⏳ Stripe receipt only  |
-| Security       | webhook、重复支付、订单权限                    | Code ready；待渗透/复核 |
-| Mobile         | 实际手机支付流程                               | ⏳ 未验证               |
-| Market rollout | 先美国少量 SKU，再逐国开放                     | ⏳ 策略待定             |
+| 项目           | 必须完成                                       | 状态                                                       |
+| -------------- | ---------------------------------------------- | ---------------------------------------------------------- |
+| Stripe         | 正式/Sandbox account、API key、webhook secret  | ⏳ 未配置                                                  |
+| Orders         | Sandbox 真单、paid 状态、退款测试              | ⏳ 未验证                                                  |
+| Shipping       | 美国/EU/UK 目标市场费率，`SHIPPING_RATES_JSON` | ⏳ 缺费率                                                  |
+| Packaging      | 3 个零售 SKU 包装尺寸/重量                     | ⏳ 缺数据                                                  |
+| Inventory      | 实际库存或明确的按单生产规则                   | ⏳ 缺规则                                                  |
+| Tax            | 目标市场税费计算与展示                         | ⏳ 未实现                                                  |
+| Returns        | 退货地址/费用/退款流程                         | ⏳ 文案有，流程未联调                                      |
+| Email          | 订单确认、支付失败、发货通知                   | 订单确认 code ready (Resend key needed)；失败/发货 pending |
+| Security       | webhook、重复支付、订单权限                    | Code ready；待渗透/复核                                    |
+| Mobile         | 实际手机支付流程                               | ⏳ 未验证                                                  |
+| Market rollout | 先美国少量 SKU，再逐国开放                     | ⏳ 策略待定                                                |
 
 ## Gate 2 — Go / no-go
 

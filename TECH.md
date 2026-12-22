@@ -909,6 +909,8 @@ guard (探测 CLOUDFLARE_API_TOKEN/ACCOUNT_ID → enabled=true|false)
 | `SESSION_SECRET`          | legacy HMAC 回退 (缺省时回落到 BETTER_AUTH_SECRET) | `openssl rand -hex 32`                         |
 | `STRIPE_SECRET_KEY`       | commerce-worker Stripe Checkout/API                | Stripe Dashboard → Developers                  |
 | `STRIPE_WEBHOOK_SECRET`   | `/api/webhooks/payment` 签名校验                   | Stripe CLI / Dashboard webhook                 |
+| `RESEND_API_KEY`          | commerce 订单确认邮件（可选）                      | Resend Dashboard                               |
+| `ORDER_FROM_EMAIL`        | 订单邮件发件人（需在 Resend 验证）                 | Resend Dashboard                               |
 | `SHIPPING_RATES_JSON`     | 已审核运费费率（可选；缺省要求人工报价）           | 业务确认的费率 JSON                            |
 | `REINDEX_TOKEN`           | ai-worker 知识库重建授权                           | `openssl rand -hex 32`                         |
 

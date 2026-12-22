@@ -205,7 +205,7 @@ All locale URLs use **path-based** format: `felizbay.com/fr/products`, `felizbay
   - Shipping quote by country + packed weight; returns `quoteRequired` when rates/weights are missing (checkout 409)
   - Inventory reservation/commit/release for tracked SKUs
   - First-party analytics session/event ingestion (no PII) and `order_attribution`
-- **Secrets:** `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, optional `SHIPPING_RATES_JSON`
+- **Secrets:** `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, optional `SHIPPING_RATES_JSON`, `RESEND_API_KEY` + `ORDER_FROM_EMAIL` (order confirmation email)
 - **Gate:** `src/data/site/checkout.ts` `CHECKOUT_ENABLED` remains `false` until Stripe + shipping data are verified; Merchant Feed stays empty while disabled.
 
 ### 4.7 Account / CRM / marketing (admin-worker additions)
