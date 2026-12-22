@@ -9,6 +9,9 @@ interface Env {
 interface GscRow {
   query: string;
   page?: string;
+  country?: string;
+  device?: string;
+  locale?: string;
   impressions: number;
   clicks: number;
   ctr: number;
@@ -63,7 +66,7 @@ async function fetchGscQueries(accessToken: string, siteUrl: string): Promise<Gs
       body: JSON.stringify({
         startDate,
         endDate,
-        dimensions: ['query', 'page'],
+        dimensions: ['query', 'page', 'country', 'device'],
         rowLimit,
         startRow,
       }),
@@ -79,6 +82,9 @@ async function fetchGscQueries(accessToken: string, siteUrl: string): Promise<Gs
       allRows.push({
         query: r.keys[0],
         page: r.keys[1],
+        country: r.keys[2],
+        device: r.keys[3],
+        locale: String(r.keys[1] || '').split('/').filter(Boolean)[0] || 'en',
         impressions: r.impressions,
         clicks: r.clicks,
         ctr: r.ctr,
