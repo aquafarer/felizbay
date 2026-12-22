@@ -588,6 +588,8 @@ async function createStripeSession(
     ['client_reference_id', orderId],
     ['metadata[order_id]', orderId],
     ['metadata[order_number]', orderNumber],
+    ['payment_intent_data[metadata][order_id]', orderId],
+    ['payment_intent_data[metadata][order_number]', orderNumber],
     ['success_url', `${origin}/order-confirmation/?order=${encodeURIComponent(orderNumber)}&token=${token}`],
     ['cancel_url', `${origin}/checkout/?canceled=1`],
   ];
@@ -1168,18 +1170,22 @@ async function sendOrderConfirmation(env: Env, order: OrderRow): Promise<void> {
     <p style="font-size:13px;color:#555">We will send dispatch details once your order ships. Reply to this email for order support.</p>
   </div>`;
 
-  const response = await fetch('https://api.resend.com/emails', {
-    method: 'POST',
-    headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      from: `${env.ORDER_FROM_NAME || 'Felizbay'} <${env.ORDER_FROM_EMAIL}>`,
-      to: order.email,
-      subject: `Order ${order.order_number} confirmed — Felizbay`,
-      html,
-      text: `Order ${order.order_number} confirmed. Total: ${(order.total_cents / 100).toFixed(2)} ${order.currency}.`,
-    }),
-  });
-  if (!response.ok) console.error('[commerce] order confirmation email failed:', response.status);
+  try {
+    const response = await fetch('https://api.resend.com/emails', {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        from: `${env.ORDER_FROM_NAME || 'Felizbay'} <${env.ORDER_FROM_EMAIL}>`,
+        to: order.email,
+        subject: `Order ${order.order_number} confirmed — Felizbay`,
+        html,
+        text: `Order ${order.order_number} confirmed. Total: ${(order.total_cents / 100).toFixed(2)} ${order.currency}.`,
+      }),
+    });
+    if (!response.ok) console.error('[commerce] order confirmation email failed:', response.status);
+  } catch (error) {
+    console.error('[commerce] order confirmation email request failed:', error);
+  }
 }
 
 async function handleStripeWebhook(request: Request, env: Env, db: D1Database, ctx?: ExecutionContext): Promise<Response> {
