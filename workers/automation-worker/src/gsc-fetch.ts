@@ -103,6 +103,7 @@ export async function gscFetch(env: Env): Promise<Response> {
 
   if (!env.GSC_CLIENT_ID || !env.GSC_CLIENT_SECRET || !env.GSC_REFRESH_TOKEN || !env.GSC_SITE_URL) {
     return new Response(JSON.stringify({ success: false, error: 'GSC credentials not fully configured', data: [] }), {
+      status: 503,
       headers: { 'Content-Type': 'application/json' },
     });
   }
