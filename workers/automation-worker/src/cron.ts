@@ -35,6 +35,13 @@ export async function cron(env: Env): Promise<Response> {
   }
 
   try {
+    const { geoScore } = await import('./geo-score');
+    results.geoAudit = await geoScore(env).then((r) => (r.ok ? 'ok' : 'fail'));
+  } catch {
+    results.geoAudit = 'error';
+  }
+
+  try {
     const { submitToIndexNow } = await import('./indexnow');
     const indexnowResult = await submitToIndexNow(env);
     results.indexnow =

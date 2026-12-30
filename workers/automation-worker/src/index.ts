@@ -19,6 +19,7 @@ interface Env {
   INDEXNOW_KEY_LOCATION?: string;
   CLEANUP_TOKEN?: string;
   AUTOMATION_API_TOKEN?: string;
+  GEO_SITE_URL?: string;
 }
 
 function safeEqual(a: string, b: string): boolean {

@@ -184,16 +184,16 @@ All locale URLs use **path-based** format: `felizbay.com/fr/products`, `felizbay
 - **Bindings:** `DATA_BUCKET` (R2), `DB` (D1)
 - **Endpoints:**
   - `POST /api/automation/run` — Run full automation pipeline
-  - `POST /api/automation/geo-generate` — Generate GEO content (FAQ, comparisons, buying guides)
+  - `POST /api/automation/geo-generate` — Validate FAQ templates against visible source-text quotes; grounded FAQs are written to R2, ungrounded templates are skipped with explicit reasons (no placeholder copy)
   - `POST /api/automation/gsc-fetch` — Fetch real Google Search Console data (OAuth refresh token + Search Analytics API); failures are explicit and never overwrite successful history
   - `POST /api/automation/rules/run` — Evaluate SEO rules against `seo/rules.json` from R2
   - `GET /api/automation/tasks/export?format=json|csv|md` — Export SEO tasks
-  - `GET /api/automation/geo/score` — Run GEO scoring assessment
+  - `GET /api/automation/geo/score` — Crawl core pages/locales plus robots, sitemaps, llms.txt, llms-full.txt, llms-index, entity.json, and product markdown endpoints; return per-check `pass` / `fail` / `unverifiable` with observed evidence and fix recommendations under `seo/scores/geo.json`
   - `POST /api/automation/indexnow` — Ping IndexNow for URL changes
   - `GET /api/automation/cleanup-db?token=...` — Daily D1 maintenance (purge expired better-auth sessions/verifications + `rate_limit` rows > 30 days + better-auth `rateLimit` rows older than 24 h); token-checked when `CLEANUP_TOKEN` is set
 - **Auth:** all manual automation endpoints require `Authorization: Bearer AUTOMATION_API_TOKEN`; the scheduled cron calls the functions directly and does not need the token.
-- **Vars:** `INDEXNOW_KEY`, `INDEXNOW_HOST`, `INDEXNOW_KEY_LOCATION`, `CLEANUP_TOKEN`
-- **Daily pipeline:** D1 cleanup → GEO pipeline (GSC fetch → Rule engine → GEO generator → Score report → R2)
+- **Vars:** `INDEXNOW_KEY`, `INDEXNOW_HOST`, `INDEXNOW_KEY_LOCATION`, `CLEANUP_TOKEN`, `GEO_SITE_URL`
+- **Daily pipeline:** D1 cleanup → GEO pipeline (GSC fetch → Rule engine → GEO generator → Evidence-backed GEO audit → R2)
 
 ### 4.6 commerce-worker (felizbay-commerce)
 
@@ -354,7 +354,7 @@ Images, photos, PDFs, and other static files must be uploaded to R2, **not commi
 | Image SEO           | `fetchpriority=high` on LCP images, alt-text on all images                                                                                                                                                                                |
 | Sales AI            | `/api/chat` (ai-worker): sales-focused answers, product recommendation                                                                                                                                                                    |
 | Internal dashboards | `/internal/seo/` — single page: page health, link density, rule results (from `src/lib/seo/`)                                                                                                                                             |
-| Automation          | `felizbay-automation` cron (`0 2 * * *`): D1 session/rate-limit cleanup (`src/db-cleanup.ts`)                                                                                                                                             |
+| Automation          | `felizbay-automation` cron (`0 2 * * *`): D1 session/rate-limit cleanup (`src/db-cleanup.ts`) + evidence-backed GEO crawl audit (`geo-audit.ts`); pass/fail/unverifiable is not an AI citation metric                                     |
 
 ---
 
