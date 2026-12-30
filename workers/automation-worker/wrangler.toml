@@ -8,10 +8,11 @@ routes = [
 ]
 
 [triggers]
-crons = ["0 2 * * *"]
+crons = ["0 2 * * *", "0 3 * * 1"]
 
 # Secrets (wrangler secret put): AUTOMATION_API_TOKEN (manual endpoints),
-# CLEANUP_TOKEN, GSC_CLIENT_ID, GSC_CLIENT_SECRET, GSC_REFRESH_TOKEN, GSC_SITE_URL.
+# CLEANUP_TOKEN, GSC_CLIENT_ID, GSC_CLIENT_SECRET, GSC_REFRESH_TOKEN, GSC_SITE_URL,
+# OPENAI_API_KEY, PERPLEXITY_API_KEY, ANTHROPIC_API_KEY, GEMINI_API_KEY.
 
 [[r2_buckets]]
 binding = "DATA_BUCKET"
@@ -29,3 +30,4 @@ INDEXNOW_HOST = "felizbay.com"
 INDEXNOW_KEY_LOCATION = "https://felizbay.com/579f6d8a1e2b4c7f9a3d5e8b0c2f4a6b.txt"
 CLEANUP_TOKEN = ""
 GEO_SITE_URL = "https://felizbay.com"
+GEO_VISIBILITY_MAX_PROMPTS = "12"

@@ -180,7 +180,7 @@ All locale URLs use **path-based** format: `felizbay.com/fr/products`, `felizbay
 ### 4.5 automation-worker (felizbay-automation)
 
 - **Route:** `felizbay.com/api/automation/*`
-- **Cron:** Daily `0 2 * * *`
+- **Cron:** Daily `0 2 * * *`; weekly visibility sampling Mondays `0 3 * * 1`
 - **Bindings:** `DATA_BUCKET` (R2), `DB` (D1)
 - **Endpoints:**
   - `POST /api/automation/run` — Run full automation pipeline
@@ -189,11 +189,16 @@ All locale URLs use **path-based** format: `felizbay.com/fr/products`, `felizbay
   - `POST /api/automation/rules/run` — Evaluate SEO rules against `seo/rules.json` from R2
   - `GET /api/automation/tasks/export?format=json|csv|md` — Export SEO tasks
   - `GET /api/automation/geo/score` — Crawl core pages/locales plus robots, sitemaps, llms.txt, llms-full.txt, llms-index, entity.json, and product markdown endpoints; return per-check `pass` / `fail` / `unverifiable` with observed evidence and fix recommendations under `seo/scores/geo.json`
+  - `POST /api/automation/geo/visibility` — Weekly sample real procurement prompts against configured AI engines; save raw answers, brand mentions, citation URLs, competitor/watchlist matches, and per-question/locale/engine summaries under `geo/visibility/`
+  - `GET /api/automation/geo/visibility` — Return the latest sampled answers (`geo/visibility/latest.json`), run history, and trend series by engine, locale, and question (protected)
   - `POST /api/automation/indexnow` — Ping IndexNow for URL changes
   - `GET /api/automation/cleanup-db?token=...` — Daily D1 maintenance (purge expired better-auth sessions/verifications + `rate_limit` rows > 30 days + better-auth `rateLimit` rows older than 24 h); token-checked when `CLEANUP_TOKEN` is set
 - **Auth:** all manual automation endpoints require `Authorization: Bearer AUTOMATION_API_TOKEN`; the scheduled cron calls the functions directly and does not need the token.
-- **Vars:** `INDEXNOW_KEY`, `INDEXNOW_HOST`, `INDEXNOW_KEY_LOCATION`, `CLEANUP_TOKEN`, `GEO_SITE_URL`
+- **Vars:** `INDEXNOW_KEY`, `INDEXNOW_HOST`, `INDEXNOW_KEY_LOCATION`, `CLEANUP_TOKEN`, `GEO_SITE_URL`, `GEO_VISIBILITY_MAX_PROMPTS` (default 12), optional `OPENAI_MODEL` / `PERPLEXITY_MODEL` / `ANTHROPIC_MODEL` / `GEMINI_MODEL`
+- **Visibility secrets:** optional `OPENAI_API_KEY`, `PERPLEXITY_API_KEY`, `ANTHROPIC_API_KEY`, `GEMINI_API_KEY`; unconfigured engines are recorded as `unconfigured` and never receive synthetic answers. With no keys the run returns 503 without writing history.
+- **Visibility inputs:** `geo/visibility/prompts.json` (manual/sales prompts) takes precedence; otherwise prompts are derived from procurement-intent queries in the latest `analytics/gsc/history.json`. `geo/visibility/config.json` adds brand aliases, owned domains, and a competitor watchlist (`name`, `aliases`, `domains`). Raw provider payloads are archived under `geo/visibility/runs/<runId>.json`; latest answers and 26-run trend summaries live in `geo/visibility/latest.json` and `geo/visibility/history.json`.
 - **Daily pipeline:** D1 cleanup → GEO pipeline (GSC fetch → Rule engine → GEO generator → Evidence-backed GEO audit → R2)
+- **Weekly pipeline:** visibility sampling (prompts × configured engines) → `geo/visibility/latest.json` + rolling history/trend
 
 ### 4.6 commerce-worker (felizbay-commerce)
 

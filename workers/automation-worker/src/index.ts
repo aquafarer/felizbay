@@ -5,6 +5,7 @@ import { gscFetch } from './gsc-fetch';
 import { ruleEngine } from './rule-engine';
 import { taskExport } from './task-export';
 import { geoScore } from './geo-score';
+import { geoVisibilityHandler } from './geo-visibility';
 import { indexnowHandler } from './indexnow';
 
 interface Env {
@@ -20,6 +21,15 @@ interface Env {
   CLEANUP_TOKEN?: string;
   AUTOMATION_API_TOKEN?: string;
   GEO_SITE_URL?: string;
+  OPENAI_API_KEY?: string;
+  OPENAI_MODEL?: string;
+  PERPLEXITY_API_KEY?: string;
+  PERPLEXITY_MODEL?: string;
+  ANTHROPIC_API_KEY?: string;
+  ANTHROPIC_MODEL?: string;
+  GEMINI_API_KEY?: string;
+  GEMINI_MODEL?: string;
+  GEO_VISIBILITY_MAX_PROMPTS?: string;
 }
 
 function safeEqual(a: string, b: string): boolean {
@@ -58,6 +68,7 @@ export default {
         '/rules/run',
         '/tasks/export',
         '/geo/score',
+        '/geo/visibility',
         '/indexnow',
       ]);
       if (protectedPaths.has(path) && !isAuthorized(request, env)) {
@@ -80,6 +91,8 @@ export default {
           return await taskExport(request, env);
         case '/geo/score':
           return await geoScore(env);
+        case '/geo/visibility':
+          return await geoVisibilityHandler(env, request);
         case '/indexnow':
           return await indexnowHandler(env, request);
         case '/cleanup-db': {
@@ -106,6 +119,7 @@ export default {
                 '/rules/run',
                 '/tasks/export',
                 '/geo/score',
+                '/geo/visibility',
                 '/indexnow',
                 '/cleanup-db',
               ],
@@ -118,8 +132,13 @@ export default {
     }
   },
 
-  // Cloudflare Cron Trigger (daily 02:00)
-  async scheduled(_event: unknown, env: Env, _ctx: unknown): Promise<void> {
+  // Cloudflare Cron Triggers: daily pipeline at 02:00, visibility sampling Mondays 03:00
+  async scheduled(event: { cron?: string }, env: Env, _ctx: unknown): Promise<void> {
+    if (event.cron === '0 3 * * 1') {
+      const { geoVisibilityRun } = await import('./geo-visibility');
+      await geoVisibilityRun(env);
+      return;
+    }
     await Promise.allSettled([cron(env), dbCleanup(env)]);
   },
 };
