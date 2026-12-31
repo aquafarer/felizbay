@@ -77,20 +77,28 @@ jobs:
       - name: Apply D1 migrations + seed news (first run only)
         if: steps.guard.outputs.enabled == 'true'
         run: |
-          npx wrangler d1 migrations list Felizbay-db -c workers/news-worker/wrangler.toml --remote
-          npx wrangler d1 migrations apply Felizbay-db -c workers/news-worker/wrangler.toml --remote
-          node scripts/seed-news.mjs
-          COUNT=$(npx wrangler d1 execute Felizbay-db -c workers/news-worker/wrangler.toml --remote --command "SELECT count(*) AS c FROM news;" --json | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{try{console.log(JSON.parse(s)[0].results[0].c)}catch(e){console.log('-1')}})")
+          set -euo pipefail
+          fail() {
+            echo "::error::$1"
+            exit 1
+          }
+          npx wrangler d1 migrations list Felizbay-db -c workers/news-worker/wrangler.toml --remote || fail "D1 migrations list failed"
+          npx wrangler d1 migrations apply Felizbay-db -c workers/news-worker/wrangler.toml --remote || fail "D1 migrations apply failed"
+          node scripts/seed-news.mjs || fail "news seed generator failed"
+          COUNT_JSON=$(npx wrangler d1 execute Felizbay-db -c workers/news-worker/wrangler.toml --remote --command "SELECT count(*) AS c FROM news;" --json) || fail "news count query failed"
+          COUNT=$(printf '%s' "$COUNT_JSON" | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{try{const i=s.indexOf('[');const j=JSON.parse(s.slice(i));console.log(j[0].results[0].c)}catch(e){console.error(s.slice(0,800));process.exit(2)}})") || fail "news count JSON parse failed"
           if [ "$COUNT" = "0" ]; then
-            npx wrangler d1 execute Felizbay-db -c workers/news-worker/wrangler.toml --remote --file=.wrangler-tmp/news-seed.sql
+            npx wrangler d1 execute Felizbay-db -c workers/news-worker/wrangler.toml --remote --file=.wrangler-tmp/news-seed.sql || fail "news seed insert failed"
             echo "[d1] news table was empty, inserted seed posts"
           else
             echo "[d1] news table already has $COUNT rows; skipping seed (admin-created posts preserved)"
           fi
-          SCHEMA=$(npx wrangler d1 execute Felizbay-db -c workers/news-worker/wrangler.toml --remote --command "SELECT count(*) AS c FROM sqlite_master WHERE type='table' AND name IN ('orders','payment','payment_event','inventory_item','lead','lead_activity','quotation','analytics_event');" --json | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{try{console.log(JSON.parse(s)[0].results[0].c)}catch(e){console.log('-1')}})")
+          SCHEMA_JSON=$(npx wrangler d1 execute Felizbay-db -c workers/news-worker/wrangler.toml --remote --command "SELECT count(*) AS c FROM sqlite_master WHERE type='table' AND name IN ('orders','payment','payment_event','inventory_item','lead','lead_activity','quotation','analytics_event');" --json) || fail "commerce/CRM schema count query failed"
+          SCHEMA=$(printf '%s' "$SCHEMA_JSON" | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{try{const i=s.indexOf('[');const j=JSON.parse(s.slice(i));console.log(j[0].results[0].c)}catch(e){console.error(s.slice(0,800));process.exit(2)}})") || fail "commerce/CRM schema count JSON parse failed"
           if [ "$SCHEMA" != "8" ]; then
-            echo "::error::D1 commerce/CRM schema incomplete (expected 8 tables, got $SCHEMA)"
-            exit 1
+            NAME_JSON=$(npx wrangler d1 execute Felizbay-db -c workers/news-worker/wrangler.toml --remote --command "SELECT name FROM sqlite_master WHERE type='table' ORDER BY name;" --json) || true
+            TABLES=$(printf '%s' "$NAME_JSON" | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{try{const i=s.indexOf('[');const j=JSON.parse(s.slice(i));console.log(j[0].results.map(r=>r.name).join(','))}catch{console.log('unknown')}})" 2>/dev/null || true)
+            fail "D1 commerce/CRM schema incomplete (expected 8 tables, got $SCHEMA); tables=$TABLES"
           fi
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
