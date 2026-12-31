@@ -13,6 +13,7 @@
  */
 import { CHECKOUT_CATALOG, commerceProducts, type CheckoutCatalogEntry } from '../../src/data/product-commerce';
 import { cartShippingWeightKg, parseShippingRates, quoteShipping } from '../../src/data/product-shipping';
+import { classifyReferral } from '../shared/referral';
 
 interface Env {
   DB: D1Database;
@@ -803,27 +804,47 @@ async function handleAnalyticsSession(request: Request, env: Env, db: D1Database
   const landingPath = cleanText(body?.landingPath, 300).startsWith('/') ? cleanText(body?.landingPath, 300) : '';
   const referrerHost = cleanText(body?.referrerHost, 120);
   const utm = ['source', 'medium', 'campaign', 'content', 'term'].map((key) => cleanText(body?.[`utm_${key}`], 120));
+  const referral = classifyReferral({
+    referrerHost,
+    utmSource: utm[0],
+    utmMedium: utm[1],
+    utmCampaign: utm[2],
+    siteHost: env.SITE_ORIGIN,
+  });
 
   await db
     .prepare(
       `INSERT INTO analytics_session (
         id, locale, country_code, device_type, landing_path, referrer_host,
-        utm_source, utm_medium, utm_campaign, utm_content, utm_term
-      ) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11)
+        utm_source, utm_medium, utm_campaign, utm_content, utm_term,
+        referral_channel, ai_platform
+      ) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11, ?12, ?13)
       ON CONFLICT(id) DO UPDATE SET
         last_seen_at = unixepoch(),
         locale = excluded.locale,
         country_code = COALESCE(NULLIF(excluded.country_code, ''), analytics_session.country_code),
         device_type = excluded.device_type,
-        landing_path = COALESCE(NULLIF(excluded.landing_path, ''), analytics_session.landing_path),
-        referrer_host = COALESCE(NULLIF(excluded.referrer_host, ''), analytics_session.referrer_host),
-        utm_source = COALESCE(NULLIF(excluded.utm_source, ''), analytics_session.utm_source),
-        utm_medium = COALESCE(NULLIF(excluded.utm_medium, ''), analytics_session.utm_medium),
-        utm_campaign = COALESCE(NULLIF(excluded.utm_campaign, ''), analytics_session.utm_campaign),
-        utm_content = COALESCE(NULLIF(excluded.utm_content, ''), analytics_session.utm_content),
-        utm_term = COALESCE(NULLIF(excluded.utm_term, ''), analytics_session.utm_term)`
+        landing_path = COALESCE(NULLIF(analytics_session.landing_path, ''), excluded.landing_path),
+        referrer_host = COALESCE(NULLIF(analytics_session.referrer_host, ''), excluded.referrer_host),
+        utm_source = COALESCE(NULLIF(analytics_session.utm_source, ''), excluded.utm_source),
+        utm_medium = COALESCE(NULLIF(analytics_session.utm_medium, ''), excluded.utm_medium),
+        utm_campaign = COALESCE(NULLIF(analytics_session.utm_campaign, ''), excluded.utm_campaign),
+        utm_content = COALESCE(NULLIF(analytics_session.utm_content, ''), excluded.utm_content),
+        utm_term = COALESCE(NULLIF(analytics_session.utm_term, ''), excluded.utm_term),
+        referral_channel = COALESCE(NULLIF(analytics_session.referral_channel, ''), excluded.referral_channel),
+        ai_platform = COALESCE(NULLIF(analytics_session.ai_platform, ''), excluded.ai_platform)`
     )
-    .bind(id, locale, country, device, landingPath, referrerHost, ...utm)
+    .bind(
+      id,
+      locale,
+      country,
+      device,
+      landingPath,
+      referral.referrerHost,
+      ...utm,
+      referral.channel,
+      referral.aiPlatform || ''
+    )
     .run();
 
   return json({ ok: true }, 200, cors);
@@ -999,11 +1020,16 @@ async function handleCheckoutSession(request: Request, env: Env, db: D1Database)
       ? [
           db
             .prepare(
-              `INSERT OR IGNORE INTO order_attribution (order_id, first_touch_event_id, last_touch_event_id, model, source, medium, campaign)
+              `INSERT OR IGNORE INTO order_attribution (order_id, first_touch_event_id, last_touch_event_id, model, source, medium, campaign, referral_channel, ai_platform)
                SELECT ?1,
                  (SELECT MIN(id) FROM analytics_event WHERE session_id = ?2),
                  (SELECT MAX(id) FROM analytics_event WHERE session_id = ?2),
-                 'last', utm_source, utm_medium, utm_campaign
+                 'last',
+                 CASE WHEN ai_platform <> '' THEN ai_platform ELSE utm_source END,
+                 CASE WHEN ai_platform <> '' THEN 'ai_referral' ELSE utm_medium END,
+                 utm_campaign,
+                 referral_channel,
+                 ai_platform
                FROM analytics_session WHERE id = ?2`
             )
             .bind(orderId, analyticsSessionId),

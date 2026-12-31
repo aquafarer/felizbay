@@ -211,6 +211,7 @@ All locale URLs use **path-based** format: `felizbay.com/fr/products`, `felizbay
   - Shipping quote by country + packed weight; returns `quoteRequired` when rates/weights are missing (checkout 409)
   - Inventory reservation/commit/release for tracked SKUs
   - First-party analytics session/event ingestion (no PII) and `order_attribution`
+  - AI-assistant referral classification (ChatGPT, Perplexity, Claude, Gemini, Copilot, Grok, DeepSeek, Meta AI, etc.) from referrer host or UTM (`ai_referral`), preserved as first-touch session attribution and carried into paid-order attribution
 - **Secrets:** `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, optional `SHIPPING_RATES_JSON`, `RESEND_API_KEY` + `ORDER_FROM_EMAIL` (order confirmation email)
 - **Gate:** `src/data/site/checkout.ts` `CHECKOUT_ENABLED` remains `false` until Stripe + shipping data are verified; Merchant Feed stays empty while disabled.
 
@@ -218,8 +219,8 @@ All locale URLs use **path-based** format: `felizbay.com/fr/products`, `felizbay
 
 - `GET /api/account/orders` — better-auth session (non-admin), returns the signed-in email's last 50 orders; powers `/account/orders/`
 - `GET/POST /api/admin/leads*` — lead list/detail/status/activity/quotation/CSV; powers `/keystatic/crm/`
-- `GET /api/admin/marketing/stats|attribution` — paid revenue, orders, AOV, purchase events, leads, top products and source attribution; powers `/keystatic/marketing/`
-- `contact-worker` also creates `lead` + `RFQ-YYYYMM-XXXX` on every inquiry.
+- `GET /api/admin/marketing/stats|attribution` — paid revenue, orders, AOV, purchase events, leads, top products, source attribution, and `aiReferrals` (sessions → `generate_lead` events → paid orders/revenue by platform); powers `/keystatic/marketing/`
+- `contact-worker` also creates `lead` + `RFQ-YYYYMM-XXXX` on every inquiry and resolves first-touch referrer/UTM from the anonymous analytics session id supplied by the contact form. `analytics_session` / `order_attribution` gain `referral_channel` + `ai_platform` in migration `0014_ai_referral.sql`; crawl hits and answer citations are intentionally not counted as referral sessions.
 
 ### 4.8 Worker Constraints
 

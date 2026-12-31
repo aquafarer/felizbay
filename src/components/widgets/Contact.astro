@@ -451,6 +451,33 @@ const rows = Object.keys(grouped)
         const langMeta = document.querySelector('meta[name="x-locale"]');
         if (langMeta) data.locale = langMeta.getAttribute('content') || 'en';
 
+        // Attribution: prefer the first-party analytics session id so the
+        // server can read the first-touch referrer/UTM. Fall back to the
+        // current URL for visitors who block localStorage.
+        try {
+          const sid = localStorage.getItem('fb_analytics_session') || '';
+          if (/^[A-Za-z0-9_-]{8,64}$/.test(sid)) {
+            data.analyticsSessionId = sid;
+          } else {
+            const pageUrl = new URL(window.location.href);
+            for (const key of ['source', 'medium', 'campaign', 'content', 'term']) {
+              const value = pageUrl.searchParams.get(`utm_${key}`) || '';
+              if (value) data[`utm_${key}`] = value;
+            }
+            if (document.referrer) {
+              try {
+                const ref = new URL(document.referrer);
+                if (ref.host !== window.location.host) data.referrer = document.referrer.slice(0, 400);
+              } catch {
+                /* ignore malformed referrer */
+              }
+            }
+            data.landingPath = pageUrl.pathname.slice(0, 300);
+          }
+        } catch {
+          /* attribution is best-effort; submission still proceeds */
+        }
+
         // Optional attachment: client-side gate mirrors the server rules
         // (extension allow-list + 20 MB cap) so users get instant feedback.
         const fileInput = formEl.querySelector('[data-file-input]');

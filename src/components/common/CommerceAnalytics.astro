@@ -40,6 +40,17 @@
     return 'desktop';
   }
 
+  function externalReferrerHost(): string {
+    try {
+      if (!document.referrer) return '';
+      const ref = new URL(document.referrer);
+      if (ref.host === window.location.host) return '';
+      return ref.host.slice(0, 120);
+    } catch {
+      return '';
+    }
+  }
+
   function ensureSession(): Promise<string> {
     if (sessionPromise) return sessionPromise;
     const id = sessionId();
@@ -55,7 +66,7 @@
         locale: document.documentElement.lang || 'en',
         deviceType: deviceType(),
         landingPath: url.pathname.slice(0, 300),
-        referrerHost: document.referrer ? new URL(document.referrer).host.slice(0, 120) : '',
+        referrerHost: externalReferrerHost(),
         utm_source: utm('source'),
         utm_medium: utm('medium'),
         utm_campaign: utm('campaign'),

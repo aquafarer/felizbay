@@ -191,7 +191,11 @@ jobs:
             GSC_CLIENT_ID: env.GSC_CLIENT_ID,
             GSC_CLIENT_SECRET: env.GSC_CLIENT_SECRET,
             GSC_REFRESH_TOKEN: env.GSC_REFRESH_TOKEN,
-            GSC_SITE_URL: env.GSC_SITE_URL
+            GSC_SITE_URL: env.GSC_SITE_URL,
+            OPENAI_API_KEY: env.OPENAI_API_KEY,
+            PERPLEXITY_API_KEY: env.PERPLEXITY_API_KEY,
+            ANTHROPIC_API_KEY: env.ANTHROPIC_API_KEY,
+            GEMINI_API_KEY: env.GEMINI_API_KEY
           } | with_entries(select(.value != null and .value != ""))' > /tmp/automation-secrets.json
           if [ -s /tmp/automation-secrets.json ] && ! grep -q '^{}$' /tmp/automation-secrets.json; then
             npx wrangler secret bulk /tmp/automation-secrets.json -c workers/automation-worker/wrangler.toml
@@ -207,6 +211,10 @@ jobs:
           GSC_CLIENT_SECRET: ${{ secrets.GSC_CLIENT_SECRET }}
           GSC_REFRESH_TOKEN: ${{ secrets.GSC_REFRESH_TOKEN }}
           GSC_SITE_URL: ${{ secrets.GSC_SITE_URL }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          PERPLEXITY_API_KEY: ${{ secrets.PERPLEXITY_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
 
       - name: Ensure Vectorize index exists
         if: steps.guard.outputs.enabled == 'true'

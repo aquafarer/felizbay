@@ -1,5 +1,6 @@
 import { createDb } from '../shared/client';
 import { inquiry, lead, leadActivity, leadProductInterest, leadSource } from '../shared/schema';
+import { applySessionAttribution, type AttributionSession } from '../shared/referral';
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const SPAM_KEYWORDS = /\b(viagra|cialis|crypto airdrop|investment opportunity|casino|betting)\b/i;
@@ -13,6 +14,7 @@ const CORS_HEADERS = {
 interface Env {
   DB: D1Database;
   DATA_BUCKET: R2Bucket;
+  SITE_ORIGIN?: string;
   CONTACT_RESEND_API_KEY?: string;
   CONTACT_EMAIL_TO?: string;
   CONTACT_FROM_EMAIL?: string;
@@ -216,6 +218,7 @@ interface ParsedSubmission {
     string
   >;
   locale: string;
+  analyticsSessionId: string;
   turnstileToken: string;
   honeypotFilled: boolean;
   file: File | null;
@@ -276,6 +279,7 @@ async function parseSubmission(request: Request): Promise<ParsedSubmission | nul
       message: s(raw.message, 4000),
     },
     locale: typeof raw.locale === 'string' ? raw.locale.slice(0, 10) : 'en',
+    analyticsSessionId: s(raw.analyticsSessionId, 64),
     // Primary field is turnstileToken; cf-turnstile-response is the name of
     // the hidden input Turnstile auto-injects into forms with implicit
     // rendering — accept it as a fallback so any client that ships the
@@ -348,6 +352,38 @@ export default {
           'X-RateLimit-Reset': String(resetAt),
         },
       });
+    }
+
+    // Resolve first-touch attribution from the first-party analytics session
+    // when the form supplied its anonymous session id. Explicit form values
+    // still win; this only fills blanks.
+    if (/^[A-Za-z0-9_-]{8,64}$/.test(parsed.analyticsSessionId)) {
+      try {
+        const session = (await env.DB.prepare(
+          `SELECT referrer_host, landing_path, utm_source, utm_medium, utm_campaign, referral_channel, ai_platform
+           FROM analytics_session WHERE id = ?1`
+        )
+          .bind(parsed.analyticsSessionId)
+          .first()) as AttributionSession | null;
+        const resolved = applySessionAttribution(
+          {
+            source: fields.source,
+            medium: fields.medium,
+            campaign: fields.campaign,
+            referrer: fields.referrer,
+            landingPath: fields.landingPath,
+          },
+          session,
+          env.SITE_ORIGIN
+        );
+        fields.source = resolved.source;
+        fields.medium = resolved.medium;
+        fields.campaign = resolved.campaign;
+        fields.referrer = resolved.referrer;
+        fields.landingPath = resolved.landingPath;
+      } catch (error) {
+        console.error('[contact] attribution lookup failed:', error);
+      }
     }
 
     // --- Attachment gate: extension allow-list + size + magic-number sniff ---

@@ -5,6 +5,9 @@ compatibility_flags = ["nodejs_compat"]
 
 routes = [{ pattern = "felizbay.com/api/contact*", zone_name = "felizbay.com" }]
 
+[vars]
+SITE_ORIGIN = "https://felizbay.com"
+
 # Secrets (set via `wrangler secret put`, NOT here):
 #   CONTACT_RESEND_API_KEY  — Resend API key for the admin notification email
 #   CONTACT_EMAIL_TO        — destinations (resend -> receiver)
