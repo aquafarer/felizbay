@@ -3236,3 +3236,96 @@ Felizbay — https://felizbay.com
 - **部署修复**：`seed-news.mjs` 兼容不存在的 `src/content/news` 目录；deploy workflow 为 D1 迁移/账号 schema 检查输出明确错误注解；生产 smoke 更新搜索阈值后 78/78 通过。
 - **验证**：生产 GEO 审计 26 targets / 228 checks 全通过；线上自动化接口未授权返回 401；部署运行成功。配置说明见 `docs/github-secrets-setup.md`，架构见 `docs/felizbay-3.0-architecture.md`。
 - **未迁移**：Elmo 情感/位置/SOV/Fan-Out/Opportunities/MCP、GEOInflow 爬虫日志与身份核验、eGEOagents 完整 fidelity gate/自动改写、GEORank 计划/拓词工作台。
+
+## 21. Cloudflare API Token 全部权限与设置方法
+
+本项目所有 Cloudflare 操作（GitHub Actions 部署、R2 上传/清理、D1 迁移、Pages、Vectorize、Worker secrets、CDN purge、一次性资源初始化）共用同一个 **Account + Zone 范围**的 API Token。不要把 Token 写入仓库；真实值只放 GitHub Actions Secrets 或本地环境变量。
+
+### 21.1 需要的权限清单
+
+Cloudflare Dashboard → **Manage Account → API Tokens**（旧界面为 **My Profile → API Tokens**）→ **Create Token → Create Custom Token**，添加以下权限：
+
+| 资源层级 | 权限类别               | 级别  | 本项目用途                                                                                                                   |
+| -------- | ---------------------- | ----- | ---------------------------------------------------------------------------------------------------------------------------- |
+| Account  | **Workers Scripts**    | Edit  | `wrangler deploy` 部署 6 个 Worker、`wrangler secret bulk` 同步 worker secrets、`/workers/subdomain` 认领 workers.dev 子域   |
+| Account  | **Cloudflare Pages**   | Edit  | `wrangler pages project create`、`wrangler pages deploy dist/`（build 后发布 Pages）                                         |
+| Account  | **D1**                 | Edit  | `wrangler d1 create/list`、`d1 migrations list/apply`、`d1 execute`（含 deploy 的 schema 校验）                              |
+| Account  | **Workers R2 Storage** | Edit  | 创建/列出 R2 桶、R2 CORS、对象 PUT/LIST/DELETE（`fast-upload-r2.mjs`）、R2 custom domain                                     |
+| Account  | **Vectorize**          | Edit  | `wrangler vectorize create ai-index-v2`、AI Index 工作流确保索引存在                                                         |
+| Account  | **Workers AI**         | Edit  | ai-worker 的 Workers AI binding 及模型调用相关部署/管理                                                                      |
+| Account  | **Account Settings**   | Read  | 读取账户/子域等基础信息（Wrangler 部分命令需要）                                                                             |
+| Zone     | **Zone**               | Read  | 解析 `felizbay.com` Zone ID、读取 DNS 记录、Worker route 校验                                                                |
+| Zone     | **DNS**                | Edit  | `cloudflare-setup.yml` 为 `assets.felizbay.com` 创建/代理 R2 custom domain 的 CNAME                                          |
+| Zone     | **Workers Routes**     | Edit  | Worker 的 zone routes（各 `wrangler.toml` 中 `routes = [{ pattern = "felizbay.com/api/...", zone_name = "felizbay.com" }]`） |
+| Zone     | **Cache Purge**        | Purge | deploy 末尾 `purge_everything` 以及 `fast-upload-r2.mjs` 的 `data/*` 缓存清理                                                |
+
+**资源范围：**
+
+- Account Resources：**Include → 仅本项目的 Cloudflare 账户**（不要选 All accounts）
+- Zone Resources：**Include → `felizbay.com`**（不要选 All zones）
+- 如果只需要日常 `deploy.yml`，最低集合为：Workers Scripts Edit、Cloudflare Pages Edit、D1 Edit、Workers R2 Storage Edit、Vectorize Edit、Account Settings Read、Zone Read、Workers Routes Edit、Cache Purge Purge；但为了 `cloudflare-setup.yml` 首次初始化可重复执行，建议把 **DNS Edit** 一并勾选。
+- 不使用的权限不要勾选：本项目没有 Workers KV、Queues、Hyperdrive、Logpush 等资源（Cloudflare Logpush 爬虫日志尚未接入，若后续接入再增加对应 Zone/Account 权限）。
+
+### 21.2 创建步骤
+
+1. 登录 Cloudflare Dashboard，进入 **Manage Account → API Tokens → Create Token → Create Custom Token**。
+2. Token 名称填 `felizbay-ci-deploy`（可任意）。
+3. Permissions 按 21.1 表格逐项添加；注意区分 **Account** 与 **Zone** 两类权限。
+4. Account Resources 选择本项目账户；Zone Resources 选择 `felizbay.com`。
+5. 点击 **Continue to summary → Create Token**，立即复制 Token（只显示一次）。
+6. 打开 GitHub 仓库 `aquafarer/felizbay` → **Settings → Secrets and variables → Actions → New repository secret**，添加 `CLOUDFLARE_API_TOKEN`。
+7. 同一位置添加/确认：
+
+| Secret                                        | 值的来源/格式                                                                     |
+| --------------------------------------------- | --------------------------------------------------------------------------------- |
+| `CLOUDFLARE_API_TOKEN`                        | 上一步创建的 Token                                                                |
+| `CLOUDFLARE_ACCOUNT_ID`                       | Cloudflare Dashboard 账户 ID / URL 中的 account id；32 位 hex                     |
+| `CLOUDFLARE_ZONE_ID`                          | `felizbay.com` 域名概览右侧 Zone ID；32 位 hex，不能带换行/空格（否则 API 10040） |
+| `CF_PROD_D1_ID`                               | `npx wrangler d1 list` 或 `cloudflare-setup.yml` 输出的 `D1_ID_FOR_SECRET`        |
+| `TURNSTILE_SITE_KEY` / `TURNSTILE_SECRET_KEY` | Turnstile 站点/服务端密钥（构建与表单校验）                                       |
+| `REINDEX_TOKEN`                               | 随机 32 字节 hex，保护 `/api/reindex`                                             |
+
+项目固定资源名（修改资源名时需同步修改配置）：D1 `Felizbay-db`、Pages 项目 `felizbay`、R2 `felizbay-assets` / `felizbay-data`、Vectorize `ai-index-v2`。
+
+### 21.3 本地使用与验证
+
+本地脚本可以临时设置环境变量（不要写入 `.env` 以外的追踪文件；本地模板在 gitignored 的 `.local/`）：
+
+```powershell
+$env:CLOUDFLARE_API_TOKEN = "<token>"
+$env:CLOUDFLARE_ACCOUNT_ID = "<account-id>"
+$env:CLOUDFLARE_ZONE_ID = "<zone-id>"
+
+# 验证 token 是否有效
+curl.exe -s https://api.cloudflare.com/client/v4/user/tokens/verify -H "Authorization: Bearer $env:CLOUDFLARE_API_TOKEN"
+
+# 验证各资源可读
+npx wrangler whoami
+npx wrangler d1 list
+npx wrangler r2 bucket list
+npx wrangler pages project list
+npx wrangler vectorize list
+```
+
+也可以在本地用 `CLOUDFLARE_API_TOKEN` 运行 `node scripts/fast-upload-r2.mjs`、`node scripts/seed-vectorize.mjs`、`npm run deploy:workers`。本地直接 `wrangler deploy` 前仍需把各 `workers/*/wrangler.toml` 中的 `REPLACE_WITH_D1_DATABASE_ID` 替换为真实 D1 ID；CI 用 `CF_PROD_D1_ID` 自动注入。
+
+### 21.4 常见权限错误对照
+
+| 现象                                               | 缺失权限/处理                                                                 |
+| -------------------------------------------------- | ----------------------------------------------------------------------------- |
+| `wrangler deploy` / secret 同步 403                | Workers Scripts:Edit；确认 Account 范围包含目标账户                           |
+| `pages deploy` / project create 403                | Cloudflare Pages:Edit                                                         |
+| D1 migrations/apply/execute 403 或 schema 查询失败 | D1:Edit；确认 `CF_PROD_D1_ID` 与 `Felizbay-db` 一致                           |
+| R2 上传/删除/列对象失败、custom domain 失败        | Workers R2 Storage:Edit；custom domain 还需 Zone Read + DNS:Edit              |
+| deploy 末尾 purge 失败（通常 `continue-on-error`） | Zone Cache Purge:Purge + 正确 `CLOUDFLARE_ZONE_ID`                            |
+| Ensure Vectorize index 403                         | Vectorize:Edit                                                                |
+| Worker routes 不生效/权限错误                      | Zone Workers Routes:Edit + Zone:Read                                          |
+| workers.dev 子域无法认领                           | Workers Scripts:Edit；也可先在 Dashboard → Workers & Pages 打开一次以创建子域 |
+| API 返回 `10040` / invalid JSON                    | `CLOUDFLARE_ZONE_ID` 或 `CLOUDFLARE_ACCOUNT_ID` 带尾随空格/换行，需 trim      |
+
+### 21.5 安全与轮换
+
+- Token 只在创建时显示一次；遗失后重新创建并更新 GitHub Secret。
+- 不要使用 **Global API Key**；不要给 Token 勾选 All accounts / All zones。
+- Token 轮换后无需改代码：更新 `CLOUDFLARE_API_TOKEN` secret，push 一次或手动运行 `Build & Deploy` 即可验证。
+- 本地真实值只保存在 `.local/github-secrets.local.env`（已 gitignore）；`docs/github-secrets-setup.md` 记录全部 GitHub Secrets 与 GEO R2 输入的设置方法。
