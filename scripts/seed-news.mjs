@@ -1,4 +1,4 @@
-import { readFileSync, readdirSync, writeFileSync, mkdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, writeFileSync, mkdirSync } from 'node:fs';
 import { randomUUID } from 'node:crypto';
 import path from 'node:path';
 import matter from 'gray-matter';
@@ -16,9 +16,11 @@ mkdirSync(path.dirname(OUT), { recursive: true });
 
 const q = (s) => String(s ?? '').replace(/'/g, "''");
 
-const files = readdirSync(DIR)
-  .filter((f) => f.endsWith('.mdx'))
-  .sort();
+const files = existsSync(DIR)
+  ? readdirSync(DIR)
+      .filter((f) => f.endsWith('.mdx'))
+      .sort()
+  : [];
 const now = Date.now();
 const rows = [];
 
