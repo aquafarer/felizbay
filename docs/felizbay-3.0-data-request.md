@@ -1,4 +1,4 @@
-# Felizbay 3.0 — 需要业务/工厂提供的数据
+﻿# Felizbay 3.0 — 需要业务/工厂提供的数据
 
 > 目标：把当前“代码已就绪、等待真实数据”的阻塞项变成可录入的数据。
 > 请不要把 Stripe/GSC 密钥直接发到聊天；密钥只通过 `wrangler secret put` 或 GitHub Actions Secrets 配置。

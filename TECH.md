@@ -1,4 +1,4 @@
-# Felizbay 网站技术架构文档
+﻿# Felizbay 网站技术架构文档
 
 > 最后更新: 2026-12-21 (Felizbay 3.0 commerce stack: 6 Workers + D1 0000–0013; commerce/checkout/Stripe webhook/inventory/shipping, B2B CRM, AI Advisor APIs, first-party analytics, account orders; product commerce/evidence SSOT; SEO/i18n audits)
 > 项目路径: `D:\Github\Felizbay`
@@ -3222,3 +3222,17 @@ Felizbay — https://felizbay.com
 ### 20.3 新闻稿草稿位置
 
 `docs/news-drafts/2026-11-14-*.md`（4 篇：12 篇新指南、Compliance 页、对比工具升级、破坏性试验报告发布）+ `docs/news-drafts/2026-11-19-dog-pool-product.md`（第 5 篇：Drop Stitch 狗池新品发布，2026-11-19，commit 322fba8）——均为真实站点更新，字段对齐 D1 news schema，管理员审核后经 `/keystatic` → News → New Post 粘贴发布，发布后 rss.xml 由 news-worker 自动生效。
+
+## 20. 2026-12-31 GEO 可见性、证据审计与 AI 引荐归因上线
+
+- **D1 迁移**：`0000`–`0014`；0014 为 `analytics_session` / `order_attribution` 增加 `referral_channel`、`ai_platform` 并回填历史 AI 引荐。
+- **automation-worker**：
+  - `src/geo-audit.ts` + `geo-score.ts`：逐 URL 抓取 18 个核心页面/语言版本 + 8 个机器端点，输出 pass/fail/unverifiable + 证据 + 修复建议，写 `seo/scores/geo.json`；每日 `0 2 * * *` cron。
+  - `src/geo-generator.ts`：只输出通过来源页 evidence 验证的 FAQ，写 `geo/generated/index.json`，无证据模板跳过。
+  - `src/geo-visibility-core.ts` + `geo-visibility.ts`：AI 回答/引用/品牌提及/竞品/外部引用域名与趋势；R2 `geo/visibility/prompts.json` + `config.json` + `latest.json` + `history.json` + `runs/<id>.json`；每周一 `0 3 * * 1` cron。当前生产仅配置 Gemini；默认 8 prompts、6.5s 最小间隔、20s 重试、6h 冷却。
+  - 端点 `GET /api/automation/geo/score`、`GET|POST /api/automation/geo/visibility` 由 `AUTOMATION_API_TOKEN` 保护。
+- **AI 引荐归因**：`workers/shared/referral.ts` 分类 referrer/UTM；`commerce-worker` 写入 session/order attribution；`contact-worker` 用 `analyticsSessionId` 补齐 leadSource；`admin-worker/ai-referral-stats.ts` + `/keystatic/marketing/` 展示 sessions → lead → paid orders/revenue 与 Top AI landing pages。
+- **AI 检索**：`ai-worker` 文本模型更新为 `@cf/meta/llama-3.3-70b-instruct-fp8-fast`（旧 llama-3.2-3b 已下线）；`REINDEX_TOKEN` 已配置。
+- **部署修复**：`seed-news.mjs` 兼容不存在的 `src/content/news` 目录；deploy workflow 为 D1 迁移/账号 schema 检查输出明确错误注解；生产 smoke 更新搜索阈值后 78/78 通过。
+- **验证**：生产 GEO 审计 26 targets / 228 checks 全通过；线上自动化接口未授权返回 401；部署运行成功。配置说明见 `docs/github-secrets-setup.md`，架构见 `docs/felizbay-3.0-architecture.md`。
+- **未迁移**：Elmo 情感/位置/SOV/Fan-Out/Opportunities/MCP、GEOInflow 爬虫日志与身份核验、eGEOagents 完整 fidelity gate/自动改写、GEORank 计划/拓词工作台。

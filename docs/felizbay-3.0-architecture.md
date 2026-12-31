@@ -1,131 +1,121 @@
-# Felizbay 3.0 — 目标架构（增量）
+﻿# Felizbay 3.0 架构（增量更新）
 
-> 基于 2026-12-20 仓库审计。原则：保留 Astro 7 + Cloudflare Pages、37 语言、现有 Workers/D1/R2/Vectorize、Finder/Compare/AI Advisor、Sitemap/JSON-LD；只做增量扩展。
-> 不改变现有公开 URL 与 canonical/hreflang 行为。
+> 最后更新：2026-12-31。原则：保留 Astro 7 SSG + Cloudflare Pages + 6 Workers + D1/R2/Vectorize；不改变公开 URL、canonical、hreflang 行为；只做增量扩展。
 
-## 0. 实施状态（2026-12-21）
+## 0. 当前实施状态
 
-- 已落地 6 个 Worker：新增 `commerce-worker`（购物车/结账/Stripe webhook/运费/库存/归因）；admin-worker 增加 `/api/account/*`、CRM、marketing。
-- D1 迁移 0000–0013；commerce/order/payment/inventory/customer/CRM/advisor funnel 表已建。
-- 交易页 `/cart/` `/checkout/` `/order-confirmation/` `/account/orders/` 为 EN-only + noindex；PDP/卡片 Buy Now 改为加购。
-- `CHECKOUT_ENABLED=false` 仍是总开关；Stripe Sandbox + 运费/包装重量未验证前不对外开单。
+- 6 个 Worker：`contact-worker`、`commerce-worker`、`ai-worker`、`admin-worker`、`news-worker`、`automation-worker`。
+- 38 个本地化语言目录 / ~3,262 个静态页面；Astro `output: 'static'`，无 SSR adapter。
+- D1 迁移 `0000`–`0014`：auth、inquiry、rate_limit、advisor_event、commerce/order/payment/inventory、customer、analytics/attribution、CRM lead/quotation、advisor funnel、AI referral attribution。
+- 交易页 `/cart/`、`/checkout/`、`/order-confirmation/`、`/account/orders/` 为 EN-only + noindex；`CHECKOUT_ENABLED=false` 仍是总开关，Stripe/运费/包装数据未验证前不对外开单。
 - AI Advisor 已提供确定性 `/api/ai/recommend|compare|compatibility|calculate|shopping-guide`。
-- 证据匹配改为严格 `scopeType`（product/model/series/batch/material）；新增 `/keystatic/product-readiness/` 与 `npm run test:evidence`。
-- 归因：匿名 `analytics_session/event` + `order_attribution`；后台 `/keystatic/marketing/`。
-- 与计划差异：账户订单页已补；交易页未做 37 语言；外部 AI 引用监测仍为人工基线。
+- AI RAG：Workers AI `bge-m3` embeddings + `@cf/meta/llama-3.3-70b-instruct-fp8-fast`（2026-12-31 替换已下线的 `llama-3.2-3b-instruct`），Vectorize `ai-index-v2`（1024 维 cosine）。
+- GEO 监测、证据型 FAQ 生成、AI 引荐归因已上线并通过生产部署；AI 可见性首轮真实抽样仍需上传真实 prompts/config 后触发一次。
+- 生产部署：GitHub Actions `Build & Deploy` 成功；`npm run smoke:commerce` 78/78；生产 GEO 审计 26 targets / 228 checks 全通过。
 
-## 1. 现状架构（as-is）
+## 1. 架构总览
 
 ```
 Browser
-  └─ Cloudflare Pages (Astro 7 SSG, 3262 pages, 36 locales + EN)
-       ├─ /api/checkout        Pages Function → Stripe Checkout（legacy 单件，默认关闭）
-       ├─ /api/ask?            Worker zone routes:
-       │     contact-worker    /api/contact（D1 inquiry + RFQ/lead + Resend + Turnstile + rate_limit）
-       │     commerce-worker   /api/cart*, /api/checkout/session*, /api/shipping/quote*,
-       │                       /api/analytics/*, /api/orders/*, /api/webhooks/payment*
-       │     ai-worker         /api/chat|ask|search|embed|track|reindex|quota|sitemap + /api/ai/*
-       │     admin-worker      /api/admin/*, /api/auth/*, /api/account/*（better-auth）
-       │     news-worker       /news, /rss.xml
-       │     automation-worker cron + GEO tasks
-       ├─ Keystatic admin      /keystatic/*（内容 + inquiries + CRM + marketing + advisor stats + seo）
-       └─ D1: auth, inquiry, rate_limit, advisor_event, cart/orders/payment,
-              inventory, customer, analytics/attribution, lead/quotation
-          R2: images/data/files · Vectorize: ai-index-v2
+  -> Cloudflare CDN / WAF / HTTP3
+  -> Cloudflare Pages (Astro 7 SSG, 37 locales)
+       /api/contact*                              -> contact-worker
+       /api/cart*, /api/checkout/session*         -> commerce-worker
+       /api/shipping/quote*, /api/analytics/*,    -> commerce-worker
+       /api/orders/*, /api/webhooks/payment*
+       /news*, /rss.xml*                          -> news-worker
+       /api/chat*, /api/ask*, /api/search*,       -> ai-worker
+       /api/embed*, /api/reindex*, /api/track*, /api/ai/*
+       /api/admin/*, /api/auth/*, /api/account/*  -> admin-worker
+       /api/automation/*                          -> automation-worker
+  -> D1 Felizbay-db
+       auth / inquiry / news / rate_limit / advisor_event /
+       cart / orders / payment / inventory / customer /
+       analytics_session / analytics_event / order_attribution / lead / quotation
+  -> R2 felizbay-assets (images, files)
+  -> R2 felizbay-data (SEO/GEO/AI data, prompts, reports, cache)
+  -> Vectorize ai-index-v2 (1024-d cosine)
 ```
 
-数据来源：
+## 2. 产品与交易栈
 
-- 零售：`src/content/products/*.mdx`（sku/price/specs/gallery）+ `src/data/products.ts`（文案/FAQ/ai_specs）+ `src/data/product-commerce.json/.ts`（commerce SSOT，checkout/feed 共用）
-- 工厂：`src/data/pool-catalog.ts`（系列/SKU/尺寸/墙厚/重量/FOB）
-- PDP 结构化：`product-page-content.ts` + `product-page-content.l10n.json`
-- 证据/合规：`product-evidence.ts`（报告账本）+ `product-compliance.ts`（声明分组）
-- 运费：`product-shipping.ts`（费率/包装重量；缺数据 quoteRequired）
+- 产品数据分层：`src/data/products.ts`（文案/AI 语义）、`pool-catalog.ts`（工厂规格/FOB SSOT）、`product-commerce.ts`（零售 commerce 视图）、`product-evidence.ts`（报告账本）、`product-compliance.ts`（声明分组）、`product-shipping.ts`（运费规则）。
+- `commerce-worker`：匿名购物车（`fb_cart` HttpOnly, 30 天）、服务端定价、Stripe Checkout + HMAC webhook、库存预留/提交、运费报价、订单查询、first-party analytics、order attribution。
+- `admin-worker`：better-auth 管理后台、CRM lead/activity/quotation、marketing stats/attribution、account orders、GitHub-backed Keystatic CMS。
+- `contact-worker`：inquiry + `RFQ-YYYYMM-XXXX` lead/leadSource；从匿名 `analyticsSessionId` 解析 first-touch referral/UTM。
+- `ai-worker`：RAG 搜索/聊天、AI Advisor 结构化接口、track、reindex；`REINDEX_TOKEN` 保护重建接口。
+- 前端交易页 noindex，sitemap 排除；不改变现有产品页 URL/canonical/hreflang。
 
-## 2. 目标架构（to-be，增量）
+## 3. GEO / AI 可见性栈（2026-12 新增）
 
-```
-src/
-  data/
-    products.ts                 # 保留：文案与 AI 语义数据
-    pool-catalog.ts             # 保留：工厂规格 SSOT
-    product-commerce.ts         # 新增：零售 commerce 视图（价格/尺寸/容量/包装/库存/可购状态）
-    product-shipping.ts         # 新增：配送区域/计费规则/时效
-    product-compatibility.ts    # 新增：配件与加热/过滤兼容矩阵（按工厂型号）
-  lib/
-    commerce/ cart.ts pricing.ts checkout.ts validation.ts
-    advisor/  product-matcher.ts compatibility.ts calculator.ts
-    analytics/commerce-events.ts
-  pages/
-    cart.astro  checkout.astro  order-confirmation/[orderNumber].astro
-    account/orders.astro  account/profile.astro
-workers/
-  commerce-worker/              # 新增：购物车/结账/订单/webhook/运费
-  ai-worker/                    # 升级：推荐/比较/兼容/计算/购买意图
-  contact-worker/               # 保留：询价入口
-  admin-worker/                 # 升级：订单/CRM/归因只读看板
-  automation-worker/            # 升级：GEO 监测与报告
-migrations/
-  0006_commerce_core.sql  0007_payment_events.sql  0008_inventory.sql
-  0009_customer_data.sql  0010_marketing_attribution.sql  0011_order_confirmation.sql  0012_crm_pipeline.sql  0013_advisor_funnel.sql
-scripts/
-  validate-product-data.ts  validate-product-evidence.ts
-  seo-quality-audit.mjs  i18n-quality-audit.mjs
-  prod-smoke.mjs --commerce (smoke:commerce)
-```
+### 3.1 证据型 GEO 审计
 
-### 2.1 产品数据分层（关键设计）
+- 文件：`workers/automation-worker/src/geo-audit.ts`、`geo-html.ts`、`geo-score.ts`。
+- 入口：`GET /api/automation/geo/score`（Bearer token）与每日 `0 2 * * *` cron（cron 直接调用，不需要 token）。
+- 默认目标：18 个核心页面/语言版本（首页、about、contact、products、retail/wholesale PDP、compare、guide、de/es/fr/ar 首页与 about、de/es 本地化 PDP）+ 8 个机器端点（robots、sitemap-index、sitemap-products、llms.txt、llms-full.txt、llms-index、entity.json、product markdown）。
+- 每项检查返回 `pass` / `fail` / `unverifiable` + 原始证据 + 修复建议；不把爬虫结果当作 AI 引用或排名。
+- 输出：`seo/scores/geo.json`；本地/生产复测：`npm run geo:audit [--base URL --site URL]`。
+- 结果：生产 26 targets / 228 checks 全部 pass。
 
-三层，不合并为单表：
+### 3.2 证据型 FAQ 生成
 
-1. **零售商品层** `product-commerce.ts`：`productId`（稳定内部 ID）、`retailSku`、`factoryModelIds[]`、价格/币种、尺寸、容量、包装、库存、可购状态、`verified` 状态。生成给 PDP/Compare/Merchant Feed/AI 使用。
-2. **工厂规格层** `pool-catalog.ts`：工厂型号/系列/尺寸/墙厚/重量/FOB/MOQ，保持现状，供 B2B/Compare/报价。
-3. **文案与 SEO 层**：`products.ts` + MDX + l10n 字典，不改 URL。
+- 文件：`geo-generator.ts`、`geo-html.ts`；入口 `POST /api/automation/geo-generate`。
+- 输入：R2 `geo/templates/index.json`；模板必须包含 `sourceUrl`、`questions[].q/a`、`evidence`（≥12 字符）。
+- 抓取来源页并验证每个 evidence 逐字出现在可见文本；未通过、缺来源、非允许域名的模板进入 `skipped`，绝不输出 `auto-generated` 占位文本。
+- 输出：`geo/generated/index.json`（含 `items`、`skipped`、`skippedCount`）。
 
-约束：
+### 3.3 AI 可见性抽样
 
-- 零售价与 FOB 永不同表字段混用；零售 Offer 只能引用 `retail.price`。
-- 缺失规格不得推断：`verified: 'pending'` 时 PDP 显示未确认提示，Finder 不自动匹配，Merchant Feed 不发布该商品。
-- SKU/型号/单位/品牌为受保护字段，翻译管线不得修改（现有 `PRESERVE_PATTERNS` 需扩展到 `product-commerce` 输出）。
+- 文件：`geo-visibility-core.ts`、`geo-visibility.ts`；入口：
+  - `POST /api/automation/geo/visibility`（Bearer token；可选 `?force=1`）
+  - `GET /api/automation/geo/visibility`（Bearer token；返回 latest/runs/trend）
+  - 每周一 `0 3 * * 1` cron 自动运行。
+- 引擎适配：OpenAI Responses（web search）、Perplexity、Anthropic web search、Gemini google_search；当前生产仅配置 Gemini。
+- 输入：
+  - `geo/visibility/prompts.json` 优先；否则从 `analytics/gsc/history.json` 的采购意图查询回退；
+  - `geo/visibility/config.json`（品牌别名、自有域名、竞品 watchlist；无确认竞品时为空数组）；
+  - 默认最多 8 个 prompt，按 locale 轮询抽样。
+- 每条 observation：引擎/模型、问题、locale/market、原文回答、引用 URL/域名、品牌提及、自有引用、竞品命中、外部引用域名；原始 provider 响应写入 `geo/visibility/runs/<runId>.json`。
+- 汇总与趋势：`geo/visibility/latest.json` + `geo/visibility/history.json`（最近 26 次）；按引擎、locale、question 聚合。
+- **Gemini 免费额度保护**：仅 Gemini 时并发 1；请求最小间隔 6.5s；429/503 等待 20s 最多重试一次；6 小时运行冷却；`?force=1` 仅用于明确接受额外配额时。不要连续手动触发。
 
-### 2.2 零售交易（B2C）
+### 3.4 AI 引荐闭环
 
-- `commerce-worker` 负责 `/api/cart*`、`/api/checkout/session`、`/api/orders/:number?token=`、`/api/webhooks/payment`、`/api/shipping/quote`、`/api/analytics/session|event`。
-- 购物车允许匿名（HttpOnly `fb_cart` token + 30 天过期），结账时收集邮箱/地址。
-- 服务端重新读取 `product-commerce.ts` 计算金额；绝不信任客户端金额。
-- Payment Adapter 接口隔离 Stripe/PayPal；webhook 验签 + 事件幂等（`payment_event.provider_event_id` 唯一）。
-- 订单状态：`pending_payment → payment_processing → paid → processing → shipped → delivered` + `cancelled/refund_pending/refunded/payment_failed`。
-- 现有 `functions/api/checkout.ts` 保留为 legacy 单件入口；新流程统一走 commerce-worker，避免两套价格目录。
-- `CHECKOUT_ENABLED` 仍为全局总开关，并与 `product-commerce.retail.enabled` 共同决定购买入口。
+- 共享分类器：`workers/shared/referral.ts`；识别 ChatGPT、Perplexity、Claude、Gemini、Copilot、Grok、DeepSeek、Meta AI、Poe、You、Mistral、Kimi 等（referrer host 或 UTM）。
+- 迁移：`migrations/0014_ai_referral.sql`（`analytics_session` / `order_attribution` 增加 `referral_channel`、`ai_platform` + 历史回填）。
+- `commerce-worker`：session 入口分类并保留 first-touch；checkout 写入订单归因（AI 来源 `source=platform`, `medium=ai_referral`，不落入 direct）。
+- `contact-worker`：用表单提交的匿名 `analyticsSessionId` 查 session，补齐 lead/leadSource 的 source/medium/campaign/referrer/landingPath。
+- `admin-worker` (`ai-referral-stats.ts`) + `/keystatic/marketing/`：按平台看 sessions → `generate_lead` → paid orders/revenue，以及 Top AI landing pages。
+- 明确边界：爬虫访问、答案引用、引荐会话、订单分别计量，不混为同一个 GEO 成功指标。
 
-### 2.3 B2B CRM
+## 4. 运营入口与命令
 
-- 保留 `inquiry` 为原始提交表；新增 `lead`、`lead_activity`、`lead_product_interest`、`lead_source`、`quotation`。
-- 询价提交生成 `RFQ-YYYYMM-XXXX`，关联所选工厂型号与数量；后台在 Keystatic 下扩展 `crm/*`，复用 admin-worker 鉴权。
-- 报价仅存记录/PDF 元数据，不在前端暴露客户数据。
+| 操作                 | 命令/入口                                                             |
+| -------------------- | --------------------------------------------------------------------- |
+| 全量检查             | `npm run check`                                                       |
+| 构建                 | `npm run build`                                                       |
+| 生产 smoke           | `npm run smoke:commerce`                                              |
+| 性能预算             | `npm run perf:budget`                                                 |
+| GEO 审计             | `npm run geo:audit`（生产/本地；`--site` 校验 canonical 站点）        |
+| GEO 测试             | `npm run test:geo`                                                    |
+| 归因测试             | `npm run test:attribution`                                            |
+| 部署                 | push `main` 或 `gh workflow run deploy.yml --repo aquafarer/felizbay` |
+| 手动 GEO score       | `GET https://felizbay.com/api/automation/geo/score` + Bearer          |
+| 手动可见性           | `POST /api/automation/geo/visibility` + Bearer；`GET` 查看报告        |
+| Secrets/本地配置说明 | `docs/github-secrets-setup.md`；本地 `.local/`（gitignored）          |
 
-### 2.4 AI Advisor 3.0
+当前生产 Secrets：`AUTOMATION_API_TOKEN`、`GEMINI_API_KEY`、GSC 四件套、`REINDEX_TOKEN` 已同步；OpenAI/Perplexity/Anthropic 未配置。未带 token 访问自动化接口返回 401（token 已生效）。
 
-- 三层：**事实库**（product-commerce + pool-catalog + compliance）→ **确定性计算**（服务端 TS 模块：空间匹配、容量、满载重量、兼容性）→ **LLM 解释与引导**。
-- 新 API：`/api/ai/recommend`、`/api/ai/compare`、`/api/ai/compatibility`、`/api/ai/calculate`、`/api/ai/shopping-guide`；`/api/ask` 保持兼容。
-- 推荐响应必须携带 `productId/sku/url/reason/matchedRequirements/limitations/evidence[]`；`verified=false` 的字段不得作为推荐依据。
-- 扩展 `advisor_event.event_type`（迁移需放宽 CHECK 约束）：`advisor_open/question_submitted/recommendation_shown/product_clicked/comparison_opened/add_to_cart/checkout_started/purchase_completed/rfq_submitted`。
+## 5. 与参考项目的边界（未全量迁移）
 
-### 2.5 SEO / GEO / AEO
+已借鉴并上线：GEO 审计、证据约束生成、AI 回答/引用/品牌提及/竞品/趋势、AI 引荐到订单归因、Gemini 额度保护、CI/测试/部署诊断。
 
-- 保持现有 @graph/JSON-LD、sitemap、llms、ai-corpus 与 37 语言管线；新增内容证据结构（`ContentEvidence`）与质量评分脚本，仅作内部指标。
-- 自动生成内容必须经 `generated → fact_check → human_review → approved → published`，安全/压力/认证/加热电气/医疗功效类内容强制人工审核。
-- 多语言质量审计新增：产品型号/SKU/单位/价格不变性、hreflang 双向、英文残留、法律页缺译。
+仍未实现：Elmo 的情感/位置/Share of Voice/Query Fan-Out/Opportunities/MCP、GEOInflow 的 CDN/Logpush 爬虫日志与爬虫身份核验/覆盖率、eGEOagents 的完整 fidelity gate/自动改写/fix-gaps、GEORank 的 30/60/90 计划/拓词工作台。它们是后续增量，不改变当前 SSG+Workers 架构。
 
-### 2.6 分析与归因
+## 6. 约束
 
-- GA4（若启用）+ Cloudflare Analytics + D1 归因表；统一事件：`view_item/view_item_list/select_item/add_to_cart/remove_from_cart/begin_checkout/add_shipping_info/add_payment_info/purchase/generate_lead`。
-- 事件仅带 SKU/locale/country/source/campaign/session/device，不带 PII。
-- first/last touch 归因表；AI 来源需结合 referrer/UTM 判定，不并入 Direct。
-
-## 3. 兼容与迁移策略
-
-- 所有新页面/字段增量添加；现有 URL、canonical、hreflang、sitemap 条目保持不变。
-- D1 迁移只新增表/列；`advisor_event` 扩事件类型需在建表迁移中放宽 CHECK（新迁移重建表或新表并存）。
-- 生产/开发环境分离：D1、R2、Workers 使用不同 binding；支付先 Sandbox。
-- 回滚：代码回滚不删除订单/支付表；迁移向前兼容（新增列可空）。
+- 不改变现有公开 URL、canonical、hreflang、sitemap 语义。
+- 自动生成内容必须经证据校验与人工审核后发布；安全/认证/价格类内容不得自动发布。
+- Secrets 不进入仓库；本地模板在 `.local/`（已加入 `.gitignore`）。
+- 所有 Worker 保持轻量，数据从 R2/D1/Vectorize 运行时读取。
+- Gemini 免费额度下，每周最多 8 个 prompt，单次运行冷却 6 小时；不要频繁 `force`。

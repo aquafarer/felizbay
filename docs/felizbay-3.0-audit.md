@@ -1,4 +1,4 @@
-# Felizbay 3.0 — 仓库审计与现状基线
+﻿# Felizbay 3.0 — 仓库审计与现状基线
 
 > 日期：2026-12-20 · 范围：`aquafarer/felizbay` 本地仓库 `main`（commit `f08df42`）
 > 依据：`AGENTS.md`、`TECH.md`、`README.md`、`SETUP.md`、`package.json`、`astro.config.ts`、`wrangler.toml`、`migrations/`、`src/data/*`、`workers/*`、`scripts/*`

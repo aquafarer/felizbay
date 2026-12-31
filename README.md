@@ -1,4 +1,4 @@
-# Felizbay — Astro 7 Multilingual Platform
+﻿# Felizbay — Astro 7 Multilingual Platform
 
 Multilingual (37 languages) water sports equipment site for **Felizbay**, built on [Astro 7](https://astro.build) (Vite 8 / Rolldown, Rust compiler), pure static generation (`output: 'static'`), deployed to **Cloudflare Pages + 6 Workers**.
 
@@ -12,9 +12,10 @@ Read in this order:
 1. `AGENTS.md` — operating rules, build/check commands, encoding/gate conventions.
 2. `TECH.md` — full Chinese deep-dive: i18n, product pages, Workers, commerce, R2, pitfalls.
 3. `README.md` §1–§4 — architecture, tech stack, directory map, Workers and routes.
-4. `docs/felizbay-3.0-architecture.md` — current vs target commerce/CRM/analytics design.
+4. `docs/felizbay-3.0-architecture.md` — current architecture (2026-12-31): commerce/CRM/analytics + GEO audit/visibility/AI referral attribution.
 5. `docs/felizbay-3.0-release-checklist.md` — deploy/verification and remaining blockers.
-6. `package.json` scripts — build, check, audits, smoke and deploy entry points.
+6. `docs/github-secrets-setup.md` — GitHub Actions secrets, GEO R2 inputs, Gemini quota guard and verification.
+7. `package.json` scripts — build, check, audits, smoke and deploy entry points.
 
 ## 1. Architecture Overview
 
@@ -54,7 +55,7 @@ All locale URLs use **path-based** format: `felizbay.com/fr/products`, `felizbay
 | Styling         | Tailwind CSS v4 via `@tailwindcss/vite` plugin                                                |
 | Icons           | tabler (via astro-icon)                                                                       |
 | Fonts           | Inter Variable (fontsource)                                                                   |
-| AI              | Workers AI (bge-m3 embeddings, llama-3.2-3b-instruct)                                         |
+| AI              | Workers AI (bge-m3 embeddings, llama-3.3-70b-instruct-fp8-fast)                               |
 | Vector DB       | Cloudflare Vectorize (`ai-index-v2`, 1024-dim cosine)                                         |
 | Admin CMS       | Keystatic (GitHub API-backed via admin-worker)                                                |
 | Contact         | Resend email + Turnstile captcha (via contact-worker)                                         |
@@ -89,7 +90,7 @@ All locale URLs use **path-based** format: `felizbay.com/fr/products`, `felizbay
 │   ├── news-worker/            # D1 news/RSS/sitemap
 │   ├── automation-worker/      # cron/GEO pipeline
 │   └── shared/                 # auth, schema, client, news-render
-├── migrations/                 # D1 0000–0013 (auth, inquiry, commerce, CRM, analytics, advisor)
+├── migrations/                 # D1 0000–0014 (auth, inquiry, commerce, CRM, analytics, advisor, AI referral)
 ├── functions/_middleware.ts    # Pages middleware (locale + R2 redirect)
 ├── scripts/                    # build/validation/audit scripts
 └── dist/                       # build output
@@ -127,7 +128,7 @@ All locale URLs use **path-based** format: `felizbay.com/fr/products`, `felizbay
   - **Answer cache** (6 h TTL, R2 day-bucketed keys): first-turn AI-mode answers are cached and replayed without hitting Workers AI
   - **Daily embed budget** (`DAILY_EMBED_BUDGET` = 6000): reindex pauses with HTTP 503 + `{paused: "budget", resumeAt}` when exhausted; the daily cron and `ai-index.yml` both resume gracefully
 - **Endpoints:**
-  - `POST /api/chat` — Conversational chat with RAG (Vectorize + llama-3.2-3b-instruct)
+  - `POST /api/chat` — Conversational chat with RAG (Vectorize + llama-3.3-70b-instruct-fp8-fast)
   - `POST /api/ask` — Product recommendation with sources; returns `{answer, matches, sources, mode}` where `mode` is `ai` (vector RAG), `keyword` (corpus keyword fallback) or `none`
   - `POST /api/search` — Vector similarity search (top 20 results)
   - `POST /api/embed` — Text embedding via bge-m3 (1024-dim)
@@ -313,9 +314,9 @@ Two layers of locale detection:
 | `ci.yml`     | Pull requests  | npm ci → `npm run check` → `npm run build` (with `PUBLIC_TURNSTILE_SITE_KEY`) → commerce/evidence tests → 6 worker dry-run bundles                                                                   |
 | `deploy.yml` | Push to `main` | credential guard → npm ci → `npm run check` → `npm run build` → R2 upload → D1 migrations + schema check → secrets/Vectorize → `npm run deploy:workers` (6 workers) → Pages deploy → CDN cache purge |
 
-**First-time setup (creating Cloudflare resources, domain migration, third-party keys, GitHub secrets):** see [`SETUP.md`](./SETUP.md) — CI only deploys into pre-existing resources (Pages project, R2 buckets, D1 database, zone).
+**First-time setup (creating Cloudflare resources, domain migration, third-party keys, GitHub secrets):** see [`SETUP.md`](./SETUP.md) and [`docs/github-secrets-setup.md`](./docs/github-secrets-setup.md) — CI only deploys into pre-existing resources (Pages project, R2 buckets, D1 database, zone).
 
-**Required Secrets:** `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_ZONE_ID`, `CF_PROD_D1_ID`, `TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY`, `RESEND_API_KEY`, `CONTACT_EMAIL_TO`, `CONTACT_FROM_EMAIL`, `BETTER_AUTH_SECRET`, `ADMIN_EMAILS`, `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`; commerce/automation optional: `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, `SHIPPING_RATES_JSON`, `ORDER_FROM_EMAIL`, `AUTOMATION_API_TOKEN`, `GSC_CLIENT_ID`, `GSC_CLIENT_SECRET`, `GSC_REFRESH_TOKEN`, `GSC_SITE_URL`.
+**Required Secrets:** `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_ZONE_ID`, `CF_PROD_D1_ID`, `TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY`, `RESEND_API_KEY`, `CONTACT_EMAIL_TO`, `CONTACT_FROM_EMAIL`, `BETTER_AUTH_SECRET`, `ADMIN_EMAILS`, `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`; commerce/automation optional: `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, `SHIPPING_RATES_JSON`, `ORDER_FROM_EMAIL`, `AUTOMATION_API_TOKEN`, `GSC_CLIENT_ID`, `GSC_CLIENT_SECRET`, `GSC_REFRESH_TOKEN`, `GSC_SITE_URL`, `REINDEX_TOKEN`, `GEMINI_API_KEY`, optional `OPENAI_API_KEY`, `PERPLEXITY_API_KEY`, `ANTHROPIC_API_KEY`.
 
 The deploy workflow degrades gracefully: if the Cloudflare secrets are not configured, the build still runs and only the Cloudflare steps are skipped (via the `guard` step).
 

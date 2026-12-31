@@ -1,12 +1,13 @@
-# GitHub Secrets 与 GEO 设置指南
+﻿# GitHub Secrets 与 GEO 设置指南
 
 本文件只包含配置说明，不包含任何真实密钥。真实值请填写到本地 `.local/github-secrets.local.env`（已加入 `.gitignore`，不会提交）。
 
 ## 1. 当前状态
 
-- 生产部署已成功（Build & Deploy workflow），说明 `CLOUDFLARE_API_TOKEN`、`CLOUDFLARE_ACCOUNT_ID`、`CF_PROD_D1_ID`、`CLOUDFLARE_ZONE_ID` 等部署基础 secrets 已配置。
-- 最近一次部署日志显示 `automation secrets not set`，因此 automation worker 相关 secrets 仍未配置；生产 `GET /api/automation/geo/score` 与 `/api/automation/geo/visibility` 当前返回 503。
-- `AUTOMATION_API_TOKEN` 与至少一个 AI 引擎 Key 未配置，因此需要通过本文补齐。
+- 生产部署已成功（Build & Deploy workflow），部署基础 secrets 已配置。
+- 2026-12-31 已确认添加并同步：`AUTOMATION_API_TOKEN`、`GEMINI_API_KEY`（AI Studio 免费 Token）、`GSC_CLIENT_ID`、`GSC_CLIENT_SECRET`、`GSC_REFRESH_TOKEN`、`GSC_SITE_URL`、`REINDEX_TOKEN`。
+- 线上未带 token 访问 `/api/automation/geo/score` 与 `/api/automation/geo/visibility` 返回 401，说明 automation token 已生效；OpenAI/Perplexity/Anthropic 未配置，可见性引擎当前仅 Gemini。
+- Gemini 免费额度保护：默认最多 8 prompts/周、串行调用最小间隔 6.5 秒、429/503 等待 20 秒最多重试一次、6 小时运行冷却；不要连续手动触发。
 
 ## 2. 本次 GEO 必须/建议新增的 Secrets
 

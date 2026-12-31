@@ -1,4 +1,4 @@
-# AI 搜索可见度基线（AI Visibility Baseline）
+﻿# AI 搜索可见度基线（AI Visibility Baseline）
 
 > 对应《任务2》整改项 P2：**建立 AI 搜索可见度基线 —— 固定问题集、平台、日期、提及、引用 URL 和准确性记录。**
 
@@ -207,3 +207,10 @@ curl -s -X POST https://felizbay.com/api/search \
 | 25  | Inflatable spa on a deck          |      |          |        |      |      |
 | 26  | Manufacturer specs & QC info      |      |          |        |      |      |
 ```
+
+## 6. 2026-12-31 自动化补充
+
+- 人工基线（§2 的 v1/v2/v3 共 26 题）保持冻结，继续作为人工复测对照。
+- 自动可见性任务：`workers/automation-worker/src/geo-visibility.ts`，输入 R2 `geo/visibility/prompts.json` / `config.json`，输出 `latest.json`、`history.json`、`runs/<runId>.json`。
+- 当前生产仅配置 `GEMINI_API_KEY`（AI Studio 免费 Token）；默认最多 8 个 prompt/周，串行 6.5s 间隔、429/503 20s 重试一次、6h 冷却；不要重复手动触发。
+- 自动观测字段：answerText、citations（URL/domain）、brandMentioned、ownedCitations、competitorMentions、externalCitationDomains；按引擎/locale/question 汇总趋势。情感、位置、Share of Voice、Query Fan-Out、Opportunities 尚未实现。

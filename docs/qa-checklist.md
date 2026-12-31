@@ -1,4 +1,4 @@
-# Felizbay QA Checklist (2nd.docx §15 formalized)
+﻿# Felizbay QA Checklist (2nd.docx §15 formalized)
 
 Source: 泳池优化方案 2nd.docx「十五、开发验收清单」— 27 acceptance items, mapped to the
 current site state and the automated gates that verify each one. Re-run the

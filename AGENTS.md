@@ -1,4 +1,4 @@
-# AstroWind Agent Instructions
+﻿# AstroWind Agent Instructions
 
 ## Project Overview
 

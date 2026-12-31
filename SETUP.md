@@ -1,4 +1,4 @@
-# SETUP.md — 首次部署 / 环境搭建完整指南
+﻿# SETUP.md — 首次部署 / 环境搭建完整指南
 
 > 从零把本仓库部署到线上（Cloudflare Pages + 5 Workers + D1 + R2 + Vectorize）的**一次性**设置步骤。
 > 日常部署只需 push 到 `main`（见 §7），无需重复本指南。

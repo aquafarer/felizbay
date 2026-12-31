@@ -1,4 +1,4 @@
-# Commerce Production Readiness
+﻿# Commerce Production Readiness
 
 > 目标：在打开 `CHECKOUT_ENABLED` 前逐项验收。每一项必须有验证记录、负责人和证据链接；未通过的项目保持阻塞。
 > 相关文档：`docs/felizbay-3.0-release-checklist.md`、`docs/felizbay-3.0-data-gaps.md`。

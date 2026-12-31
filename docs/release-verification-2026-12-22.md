@@ -1,4 +1,4 @@
-# Release Verification — 2026-12-22
+﻿# Release Verification — 2026-12-22
 
 > 目标：把所有检查绑定到同一个 commit SHA，避免 GitHub 网页 / Raw / 生产环境版本不一致。
 > 结论：代码层已确认；Cloudflare 生产部署 SHA 尚未在本地验证（无部署凭据）。

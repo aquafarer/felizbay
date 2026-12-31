@@ -1,4 +1,4 @@
-# Felizbay 3.0 — 产品数据缺口清单
+﻿# Felizbay 3.0 — 产品数据缺口清单
 
 > 审计时点：2026-12-20（commit `f08df42`）。唯一事实来源：`src/data/products.ts`（6 条零售记录）、`src/content/products/*.mdx`（sku/price/specs）、`src/data/pool-catalog.ts`（48 工厂 SKU）、`src/data/product-page-content.ts`、`src/data/product-compliance.ts`。
 > 规则：**缺失即缺失**，不得用相近工厂型号推断零售规格；不得把 FOB 价写入零售 Offer。

@@ -1,4 +1,4 @@
-# Felizbay 3.0 — 实施计划（12 个 PR）
+﻿# Felizbay 3.0 — 实施计划（12 个 PR）
 
 > 依据 `docs/felizbay-3.0-audit.md` 与 `docs/felizbay-3.0-architecture.md`。
 > 每个 PR 独立可回滚；不合并多个领域。合并前必须通过：`npm run check`、`npm run build`、相关新增测试；发布前追加 `prod-smoke`。

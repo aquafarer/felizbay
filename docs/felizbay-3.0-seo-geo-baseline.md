@@ -1,4 +1,4 @@
-# Felizbay 3.0 — SEO / GEO / i18n 质量基线
+﻿# Felizbay 3.0 — SEO / GEO / i18n 质量基线
 
 > 生成日期：2026-12-21 · 基于 `npm run build` 后的 `dist/`（commit `f7cbd89` + 本地 PR-10 脚本）
 > 这些是内部质量指标，不是 Google/Bing/AI 平台的排名或引用结果。
@@ -60,3 +60,11 @@ npm run check          # 构建前静态检查（含 commerce/evidence gate）
 - 结构层没有发现新的硬回归；6 个低分页面属于内容长度/标题问题，可排期扩写，不影响发布。
 - 自动生成内容仍必须经人工审核后发布；本期未引入自动发布通道。
 - 下一次基线更新应在真实 Stripe/运费数据补齐、PR-11 归因上线后重跑，避免把交易页计入内容评分。
+
+## 6. 2026-12-31 更新：GEO 自动化已上线
+
+- 上文“尚未自动化”已由 `workers/automation-worker/src/geo-visibility-*.ts`、`geo-audit.ts`、`geo-generator.ts` 取代；`npm run test:geo` 覆盖审计、生成、可见性核心与 R2 handler。
+- 生产 `npm run geo:audit` 实测：26 targets / 228 checks 全部通过；每日 cron 写 `seo/scores/geo.json`。
+- 可见性自动化当前仅启用 Gemini（免费 Token）；默认 8 prompts/周、6.5s 间隔、429/503 一次重试、6h 冷却，避免额度耗尽；首次真实运行需在 R2 放入真实 `geo/visibility/prompts.json` / `config.json`。
+- AI 引荐闭环已由 `0014_ai_referral.sql`、`commerce/contact/admin` worker 与 `/keystatic/marketing/` 落地；爬虫访问、答案引用、引荐会话、订单仍分开计量。
+- 人工基线 `docs/ai-visibility-baseline.md` 的 v1–v3 题包保持冻结，作为独立对照，不与自动抽样结果混算。
