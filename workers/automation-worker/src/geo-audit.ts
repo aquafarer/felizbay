@@ -31,6 +31,7 @@ export interface GeoAuditReport {
   schemaVersion: 2;
   generatedAt: string;
   baseUrl: string;
+  siteUrl: string;
   policy: string;
   summary: {
     targets: number;
@@ -71,6 +72,7 @@ export type FetchLike = (input: string, init?: RequestInit) => Promise<Response>
 
 export interface GeoAuditOptions {
   baseUrl?: string;
+  siteUrl?: string;
   fetchImpl?: FetchLike;
   timeoutMs?: number;
   concurrency?: number;
@@ -372,7 +374,8 @@ export async function auditPageTarget(
   target: PageTarget,
   fetchImpl: FetchLike,
   timeoutMs: number,
-  checkedAt: string
+  checkedAt: string,
+  siteUrl: string = baseUrl
 ): Promise<GeoTargetResult> {
   const url = joinUrl(baseUrl, target.path);
   const observed = await fetchObserved(url, fetchImpl, timeoutMs);
@@ -441,7 +444,7 @@ export async function auditPageTarget(
   );
 
   const canonical = extractCanonical(html);
-  const expectedCanonical = normalizeUrlForCompare(url, url);
+  const expectedCanonical = normalizeUrlForCompare(joinUrl(siteUrl, target.path), url);
   const canonicalNormalized = canonical ? normalizeUrlForCompare(canonical, url) : null;
   const canonicalPass = Boolean(canonicalNormalized && canonicalNormalized === expectedCanonical);
   checks.push(
@@ -542,7 +545,8 @@ export async function auditEndpointTarget(
   target: EndpointTarget,
   fetchImpl: FetchLike,
   timeoutMs: number,
-  checkedAt: string
+  checkedAt: string,
+  siteUrl: string = baseUrl
 ): Promise<GeoTargetResult> {
   const url = joinUrl(baseUrl, target.path);
   const observed = await fetchObserved(url, fetchImpl, timeoutMs);
@@ -563,7 +567,7 @@ export async function auditEndpointTarget(
           'Serve robots.txt as text/plain; charset=utf-8.'
         )
       );
-      const expectedSitemap = `${baseUrl.replace(/\/+$/, '')}/sitemap-index.xml`;
+      const expectedSitemap = `${siteUrl.replace(/\/+$/, '')}/sitemap-index.xml`;
       const sitemapLine = `sitemap: ${expectedSitemap.toLowerCase()}`;
       const hasSitemap = bodyText.includes(sitemapLine);
       checks.push(
@@ -610,8 +614,8 @@ export async function auditEndpointTarget(
       );
       const locs = extractXmlLocs(body);
       const required = [
-        joinUrl(baseUrl, '/products/round-blue-drop-stitch-pool/'),
-        joinUrl(baseUrl, '/products/rectangular-drop-stitch-pool/'),
+        joinUrl(siteUrl, '/products/round-blue-drop-stitch-pool/'),
+        joinUrl(siteUrl, '/products/rectangular-drop-stitch-pool/'),
       ];
       const found = required.filter((urlToFind) => locs.includes(urlToFind));
       checks.push(
@@ -777,6 +781,7 @@ async function mapConcurrent<T, R>(items: T[], limit: number, fn: (item: T) => P
 
 export async function runGeoAudit(options: GeoAuditOptions = {}): Promise<GeoAuditReport> {
   const baseUrl = (options.baseUrl || 'https://felizbay.com').replace(/\/+$/, '');
+  const siteUrl = (options.siteUrl || baseUrl).replace(/\/+$/, '');
   const fetchImpl: FetchLike = options.fetchImpl || ((input, init) => fetch(input, init));
   const timeoutMs = options.timeoutMs ?? 12000;
   const concurrency = options.concurrency ?? 4;
@@ -786,10 +791,10 @@ export async function runGeoAudit(options: GeoAuditOptions = {}): Promise<GeoAud
   const endpoints = options.endpoints || DEFAULT_ENDPOINTS;
 
   const pages = await mapConcurrent(pageTargets, concurrency, (target) =>
-    auditPageTarget(baseUrl, target, fetchImpl, timeoutMs, checkedAt)
+    auditPageTarget(baseUrl, target, fetchImpl, timeoutMs, checkedAt, siteUrl)
   );
   const machine = await mapConcurrent(endpoints, concurrency, (target) =>
-    auditEndpointTarget(baseUrl, target, fetchImpl, timeoutMs, checkedAt)
+    auditEndpointTarget(baseUrl, target, fetchImpl, timeoutMs, checkedAt, siteUrl)
   );
 
   const targets = [...pages, ...machine];
@@ -812,6 +817,7 @@ export async function runGeoAudit(options: GeoAuditOptions = {}): Promise<GeoAud
     schemaVersion: 2,
     generatedAt: checkedAt,
     baseUrl,
+    siteUrl,
     policy:
       'Crawler observations only. pass/fail/unverifiable are per-check evidence states, not an AI citation or ranking score.',
     summary: {

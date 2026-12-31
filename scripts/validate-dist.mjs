@@ -131,7 +131,7 @@ function main() {
     // Title limit 110 (not 90): localized (RTL) product titles legitimately reach ~106 chars.
     if (title && title.length > 110) warnings.push(`title too long (${title.length}): ${rel} — ${title.slice(0, 60)}…`);
     if (desc) {
-      if (desc.length > 190) warnings.push(`description too long (${desc.length}): ${rel}`);
+      if (desc.length > 160) warnings.push(`description too long (${desc.length}): ${rel}`);
       else if (desc.length < 50) warnings.push(`description too short (${desc.length}): ${rel}`);
     }
     if (title && MOJIBAKE.test(title)) errors.push(`mojibake in <title>: ${rel} — ${title.slice(0, 80)}`);

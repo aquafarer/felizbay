@@ -6,6 +6,7 @@ import {
   runGeoAudit,
   type FetchLike,
 } from '../workers/automation-worker/src/geo-audit';
+import { geoScore } from '../workers/automation-worker/src/geo-score';
 
 const BASE = 'https://felizbay.com';
 
@@ -130,6 +131,36 @@ const fetchFromMap =
     });
   };
 
+class FakeR2 {
+  store = new Map<string, string>();
+
+  async put(key: string, value: string): Promise<void> {
+    this.store.set(key, value);
+  }
+}
+
+async function testScoreHandler(fixtures: Map<string, { body: string; type: string }>): Promise<void> {
+  const bucket = new FakeR2();
+  const originalFetch = globalThis.fetch;
+  globalThis.fetch = (async (input: string | URL | Request) =>
+    fetchFromMap(fixtures)(String(input))) as unknown as typeof fetch;
+  try {
+    const response = await geoScore({ DATA_BUCKET: bucket as unknown as R2Bucket });
+    assert.equal(response.status, 200);
+    const body = (await response.json()) as { schemaVersion: number; summary: { fail: number; unverifiable: number } };
+    assert.equal(body.schemaVersion, 2);
+    assert.equal(body.summary.fail, 0);
+    assert.equal(body.summary.unverifiable, 0);
+    const storedRaw = bucket.store.get('seo/scores/geo.json');
+    assert.ok(storedRaw, 'GEO audit report should be persisted to R2');
+    const stored = JSON.parse(storedRaw) as { schemaVersion: number; targets: unknown[] };
+    assert.equal(stored.schemaVersion, 2);
+    assert.ok(stored.targets.length > 0);
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+}
+
 async function main(): Promise<void> {
   const fixtures = createFixtures();
   const report = await runGeoAudit({
@@ -193,6 +224,8 @@ async function main(): Promise<void> {
   assert.equal(offline.checks[0].status, 'unverifiable');
   assert.equal(offline.summary.unverifiable, 1);
   assert.equal(offline.summary.fail, 0);
+
+  await testScoreHandler(fixtures);
 
   console.log(
     `[geo-audit] OK — ${report.summary.targets} targets, ${report.summary.checks} checks, ` +

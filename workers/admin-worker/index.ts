@@ -21,6 +21,7 @@ import {
 } from '../shared/schema';
 import type { News } from '../shared/schema';
 import { applyRuleToText, scanFile, shouldScanPath, validateRule, type RefactorRule } from './link-refactor';
+import { loadAiReferralStats } from './ai-referral-stats';
 
 interface Env extends AuthEnv {
   GITHUB_TOKEN?: string;
@@ -409,18 +410,7 @@ async function handleAdmin(request: Request, env: Env, path: string, admin: Admi
   if (path === '/api/admin/marketing/stats' && request.method === 'GET') {
     const days = Math.min(180, Math.max(1, Number(urlParam(request, 'days') || 30) || 30));
     const since = Math.floor(Date.now() / 1000) - days * 86400;
-    const [
-      orders,
-      leads,
-      topProducts,
-      sources,
-      events,
-      aiSessions,
-      aiLeads,
-      aiOrders,
-      aiLandingSessions,
-      aiLandingOrders,
-    ] = await Promise.all([
+    const [orders, leads, topProducts, sources, events, aiReferrals] = await Promise.all([
       env.DB.prepare(
         `SELECT COUNT(*) AS orders, COALESCE(SUM(total_cents), 0) AS revenue_cents
          FROM orders WHERE payment_status = 'paid' AND created_at >= ?1`
@@ -452,121 +442,11 @@ async function handleAdmin(request: Request, env: Env, path: string, admin: Admi
       )
         .bind(since)
         .all(),
-      env.DB.prepare(
-        `SELECT COALESCE(NULLIF(ai_platform, ''), 'other_ai') AS platform, COUNT(*) AS sessions
-         FROM analytics_session
-         WHERE ai_platform <> '' AND first_seen_at >= ?1
-         GROUP BY COALESCE(NULLIF(ai_platform, ''), 'other_ai')`
-      )
-        .bind(since)
-        .all(),
-      env.DB.prepare(
-        `SELECT COALESCE(NULLIF(s.ai_platform, ''), 'other_ai') AS platform, COUNT(DISTINCT s.id) AS lead_sessions
-         FROM analytics_session s JOIN analytics_event e ON e.session_id = s.id
-         WHERE s.ai_platform <> '' AND e.event_name = 'generate_lead' AND e.created_at >= ?1
-         GROUP BY COALESCE(NULLIF(s.ai_platform, ''), 'other_ai')`
-      )
-        .bind(since)
-        .all(),
-      env.DB.prepare(
-        `SELECT COALESCE(NULLIF(oa.ai_platform, ''), 'other_ai') AS platform,
-                COUNT(*) AS orders, COALESCE(SUM(o.total_cents), 0) AS revenue_cents
-         FROM order_attribution oa JOIN orders o ON o.id = oa.order_id
-         WHERE o.payment_status = 'paid' AND o.created_at >= ?1 AND oa.ai_platform <> ''
-         GROUP BY COALESCE(NULLIF(oa.ai_platform, ''), 'other_ai')`
-      )
-        .bind(since)
-        .all(),
-      env.DB.prepare(
-        `SELECT s.landing_path AS landing_path, COUNT(*) AS sessions
-         FROM analytics_session s
-         WHERE s.ai_platform <> '' AND s.first_seen_at >= ?1
-         GROUP BY s.landing_path ORDER BY sessions DESC LIMIT 20`
-      )
-        .bind(since)
-        .all(),
-      env.DB.prepare(
-        `SELECT s.landing_path AS landing_path, COUNT(*) AS orders, COALESCE(SUM(o.total_cents), 0) AS revenue_cents
-         FROM order_attribution oa
-         JOIN orders o ON o.id = oa.order_id
-         JOIN analytics_event e ON e.id = oa.last_touch_event_id
-         JOIN analytics_session s ON s.id = e.session_id
-         WHERE o.payment_status = 'paid' AND o.created_at >= ?1 AND oa.ai_platform <> ''
-         GROUP BY s.landing_path`
-      )
-        .bind(since)
-        .all(),
+      loadAiReferralStats(env.DB, since),
     ]);
     const orderRow = (orders.results?.[0] ?? {}) as { orders?: number; revenue_cents?: number };
     const revenueCents = Number(orderRow.revenue_cents ?? 0);
     const orderCount = Number(orderRow.orders ?? 0);
-    type AiRow = {
-      platform?: string;
-      landing_path?: string;
-      sessions?: number;
-      lead_sessions?: number;
-      orders?: number;
-      revenue_cents?: number;
-    };
-    const aiMap = new Map<string, { platform: string; sessions: number; leadSessions: number; orders: number; revenueCents: number }>();
-    const aiEntry = (platform: string) => {
-      let entry = aiMap.get(platform);
-      if (!entry) {
-        entry = { platform, sessions: 0, leadSessions: 0, orders: 0, revenueCents: 0 };
-        aiMap.set(platform, entry);
-      }
-      return entry;
-    };
-    for (const row of (aiSessions.results ?? []) as AiRow[]) {
-      const entry = aiEntry(String(row.platform || 'other_ai'));
-      entry.sessions = Number(row.sessions ?? 0);
-    }
-    for (const row of (aiLeads.results ?? []) as AiRow[]) {
-      const entry = aiEntry(String(row.platform || 'other_ai'));
-      entry.leadSessions = Number(row.lead_sessions ?? 0);
-    }
-    for (const row of (aiOrders.results ?? []) as AiRow[]) {
-      const entry = aiEntry(String(row.platform || 'other_ai'));
-      entry.orders = Number(row.orders ?? 0);
-      entry.revenueCents = Number(row.revenue_cents ?? 0);
-    }
-    const aiByPlatform = Array.from(aiMap.values())
-      .map((entry) => ({
-        ...entry,
-        leadRate: entry.sessions > 0 ? Number(((entry.leadSessions / entry.sessions) * 100).toFixed(1)) : null,
-        orderRate: entry.sessions > 0 ? Number(((entry.orders / entry.sessions) * 100).toFixed(1)) : null,
-      }))
-      .sort((a, b) => b.sessions - a.sessions || b.orders - a.orders);
-    const aiTotals = aiByPlatform.reduce(
-      (acc, entry) => ({
-        sessions: acc.sessions + entry.sessions,
-        leadSessions: acc.leadSessions + entry.leadSessions,
-        orders: acc.orders + entry.orders,
-        revenueCents: acc.revenueCents + entry.revenueCents,
-      }),
-      { sessions: 0, leadSessions: 0, orders: 0, revenueCents: 0 }
-    );
-    const landingMap = new Map<string, { landingPath: string; sessions: number; orders: number; revenueCents: number }>();
-    const landingEntry = (landingPath: string) => {
-      let entry = landingMap.get(landingPath);
-      if (!entry) {
-        entry = { landingPath, sessions: 0, orders: 0, revenueCents: 0 };
-        landingMap.set(landingPath, entry);
-      }
-      return entry;
-    };
-    for (const row of (aiLandingSessions.results ?? []) as AiRow[]) {
-      const entry = landingEntry(String(row.landing_path || '/'));
-      entry.sessions = Number(row.sessions ?? 0);
-    }
-    for (const row of (aiLandingOrders.results ?? []) as AiRow[]) {
-      const entry = landingEntry(String(row.landing_path || '/'));
-      entry.orders = Number(row.orders ?? 0);
-      entry.revenueCents = Number(row.revenue_cents ?? 0);
-    }
-    const aiLandingPages = Array.from(landingMap.values()).sort(
-      (a, b) => b.sessions - a.sessions || b.orders - a.orders
-    );
     return json({
       windowDays: days,
       orders: orderCount,
@@ -576,13 +456,7 @@ async function handleAdmin(request: Request, env: Env, path: string, admin: Admi
       leads: leads.results ?? [],
       topProducts: topProducts.results ?? [],
       sources: sources.results ?? [],
-      aiReferrals: {
-        ...aiTotals,
-        leadRate: aiTotals.sessions > 0 ? Number(((aiTotals.leadSessions / aiTotals.sessions) * 100).toFixed(1)) : null,
-        orderRate: aiTotals.sessions > 0 ? Number(((aiTotals.orders / aiTotals.sessions) * 100).toFixed(1)) : null,
-        byPlatform: aiByPlatform,
-        landingPages: aiLandingPages,
-      },
+      aiReferrals,
     });
   }
 

@@ -41,7 +41,7 @@
     "test:commerce": "npx tsx scripts/test-commerce-config.ts",
     "test:evidence": "npx tsx scripts/test-evidence-scope.ts",
     "test:geo": "npx tsx scripts/test-geo-audit.ts && npx tsx scripts/test-geo-generator.ts && npx tsx scripts/test-geo-visibility.ts",
-    "test:attribution": "npx tsx scripts/test-ai-referrals.ts",
+    "test:attribution": "npx tsx scripts/test-ai-referrals.ts && npx tsx scripts/test-ai-referral-stats.ts",
     "geo:audit": "npx tsx scripts/run-geo-audit.ts",
     "audit:seo": "node scripts/seo-quality-audit.mjs",
     "audit:i18n": "node scripts/i18n-quality-audit.mjs",

@@ -85,7 +85,7 @@ function scorePage(html, urlPath) {
 
   const checks = {
     title: title.length >= 25 && title.length <= 110,
-    description: description.length >= 50 && description.length <= 190,
+    description: description.length >= 50 && description.length <= 160,
     h1: h1Count === 1,
     words: words >= 250,
     canonical: canonical.startsWith('https://felizbay.com/'),

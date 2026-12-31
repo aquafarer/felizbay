@@ -14,6 +14,11 @@ import {
   type EngineSetting,
   type VisibilityRun,
 } from '../workers/automation-worker/src/geo-visibility-core';
+import {
+  geoVisibilityReport,
+  geoVisibilityRun,
+  type VisibilityEnv,
+} from '../workers/automation-worker/src/geo-visibility';
 
 const config = normalizeVisibilityConfig({
   brandName: 'Felizbay',
@@ -132,6 +137,108 @@ function mockFetch(input: string): Promise<Response> {
   return Promise.resolve(new Response('Not found', { status: 404, headers: { 'content-type': 'text/plain' } }));
 }
 
+class FakeR2 {
+  store = new Map<string, string>();
+
+  async get(key: string): Promise<{ json: () => Promise<unknown> } | null> {
+    const value = this.store.get(key);
+    if (value === undefined) return null;
+    return { json: async () => JSON.parse(value) as unknown };
+  }
+
+  async put(key: string, value: string): Promise<void> {
+    this.store.set(key, value);
+  }
+}
+
+async function testVisibilityHandlers(): Promise<void> {
+  const emptyBucket = new FakeR2();
+  const emptyEnv = { DATA_BUCKET: emptyBucket as unknown as R2Bucket } as VisibilityEnv;
+  const noPrompts = await geoVisibilityRun(emptyEnv, { fetchImpl: mockFetch });
+  assert.equal(noPrompts.status, 422);
+
+  const bucket = new FakeR2();
+  bucket.store.set(
+    'geo/visibility/prompts.json',
+    JSON.stringify({
+      prompts: [
+        { id: 'manual-en', text: 'drop stitch pool manufacturer', locale: 'en', market: 'USA', source: 'manual' },
+      ],
+    })
+  );
+  const env = { DATA_BUCKET: bucket as unknown as R2Bucket } as VisibilityEnv;
+
+  const noKeys = await geoVisibilityRun(env, { fetchImpl: mockFetch, now: () => new Date('2026-12-31T00:00:00.000Z') });
+  assert.equal(noKeys.status, 503);
+  const noKeysBody = (await noKeys.json()) as { success: boolean; requiredSecrets: string[] };
+  assert.equal(noKeysBody.success, false);
+  assert.ok(noKeysBody.requiredSecrets.includes('OPENAI_API_KEY'));
+  assert.equal(bucket.store.has('geo/visibility/latest.json'), false, 'no answers should be stored without keys');
+
+  env.OPENAI_API_KEY = 'test-key';
+  const firstRun = await geoVisibilityRun(env, {
+    fetchImpl: mockFetch,
+    now: () => new Date('2026-12-31T00:00:00.000Z'),
+  });
+  assert.equal(firstRun.status, 200);
+  const firstRunBody = (await firstRun.json()) as {
+    success: boolean;
+    run: { promptSource: string; observations: { raw?: unknown; brandMentioned: boolean; ownedCitations: string[] }[] };
+    historyRuns: number;
+  };
+  assert.equal(firstRunBody.success, true);
+  assert.equal(firstRunBody.run.promptSource, 'r2');
+  assert.equal(firstRunBody.run.observations.length, 1);
+  assert.equal(firstRunBody.run.observations[0].brandMentioned, true);
+  assert.equal(firstRunBody.run.observations[0].ownedCitations.length, 1);
+  assert.equal(firstRunBody.run.observations[0].raw, undefined);
+  assert.equal(firstRunBody.historyRuns, 1);
+
+  const latestKey = Array.from(bucket.store.keys()).find((key) => key.startsWith('geo/visibility/runs/'));
+  assert.ok(latestKey, 'raw run archive should be written');
+  assert.ok(bucket.store.get(latestKey)?.includes('output_text'), 'raw run archive should retain provider payload');
+
+  const report = await geoVisibilityReport(env);
+  assert.equal(report.status, 200);
+  const reportBody = (await report.json()) as {
+    latest: { observations: unknown[] } | null;
+    runs: unknown[];
+    trend: { byEngine: Record<string, unknown[]> };
+  };
+  assert.ok(reportBody.latest);
+  assert.equal(reportBody.latest.observations.length, 1);
+  assert.equal(reportBody.runs.length, 1);
+  assert.equal(reportBody.trend.byEngine.openai.length, 1);
+
+  const secondRun = await geoVisibilityRun(env, {
+    fetchImpl: mockFetch,
+    now: () => new Date('2027-01-07T00:00:00.000Z'),
+  });
+  assert.equal(secondRun.status, 200);
+  const reportAfter = await geoVisibilityReport(env);
+  const reportAfterBody = (await reportAfter.json()) as {
+    runs: unknown[];
+    trend: { byEngine: Record<string, unknown[]> };
+  };
+  assert.equal(reportAfterBody.runs.length, 2);
+  assert.equal(reportAfterBody.trend.byEngine.openai.length, 2);
+
+  const gscBucket = new FakeR2();
+  gscBucket.store.set('analytics/gsc/history.json', JSON.stringify(gscHistory));
+  const gscEnv = {
+    DATA_BUCKET: gscBucket as unknown as R2Bucket,
+    OPENAI_API_KEY: 'test-key',
+  } as VisibilityEnv;
+  const gscRun = await geoVisibilityRun(gscEnv, {
+    fetchImpl: mockFetch,
+    now: () => new Date('2027-01-14T00:00:00.000Z'),
+  });
+  assert.equal(gscRun.status, 200);
+  const gscBody = (await gscRun.json()) as { run: { promptSource: string; prompts: { source: string }[] } };
+  assert.equal(gscBody.run.promptSource, 'gsc');
+  assert.ok(gscBody.run.prompts.every((prompt) => prompt.source === 'gsc-query'));
+}
+
 async function main(): Promise<void> {
   const gscPrompts = promptsFromGscHistory(gscHistory, 10);
   assert.equal(gscPrompts.length, 2, 'procurement queries should be deduped and non-procurement queries skipped');
@@ -247,6 +354,8 @@ async function main(): Promise<void> {
   });
   assert.equal(errorSample.observations[0].status, 'error');
   assert.match(errorSample.observations[0].error || '', /HTTP 429/);
+
+  await testVisibilityHandlers();
 
   console.log(
     `[geo-visibility] OK — prompts ${gscPrompts.length}, observations ${sample.observations.length}, ` +

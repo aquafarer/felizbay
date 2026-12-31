@@ -202,13 +202,19 @@ const escapedLen = (s: string) => [...s].reduce((n, c) => n + (ESCAPED_CHAR[c]?.
 const trimToEscaped = (s: string, max: number) => {
   if (escapedLen(s) <= max) return s;
   let len = 0;
+  let cut = 0;
+  let lastSpace = 0;
   for (let i = 0; i < s.length; i++) {
-    len += ESCAPED_CHAR[s[i]]?.length ?? 1;
-    if (len >= max) return `${s.slice(0, i)}…`;
+    const add = ESCAPED_CHAR[s[i]]?.length ?? 1;
+    if (len + add > max - 1) break;
+    len += add;
+    cut = i + 1;
+    if (/\s/.test(s[i])) lastSpace = cut;
   }
-  return s;
+  const end = lastSpace >= Math.floor(cut * 0.6) ? lastSpace : cut;
+  return `${s.slice(0, end).trimEnd()}…`;
 };
-const finalDescription = paddedDescription ? trimToEscaped(paddedDescription, 190) : undefined;
+const finalDescription = paddedDescription ? trimToEscaped(paddedDescription, 160) : undefined;
 
 // P0-3：翻译流水线把 "—" 输出成 "→"，输出层兜底清洗（只清分隔符用法，
 // 行尾 UI 箭头如 "Read guide →" 不属于本组件处理范围）。

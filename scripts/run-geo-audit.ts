@@ -5,8 +5,10 @@ import { runGeoAudit } from '../workers/automation-worker/src/geo-audit';
 const args = process.argv.slice(2);
 const baseIndex = args.indexOf('--base');
 const baseUrl = baseIndex !== -1 && args[baseIndex + 1] ? args[baseIndex + 1] : 'https://felizbay.com';
+const siteIndex = args.indexOf('--site');
+const siteUrl = siteIndex !== -1 && args[siteIndex + 1] ? args[siteIndex + 1] : baseUrl;
 
-const report = await runGeoAudit({ baseUrl });
+const report = await runGeoAudit({ baseUrl, siteUrl });
 
 const outDir = path.resolve(import.meta.dirname, '..', 'reports');
 fs.mkdirSync(outDir, { recursive: true });
