@@ -210,6 +210,15 @@ async function testVisibilityHandlers(): Promise<void> {
   assert.equal(reportBody.runs.length, 1);
   assert.equal(reportBody.trend.byEngine.openai.length, 1);
 
+  const cooldown = await geoVisibilityRun(env, {
+    fetchImpl: mockFetch,
+    now: () => new Date('2026-12-31T00:10:00.000Z'),
+  });
+  assert.equal(cooldown.status, 429);
+  const cooldownBody = (await cooldown.json()) as { skipped: boolean; retryAfterMinutes: number };
+  assert.equal(cooldownBody.skipped, true);
+  assert.ok(cooldownBody.retryAfterMinutes > 0);
+
   const secondRun = await geoVisibilityRun(env, {
     fetchImpl: mockFetch,
     now: () => new Date('2027-01-07T00:00:00.000Z'),

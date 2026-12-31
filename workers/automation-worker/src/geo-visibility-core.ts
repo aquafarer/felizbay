@@ -550,36 +550,78 @@ async function askAnthropic(
   return { answerText: normalizeText(textBlocks.join('\n')), citations, raw: json };
 }
 
+const GEMINI_MIN_INTERVAL_MS = 6500;
+const GEMINI_RETRY_DELAY_MS = 20000;
+let geminiQueue: Promise<void> = Promise.resolve();
+let geminiLastRequestAt = 0;
+
+function sleep(ms: number): Promise<void> {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+async function runGeminiRateLimited<T>(fn: () => Promise<T>): Promise<T> {
+  let release: () => void = () => undefined;
+  const previous = geminiQueue;
+  geminiQueue = new Promise<void>((resolve) => {
+    release = resolve;
+  });
+  await previous;
+  const waitMs = Math.max(0, GEMINI_MIN_INTERVAL_MS - (Date.now() - geminiLastRequestAt));
+  if (waitMs > 0) await sleep(waitMs);
+  try {
+    return await fn();
+  } finally {
+    geminiLastRequestAt = Date.now();
+    release();
+  }
+}
+
 async function askGemini(
   apiKey: string,
   model: string,
   prompt: string,
   fetchImpl: (input: string, init?: RequestInit) => Promise<Response>
 ): Promise<{ answerText: string; citations: RawCitation[]; raw: unknown }> {
-  const json = await postJson(
-    `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`,
-    {
-      systemInstruction: { parts: [{ text: VISIBILITY_SYSTEM_PROMPT }] },
-      contents: [{ parts: [{ text: prompt }] }],
-      tools: [{ google_search: {} }],
-    },
-    {},
-    fetchImpl
-  );
-  const candidates = Array.isArray(json.candidates) ? (json.candidates as Record<string, unknown>[]) : [];
-  const candidate = candidates[0] || {};
-  const content = candidate.content as Record<string, unknown> | undefined;
-  const textBlocks: string[] = [];
-  if (content && Array.isArray(content.parts)) {
-    for (const part of content.parts) {
-      if (part && typeof part === 'object' && typeof (part as Record<string, unknown>).text === 'string') {
-        textBlocks.push((part as Record<string, unknown>).text as string);
+  let lastError: unknown = null;
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const json = await runGeminiRateLimited(() =>
+        postJson(
+          `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`,
+          {
+            systemInstruction: { parts: [{ text: VISIBILITY_SYSTEM_PROMPT }] },
+            contents: [{ parts: [{ text: prompt }] }],
+            tools: [{ google_search: {} }],
+          },
+          {},
+          fetchImpl
+        )
+      );
+      const candidates = Array.isArray(json.candidates) ? (json.candidates as Record<string, unknown>[]) : [];
+      const candidate = candidates[0] || {};
+      const content = candidate.content as Record<string, unknown> | undefined;
+      const textBlocks: string[] = [];
+      if (content && Array.isArray(content.parts)) {
+        for (const part of content.parts) {
+          if (part && typeof part === 'object' && typeof (part as Record<string, unknown>).text === 'string') {
+            textBlocks.push((part as Record<string, unknown>).text as string);
+          }
+        }
       }
+      const citations: RawCitation[] = [];
+      collectGeminiCitations(candidate.groundingMetadata, citations);
+      return { answerText: normalizeText(textBlocks.join('\n')), citations, raw: json };
+    } catch (error) {
+      lastError = error;
+      const message = error instanceof Error ? error.message : String(error);
+      if (attempt === 0 && /^HTTP (429|503):/.test(message)) {
+        await sleep(GEMINI_RETRY_DELAY_MS);
+        continue;
+      }
+      throw error;
     }
   }
-  const citations: RawCitation[] = [];
-  collectGeminiCitations(candidate.groundingMetadata, citations);
-  return { answerText: normalizeText(textBlocks.join('\n')), citations, raw: json };
+  throw lastError instanceof Error ? lastError : new Error('Gemini request failed');
 }
 
 export async function askEngine(

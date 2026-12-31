@@ -34,6 +34,7 @@ export interface VisibilityEnv {
 interface VisibilityRunOptions {
   fetchImpl?: (input: string, init?: RequestInit) => Promise<Response>;
   now?: () => Date;
+  force?: boolean;
 }
 
 const PROMPTS_KEY = 'geo/visibility/prompts.json';
@@ -41,6 +42,7 @@ const CONFIG_KEY = 'geo/visibility/config.json';
 const HISTORY_KEY = 'geo/visibility/history.json';
 const LATEST_KEY = 'geo/visibility/latest.json';
 const GSC_HISTORY_KEY = 'analytics/gsc/history.json';
+const VISIBILITY_COOLDOWN_MS = 6 * 60 * 60 * 1000;
 
 function json(body: unknown, status = 200): Response {
   return new Response(JSON.stringify(body), {
@@ -53,8 +55,8 @@ function json(body: unknown, status = 200): Response {
 }
 
 function maxPrompts(env: VisibilityEnv): number {
-  const parsed = Number.parseInt(env.GEO_VISIBILITY_MAX_PROMPTS || '12', 10);
-  if (!Number.isFinite(parsed)) return 12;
+  const parsed = Number.parseInt(env.GEO_VISIBILITY_MAX_PROMPTS || '8', 10);
+  if (!Number.isFinite(parsed)) return 8;
   return Math.min(30, Math.max(1, parsed));
 }
 
@@ -154,13 +156,39 @@ export async function geoVisibilityRun(
       );
     }
 
+    const nowMs = new Date(startedAt).getTime();
+    if (!options.force) {
+      try {
+        const latestObject = await env.DATA_BUCKET.get(LATEST_KEY);
+        if (latestObject) {
+          const latest = (await latestObject.json()) as { completedAt?: string } | null;
+          const lastMs = latest?.completedAt ? Date.parse(latest.completedAt) : Number.NaN;
+          if (Number.isFinite(lastMs) && nowMs - lastMs < VISIBILITY_COOLDOWN_MS) {
+            return json(
+              {
+                success: false,
+                skipped: true,
+                error: 'Visibility run skipped: last run was within the 6-hour cooldown.',
+                lastRunAt: latest?.completedAt ?? null,
+                retryAfterMinutes: Math.max(1, Math.ceil((VISIBILITY_COOLDOWN_MS - (nowMs - lastMs)) / 60000)),
+                override: 'POST with ?force=1 only when you intentionally accept extra Gemini quota use.',
+              },
+              429
+            );
+          }
+        }
+      } catch {
+        /* missing/malformed latest state must not block a scheduled run */
+      }
+    }
+
     const sample = await sampleVisibility({
       prompts: selectedPrompts,
       engines: configured,
       config,
       fetchImpl: options.fetchImpl || ((input, init) => fetch(input, init)),
       askedAt: startedAt,
-      concurrency: 3,
+      concurrency: configured.length === 1 && configured[0].engine === 'gemini' ? 1 : 3,
     });
     const runId = `${startedAt.replace(/[:.]/g, '-')}-${Math.random().toString(36).slice(2, 8)}`;
     const run: VisibilityRun = {
@@ -232,7 +260,10 @@ export async function geoVisibilityReport(env: VisibilityEnv): Promise<Response>
 }
 
 export async function geoVisibilityHandler(env: VisibilityEnv, request: Request): Promise<Response> {
-  if (request.method === 'POST') return geoVisibilityRun(env);
+  if (request.method === 'POST') {
+    const force = new URL(request.url).searchParams.get('force') === '1';
+    return geoVisibilityRun(env, { force });
+  }
   if (request.method === 'GET') return geoVisibilityReport(env);
   return json({ error: 'Method not allowed' }, 405);
 }
