@@ -139,7 +139,7 @@ interface ReindexProgress {
 
 const EMBED_MODEL = '@cf/baai/bge-m3';
 const EMBED_DIMENSIONS = 1024;
-const LLM_MODEL = '@cf/meta/llama-3.2-3b-instruct';
+const LLM_MODEL = '@cf/meta/llama-3.3-70b-instruct-fp8-fast';
 const TOP_K = 8;
 const SEARCH_K = 20;
 const REL_SCORE_MIN = 0.3;

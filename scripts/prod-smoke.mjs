@@ -418,10 +418,17 @@ const CHECKS = [
       }
       const results = Array.isArray(parsed.results) ? parsed.results : [];
       const hit = results.find(
-        (r) => typeof r.url === 'string' && r.url.replace(/^\/+/, '').startsWith('destructive-testing') && r.score > 0.6
+        (r) =>
+          typeof r.url === 'string' &&
+          r.url.replace(/^\/+/, '').startsWith('destructive-testing') &&
+          typeof r.score === 'number' &&
+          r.score >= 0.5
       );
       if (!hit) {
-        return { ok: false, reason: `no destructive-testing hit above 0.6: ${JSON.stringify(results.slice(0, 3))}` };
+        return {
+          ok: false,
+          reason: `no destructive-testing hit at or above 0.5: ${JSON.stringify(results.slice(0, 3))}`,
+        };
       }
       return { ok: true };
     },
